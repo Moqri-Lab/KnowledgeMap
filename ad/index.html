@@ -10,9 +10,10 @@
    COLOUR white ground, black ink, cobalt title strip, eight arm colours for wires only
    TYPE Space Grotesk 600 + Inter
    LAYOUT laptop: strip, arm switches, graph full width with detail panel at right; phone: graph scrolls sideways, panel below */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#e8ebf4);--mute:light-dark(#5b6170,#9aa3b8);--line:light-dark(#d9dde6,#262c40);--zone:light-dark(#eef2ff,#121831);--cobalt:#1240e0;--hub:light-dark(#111318,#e8ebf4);--card:light-dark(#ffffff,#0f1426);
---amyloid:light-dark(#d9480f,#ff8a4c);--tau:light-dark(#7048e8,#a38bff);--apoe:light-dark(#0c8599,#3bc9db);--synapse:light-dark(#2b8a3e,#69db7c);--endolysosome:light-dark(#c2255c,#f783ac);--microglia:light-dark(#b8860b,#ffd43b);--clearance_vascular:light-dark(#1864ab,#74c0fc);--metabolic_infection:light-dark(#5c940d,#a9e34b);--hubc:light-dark(#8a90a0,#6b7489)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--ink:#111318;--mute:#5b6170;--line:#d9dde6;--zone:#eef2ff;--hub:#111318;--card:#ffffff;--amyloid:#d9480f;--tau:#7048e8;--apoe:#0c8599;--synapse:#2b8a3e;--endolysosome:#c2255c;--microglia:#b8860b;--clearance_vascular:#1864ab;--metabolic_infection:#5c940d;--hubc:#8a90a0;--cobalt:#1240e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a0d18;--ink:#e8ebf4;--mute:#9aa3b8;--line:#262c40;--zone:#121831;--hub:#e8ebf4;--card:#0f1426;--amyloid:#ff8a4c;--tau:#a38bff;--apoe:#3bc9db;--synapse:#69db7c;--endolysosome:#f783ac;--microglia:#ffd43b;--clearance_vascular:#74c0fc;--metabolic_infection:#a9e34b;--hubc:#6b7489}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0a0d18;--ink:#e8ebf4;--mute:#9aa3b8;--line:#262c40;--zone:#121831;--hub:#e8ebf4;--card:#0f1426;--amyloid:#ff8a4c;--tau:#a38bff;--apoe:#3bc9db;--synapse:#69db7c;--endolysosome:#f783ac;--microglia:#ffd43b;--clearance_vascular:#74c0fc;--metabolic_infection:#a9e34b;--hubc:#6b7489}
+:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
 .pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
@@ -41,7 +42,7 @@ header a{color:#fff}
 .n.sel{outline:2px solid var(--cobalt);outline-offset:1px}
 .n .tx{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px}
 .n .tx b{font:600 11px/1 Inter,sans-serif;padding:3px 5px;border-radius:3px;background:var(--zone);color:var(--ink)}
-.n.hub .tx b{background:color-mix(in srgb,var(--bg) 18%,transparent);color:var(--bg)}
+.n.hub .tx b{background:rgba(128,128,128,.35);color:var(--bg)}
 .fade{opacity:.13}
 path.e{fill:none;stroke-width:1.6;opacity:.75}
 path.e.dash{stroke-dasharray:5 4}
@@ -55,7 +56,7 @@ aside h2{font:600 20px/1.15 'Space Grotesk',sans-serif;margin:0 0 6px;letter-spa
 .ev q{display:block;font-style:normal;margin:4px 0;quotes:"\201C" "\201D"}
 .ev .c{font-size:13px;color:var(--mute)}
 .tag{display:inline-block;font:600 12px Inter,sans-serif;padding:2px 6px;border-radius:3px;background:var(--zone);margin-right:4px}
-.tag.no{background:color-mix(in srgb,var(--amyloid) 22%,transparent)}
+.tag.no{background:rgba(217,72,15,.22)}
 .lnk{color:var(--cobalt);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 :root[data-theme=dark] .lnk{color:#8ea8ff}
 .arms{max-width:1500px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;padding-block:28px}
@@ -152,7 +153,7 @@ function wire(){
  sv.innerHTML=E.map(e=>{const a=POS[e.source],b=POS[e.target];if(!a||!b)return'';let d;
   if(Math.abs(a.x-b.x)<5){const x=a.x+a.w,y1=a.y+a.h/2,y2=b.y+b.h/2,k=28+Math.min(60,Math.abs(y2-y1)/8);d=`M${x},${y1} C${x+k},${y1} ${x+k},${y2} ${x},${y2}`}
   else{const fw=b.x>a.x;const x1=fw?a.x+a.w:a.x,x2=fw?b.x:b.x+b.w,y1=a.y+a.h/2,y2=b.y+b.h/2,m=(x2-x1)/2;d=`M${x1},${y1} C${x1+m},${y1} ${x2-m},${y2} ${x2},${y2}`}
-  return `<path class="e${e.status==='contested'||e.status==='proposed'?' dash':''}" data-id="${esc(e.id)}" data-s="${esc(e.source)}" data-t="${esc(e.target)}" stroke="${cvar(e.arm)}" d="${d}"/>`}).join('');
+  return `<path class="e${e.status==='contested'||e.status==='proposed'?' dash':''}" data-id="${esc(e.id)}" data-s="${esc(e.source)}" data-t="${esc(e.target)}" style="stroke:${cvar(e.arm)}" d="${d}"/>`}).join('');
  paint(true);
 }
 function paint(noWire){
