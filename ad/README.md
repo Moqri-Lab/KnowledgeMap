@@ -3,7 +3,7 @@
 `ad/` holds a causal map of Alzheimer disease. It covers every leading mechanism, not only the genetic forms that
 `kg_prototype/apoe4` models. The map runs from upstream causes (variants and non-genetic exposures) through
 molecular, organelle, cell and tissue states to cognitive decline and AD. Every arrow is backed by verbatim
-title or abstract quotes. Open `index.html` next to `kg.json`; the live page is at https://moqri-lab.github.io/KnowledgeMap/ad/.
+title or abstract quotes. Open `index.html` next to `kg.json`; the live page is at https://moqri-lab.org/KnowledgeMap/ad/.
 
 Built 2026-12-02: **96 states, 182 causal steps, 291 evidence items from
 227 papers, 31 therapies**. All
