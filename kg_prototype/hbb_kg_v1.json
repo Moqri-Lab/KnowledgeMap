@@ -1,0 +1,682 @@
+{
+ "schema_version": "0.2",
+ "chain": {
+  "id": "SCD-1",
+  "name": "HBB E6V to sickle cell disease",
+  "status": "solved",
+  "disease": "MONDO:0011382",
+  "solved_score": 0.9,
+  "main_path": [
+   "L1",
+   "L2",
+   "L3",
+   "L5",
+   "L6",
+   "L8",
+   "L9"
+  ]
+ },
+ "entities": [
+  {
+   "id": "v",
+   "type": "Variant",
+   "label": "HBB c.20A>T",
+   "sub": "p.Glu7Val (E6V), rs334",
+   "ids": [
+    "HGNC:4827",
+    "dbSNP:rs334"
+   ],
+   "lvl": 0,
+   "x": 90,
+   "y": 150,
+   "drug": null,
+   "lane": 1
+  },
+  {
+   "id": "p",
+   "type": "GeneProductState",
+   "label": "Hemoglobin S",
+   "sub": "valine at beta 6, sticky patch",
+   "ids": [
+    "HGNC:4827"
+   ],
+   "lvl": 1,
+   "x": 265,
+   "y": 150,
+   "drug": null,
+   "lane": 1
+  },
+  {
+   "id": "m",
+   "type": "MolecularProcess",
+   "label": "Deoxy-HbS polymer",
+   "sub": "fibres form when O2 is released",
+   "ids": [],
+   "lvl": 2,
+   "x": 440,
+   "y": 150,
+   "drug": null,
+   "lane": 1
+  },
+  {
+   "id": "c1",
+   "type": "CellularPhenotype",
+   "label": "Red cells sickle",
+   "sub": "rigid, fragile erythrocytes",
+   "ids": [
+    "CL:0000232",
+    "HP:0030058"
+   ],
+   "lvl": 3,
+   "x": 615,
+   "y": 110,
+   "drug": null,
+   "lane": 1
+  },
+  {
+   "id": "c2",
+   "type": "CellularPhenotype",
+   "label": "Cells stick to vessel wall",
+   "sub": "P-selectin mediated adhesion",
+   "ids": [
+    "CL:0000232"
+   ],
+   "lvl": 3,
+   "x": 615,
+   "y": 225,
+   "drug": null,
+   "lane": 2
+  },
+  {
+   "id": "ph1",
+   "type": "Phenotype",
+   "label": "Hemolytic anemia",
+   "sub": "short red-cell life",
+   "ids": [
+    "HP:0001878"
+   ],
+   "lvl": 4,
+   "x": 795,
+   "y": 95,
+   "drug": null,
+   "lane": 0.55
+  },
+  {
+   "id": "ph2",
+   "type": "Phenotype",
+   "label": "Vaso-occlusive crises",
+   "sub": "pain, organ damage",
+   "ids": [],
+   "lvl": 4,
+   "x": 795,
+   "y": 215,
+   "drug": null,
+   "lane": 1.45
+  },
+  {
+   "id": "d",
+   "type": "Disease",
+   "label": "Sickle cell disease",
+   "sub": "autosomal recessive",
+   "ids": [
+    "MONDO:0011382"
+   ],
+   "lvl": 5,
+   "x": 985,
+   "y": 150,
+   "drug": null,
+   "lane": 1
+  },
+  {
+   "id": "gw",
+   "type": "Variant",
+   "label": "BCL11A enhancer variants",
+   "sub": "GWAS hits for HbF level",
+   "ids": [
+    "HGNC:13221"
+   ],
+   "lvl": 0,
+   "x": 90,
+   "y": 350,
+   "mod": 1,
+   "drug": null,
+   "lane": 2.9
+  },
+  {
+   "id": "bcl",
+   "type": "GeneProductState",
+   "label": "BCL11A in red-cell precursors",
+   "sub": "represses fetal globin",
+   "ids": [
+    "HGNC:13221"
+   ],
+   "lvl": 1,
+   "x": 265,
+   "y": 350,
+   "mod": 1,
+   "drug": null,
+   "lane": 2.9
+  },
+  {
+   "id": "hbf",
+   "type": "MolecularEntity",
+   "label": "Fetal hemoglobin (HbF)",
+   "sub": "does not join the polymer",
+   "ids": [
+    "HGNC:4831",
+    "HGNC:4832"
+   ],
+   "lvl": 2,
+   "x": 440,
+   "y": 350,
+   "mod": 1,
+   "drug": null,
+   "lane": 2.9
+  },
+  {
+   "id": "exa",
+   "type": "Intervention",
+   "label": "Exa-cel (Casgevy)",
+   "sub": "CRISPR cuts BCL11A enhancer",
+   "ids": [],
+   "x": 265,
+   "y": 490,
+   "drug": "approved",
+   "lvl": 1,
+   "lane": 4
+  },
+  {
+   "id": "hu",
+   "type": "Intervention",
+   "label": "Hydroxyurea",
+   "sub": "raises HbF",
+   "ids": [
+    "CHEBI:44423"
+   ],
+   "x": 440,
+   "y": 490,
+   "drug": "approved",
+   "lvl": 2,
+   "lane": 4
+  },
+  {
+   "id": "lovo",
+   "type": "Intervention",
+   "label": "Lovo-cel (Lyfgenia)",
+   "sub": "adds anti-sickling globin",
+   "ids": [],
+   "x": 90,
+   "y": 490,
+   "drug": "approved",
+   "lvl": 1.25,
+   "lane": -0.75
+  },
+  {
+   "id": "vox",
+   "type": "Intervention",
+   "label": "Voxelotor",
+   "sub": "holds Hb in oxy state",
+   "ids": [],
+   "x": 615,
+   "y": 490,
+   "drug": "withdrawn",
+   "lvl": 2.2,
+   "lane": -0.75
+  },
+  {
+   "id": "criz",
+   "type": "Intervention",
+   "label": "Crizanlizumab",
+   "sub": "anti-P-selectin antibody",
+   "ids": [],
+   "x": 795,
+   "y": 490,
+   "drug": "contested",
+   "lvl": 3,
+   "lane": 3.6
+  },
+  {
+   "id": "ox",
+   "type": "CellularPhenotype",
+   "label": "Oxidative stress in red cells",
+   "sub": "low NAD redox potential",
+   "ids": [
+    "GO:0006979"
+   ],
+   "drug": null,
+   "lvl": 3,
+   "lane": 0
+  },
+  {
+   "id": "glut",
+   "type": "Intervention",
+   "label": "L-glutamine (Endari)",
+   "sub": "restores NAD redox",
+   "ids": [
+    "CHEBI:18050"
+   ],
+   "drug": "approved",
+   "lvl": 3.15,
+   "lane": -0.75
+  }
+ ],
+ "links": [
+  {
+   "id": "L1",
+   "s": "v",
+   "o": "p",
+   "pred": "causes",
+   "dir": "altered",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E1",
+    "E2"
+   ],
+   "rescue": true,
+   "score": 1,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L2",
+   "s": "p",
+   "o": "m",
+   "pred": "causes",
+   "dir": "up",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E3"
+   ],
+   "rescue": true,
+   "score": 0.9,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L3",
+   "s": "m",
+   "o": "c1",
+   "pred": "causes",
+   "dir": "up",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E3",
+    "E4"
+   ],
+   "rescue": true,
+   "score": 1,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L4",
+   "s": "c1",
+   "o": "c2",
+   "pred": "contributes to",
+   "dir": "up",
+   "status": "supported",
+   "cls": 2,
+   "ev": [
+    "E14"
+   ],
+   "rescue": false,
+   "score": 0.45,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L5",
+   "s": "c1",
+   "o": "ph1",
+   "pred": "causes",
+   "dir": "up",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E4"
+   ],
+   "rescue": true,
+   "score": 0.9,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L6",
+   "s": "c1",
+   "o": "ph2",
+   "pred": "causes",
+   "dir": "up",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E4",
+    "E10"
+   ],
+   "rescue": true,
+   "score": 1,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L7",
+   "s": "c2",
+   "o": "ph2",
+   "pred": "contributes to",
+   "dir": "up",
+   "status": "supported",
+   "cls": 2,
+   "ev": [
+    "E14"
+   ],
+   "rescue": false,
+   "score": 0.45,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L8",
+   "s": "ph1",
+   "o": "d",
+   "pred": "part of",
+   "dir": "",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E1"
+   ],
+   "rescue": true,
+   "score": 0.9,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L9",
+   "s": "ph2",
+   "o": "d",
+   "pred": "part of",
+   "dir": "",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E5"
+   ],
+   "rescue": true,
+   "score": 0.9,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L10",
+   "s": "gw",
+   "o": "bcl",
+   "pred": "lowers",
+   "dir": "down",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E7",
+    "E8"
+   ],
+   "rescue": true,
+   "score": 1,
+   "kind": "modifier"
+  },
+  {
+   "id": "L11",
+   "s": "bcl",
+   "o": "hbf",
+   "pred": "represses",
+   "dir": "down",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E6",
+    "E8"
+   ],
+   "rescue": true,
+   "score": 1,
+   "kind": "modifier"
+  },
+  {
+   "id": "L12",
+   "s": "hbf",
+   "o": "m",
+   "pred": "inhibits",
+   "dir": "down",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E5",
+    "E10"
+   ],
+   "rescue": true,
+   "score": 1,
+   "kind": "modifier"
+  },
+  {
+   "id": "L13",
+   "s": "exa",
+   "o": "bcl",
+   "pred": "inhibits",
+   "dir": "down",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E10",
+    "E11"
+   ],
+   "rescue": false,
+   "score": 0.8,
+   "kind": "drug"
+  },
+  {
+   "id": "L14",
+   "s": "hu",
+   "o": "hbf",
+   "pred": "raises",
+   "dir": "up",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E9"
+   ],
+   "rescue": false,
+   "score": 0.7,
+   "kind": "drug"
+  },
+  {
+   "id": "L15",
+   "s": "lovo",
+   "o": "m",
+   "pred": "inhibits",
+   "dir": "down",
+   "status": "established",
+   "cls": 1,
+   "ev": [
+    "E12"
+   ],
+   "rescue": false,
+   "score": 0.7,
+   "kind": "drug"
+  },
+  {
+   "id": "L16",
+   "s": "vox",
+   "o": "m",
+   "pred": "inhibits",
+   "dir": "down",
+   "status": "contested",
+   "cls": 2,
+   "ev": [
+    "E13"
+   ],
+   "rescue": false,
+   "score": 0.23,
+   "kind": "drug"
+  },
+  {
+   "id": "L17",
+   "s": "criz",
+   "o": "c2",
+   "pred": "inhibits",
+   "dir": "down",
+   "status": "contested",
+   "cls": 2,
+   "ev": [
+    "E14"
+   ],
+   "rescue": false,
+   "score": 0.23,
+   "kind": "drug"
+  },
+  {
+   "id": "L18",
+   "s": "ox",
+   "o": "c1",
+   "pred": "contributes to",
+   "dir": "up",
+   "status": "supported",
+   "cls": 3,
+   "ev": [
+    "E15"
+   ],
+   "note": "Mechanism inferred; the trial measured crises, not red-cell redox.",
+   "rescue": false,
+   "score": 0.2,
+   "kind": "mechanism"
+  },
+  {
+   "id": "L19",
+   "s": "glut",
+   "o": "ox",
+   "pred": "inhibits",
+   "dir": "down",
+   "status": "supported",
+   "cls": 3,
+   "ev": [
+    "E15"
+   ],
+   "note": "Clinical benefit shown; the redox step itself was not measured in the trial.",
+   "rescue": false,
+   "score": 0.2,
+   "kind": "drug"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "E1",
+   "pmid": "15395398",
+   "cite": "Pauling et al. 1949, Science",
+   "sys": "Hemoglobin from patients and carriers",
+   "finding": "Sickle cell hemoglobin moves differently in an electric field from normal hemoglobin; carriers have both forms. First disease traced to a change in one protein.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E2",
+   "pmid": "13464827",
+   "cite": "Ingram 1957, Nature",
+   "sys": "Peptide fingerprinting of HbA vs HbS",
+   "finding": "HbA and HbS differ by a single amino acid: glutamic acid replaced by valine in the beta chain.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E3",
+   "pmid": "4531026",
+   "cite": "Hofrichter, Ross and Eaton 1974, PNAS",
+   "sys": "Purified deoxy-HbS in solution",
+   "finding": "Deoxy-HbS gels after a delay that shortens very steeply as concentration rises, explaining why cells sickle only when deoxygenated and slowed in small vessels.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E4",
+   "pmid": "9346488",
+   "cite": "Paszty et al. 1997, Science",
+   "sys": "Mice making only human HbS",
+   "finding": "Mice with human HbS and no mouse globin develop sickled cells, hemolytic anemia and organ damage: the human variant alone is enough to cause the disease.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E5",
+   "pmid": "7993409",
+   "cite": "Platt et al. 1994, NEJM",
+   "sys": "Cohort of patients with sickle cell disease",
+   "finding": "Higher fetal hemoglobin was associated with longer survival; acute chest syndrome and other crises predicted early death.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E6",
+   "pmid": "19056937",
+   "cite": "Sankaran et al. 2008, Science",
+   "sys": "Human erythroid progenitors",
+   "finding": "BCL11A represses fetal globin; knocking it down raises fetal hemoglobin.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E7",
+   "pmid": "18245381",
+   "cite": "Uda et al. 2008, PNAS",
+   "sys": "GWAS, Sardinian cohort",
+   "finding": "Common variants in BCL11A are associated with persistent fetal hemoglobin and milder beta-hemoglobin disorders.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E8",
+   "pmid": "24115442",
+   "cite": "Bauer et al. 2013, Science",
+   "sys": "Human and mouse erythroid cells, genome editing",
+   "finding": "The HbF-associated variants sit in an erythroid-only enhancer of BCL11A; deleting it lowers BCL11A and raises HbF in red-cell precursors only.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E9",
+   "pmid": "7715639",
+   "cite": "Charache et al. 1995, NEJM",
+   "sys": "Randomised placebo-controlled trial in adults",
+   "finding": "Hydroxyurea lowered the rate of painful crises, acute chest syndrome and transfusions compared with placebo.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E10",
+   "pmid": "33283989",
+   "cite": "Frangoul et al. 2021, NEJM",
+   "sys": "First patients given CRISPR-edited stem cells",
+   "finding": "Editing the BCL11A erythroid enhancer raised HbF and pancellular expression, and vaso-occlusive episodes stopped.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E11",
+   "pmid": "38661449",
+   "cite": "Frangoul et al. 2024, NEJM",
+   "sys": "Phase 3, severe sickle cell disease",
+   "finding": "Most treated patients were free of vaso-occlusive crises for at least 12 months, with sustained high HbF.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E12",
+   "pmid": "34898139",
+   "cite": "Kanter et al. 2022, NEJM",
+   "sys": "Lentiviral gene therapy trial",
+   "finding": "Cells made anti-sickling HbA-T87Q, hemolysis fell, and severe vaso-occlusive events resolved.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E13",
+   "pmid": "31199090",
+   "cite": "Vichinsky et al. 2019, NEJM",
+   "sys": "Phase 3 randomised trial",
+   "finding": "Voxelotor raised hemoglobin and lowered hemolysis markers. Withdrawn worldwide in 2024 after excess deaths and crises in later studies.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E14",
+   "pmid": "27959701",
+   "cite": "Ataga et al. 2017, NEJM",
+   "sys": "Phase 2 randomised trial",
+   "finding": "Blocking P-selectin lowered the annual rate of pain crises. A later phase 3 trial did not confirm this, and the EU authorisation was revoked in 2023.",
+   "panel": "not extracted"
+  },
+  {
+   "id": "E15",
+   "pmid": "30021096",
+   "cite": "Niihara et al. 2018, NEJM",
+   "sys": "Phase 3 randomised trial",
+   "finding": "Oral L-glutamine lowered the number of pain crises and hospitalisations compared with placebo over 48 weeks.",
+   "panel": "not extracted"
+  }
+ ],
+ "scoring": "score = class base (1: 0.7, 2: 0.45, 3: 0.2) + 0.1 if 2+ independent findings + 0.2 if a human rescue reverses it; halved if contested; capped at 1. Chain score = weakest link on the main path."
+}

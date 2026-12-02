@@ -1,0 +1,157 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0013282",
+  "ICD10": "E88.01",
+  "OMIM": "613490",
+  "Orphanet": "60",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs"
+ },
+ "node_context": {
+  "n_pol": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_hepinj": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cirr": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_secr": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_eli": {
+   "cell_type": "neutrophil",
+   "cell_type_ids": [
+    "CL:0000775"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_elast": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_emph": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_var": {
+   "rsid": "rs28929474",
+   "allele_freq": "1.22% of chromosomes in the general population (T allele, 1822 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "uncertain-significance,risk-factor,likely-pathogenic,other,pathogenic",
+   "gene": "SERPINA1",
+   "frequency_note": "Pi*Z carrier frequency is about 1 in 25 in northern Europe; Pi*ZZ homozygotes about 1 in 2,000 to 1 in 5,000 there, and most are never diagnosed.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 1.2209,
+   "allele_freq_short": "1.22% in the population"
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev3": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev4": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev10": {
+   "cell_type": "neutrophil",
+   "cell_type_ids": [
+    "CL:0000775"
+   ]
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev14": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev15": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev16": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev17": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

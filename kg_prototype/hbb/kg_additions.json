@@ -1,0 +1,484 @@
+{
+ "note": "Overlay added in the 2026-12-01 calibration pass. score.py and build_viewer_v2.py merge it into kg.json at load time; kg.json itself is untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "9373274",
+   "cite": "Li 1997, Blood",
+   "year": "1997",
+   "design": "biochemical",
+   "perturbation": "recombinant HbS with added substitutions (site-directed)",
+   "system": {
+    "species": "human",
+    "model": "recombinant hemoglobin in vitro"
+   },
+   "readout": "polymerization concentration",
+   "agrees": true,
+   "summary": "Adding substitutions to recombinant HbS lowers the concentration at which it polymerizes, step by step.",
+   "source_text": "abstract",
+   "quote": "They retained the functional properties of the Hb tetramer and polymerized in a linear manner at progressively lower Hb concentration as a function of the degree of substitution, suggesting that these remote sites (alphaD6A, alphaD75Y, and betaE121R) on the alpha- and beta-chains exhibit additive, enhanced polymerization properties.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA2",
+   "pmid": "31763707",
+   "cite": "Eaton 2020, Am J Hematol",
+   "year": "2020",
+   "design": "review",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "consensus statement",
+   "agrees": true,
+   "summary": "Review of 70 years of work on HbS polymerization as the molecular cause of sickle cell disease.",
+   "source_text": "title",
+   "quote": "Hemoglobin S polymerization and sickle cell disease: A retrospective on the occasion of the 70th anniversary of Pauling's Science paper.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA3",
+   "pmid": "3603036",
+   "cite": "Mozzarelli 1987, Science",
+   "year": "1987",
+   "design": "biochemical",
+   "perturbation": "varying ligand saturation (laser photolysis) in single sickle cells",
+   "system": {
+    "species": "human",
+    "model": "sickle red cells"
+   },
+   "readout": "polymer formation in individual cells",
+   "agrees": true,
+   "summary": "Polymer forms in most sickle cells at venous saturation at equilibrium; the delay time keeps most from sickling in vivo.",
+   "source_text": "abstract",
+   "quote": "The results indicate that at venous saturations with oxygen, gelation takes place in most cells at equilibrium, but is prevented from occurring in vivo because the delay times are sufficiently long that most cells return to the lungs and are reoxygenated before polymerization has begun.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "9346487",
+   "cite": "Ryan 1997, Science",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "mouse alpha and beta globin knockout plus human sickle hemoglobin transgene",
+   "system": {
+    "species": "mouse",
+    "model": "knockout-transgenic sickle mice"
+   },
+   "readout": "hemolytic anemia, sickled cells, organ pathology",
+   "agrees": true,
+   "summary": "Mice making only human HbS develop severe hemolytic anemia, sickled erythrocytes and organ damage.",
+   "source_text": "abstract",
+   "quote": "Similar to many human patients with sickle cell disease, the mice developed a severe hemolytic anemia and extensive organ pathology.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA5",
+   "pmid": "7685112",
+   "cite": "Poillon 1993, PNAS",
+   "year": "1993",
+   "design": "biochemical",
+   "perturbation": "mixing HbS with HbF or HbA2",
+   "system": {
+    "species": "human",
+    "model": "hemolysates and purified Hb"
+   },
+   "readout": "HbS solubility vs ligand saturation",
+   "agrees": true,
+   "summary": "HbF and HbA2 spare HbS polymerization, more than HbA does.",
+   "source_text": "abstract",
+   "quote": "Thus, the sparing effect of both Hb F and Hb A2 should be considered in therapeutic strategies designed to modify Hb S polymerization.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA6",
+   "pmid": "6572002",
+   "cite": "Conner 1983, PNAS",
+   "year": "1983",
+   "design": "human_genetics",
+   "perturbation": "beta-A vs beta-S genotypes (homozygous and heterozygous)",
+   "system": {
+    "species": "human",
+    "model": "genomic DNA from AA, AS and SS individuals"
+   },
+   "readout": "allele-specific oligonucleotide hybridization",
+   "agrees": true,
+   "summary": "The sickle allele is a single-base change in the beta-globin gene that segregates exactly with the sickle genotypes.",
+   "source_text": "abstract",
+   "quote": "The DNA from individuals homozygous for the normal beta-globin gene (beta A beta A) only hybridized with the beta A specific probe; the DNA from those homozygous for the sickle cell beta-globin gene (beta S beta S) only hybridized with the beta S specific probe.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA7",
+   "pmid": "9647873",
+   "cite": "Adams 1998, N Engl J Med (STOP)",
+   "year": "1998",
+   "design": "clinical_trial",
+   "perturbation": "transfusion to keep HbS below 30% vs standard care",
+   "system": {
+    "species": "human",
+    "model": "130 children with sickle cell anemia and high stroke risk, randomized"
+   },
+   "readout": "first stroke",
+   "agrees": true,
+   "summary": "Replacing sickle red cells by transfusion cut first strokes by 92%.",
+   "source_text": "abstract",
+   "quote": "Transfusion greatly reduces the risk of a first stroke in children with sickle cell anemia who have abnormal results on transcranial Doppler ultrasonography.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass",
+   "directness": "direct"
+  },
+  {
+   "id": "evA8",
+   "pmid": "25140956",
+   "cite": "DeBaun 2014, N Engl J Med (SIT)",
+   "year": "2014",
+   "design": "clinical_trial",
+   "perturbation": "regular transfusion vs observation",
+   "system": {
+    "species": "human",
+    "model": "196 children with silent cerebral infarcts, randomized"
+   },
+   "readout": "recurrent infarct",
+   "agrees": true,
+   "summary": "Regular transfusion lowered recurrent cerebral infarcts (rate ratio 0.41).",
+   "source_text": "abstract",
+   "quote": "The incidence of the primary end point in the transfusion and observation groups was 2.0 and 4.8 events, respectively, per 100 years at risk, corresponding to an incidence rate ratio of 0.41 (95% confidence interval, 0.12 to 0.99; P=0.04).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass",
+   "directness": "direct"
+  },
+  {
+   "id": "evA9",
+   "pmid": "7366623",
+   "cite": "Hebbel 1980, N Engl J Med",
+   "year": "1980",
+   "design": "patient_observation",
+   "perturbation": "none (33 sickle cell anemia patients, adherence vs severity)",
+   "system": {
+    "species": "human",
+    "model": "sickle red cells on cultured human endothelium"
+   },
+   "readout": "erythrocyte adherence, frequency of microvascular occlusion",
+   "agrees": true,
+   "summary": "Sickle red-cell adherence to endothelium tracks clinical severity better than any red-cell index.",
+   "source_text": "abstract",
+   "quote": "However, clinical severity and erythrocyte adherence are strongly correlated (rank correlation coefficient = +0.666; P less than 0.001).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA10",
+   "pmid": "27648808",
+   "cite": "Quinn 2016, Am J Hematol",
+   "year": "2016",
+   "design": "biochemical",
+   "perturbation": "HbSS genotype, 15N-glycine red-cell labelling",
+   "system": {
+    "species": "human",
+    "model": "11 individuals with HbSS"
+   },
+   "readout": "directly measured red-cell survival",
+   "agrees": true,
+   "summary": "Directly measured red-cell survival in sickle cell anemia is about 32 days instead of the normal 120.",
+   "source_text": "abstract",
+   "quote": "Mean RBC survival was 31.9 days (range 14.1-53.6).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  }
+ ],
+ "attach": {
+  "e6": [
+   "evA7",
+   "evA8"
+  ],
+  "e1": [
+   "evA6",
+   "evA4"
+  ],
+  "e2": [
+   "evA1",
+   "evA2"
+  ],
+  "e3": [
+   "evA3",
+   "evA4"
+  ],
+  "e5": [
+   "evA10",
+   "evA4"
+  ],
+  "e12": [
+   "evA5"
+  ],
+  "e4": [
+   "evA9"
+  ]
+ },
+ "relabel": {
+  "n_v": "HBB c.20A>T (sickle allele)",
+  "n_p": "Hemoglobin S made instead of HbA (Glu6Val beta-globin)"
+ },
+ "perturbed": {
+  "ev1": "n_v",
+  "ev2": "n_v",
+  "ev3": "n_p",
+  "ev4": "n_v",
+  "ev5": "none",
+  "ev6": "n_bcl",
+  "ev7": "n_gw",
+  "ev8": "n_gw",
+  "ev9": "n_hbf",
+  "ev10": "n_bcl",
+  "ev11": "n_bcl",
+  "ev12": "n_m",
+  "ev13": "n_m",
+  "ev14": "n_c2",
+  "ev15": "n_ox",
+  "evA1": "n_p",
+  "evA2": "none",
+  "evA3": "n_m",
+  "evA4": "n_v",
+  "evA5": "n_hbf",
+  "evA6": "n_v",
+  "evA7": "n_c1",
+  "evA8": "n_c1",
+  "evA9": "none",
+  "evA10": "n_c1"
+ },
+ "label2": {
+  "n_v": [
+   "c.20A>T",
+   "HBB, sickle allele"
+  ],
+  "n_p": [
+   "p.Glu6Val",
+   "Hemoglobin S replaces HbA"
+  ],
+  "n_gw": [
+   "BCL11A enhancer variants",
+   "high fetal-Hb alleles"
+  ],
+  "n_bcl": [
+   "BCL11A",
+   "in erythroid precursors"
+  ],
+  "n_hbf": [
+   "Fetal hemoglobin (HbF)",
+   ""
+  ],
+  "n_c1": [
+   "Red cells sickle",
+   "rigid, fragile, short-lived"
+  ],
+  "n_d": [
+   null,
+   "ICD10 D57 \u00b7 OMIM 603903"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0011382",
+  "ICD10": "D57",
+  "OMIM": "603903",
+  "Orphanet": "232",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "MONDO xrefs ICD10CM D57.2 (HbSC); the D57 family is used here to cover sickle cell disease"
+ },
+ "drop_nodes": [
+  "n_ox"
+ ],
+ "drop_reason": "oxidative stress in red cells: nothing in the graph causes it, it is there to dock L-glutamine",
+ "effect": {
+  "ev10": "corrects",
+  "ev11": "corrects",
+  "ev12": "corrects",
+  "ev9": "attenuates",
+  "ev13": "attenuates",
+  "ev14": "attenuates"
+ },
+ "node_context": {
+  "n_p": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_m": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_c1": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_c2": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_hbf": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_bcl": {
+   "cell_type": "erythroid progenitor cell",
+   "cell_type_ids": [
+    "CL:0000038"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_v": {
+   "rsid": "rs334",
+   "allele_freq": "1.29% of chromosomes in the general population (A allele, 1922 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "not-provided,protective,likely-benign,pathogenic,other",
+   "gene": "HBB",
+   "frequency_note": "Carrier (HbAS) frequency reaches 1 in 13 African Americans and 10 to 30% across malarial Africa; about 300,000 affected births a year.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 1.2876,
+   "allele_freq_short": "1.29% in the population"
+  },
+  "n_gw": {
+   "frequency_note": "No single variant: common regulatory alleles at the BCL11A erythroid enhancer and the HBG1/2 promoters. High-HbF haplotypes are frequent in populations where HbS is frequent.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": "erythroid progenitor cell",
+   "cell_type_ids": [
+    "CL:0000038"
+   ]
+  },
+  "ev7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev8": {
+   "cell_type": "erythroid progenitor cell",
+   "cell_type_ids": [
+    "CL:0000038"
+   ]
+  },
+  "ev9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev15": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA3": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ]
+  },
+  "evA4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA5": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "evA6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA9": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ]
+  },
+  "evA10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_v": "mendelian",
+  "n_gw": "modifier"
+ }
+}

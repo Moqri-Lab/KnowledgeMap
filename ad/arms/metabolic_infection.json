@@ -1,0 +1,1148 @@
+{
+ "arm": "metabolic_infection",
+ "label": "Metabolic, infection and ageing/senescence drivers",
+ "summary": "Three non-amyloid-first hypotheses feed the AD hubs: (1) brain insulin resistance and mitochondrial/oxidative failure, partly triggered by Abeta oligomers, reduce glucose metabolism and synaptic resilience; (2) Abeta acts as an antimicrobial peptide, so herpesvirus or bacterial (P. gingivalis) brain infection seeds amyloid and inflammation; (3) age-related senescent glia and OPCs drive tau, Abeta and neuroinflammation. The strongest human evidence is FDG-PET hypometabolism preceding symptoms and quasi-randomized zoster-vaccination natural experiments lowering dementia diagnoses. Causal tests targeting each node have mostly failed: intranasal insulin (SNIFF), semaglutide (evoke/evoke+) and valacyclovir (VALAD) were negative, Mendelian randomization finds no causal T2D->AD effect, and senolytics have only phase 1 safety data. The main gap is whether infection and insulin resistance are upstream causes in humans or epiphenomena of established AD pathology.",
+ "nodes": [
+  {
+   "id": "mx_t2d",
+   "kind": "exposure",
+   "label": "Type 2 diabetes / peripheral insulin resistance",
+   "scale": "organism",
+   "state": {
+    "property": "systemic insulin resistance",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "sub": "metabolic",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "mx_bir",
+   "kind": "molecular",
+   "label": "Brain insulin/IGF-1 resistance (IRS-1 serine phosphorylation)",
+   "scale": "molecular",
+   "state": {
+    "property": "neuronal insulin receptor signalling resistance",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_ox",
+   "kind": "molecular",
+   "label": "Neuronal oxidative damage (RNA/nucleic-acid oxidation)",
+   "scale": "molecular",
+   "state": {
+    "property": "oxidized nucleic acids and ROS damage",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_inf",
+   "kind": "exposure",
+   "label": "Brain herpesvirus/microbial infection or reactivation",
+   "scale": "organism",
+   "state": {
+    "property": "CNS microbial (HSV-1, HHV-6, bacterial) burden",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_apoe4",
+   "kind": "variant",
+   "label": "APOE e4 allele (HSV-1 interaction context)",
+   "scale": "dna",
+   "state": {
+    "property": "APOE e4 carriage",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": [],
+    "frequency_note": "not looked up"
+   },
+   "sub": "infection",
+   "review_section": "beyond_review",
+   "causal_class": "risk_allele"
+  },
+  {
+   "id": "mx_amp",
+   "kind": "process",
+   "label": "Abeta antimicrobial response: microbe binding and entrapment",
+   "scale": "molecular",
+   "state": {
+    "property": "Abeta oligomer binding to microbial surfaces and fibril entrapment",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_pg",
+   "kind": "exposure",
+   "label": "Chronic periodontitis with P. gingivalis",
+   "scale": "organism",
+   "state": {
+    "property": "oral P. gingivalis infection",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_ging",
+   "kind": "protein",
+   "label": "Brain gingipain (P. gingivalis protease) load",
+   "scale": "protein",
+   "state": {
+    "property": "gingipain protein in brain",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_age",
+   "kind": "exposure",
+   "label": "Advanced age",
+   "scale": "organism",
+   "state": {
+    "property": "chronological/biological age",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "sub": "aging",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_sen",
+   "kind": "cell",
+   "label": "Senescent glia and OPCs (p16INK4A+, SASP)",
+   "scale": "cell",
+   "state": {
+    "property": "senescent glial/OPC burden",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "astrocyte, microglia, oligodendrocyte progenitor",
+    "cell_type_ids": [
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "sub": "aging",
+   "review_section": "beyond_review"
+  }
+ ],
+ "edges": [
+  {
+   "id": "mx_e1",
+   "source": "mx_t2d",
+   "target": "mx_bir",
+   "sign": "+",
+   "relation": "causes",
+   "status": "contested",
+   "evidence": [
+    "mx_ev3",
+    "mx_ev4",
+    "mx_ev5",
+    "mx_ev2"
+   ],
+   "note": "Diabetes is a robust epidemiological dementia risk factor, but MR finds no causal T2D->AD effect; link to brain insulin resistance mostly inferred",
+   "sub": "metabolic",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "mx_e2",
+   "source": "mx_t2d",
+   "target": "h_mito",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev3"
+   ],
+   "note": "Peripheral insulin resistance (HOMA-IR) associates with lower cerebral FDG uptake in at-risk midlife adults",
+   "sub": "metabolic",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e3",
+   "source": "h_abo",
+   "target": "mx_bir",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev2",
+    "mx_ev1"
+   ],
+   "note": "Abeta oligomers down-regulate neuronal surface insulin receptors; IRS-1 pS616 tracks oligomeric Abeta plaques post mortem",
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_e4",
+   "source": "mx_bir",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "contested",
+   "evidence": [
+    "mx_ev1",
+    "mx_ev2",
+    "mx_ev10"
+   ],
+   "note": "Insulin protects spines in culture and brain IRS-1 dysfunction tracks memory, but intranasal insulin (SNIFF) gave no benefit",
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_e5",
+   "source": "mx_bir",
+   "target": "h_mito",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev3"
+   ],
+   "note": "Insulin-signalling impairment proposed to drive regional glucose hypometabolism; human data use peripheral HOMA-IR proxy",
+   "sub": "metabolic",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e6",
+   "source": "h_mito",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev6",
+    "mx_ev7"
+   ],
+   "note": "FDG-PET hypometabolism precedes symptoms by ~10 y in DIAN and is present in cognitively normal APOE e4 homozygotes",
+   "sub": "metabolic",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e7",
+   "source": "h_mito",
+   "target": "mx_ox",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev9"
+   ],
+   "note": "Dysfunctional mitochondria are a main ROS source; oxidized mitochondria overload lysosomes (review line 41)",
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_e8",
+   "source": "h_abo",
+   "target": "mx_ox",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev2"
+   ],
+   "note": "Synapse-bound Abeta oligomers trigger neuronal oxidative stress",
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_e9",
+   "source": "mx_ox",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev2"
+   ],
+   "note": "Oligomer-induced oxidative stress accompanies spine loss; both prevented by insulin",
+   "sub": "metabolic",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e10",
+   "source": "mx_ox",
+   "target": "h_neur",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev8"
+   ],
+   "note": "Neuronal RNA oxidation rises with age and is prominent in vulnerable neurons at MCI stage (post mortem)",
+   "sub": "metabolic",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_e11",
+   "source": "mx_age",
+   "target": "mx_ox",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev8"
+   ],
+   "note": "Neuronal RNA oxidation increases with age in hippocampus and temporal cortex",
+   "sub": "aging",
+   "review_section": "Mechanisms/pathophysiology"
+  },
+  {
+   "id": "mx_e12",
+   "source": "mx_apoe4",
+   "target": "mx_inf",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev17"
+   ],
+   "note": "APOE e4 carriage enriched in HSV1-positive AD brains and in recurrent cold-sore sufferers (reactivation/damage)",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e13",
+   "source": "mx_inf",
+   "target": "mx_amp",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev14",
+    "mx_ev13",
+    "mx_ev15",
+    "mx_ev16"
+   ],
+   "note": "Microbes/herpesviruses bind Abeta oligomers in mice/3D cultures; human HHV-6 brain association is not replicated",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e14",
+   "source": "mx_amp",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev13",
+    "mx_ev14"
+   ],
+   "note": "Infection rapidly seeds beta-amyloid deposition colocalized with pathogens (5XFAD mice, Salmonella, HSV1)",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e15",
+   "source": "mx_pg",
+   "target": "mx_ging",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev18"
+   ],
+   "note": "Oral P. gingivalis infection colonizes mouse brain; gingipains found in AD brains",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e16",
+   "source": "mx_ging",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev18"
+   ],
+   "note": "P. gingivalis brain infection increased Abeta1-42; blocked by gingipain inhibitor (mouse)",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e17",
+   "source": "mx_ging",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev18"
+   ],
+   "note": "Gingipain levels correlate with tau pathology in AD brain; gingipains damage tau in vivo/in vitro",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e18",
+   "source": "mx_ging",
+   "target": "h_infl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mx_ev18"
+   ],
+   "note": "Gingipain inhibition reduced neuroinflammation in infected mice",
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e19",
+   "source": "mx_age",
+   "target": "mx_sen",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev22"
+   ],
+   "note": "p16INK4A+ senescent cells accumulate with age and drive age-related tissue deterioration",
+   "sub": "aging",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e20",
+   "source": "h_ab",
+   "target": "mx_sen",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev23"
+   ],
+   "note": "Aggregating Abeta triggers senescence of plaque-associated OPCs (human and mouse)",
+   "sub": "aging",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e21",
+   "source": "mx_sen",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev22"
+   ],
+   "note": "Genetic (INK-ATTAC) clearance of senescent glia prevents tau hyperphosphorylation and NFTs in PS19 mice",
+   "sub": "aging",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e22",
+   "source": "mx_sen",
+   "target": "h_infl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev22",
+    "mx_ev23",
+    "mx_ev24"
+   ],
+   "note": "Senescent cell clearance prevents gliosis/reduces neuroinflammation; D+Q pilot showed only trending SASP changes",
+   "sub": "aging",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_e23",
+   "source": "mx_sen",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mx_ev23"
+   ],
+   "note": "Senolytic removal of senescent OPCs lessened Abeta load in AD mice (feed-forward loop)",
+   "sub": "aging",
+   "review_section": "beyond_review"
+  }
+ ],
+ "interventions": [
+  {
+   "id": "mx_t1",
+   "label": "Intranasal insulin (SNIFF)",
+   "modality": "device",
+   "acts_on": "mx_bir",
+   "sign": "-",
+   "status": "phase3_failed",
+   "note": "Phase 2/3, 289 MCI/AD participants: no cognitive, functional or CSF benefit at 12 months",
+   "evidence": [
+    "mx_ev10"
+   ],
+   "sub": "metabolic",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_t2",
+   "label": "Oral semaglutide (evoke / evoke+)",
+   "modality": "small_molecule",
+   "acts_on": "mx_bir",
+   "sign": "-",
+   "status": "phase3_failed",
+   "note": "Two phase 3 RCTs (n=3808) in amyloid-confirmed early AD: no slowing of CDR-SB; prior GLP-1RA observational/pooled-CVOT signals did not translate",
+   "evidence": [
+    "mx_ev11",
+    "mx_ev12"
+   ],
+   "sub": "metabolic",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_t3",
+   "label": "Live-attenuated herpes zoster vaccination",
+   "modality": "vaccine",
+   "acts_on": "mx_inf",
+   "sign": "-",
+   "status": "approved",
+   "note": "Approved for shingles; regression-discontinuity natural experiments (Wales) show ~20% relative reduction in new dementia diagnoses and fewer MCI diagnoses",
+   "evidence": [
+    "mx_ev19",
+    "mx_ev20"
+   ],
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_t4",
+   "label": "Valacyclovir (VALAD)",
+   "modality": "small_molecule",
+   "acts_on": "mx_inf",
+   "sign": "-",
+   "status": "phase2",
+   "note": "Phase 2 RCT in HSV-seropositive early AD (n=120): no benefit; greater cognitive worsening on drug; no amyloid/tau PET effect",
+   "evidence": [
+    "mx_ev21"
+   ],
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_t5",
+   "label": "Gingipain inhibitor (atuzaginstat / COR388)",
+   "modality": "small_molecule",
+   "acts_on": "mx_ging",
+   "sign": "-",
+   "status": "experimental",
+   "note": "Preclinical rescue in mice; phase 2/3 GAIN trial outcome not encoded (no verifiable PubMed abstract found)",
+   "evidence": [
+    "mx_ev18"
+   ],
+   "sub": "infection",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mx_t6",
+   "label": "Dasatinib + quercetin senolytic",
+   "modality": "small_molecule",
+   "acts_on": "mx_sen",
+   "sign": "-",
+   "status": "experimental",
+   "note": "Rescue in tau and Abeta mice; open-label phase 1 (n=5) in mild AD showed CNS penetrance of D and safety only",
+   "evidence": [
+    "mx_ev24",
+    "mx_ev23",
+    "mx_ev22"
+   ],
+   "sub": "aging",
+   "review_section": "beyond_review"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "mx_ev1",
+   "pmid": "22476197",
+   "cite": "Talbot 2012, J Clin Invest",
+   "year": "2012",
+   "design": "human_postmortem",
+   "perturbation": "none (AD vs MCI vs control brain, ex vivo insulin stimulation)",
+   "system": {
+    "species": "human",
+    "model": "post-mortem hippocampal formation",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "IR->IRS-1->PI3K responses; IRS-1 pS616/pS636",
+   "agrees": true,
+   "summary": "Brain insulin resistance is early in AD, tracks oligomeric Abeta and memory independent of plaques/tangles",
+   "source_text": "abstract",
+   "quote": "Levels of IRS-1 pS⁶¹⁶ and IRS-1 pS⁶³⁶/⁶³⁹ and their activated kinases correlated positively with those of oligomeric Aβ plaques and were negatively associated with episodic and working memory",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev2",
+   "pmid": "19188609",
+   "cite": "De Felice 2009, Proc Natl Acad Sci USA",
+   "year": "2009",
+   "design": "pharmacological",
+   "perturbation": "Abeta oligomers (ADDLs) +/- insulin, rosiglitazone, IR kinase inhibition",
+   "system": {
+    "species": "rat",
+    "model": "mature hippocampal neuron cultures",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "surface insulin receptors, oxidative stress, spine density",
+   "agrees": true,
+   "summary": "ADDLs remove surface insulin receptors and cause oxidative stress and spine loss; insulin prevents all three",
+   "source_text": "abstract",
+   "quote": "Before spine loss, ADDLs caused major downregulation of plasma membrane insulin receptors (IRs)",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev3",
+   "pmid": "26214150",
+   "cite": "Willette 2015, JAMA Neurol",
+   "year": "2015",
+   "design": "human_observational",
+   "perturbation": "none (peripheral HOMA-IR, cross-sectional)",
+   "system": {
+    "species": "human",
+    "model": "WRAP cohort, 150 cognitively normal late-middle-aged adults",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "FDG-PET regional glucose metabolism; memory",
+   "agrees": true,
+   "summary": "Higher insulin resistance associates with lower cerebral glucose metabolism that predicts worse memory",
+   "source_text": "abstract",
+   "quote": "insulin resistance, a prevalent and increasingly common condition in developed countries, is associated with significantly lower regional cerebral glucose metabolism",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev4",
+   "pmid": "28783817",
+   "cite": "Gottesman 2017, JAMA Neurol",
+   "year": "2017",
+   "design": "human_observational",
+   "perturbation": "none (midlife diabetes, prospective cohort)",
+   "system": {
+    "species": "human",
+    "model": "ARIC cohort, 15,744 adults, 25-y follow-up",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "incident dementia",
+   "agrees": true,
+   "summary": "Midlife diabetes HR 1.77 for dementia; epidemiological anchor only, no mechanism readout",
+   "source_text": "abstract",
+   "quote": "The HR for dementia for diabetes was almost as high as that for APOE ε4 genotype",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev5",
+   "pmid": "26079503",
+   "cite": "Ostergaard 2015, PLoS Med",
+   "year": "2015",
+   "design": "mendelian_randomization",
+   "perturbation": "genetic instruments for T2D, fasting glucose, insulin resistance",
+   "system": {
+    "species": "human",
+    "model": "IGAP 17,008 AD cases / 37,154 controls",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "AD risk",
+   "agrees": false,
+   "summary": "No genetic evidence that T2D or glycaemic traits causally raise AD risk",
+   "source_text": "abstract",
+   "quote": "We saw no evidence of causal associations between glycemic traits, T2D, BMI, or educational attainment and risk of AD",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev6",
+   "pmid": "22784036",
+   "cite": "Bateman 2012, N Engl J Med",
+   "year": "2012",
+   "design": "human_biomarker",
+   "perturbation": "autosomal dominant APP/PSEN mutation carriers (DIAN)",
+   "system": {
+    "species": "human",
+    "model": "DIAN cohort, 128 participants",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "FDG-PET hypometabolism timing vs expected onset",
+   "agrees": true,
+   "summary": "Cerebral hypometabolism detectable ~10 y before expected symptom onset in ADAD",
+   "source_text": "abstract",
+   "quote": "Cerebral hypometabolism and impaired episodic memory were observed 10 years before expected symptom onset",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev7",
+   "pmid": "8592548",
+   "cite": "Reiman 1996, N Engl J Med",
+   "year": "1996",
+   "design": "human_biomarker",
+   "perturbation": "APOE e4 homozygosity",
+   "system": {
+    "species": "human",
+    "model": "cognitively normal adults 50-65 y",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "FDG-PET regional glucose metabolism",
+   "agrees": true,
+   "summary": "Cognitively normal e4 homozygotes show AD-pattern hypometabolism",
+   "source_text": "abstract",
+   "quote": "cognitively normal subjects who are homozygous for the epsilon 4 allele for apolipoprotein E have reduced glucose metabolism in the same regions of the brain as in patients with probable Alzheimer's disease",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev8",
+   "pmid": "22318126",
+   "cite": "Nunomura 2012, J Neuropathol Exp Neurol",
+   "year": "2012",
+   "design": "human_postmortem",
+   "perturbation": "none (ageing, preclinical AD, MCI)",
+   "system": {
+    "species": "human",
+    "model": "post-mortem cortex, 85 individuals",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuronal 8-hydroxyguanosine",
+   "agrees": true,
+   "summary": "Neuronal RNA oxidation increases with age and is greater in MCI temporal cortex",
+   "source_text": "abstract",
+   "quote": "more prominent RNA damage than in normal aging correlates with the onset of cognitive impairment in the prodromal stage of AD",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev9",
+   "pmid": "19853658",
+   "cite": "Moreira 2010, Biochim Biophys Acta",
+   "year": "2010",
+   "design": "biochemical",
+   "perturbation": "none (narrative review)",
+   "system": {
+    "species": "human",
+    "model": "literature review",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "mitochondrial dysfunction and oxidative damage",
+   "agrees": true,
+   "summary": "Narrative review cited by the anchor review; not primary evidence",
+   "source_text": "abstract",
+   "quote": "Extensive literature exists supporting a role for mitochondrial dysfunction and oxidative damage in the pathogenesis of Alzheimer's disease",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev10",
+   "pmid": "32568367",
+   "cite": "Craft 2020, JAMA Neurol",
+   "year": "2020",
+   "design": "clinical_trial",
+   "perturbation": "intranasal insulin 40 IU/day for 12 months vs placebo",
+   "system": {
+    "species": "human",
+    "model": "phase 2/3 RCT, 289 MCI/mild AD",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "ADAS-cog-12, CSF biomarkers",
+   "agrees": false,
+   "summary": "Restoring brain insulin intranasally gave no cognitive, functional or CSF benefit",
+   "source_text": "abstract",
+   "quote": "no cognitive or functional benefits were observed with intranasal insulin treatment over a 12-month period among the primary intention-to-treat cohort",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev11",
+   "pmid": "41865758",
+   "cite": "Cummings 2026, Lancet",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "oral semaglutide 14 mg/day vs placebo up to 156 weeks",
+   "system": {
+    "species": "human",
+    "model": "evoke and evoke+ phase 3 RCTs, 3808 amyloid-positive early AD",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CDR-SB at week 104",
+   "agrees": false,
+   "summary": "GLP-1RA semaglutide did not slow clinical progression in early AD",
+   "source_text": "abstract",
+   "quote": "Oral semaglutide was not efficacious in slowing clinical progression in participants with early Alzheimer's disease",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev12",
+   "pmid": "35229024",
+   "cite": "Norgaard 2022, Alzheimers Dement (N Y)",
+   "year": "2022",
+   "design": "human_observational",
+   "perturbation": "GLP-1 receptor agonist exposure in T2D (pooled CVOT RCT data + Danish registry)",
+   "system": {
+    "species": "human",
+    "model": "15,820 trial patients; 120,054 registry patients",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "incident dementia",
+   "agrees": true,
+   "summary": "Weak/secondary-outcome signal: GLP-1RA use associated with lower dementia incidence in T2D",
+   "source_text": "abstract",
+   "quote": "Dementia rate was lower both in patients randomized to GLP-1 RAs versus placebo",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "metabolic"
+  },
+  {
+   "id": "mx_ev13",
+   "pmid": "27225182",
+   "cite": "Kumar 2016, Sci Transl Med",
+   "year": "2016",
+   "design": "model_genetic",
+   "perturbation": "Abeta expression; Salmonella brain infection",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD mice; C. elegans; cell culture",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "survival, beta-amyloid deposition colocalized with bacteria",
+   "agrees": true,
+   "summary": "Abeta is an antimicrobial peptide; bacterial brain infection rapidly seeds amyloid",
+   "source_text": "abstract",
+   "quote": "Salmonella Typhimurium bacterial infection of the brains of transgenic 5XFAD mice resulted in rapid seeding and accelerated β-amyloid deposition",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev14",
+   "pmid": "30001512",
+   "cite": "Eimer 2018, Neuron",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "HSV-1 / HHV-6A/B infection",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD mice; 3D human neural cell culture",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "viral entrapment, beta-amyloid deposition",
+   "agrees": true,
+   "summary": "Abeta oligomers bind herpesvirus glycoproteins and HSV-1 seeds amyloid in vivo",
+   "source_text": "abstract",
+   "quote": "Aβ oligomers bind herpesvirus surface glycoproteins, accelerating β-amyloid deposition and leading to protective viral entrapment activity",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev15",
+   "pmid": "29937276",
+   "cite": "Readhead 2018, Neuron",
+   "year": "2018",
+   "design": "human_postmortem",
+   "perturbation": "none (multi-omic virome analysis of AD vs control brain)",
+   "system": {
+    "species": "human",
+    "model": "post-mortem brain, 3 cohorts",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "HHV-6A/HHV-7 abundance; APP-metabolism networks",
+   "agrees": true,
+   "summary": "Increased HHV-6A/7 in AD brain linked to APP-processing regulators",
+   "source_text": "abstract",
+   "quote": "We observed increased human herpesvirus 6A (HHV-6A) and human herpesvirus 7 (HHV-7) from subjects with AD compared with controls",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev16",
+   "pmid": "31983538",
+   "cite": "Allnutt 2020, Neuron",
+   "year": "2020",
+   "design": "human_postmortem",
+   "perturbation": "none (RNA-seq and PCR viral screen)",
+   "system": {
+    "species": "human",
+    "model": "3 AD brain repositories",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "HHV-6 detection in AD vs control",
+   "agrees": false,
+   "summary": "Reanalysis finds no AD-specific HHV-6 signal",
+   "source_text": "abstract",
+   "quote": "These direct methods of viral detection do not suggest an association between HHV-6 and AD",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev17",
+   "pmid": "9014911",
+   "cite": "Itzhaki 1997, Lancet",
+   "year": "1997",
+   "design": "human_postmortem",
+   "perturbation": "APOE e4 genotype x HSV1 DNA in brain",
+   "system": {
+    "species": "human",
+    "model": "post-mortem brain, 46 AD and 44 non-AD; cold-sore cohort",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "AD status by HSV1 and APOE e4",
+   "agrees": true,
+   "summary": "HSV1 in brain plus APOE e4 strongly associated with AD; e4 enriched in cold-sore sufferers",
+   "source_text": "abstract",
+   "quote": "the combination of HSV1 in brain and carriage of an APOE-epsilon 4 allele is a strong risk factor for AD",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev18",
+   "pmid": "30746447",
+   "cite": "Dominy 2019, Sci Adv",
+   "year": "2019",
+   "design": "pharmacological",
+   "perturbation": "oral P. gingivalis infection; small-molecule gingipain inhibitors",
+   "system": {
+    "species": "mouse",
+    "model": "oral infection mouse model; AD post-mortem brain",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "brain bacterial load, Abeta1-42, neuroinflammation, hippocampal neurons",
+   "agrees": true,
+   "summary": "Gingipains in AD brain correlate with tau; inhibitors cut bacterial load, Abeta1-42 and neuroinflammation in mice",
+   "source_text": "abstract",
+   "quote": "Gingipain inhibition reduced the bacterial load of an established P. gingivalis brain infection, blocked Aβ1-42 production, reduced neuroinflammation, and rescued neurons in the hippocampus",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev19",
+   "pmid": "40175543",
+   "cite": "Eyting 2025, Nature",
+   "year": "2025",
+   "design": "human_observational",
+   "perturbation": "live-attenuated zoster vaccine eligibility by date of birth (regression discontinuity natural experiment)",
+   "system": {
+    "species": "human",
+    "model": "Wales EHR; England and Wales death certificates",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "new dementia diagnosis over 7 y",
+   "agrees": true,
+   "summary": "Quasi-randomized zoster vaccination cut new dementia diagnoses by ~20% relative",
+   "source_text": "abstract",
+   "quote": "receiving the zoster vaccine reduced the probability of a new dementia diagnosis over a follow-up period of 7 years by 3.5 percentage points",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev20",
+   "pmid": "41338191",
+   "cite": "Xie 2025, Cell",
+   "year": "2025",
+   "design": "human_observational",
+   "perturbation": "zoster vaccine eligibility natural experiment",
+   "system": {
+    "species": "human",
+    "model": "Wales EHR",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "MCI diagnoses; dementia deaths",
+   "agrees": true,
+   "summary": "Zoster vaccination also reduces MCI diagnoses and dementia deaths",
+   "source_text": "abstract",
+   "quote": "live-attenuated HZ vaccination prevents or delays mild cognitive impairment and dementia and slows the disease course among those already living with dementia",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev21",
+   "pmid": "41405855",
+   "cite": "Devanand 2026, JAMA",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "valacyclovir 4 g/day vs placebo for 78 weeks",
+   "system": {
+    "species": "human",
+    "model": "VALAD phase 2 RCT, 120 HSV-seropositive early AD",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "ADAS-Cog, amyloid and tau PET",
+   "agrees": false,
+   "summary": "Antiviral therapy did not help and cognition worsened more on valacyclovir",
+   "source_text": "abstract",
+   "quote": "Valacyclovir was not efficacious with cognitive worsening for the primary outcome and it is not recommended to treat individuals with early symptomatic AD and HSV seropositivity",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "infection"
+  },
+  {
+   "id": "mx_ev22",
+   "pmid": "30232451",
+   "cite": "Bussian 2018, Nature",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "INK-ATTAC clearance of p16INK4A+ cells; first-generation senolytic",
+   "system": {
+    "species": "mouse",
+    "model": "MAPT P301S PS19",
+    "cell_type": "astrocyte, microglia",
+    "cell_type_ids": [
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "gliosis, tau phosphorylation/NFT, neuronal loss, cognition",
+   "agrees": true,
+   "summary": "Removing senescent astrocytes/microglia prevents tau pathology, neurodegeneration and cognitive loss",
+   "source_text": "abstract",
+   "quote": "Clearance of these cells as they arise using INK-ATTAC transgenic mice prevents gliosis, hyperphosphorylation of both soluble and insoluble tau leading to neurofibrillary tangle deposition",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "aging"
+  },
+  {
+   "id": "mx_ev23",
+   "pmid": "30936558",
+   "cite": "Zhang 2019, Nat Neurosci",
+   "year": "2019",
+   "design": "pharmacological",
+   "perturbation": "aggregated Abeta exposure; senolytic (D+Q) treatment",
+   "system": {
+    "species": "mouse",
+    "model": "APP/PS1 AD mice; human AD brain; cultured OPCs",
+    "cell_type": "oligodendrocyte progenitor cell",
+    "cell_type_ids": []
+   },
+   "readout": "OPC senescence markers, neuroinflammation, Abeta load, cognition",
+   "agrees": true,
+   "summary": "Abeta induces OPC senescence; senolytics reduce neuroinflammation, Abeta and cognitive deficits",
+   "source_text": "abstract",
+   "quote": "Senolytic treatment of AD mice selectively removed senescent cells from the plaque environment, reduced neuroinflammation, lessened Aβ load, and ameliorated cognitive deficits",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "aging"
+  },
+  {
+   "id": "mx_ev24",
+   "pmid": "37679434",
+   "cite": "Gonzales 2023, Nat Med",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "dasatinib + quercetin, open-label 12 weeks",
+   "system": {
+    "species": "human",
+    "model": "phase 1 pilot, 5 patients with mild AD",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CNS penetrance, safety, CSF biomarkers, cognition",
+   "agrees": true,
+   "summary": "D reaches CSF and is safe; no cognitive/imaging change; senescence markers only trended down",
+   "source_text": "abstract",
+   "quote": "CNS penetrance of D was observed with outcomes supporting safety, tolerability and feasibility in patients with AD",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "sub": "aging"
+  }
+ ]
+}

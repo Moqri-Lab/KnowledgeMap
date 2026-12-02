@@ -1,0 +1,55 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0018868",
+  "ICD10": "E75.25",
+  "OMIM": "250100",
+  "Orphanet": "512",
+  "by_hand": [
+   "OMIM"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "MONDO:0018868 obo_xref carries ICD10CM:E75.25 and Orphanet:512 but no OMIM xref; OMIM 250100 (metachromatic leukodystrophy) filled in by hand."
+ },
+ "drop_nodes": [],
+ "drop_reason": "nothing dropped: every node lies on a variant-to-disease causal path",
+ "cell_type_note": "CL ids verified 2026-12-01 against EBI OLS4 /ontologies/cl: CL:0000128 oligodendrocyte, CL:0002573 Schwann cell, CL:0000218 myelinating Schwann cell, CL:0000129 microglial cell, CL:0000540 neuron, CL:0000037 hematopoietic stem cell, CL:2000001 peripheral blood mononuclear cell (unused in final), CL:0000057 fibroblast (unused in final).",
+ "node_context": {
+  "n_var": {
+   "frequency": "Birth prevalence ranges from 0.16 per 100,000 live births in Japan to 1.85 per 100,000 in Portugal, and late-infantile cases are the commonest subtype at 0.31 to 1.12 per 100,000 in the three European studies that stratified by subtype (PMID 38383398). Carrier testing of two Polish background cohorts of about 3,000 each predicts 4.1 per 100,000 against the 0.38 per 100,000 actually diagnosed, so MLD is substantially underdiagnosed (PMID 21695197). Of 768 ARSA alleles from 384 unrelated European patients, c.459+1G>A accounted for 25% and p.P426L for 18.6%, 43.8% between them; c.459+1G>A was commonest in late-infantile patients (40%) and p.P426L in adults (42.5%), with p.P426L in only 0.9% of late-infantile and c.459+1G>A in 9% of adult patients (PMID 16140556). p.P426L and p.I179S are the two commonest alleles in juvenile and adult MLD (PMID 16966551), and p.P426L (c.1283C>T, numbered p.Pro428Leu in that paper) was present in 64% of 67 Dutch patients, which is why 58% of Dutch cases are juvenile (PMID 32632536). p.I179S is relatively commoner in controls than in patients (OR 3.6), consistent with its mainly psychiatric presentation being missed (PMID 21695197). One founder allele is quantified: ARSA c.178C>T (p.Arg60Trp), late-infantile, carried by 1 in 1,554 (0.06%) of 93,293 Ashkenazi Jews screened by Dor Yeshorim (PMID 39473378).",
+   "frequency_pmid": [
+    "38383398",
+    "21695197",
+    "16140556",
+    "16966551",
+    "32632536",
+    "39473378"
+   ],
+   "frequency_quote": {
+    "38383398": [
+     "Birth prevalence per 100,000 live births ranged from 0.16 (Japan) to 1.85 (Portugal).",
+     "In the three European studies with estimates stratified by clinical subtypes, birth prevalence was highest for late-infantile cases (0.31-1.12 per 100,000 live births)."
+    ],
+    "21695197": [
+     "Taking into account ARSA gene mutation distribution among 60 Polish patients, the expected MLD birth prevalence in the general population (assuming no selection against homozygous fetuses) was estimated as 4.0/100,000 and 4.1/100,000, respectively for the 1(st) and the 2(nd) cohort with a pooled estimate of 4.1/100,000 (CI: 1.8-9.4) which was higher than the estimate of 0.38 per 100,000 live births based on diagnosed cases."
+    ],
+    "16140556": [
+     "In total, c.459+1G>A was found 194 times among the 768 investigated ARSA alleles (25%), whereas p.P426L was identified 143 times (18.6%). Thus, these two mutations accounted for 43.8% of investigated MLD alleles.",
+     "Mutation c.459+1G>A was most frequent in late-infantile MLD patients (40%), while p.P426L was most frequent in adults (42.5%)"
+    ],
+    "16966551": [
+     "P426L and I179S are the two most frequent mutations in juvenile and adult metachromatic leukodystrophy (late-onset MLD)"
+    ],
+    "32632536": [
+     "The most frequently found variant, c.1283C > T, p.(Pro428Leu), was present in 43 (64%) patients and resulted in a high prevalence of the juvenile MLD type (58%) in The Netherlands."
+    ],
+    "39473378": [
+     "The carrier frequency was calculated among 93,293 individuals of Ashkenazi Jewish descent through the Dor Yeshorim screening program and found to have a carrier frequency on 1 in 1554 or 0.06%, which may be representative of a founder variant."
+    ]
+   },
+   "frequency_source": "2026-12-01, Europe PMC abstracts (REST search, resultType=core, one record per PMID above). Every quote was checked verbatim against that record's abstractText + title by script before being written here; nothing in this field is from memory."
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

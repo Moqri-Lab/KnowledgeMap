@@ -1,0 +1,39 @@
+{
+ "doi": "10.1016/j.neuron.2018.05.008",
+ "pmid": "29861287",
+ "source_type": "PubMed published",
+ "findings": [
+  {
+   "description": "Cellular cholesterol by filipin III is higher in APOE4 than isogenic APOE3 astrocytes, quantified per cell by flow cytometry.",
+   "quote": "We next used flow cytometry analysis to better quantify the filipin III signal in individual cells, finding higher average fluorescent intensity in APOE4 compared to APOE3 astrocytes (Figure 3F)",
+   "summary": "(APOE3 -> APOE4) -> (more cellular cholesterol)",
+   "relevance": 0.65,
+   "system": "Isogenic human iPSC-derived astrocytes: APOE4/4 line CRISPR-edited from the APOE3/3 iPSCs of an unaffected donor. Filipin III flow cytometry. Lipid readout only in this panel.",
+   "location": "Fig 3F",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "6",
+   "sample_size_prov": "printed_in_text",
+   "directness": 5,
+   "strength": "3 moderate"
+  },
+  {
+   "description": "Lysosome-dependent degradation of amyloid-beta is reduced in APOE4 astrocytes: blocking lysosomes raises intracellular Abeta42 in APOE3 but much less in APOE4, implying APOE4 lysosomes were degrading less to begin with.",
+   "quote": "We observed increased A\u03b242 accumulation following lysosome inhibition in APOE3 astrocytes compared to APOE4 astrocytes, suggesting reduced lysosome-dependent A\u03b242 degradation in APOE4 astrocytes (Figure S3D)",
+   "summary": "(APOE3 -> APOE4) -> (less lysosome-dependent degradation of cargo)",
+   "relevance": 0.7,
+   "system": "Isogenic human iPSC-derived astrocytes: APOE4/4 line CRISPR-edited from the APOE3/3 iPSCs of an unaffected donor. Abeta42 uptake with lysosomal inhibition, then intracellular Abeta42 measurement.",
+   "location": "Fig S3D",
+   "effect_size": "N/A",
+   "effect_size_prov": "full_text_unavailable",
+   "p_value": "N/A",
+   "p_value_prov": "full_text_unavailable",
+   "sample_size": "N/A",
+   "sample_size_prov": "full_text_unavailable",
+   "directness": 3,
+   "strength": "2 strong"
+  }
+ ]
+}

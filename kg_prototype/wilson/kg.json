@@ -1,0 +1,758 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0010200",
+  "label": "Wilson disease",
+  "inheritance": "AR",
+  "note": "Hepatic arm is well evidenced and corrected by liver or hepatocyte replacement and by AAV-ATP7B. The brain arm is deliberately curated as contested: Atp7b-null mice show basal-ganglia neuronal damage without detectable brain copper (Dong 2015, agrees=false)."
+ },
+ "build": {
+  "started": "2026-12-01T18:56:16Z",
+  "finished": "2026-12-01T19:00:48Z",
+  "minutes": 4.5
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "ATP7B biallelic loss-of-function variants (H1069Q most common)",
+   "xref": [
+    "HGNC:871"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal recessive"
+   }
+  },
+  {
+   "id": "n_atp7b",
+   "kind": "protein",
+   "label": "ATP7B copper-transporting ATPase destabilised and mistargeted, activity lost",
+   "xref": [
+    "HGNC:871"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000182",
+    "organelle": "trans-Golgi network"
+   }
+  },
+  {
+   "id": "n_bile",
+   "kind": "process",
+   "label": "Copper export into bile fails (and holo-ceruloplasmin is not loaded)",
+   "xref": [
+    "GO:0015680"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000182"
+   }
+  },
+  {
+   "id": "n_cu",
+   "kind": "metabolite",
+   "label": "Copper accumulates in hepatocytes",
+   "xref": [
+    "CHEBI:28694"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000182",
+    "tissue": "liver"
+   }
+  },
+  {
+   "id": "n_mito",
+   "kind": "cell",
+   "label": "Mitochondrial damage and hepatocyte death",
+   "xref": [
+    "CL:0000182"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "organelle": "mitochondrion"
+   }
+  },
+  {
+   "id": "n_hep",
+   "kind": "tissue",
+   "label": "Hepatitis, cirrhosis and acute liver failure",
+   "xref": [
+    "HP:0001394"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "liver"
+   }
+  },
+  {
+   "id": "n_cubrain",
+   "kind": "metabolite",
+   "label": "Copper deposition in brain, chiefly basal ganglia",
+   "xref": [
+    "CHEBI:28694"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "basal ganglia"
+   },
+   "sub": "side branch, contested in mice"
+  },
+  {
+   "id": "n_neuro",
+   "kind": "phenotype",
+   "label": "Dystonia, parkinsonism and neurologic deterioration",
+   "xref": [
+    "HP:0001332"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "sub": "side branch"
+  },
+  {
+   "id": "n_wd",
+   "kind": "disease",
+   "label": "Wilson disease",
+   "xref": [
+    "MONDO:0010200"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_atp7b",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev_tanzi",
+    "ev_h1069q",
+    "ev_dmitriev",
+    "ev_lecgene"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_atp7b",
+   "target": "n_bile",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_pet",
+    "ev_hepatocyte",
+    "ev_traffic",
+    "ev_mbpet",
+    "ev_aav"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_bile",
+   "target": "n_cu",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_pet",
+    "ev_ko",
+    "ev_hepatocyte",
+    "ev_mbpet"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_cu",
+   "target": "n_mito",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_mb",
+    "ev_cardiolipin",
+    "ev_ko",
+    "ev_diet"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_mito",
+   "target": "n_hep",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_mb",
+    "ev_diet",
+    "ev_ko",
+    "ev_hepatocyte",
+    "ev_aav"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_cu",
+   "target": "n_cubrain",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_dmsa",
+    "ev_braincorr",
+    "ev_nocu"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_cubrain",
+   "target": "n_neuro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "contested",
+   "evidence": [
+    "ev_dmsa",
+    "ev_lt",
+    "ev_nocu"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_cu",
+   "target": "n_neuro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_lt",
+    "ev_h1069q",
+    "ev_dmsa"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_hep",
+   "target": "n_wd",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_chel"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_neuro",
+   "target": "n_wd",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_lt"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_pen",
+   "label": "D-penicillamine",
+   "modality": "scavenger_chelator",
+   "acts_on": "n_cu",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "in clinical use since 1956; FDA approved",
+   "note": "first-line chelator; neurological worsening in a minority",
+   "evidence": [
+    "ev_chel",
+    "ev_dmsa"
+   ]
+  },
+  {
+   "id": "t_tri",
+   "label": "Trientine",
+   "modality": "scavenger_chelator",
+   "acts_on": "n_cu",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 1985 (trientine hydrochloride), EMA 2019 (tetrahydrochloride)",
+   "note": null,
+   "evidence": [
+    "ev_chel"
+   ]
+  },
+  {
+   "id": "t_zinc",
+   "label": "Zinc salts",
+   "modality": "substrate_reduction",
+   "acts_on": "n_cu",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 1997 (zinc acetate)",
+   "note": "blocks intestinal copper uptake rather than removing stored copper",
+   "evidence": [
+    "ev_chel"
+   ]
+  },
+  {
+   "id": "t_lt",
+   "label": "Liver transplantation",
+   "modality": "cell_therapy",
+   "acts_on": "n_atp7b",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "standard of care for acute liver failure and refractory neurologic disease",
+   "note": "the only treatment that restores ATP7B function in patients",
+   "evidence": [
+    "ev_lt",
+    "ev_hepatocyte"
+   ]
+  },
+  {
+   "id": "t_aav",
+   "label": "AAV-ATP7B gene transfer (preclinical/early trial)",
+   "modality": "gene_addition",
+   "acts_on": "n_atp7b",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": null,
+   "evidence": [
+    "ev_aav",
+    "ev_braincorr"
+   ]
+  },
+  {
+   "id": "t_mb",
+   "label": "Methanobactin (ARBM101, preclinical)",
+   "modality": "scavenger_chelator",
+   "acts_on": "n_cu",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": null,
+   "evidence": [
+    "ev_mb",
+    "ev_mbpet"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_tanzi",
+   "pmid": "8298641",
+   "cite": "Tanzi 1993 Nat Genet",
+   "year": "1993",
+   "design": "human_genetics",
+   "perturbation": "four independent disease-specific mutations identified in patients",
+   "system": {
+    "species": "human",
+    "model": "Wilson disease families"
+   },
+   "readout": "linkage, homology and mutation identification",
+   "agrees": true,
+   "summary": "The Wilson disease gene is a copper-transporting ATPase, and disease-specific mutations in it were found in patients.",
+   "source_text": "abstract",
+   "quote": "The predicted functional properties of the pWD gene together with its strong homology to Mc1, genetic mapping data and identification of four independent disease-specific mutations, provide convincing evidence that pWD is the Wilson disease gene.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_h1069q",
+   "pmid": "15519648",
+   "cite": "Stapelbroek 2004 J Hepatol",
+   "year": "2004",
+   "design": "human_genetics",
+   "perturbation": "H1069Q genotype compared with non-H1069Q genotype in 577 patients",
+   "system": {
+    "species": "human",
+    "model": "meta-analysis of genotyped patients"
+   },
+   "readout": "age and type of clinical presentation",
+   "agrees": true,
+   "summary": "The commonest ATP7B allele, H1069Q, predicts a later and more neurologic presentation.",
+   "source_text": "abstract",
+   "quote": "Our results indicate that the H1069Q mutation is associated with a late and neurologic presentation.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_dmitriev",
+   "pmid": "21398519",
+   "cite": "Dmitriev 2011 J Biol Chem",
+   "year": "2011",
+   "design": "cell_genetic",
+   "perturbation": "engineered H1069Q and E1064A substitutions in the ATP7B N-domain",
+   "system": {
+    "species": "human",
+    "model": "purified N-domain by NMR and ATP7B in cells"
+   },
+   "readout": "domain stability and trafficking to the trans-Golgi network",
+   "agrees": true,
+   "summary": "H1069Q destabilises the ATP-binding domain so the transporter never reaches the trans-Golgi network.",
+   "source_text": "abstract",
+   "quote": "This is in a contrast to the H1069Q mutation within the same \u03b1-HH, which greatly destabilizes protein both in vitro and in cells.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lecgene",
+   "pmid": "7951327",
+   "cite": "Wu 1994 Nat Genet",
+   "year": "1994",
+   "design": "model_genetic",
+   "perturbation": "spontaneous Atp7b deletion in the Long-Evans Cinnamon rat",
+   "system": {
+    "species": "rat",
+    "model": "LEC rat"
+   },
+   "readout": "Atp7b gene structure including the ATP-binding domain",
+   "agrees": true,
+   "summary": "The LEC rat phenocopies Wilson disease and carries a deletion removing the ATP-binding domain of Atp7b.",
+   "source_text": "abstract",
+   "quote": "We have cloned cDNAs for the rat gene (Atp7b) homologous to the human Wilson disease gene (ATP7B) and have used them to identify a partial deletion in the Atp7b gene in the LEC rat.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_pet",
+   "pmid": "22577234",
+   "cite": "Bahde 2012 J Nucl Med",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "Atp7b-deficient LEC rats versus healthy rats, with Atp7b reconstituted by transplanting healthy hepatocytes",
+   "system": {
+    "species": "rat",
+    "model": "LEC and LEA rats, 64Cu PET"
+   },
+   "readout": "hepatic retention and biliary excretion of 64Cu",
+   "agrees": true,
+   "summary": "Without Atp7b the liver takes copper up but cannot excrete it into bile; restoring Atp7b-competent cells restores excretion.",
+   "source_text": "abstract",
+   "quote": "Corresponding blood, tissue, and bile studies in LEC rats showed incorporation of radiocopper in the liver but without copper excretion in bile, leading to hepatic retention of the radiotracer.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_hepatocyte",
+   "pmid": "16700326",
+   "cite": "Park 2006 Cell Transplant",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "transplantation of Atp7b-competent hepatocytes into LEC rats",
+   "system": {
+    "species": "rat",
+    "model": "LEC rats, intrasplenic hepatocyte transplant"
+   },
+   "readout": "biliary copper excretion, liver copper, ceruloplasmin oxidase, hepatitis, survival",
+   "agrees": true,
+   "summary": "Supplying cells with working Atp7b restores biliary copper excretion, lowers liver copper and prevents fulminant hepatitis.",
+   "source_text": "abstract",
+   "quote": "All transplanted rats showed restored biliary copper excretion and reduced liver iron concentration associated with increased ceruloplasmin oxidase activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_atp7b",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_traffic",
+   "pmid": "18395099",
+   "cite": "Hernandez 2008 Gastroenterology",
+   "year": "2008",
+   "design": "biochemical",
+   "perturbation": "copper loading of polarised hepatic cells and perfused rat liver",
+   "system": {
+    "species": "rat",
+    "model": "Can 10 polarised cells and perfused liver"
+   },
+   "readout": "ATP7B localisation and 64Cu excretion into bile",
+   "agrees": true,
+   "summary": "Copper excess drives ATP7B from the Golgi to the canalicular membrane, the step that puts copper into bile.",
+   "source_text": "abstract",
+   "quote": "Copper excess provokes a massive download of the ATP7B retained in the trans-Golgi network into the bile canalicular membrane.",
+   "figure_panel": null,
+   "perturbed_node": "n_atp7b"
+  },
+  {
+   "id": "ev_mbpet",
+   "pmid": "40890927",
+   "cite": "Lynderup 2026 Br J Pharmacol",
+   "year": "2026",
+   "design": "pharmacological",
+   "perturbation": "methanobactin or penicillamine given to Atp7b-/- LPP rats, imaged with 64Cu PET/MRI",
+   "system": {
+    "species": "rat",
+    "model": "LPP Atp7b-/- rats and heterozygote controls"
+   },
+   "readout": "intraintestinal 64Cu appearance as a measure of biliary excretion, hepatic 64Cu",
+   "agrees": true,
+   "summary": "Biliary copper excretion is absent in Atp7b-null rats and a single methanobactin dose restores it.",
+   "source_text": "abstract",
+   "quote": "Intraintestinal 64Cu activity, indicating biliary excretion, was present in controls and absent in LPP rats.",
+   "figure_panel": null,
+   "perturbed_node": "n_bile"
+  },
+  {
+   "id": "ev_ko",
+   "pmid": "16436657",
+   "cite": "Huster 2006 Am J Pathol",
+   "year": "2006",
+   "design": "model_genetic",
+   "perturbation": "Atp7b-/- knockout mice compared with wild type across ages",
+   "system": {
+    "species": "mouse",
+    "model": "Atp7b-/- mice"
+   },
+   "readout": "tissue copper, serum oxidase, liver histology over time",
+   "agrees": true,
+   "summary": "Atp7b-null mice accumulate intracellular copper and develop staged liver pathology from necrosis to cirrhotic regeneration.",
+   "source_text": "abstract",
+   "quote": "These mice, like Wilson disease patients, have intracellular copper accumulation, low-serum oxidase activity, and increased copper excretion in urine.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_diet",
+   "pmid": "23112546",
+   "cite": "Siaj 2012 World J Gastroenterol",
+   "year": "2012",
+   "design": "pharmacological",
+   "perturbation": "high versus reduced dietary copper given to LEC rats",
+   "system": {
+    "species": "rat",
+    "model": "LEC rats on high or reduced copper diet"
+   },
+   "readout": "fulminant hepatitis, transaminases, liver copper, survival",
+   "agrees": true,
+   "summary": "Raising or withholding the copper load decides whether Atp7b-deficient rats get fulminant hepatitis at all.",
+   "source_text": "abstract",
+   "quote": "Regardless of the time point when hCu was started, LEC rats (35/36) developed fulminant hepatitis and died. Animals receiving rCu (36/36) remained healthy, did not develop hepatitis, and survived long term without symptoms of overt disease",
+   "figure_panel": null,
+   "perturbed_node": "n_cu"
+  },
+  {
+   "id": "ev_mb",
+   "pmid": "27322060",
+   "cite": "Lichtmannegger 2016 J Clin Invest",
+   "year": "2016",
+   "design": "rescue",
+   "perturbation": "methanobactin, a high-affinity copper chelator, given to ATP7B-deficient rats",
+   "system": {
+    "species": "rat",
+    "model": "ATP7B-deficient rats in acute liver failure"
+   },
+   "readout": "mitochondrial impairment, hepatocyte death, liver failure, survival",
+   "agrees": true,
+   "summary": "Pulling copper out of hepatocyte mitochondria reverses the mitochondrial damage and the liver failure it causes.",
+   "source_text": "abstract",
+   "quote": "Short-term treatment of these rats with MB efficiently reversed mitochondrial impairment and liver damage in the acute stages of liver copper accumulation compared with that seen in untreated ATP7B-deficient rats.",
+   "figure_panel": null,
+   "perturbed_node": "n_cu",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_cardiolipin",
+   "pmid": "21645498",
+   "cite": "Yurkova 2011 Chem Phys Lipids",
+   "year": "2011",
+   "design": "biochemical",
+   "perturbation": "copper ions applied to mitochondrial lipids, and Atp7b-/- mouse mitochondria compared with wild type",
+   "system": {
+    "species": "mouse",
+    "model": "mitochondrial lipid preparations and Atp7b-/- liver"
+   },
+   "readout": "cardiolipin fragmentation products, mitochondrial morphology",
+   "agrees": true,
+   "summary": "Copper fragments mitochondrial cardiolipin, and the product accumulates with age in Atp7b-null liver alongside damaged mitochondria.",
+   "source_text": "abstract",
+   "quote": "Hepatocytes from elder Atp7b(-/-)mice contained morphologically changed mitochondria unlike cells from wild-type animals of the same age.",
+   "figure_panel": null,
+   "perturbed_node": "n_cu"
+  },
+  {
+   "id": "ev_dmsa",
+   "pmid": "33222961",
+   "cite": "Zhou 2020 J Clin Neurosci",
+   "year": "2020",
+   "design": "clinical_trial",
+   "perturbation": "dimercaptosuccinic acid versus penicillamine versus zinc in 68 drug-naive patients for two years",
+   "system": {
+    "species": "human",
+    "model": "prospective comparative study with SWI brain imaging"
+   },
+   "readout": "neurological score, urinary copper, corrected phase in globus pallidus and substantia nigra",
+   "agrees": true,
+   "summary": "Chelation changes the brain copper signal in the globus pallidus and substantia nigra alongside neurological improvement.",
+   "source_text": "abstract",
+   "quote": "At the first year of treatment, the CP values in globus pallidus and substantia nigra in group 2 were higher than those in group 1",
+   "figure_panel": null,
+   "perturbed_node": "n_cu",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_braincorr",
+   "pmid": "29845115",
+   "cite": "Uerlings 2018 Neurol Genet",
+   "year": "2018",
+   "design": "rescue",
+   "perturbation": "long-term genetic correction of Atp7b in a mouse model, brain copper measured afterwards",
+   "system": {
+    "species": "mouse",
+    "model": "Atp7b-deficient mice after gene transfer"
+   },
+   "readout": "brain copper storage",
+   "agrees": true,
+   "summary": "Brain copper storage was measured after long-term genetic correction of the mouse model.",
+   "source_text": "title",
+   "quote": "Brain copper storage after genetic long-term correction in a mouse model of Wilson disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_atp7b",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_nocu",
+   "pmid": "25594375",
+   "cite": "Dong 2015 Metallomics",
+   "year": "2015",
+   "design": "model_genetic",
+   "perturbation": "Atp7b-/- mice compared with age-matched controls, copper measured per brain compartment",
+   "system": {
+    "species": "mouse",
+    "model": "Atp7b-/- mice"
+   },
+   "readout": "copper content of brain compartments and basal ganglia mitochondria, neuronal ultrastructure",
+   "agrees": false,
+   "summary": "Neurons of the basal ganglia are damaged in Atp7b-null mice although no copper deposition is detectable there, so copper deposition is not the whole story.",
+   "source_text": "abstract",
+   "quote": "Interestingly, we found the ultrastructure abnormalities in neurons of the basal ganglia of Atp7b(-/-) mice, whereas copper deposition was not detected in the whole brain, even within the basal ganglia and its mitochondria.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lt",
+   "pmid": "32398357",
+   "cite": "Poujois 2020 Neurology",
+   "year": "2020",
+   "design": "rescue",
+   "perturbation": "liver transplantation, restoring ATP7B-competent liver, in 18 patients with severe neurologic Wilson disease",
+   "system": {
+    "species": "human",
+    "model": "retrospective national cohort"
+   },
+   "readout": "UWDRS and modified Rankin scores, Kayser-Fleischer ring, brain MRI",
+   "agrees": true,
+   "summary": "Replacing the liver, and with it ATP7B function, markedly reverses severe neurologic Wilson disease and the brain MRI changes.",
+   "source_text": "abstract",
+   "quote": "Eight patients had a major improvement (78% decrease of the UWDRS score), 4 a moderate one (41% decrease), and 2 a stable status.",
+   "figure_panel": null,
+   "perturbed_node": "n_atp7b",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_chel",
+   "pmid": "38982450",
+   "cite": "Lee 2024 Orphanet J Rare Dis",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "penicillamine, trientine or zinc in 90 children with Wilson disease, 148 treatment blocks",
+   "system": {
+    "species": "human",
+    "model": "long-term cohort with Kaplan-Meier analysis"
+   },
+   "readout": "treatment effectiveness and discontinuation",
+   "agrees": true,
+   "summary": "Copper-lowering treatment is effective in childhood Wilson disease, penicillamine most and trientine least in this cohort.",
+   "source_text": "abstract",
+   "quote": "In pediatric WD, DPA, zinc, and trientine have therapeutic effects in that order.",
+   "figure_panel": null,
+   "perturbed_node": "n_cu",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_aav",
+   "pmid": "30693797",
+   "cite": "Greig 2019 Hum Gene Ther Clin Dev",
+   "year": "2019",
+   "design": "rescue",
+   "perturbation": "AAV8 carrying codon-optimised human ATP7B given intravenously to toxic-milk Wilson mice",
+   "system": {
+    "species": "mouse",
+    "model": "toxic milk mouse model of Wilson disease"
+   },
+   "readout": "liver copper, liver histopathology, fibrosis",
+   "agrees": true,
+   "summary": "Replacing ATP7B by gene transfer lowers liver copper and leaves the liver essentially free of fibrosis.",
+   "source_text": "abstract",
+   "quote": "Male mice injected with 1011 genome copies of AAV8 vector showed only mild histopathological findings with a complete lack of liver fibrosis.",
+   "figure_panel": null,
+   "perturbed_node": "n_atp7b",
+   "effect": "corrects"
+  }
+ ]
+}

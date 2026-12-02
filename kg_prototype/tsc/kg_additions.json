@@ -1,0 +1,120 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0001734",
+  "ICD10": "Q85.1",
+  "OMIM": "191100",
+  "Orphanet": "805",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "OMIM 191100 is a phenotypic series (TSC1/TSC2)"
+ },
+ "node_context": {
+  "n_tsc": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_mtor": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_growth": {
+   "cell_type": "astrocyte and perivascular epithelioid cell (no CL term for PEC)",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_ham": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_epi": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "TSC1 and TSC2 variants are mostly private and about two thirds are de novo; TSC affects about 1 in 6,000 births. TSC2 variants are about four times commoner and more severe than TSC1.",
+   "frequency_note_by_hand": true
+  },
+  "n_hit2": {
+   "frequency_note": "The somatic second hit is found in most hamartomas, usually as loss of heterozygosity; it is acquired, not inherited.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev_sepp": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_green": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_tsc1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_nellist": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_nellist2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_inoki": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ]
+  },
+  "ev_tee": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_zeng": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_rapa": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_uhlmann": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ]
+  },
+  "ev_exist1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_exist2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_exist3": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian",
+  "n_hit2": "somatic"
+ }
+}

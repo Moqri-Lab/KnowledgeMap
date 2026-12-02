@@ -1,0 +1,116 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0033946",
+  "ICD10": "D84.1",
+  "OMIM": "106100",
+  "Orphanet": "528623",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "graph previously carried MONDO:0007467, which is an unrelated term (DNA, low-repetitive sequences of); corrected to MONDO:0033946 (hereditary angioedema with C1Inh deficiency, types I/II). ICD-10 D84.1 (defects in the complement system) added by hand"
+ },
+ "disease_id": "MONDO:0033946",
+ "node_context": {
+  "n_c1inh": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_kal": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_bk": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_perm": {
+   "cell_type": "endothelial cell of vascular tree",
+   "cell_type_ids": [
+    "CL:0002139"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_attack": {
+   "cell_type": "endothelial cell of vascular tree",
+   "cell_type_ids": [
+    "CL:0002139"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "Over 700 SERPING1 variants, mostly private; about 25% are de novo. HAE affects about 1 in 50,000, with no population differences.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ]
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev8": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev9": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

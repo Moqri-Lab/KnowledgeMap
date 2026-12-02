@@ -1,0 +1,231 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0010679",
+  "ICD10": "G71.01",
+  "OMIM": "310200",
+  "Orphanet": "98896",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "ICD-10-CM G71.01 is Duchenne or Becker muscular dystrophy; not in MONDO xrefs"
+ },
+ "node_context": {
+  "n_dys": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_dgc": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_frag": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_necro": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_fib": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_weak": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cardio": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "No single variant: large out-of-frame deletions in two hotspots, plus nonsense and small variants. DMD affects about 1 in 5,000 male births, and about a third of cases are de novo.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev_koenig": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_hoffman": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_leiden": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_exon5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_ervasti": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_matsumura": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_proteom": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_sarcospan": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_petrof": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_menke": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_mech": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_lgmd2f": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_dantrolene": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_nifedipine": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_cromolyn": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_tnf": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_vamo": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_steroid": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_cox": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_euk": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_polox": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_poloxdog": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ]
+  },
+  "ev_rime": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_ca": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_fibmdx": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev_loa": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_grmd": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ]
+  },
+  "ev_eteplirsen": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev_embark": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_md1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evP1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

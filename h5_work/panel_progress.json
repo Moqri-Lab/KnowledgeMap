@@ -1,0 +1,2014 @@
+{
+ "total": 136,
+ "done": 136,
+ "papers": {
+  "P2": {
+   "prepped": true,
+   "figs_total": 10,
+   "figs_done": 10,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 166,
+    "cache_creation_input_tokens": 431482,
+    "cache_read_input_tokens": 3757468,
+    "output_tokens": 47372
+   }
+  },
+  "P3": {
+   "prepped": true,
+   "figs_total": 14,
+   "figs_done": 14,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 250,
+    "cache_creation_input_tokens": 658351,
+    "cache_read_input_tokens": 5687538,
+    "output_tokens": 79335
+   }
+  },
+  "P4": {
+   "prepped": true,
+   "figs_total": 11,
+   "figs_done": 11,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 168,
+    "cache_creation_input_tokens": 395884,
+    "cache_read_input_tokens": 3735464,
+    "output_tokens": 38816
+   }
+  },
+  "P5": {
+   "prepped": true,
+   "figs_total": 12,
+   "figs_done": 12,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 264,
+    "cache_creation_input_tokens": 883678,
+    "cache_read_input_tokens": 6140108,
+    "output_tokens": 79170
+   }
+  },
+  "P6": {
+   "prepped": true,
+   "figs_total": 7,
+   "figs_done": 7,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 192,
+    "cache_creation_input_tokens": 605123,
+    "cache_read_input_tokens": 4529510,
+    "output_tokens": 54122
+   }
+  },
+  "P7": {
+   "prepped": true,
+   "figs_total": 13,
+   "figs_done": 13,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 254,
+    "cache_creation_input_tokens": 562071,
+    "cache_read_input_tokens": 6793706,
+    "output_tokens": 62794
+   }
+  },
+  "P8": {
+   "prepped": true,
+   "figs_total": 14,
+   "figs_done": 14,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 214,
+    "cache_creation_input_tokens": 546330,
+    "cache_read_input_tokens": 4930884,
+    "output_tokens": 65653
+   }
+  },
+  "P9": {
+   "prepped": true,
+   "figs_total": 10,
+   "figs_done": 10,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 166,
+    "cache_creation_input_tokens": 425927,
+    "cache_read_input_tokens": 3835634,
+    "output_tokens": 49681
+   }
+  },
+  "P10": {
+   "prepped": true,
+   "figs_total": 8,
+   "figs_done": 8,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 250,
+    "cache_creation_input_tokens": 549957,
+    "cache_read_input_tokens": 6024584,
+    "output_tokens": 59476
+   }
+  },
+  "P11": {
+   "prepped": true,
+   "figs_total": 9,
+   "figs_done": 9,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 154,
+    "cache_creation_input_tokens": 425025,
+    "cache_read_input_tokens": 3390949,
+    "output_tokens": 35534
+   }
+  },
+  "P12": {
+   "prepped": true,
+   "figs_total": 12,
+   "figs_done": 12,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 184,
+    "cache_creation_input_tokens": 449415,
+    "cache_read_input_tokens": 4196833,
+    "output_tokens": 43714
+   }
+  },
+  "P13": {
+   "prepped": true,
+   "figs_total": 16,
+   "figs_done": 16,
+   "argument_done": true,
+   "tokens": {
+    "input_tokens": 334,
+    "cache_creation_input_tokens": 1070930,
+    "cache_read_input_tokens": 7579682,
+    "output_tokens": 82524
+   }
+  }
+ },
+ "tokens_total": {
+  "input_tokens": 2640,
+  "cache_creation_input_tokens": 7169157,
+  "cache_read_input_tokens": 61607446,
+  "output_tokens": 708323
+ },
+ "agents_counted": 206,
+ "per_agent": [
+  {
+   "paper": "P2",
+   "kind": "prep",
+   "agent": "a286a33d2cf952780",
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 58235,
+   "cache_read_input_tokens": 447067,
+   "output_tokens": 4625
+  },
+  {
+   "paper": "P3",
+   "kind": "prep",
+   "agent": "aaa992273b8ded652",
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 59238,
+   "cache_read_input_tokens": 449846,
+   "output_tokens": 3930
+  },
+  {
+   "paper": "P4",
+   "kind": "prep",
+   "agent": "ac49132eb6c4b180d",
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 57120,
+   "cache_read_input_tokens": 440461,
+   "output_tokens": 3098
+  },
+  {
+   "paper": "P5",
+   "kind": "prep",
+   "agent": "acc9676ea5d040cb3",
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 61232,
+   "cache_read_input_tokens": 630870,
+   "output_tokens": 4955
+  },
+  {
+   "paper": "P6",
+   "kind": "prep",
+   "agent": "a211aff7e6dcfd552",
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 64352,
+   "cache_read_input_tokens": 720147,
+   "output_tokens": 6280
+  },
+  {
+   "paper": "P7",
+   "kind": "prep",
+   "agent": "ac71db0bb5dcfb428",
+   "input_tokens": 74,
+   "cache_creation_input_tokens": 82711,
+   "cache_read_input_tokens": 2141079,
+   "output_tokens": 10220
+  },
+  {
+   "paper": "P8",
+   "kind": "prep",
+   "agent": "aaac127b4a5924665",
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 59102,
+   "cache_read_input_tokens": 395242,
+   "output_tokens": 3887
+  },
+  {
+   "paper": "P9",
+   "kind": "prep",
+   "agent": "a2d05b98d8038dd70",
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 56098,
+   "cache_read_input_tokens": 442878,
+   "output_tokens": 3288
+  },
+  {
+   "paper": "P10",
+   "kind": "prep",
+   "agent": "a52efe69ab52c0000",
+   "input_tokens": 44,
+   "cache_creation_input_tokens": 66142,
+   "cache_read_input_tokens": 1127544,
+   "output_tokens": 8454
+  },
+  {
+   "paper": "P11",
+   "kind": "prep",
+   "agent": "a1d795a92d5f8acf4",
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 59539,
+   "cache_read_input_tokens": 567996,
+   "output_tokens": 5030
+  },
+  {
+   "paper": "P12",
+   "kind": "prep",
+   "agent": "a608b9ff557b46375",
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 67731,
+   "cache_read_input_tokens": 659467,
+   "output_tokens": 5036
+  },
+  {
+   "paper": "P13",
+   "kind": "prep",
+   "agent": "a3822bc133c283d91",
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 58970,
+   "cache_read_input_tokens": 679241,
+   "output_tokens": 5209
+  },
+  {
+   "paper": "P4",
+   "kind": "Fig1",
+   "agent": "a4ec7a9593369b7a8",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25202,
+   "cache_read_input_tokens": 278515,
+   "output_tokens": 2519
+  },
+  {
+   "paper": "P4",
+   "kind": "Fig2",
+   "agent": "a8ba148df8fa3d584",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26031,
+   "cache_read_input_tokens": 222409,
+   "output_tokens": 3347
+  },
+  {
+   "paper": "P4",
+   "kind": "Fig3",
+   "agent": "af4d6a90f2a21bd08",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27804,
+   "cache_read_input_tokens": 280387,
+   "output_tokens": 3390
+  },
+  {
+   "paper": "P4",
+   "kind": "Fig4",
+   "agent": "a1671f532c078e619",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22482,
+   "cache_read_input_tokens": 265775,
+   "output_tokens": 3181
+  },
+  {
+   "paper": "P4",
+   "kind": "Fig5",
+   "agent": "a396c53b6ba1ddcfb",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22857,
+   "cache_read_input_tokens": 266382,
+   "output_tokens": 2733
+  },
+  {
+   "paper": "P4",
+   "kind": "Fig6",
+   "agent": "a2463d9f6da475be9",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22883,
+   "cache_read_input_tokens": 266595,
+   "output_tokens": 2743
+  },
+  {
+   "paper": "P4",
+   "kind": "FigS1",
+   "agent": "a8b0592d0293804d4",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25699,
+   "cache_read_input_tokens": 275388,
+   "output_tokens": 2525
+  },
+  {
+   "paper": "P4",
+   "kind": "FigS2",
+   "agent": "a1ccac4bb19cf0c66",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22076,
+   "cache_read_input_tokens": 217563,
+   "output_tokens": 2311
+  },
+  {
+   "paper": "P4",
+   "kind": "FigS3",
+   "agent": "a606770f26f5ec2d8",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 20931,
+   "cache_read_input_tokens": 216640,
+   "output_tokens": 1910
+  },
+  {
+   "paper": "P4",
+   "kind": "FigS4",
+   "agent": "abd39b5077cce43a3",
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 17627,
+   "cache_read_input_tokens": 165545,
+   "output_tokens": 1687
+  },
+  {
+   "paper": "P4",
+   "kind": "FigS5",
+   "agent": "aad25cfc965813ddd",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 21163,
+   "cache_read_input_tokens": 314412,
+   "output_tokens": 2944
+  },
+  {
+   "paper": "P9",
+   "kind": "Fig1",
+   "agent": "a7bcc56a6e30fedb1",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24497,
+   "cache_read_input_tokens": 222047,
+   "output_tokens": 2771
+  },
+  {
+   "paper": "P9",
+   "kind": "Fig2",
+   "agent": "aca69cf52015ace66",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25813,
+   "cache_read_input_tokens": 280168,
+   "output_tokens": 2760
+  },
+  {
+   "paper": "P9",
+   "kind": "Fig3",
+   "agent": "a1895bb5ddb8a2a7b",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26880,
+   "cache_read_input_tokens": 224780,
+   "output_tokens": 2486
+  },
+  {
+   "paper": "P9",
+   "kind": "Fig4",
+   "agent": "ae490bf317eac94db",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 30501,
+   "cache_read_input_tokens": 284061,
+   "output_tokens": 4576
+  },
+  {
+   "paper": "P9",
+   "kind": "Fig5",
+   "agent": "af90dc631dba0ff40",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 29372,
+   "cache_read_input_tokens": 225297,
+   "output_tokens": 4866
+  },
+  {
+   "paper": "P9",
+   "kind": "Fig6",
+   "agent": "ae3444ccca112b2bc",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 31647,
+   "cache_read_input_tokens": 346492,
+   "output_tokens": 4554
+  },
+  {
+   "paper": "P9",
+   "kind": "FigS1",
+   "agent": "ac28fa04f9c8381bf",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25223,
+   "cache_read_input_tokens": 269565,
+   "output_tokens": 4700
+  },
+  {
+   "paper": "P9",
+   "kind": "FigS2",
+   "agent": "a75103bfaa1515404",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 25803,
+   "cache_read_input_tokens": 330512,
+   "output_tokens": 3777
+  },
+  {
+   "paper": "P4",
+   "kind": "arg",
+   "agent": "a842b7365b1fe49e0",
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 20427,
+   "cache_read_input_tokens": 164582,
+   "output_tokens": 1929
+  },
+  {
+   "paper": "P9",
+   "kind": "FigS3",
+   "agent": "a4593b9c78841d33b",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25337,
+   "cache_read_input_tokens": 219741,
+   "output_tokens": 4693
+  },
+  {
+   "paper": "P9",
+   "kind": "FigS4",
+   "agent": "a6484a5f757e33907",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26339,
+   "cache_read_input_tokens": 273206,
+   "output_tokens": 3341
+  },
+  {
+   "paper": "P2",
+   "kind": "Fig1",
+   "agent": "a85d7e63421ec687a",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26099,
+   "cache_read_input_tokens": 222914,
+   "output_tokens": 3661
+  },
+  {
+   "paper": "P2",
+   "kind": "Fig2",
+   "agent": "a531393dc73c133e8",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25437,
+   "cache_read_input_tokens": 223146,
+   "output_tokens": 2881
+  },
+  {
+   "paper": "P2",
+   "kind": "Fig3",
+   "agent": "a63a627336ae8d6b2",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27915,
+   "cache_read_input_tokens": 284122,
+   "output_tokens": 3589
+  },
+  {
+   "paper": "P2",
+   "kind": "Fig4",
+   "agent": "aa5f0c98c313e7aa6",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 30250,
+   "cache_read_input_tokens": 282621,
+   "output_tokens": 3427
+  },
+  {
+   "paper": "P2",
+   "kind": "Fig5",
+   "agent": "aa531441c6064a0cf",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 25895,
+   "cache_read_input_tokens": 324322,
+   "output_tokens": 3762
+  },
+  {
+   "paper": "P2",
+   "kind": "FigS1",
+   "agent": "ab191db660e9455e0",
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 31574,
+   "cache_read_input_tokens": 331555,
+   "output_tokens": 4444
+  },
+  {
+   "paper": "P2",
+   "kind": "FigS2",
+   "agent": "a8c681994625f0619",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27748,
+   "cache_read_input_tokens": 276564,
+   "output_tokens": 2837
+  },
+  {
+   "paper": "P2",
+   "kind": "FigS3",
+   "agent": "a315323c5a0d89140",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25632,
+   "cache_read_input_tokens": 274168,
+   "output_tokens": 3641
+  },
+  {
+   "paper": "P2",
+   "kind": "FigS4",
+   "agent": "a26979dd88725785a",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24375,
+   "cache_read_input_tokens": 220394,
+   "output_tokens": 3668
+  },
+  {
+   "paper": "P2",
+   "kind": "FigS5",
+   "agent": "afe0c5b241e9d4c3c",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27645,
+   "cache_read_input_tokens": 276886,
+   "output_tokens": 3752
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig1",
+   "agent": "a20b5b39ed3b5ff28",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27174,
+   "cache_read_input_tokens": 224786,
+   "output_tokens": 2928
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig2",
+   "agent": "ab1d5c1e67100a336",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 33148,
+   "cache_read_input_tokens": 285950,
+   "output_tokens": 4561
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig3",
+   "agent": "aa298fea3c929eddc",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28685,
+   "cache_read_input_tokens": 279932,
+   "output_tokens": 3525
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig4",
+   "agent": "abb6b66b707fca1a0",
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 28475,
+   "cache_read_input_tokens": 324072,
+   "output_tokens": 4096
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig5",
+   "agent": "aff51bee49ccd2a29",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27221,
+   "cache_read_input_tokens": 272716,
+   "output_tokens": 4011
+  },
+  {
+   "paper": "P9",
+   "kind": "arg",
+   "agent": "aff622def8bf1851c",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26748,
+   "cache_read_input_tokens": 222119,
+   "output_tokens": 2146
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig6",
+   "agent": "a7f6d1a234cc42c76",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 33635,
+   "cache_read_input_tokens": 349371,
+   "output_tokens": 5487
+  },
+  {
+   "paper": "P3",
+   "kind": "Fig7",
+   "agent": "aacbacb52711ddb3f",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 33796,
+   "cache_read_input_tokens": 285899,
+   "output_tokens": 5295
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS6",
+   "agent": "ad507eaa7cb06884c",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 29218,
+   "cache_read_input_tokens": 327580,
+   "output_tokens": 5329
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig1",
+   "agent": "aa441af585d8fb237",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27916,
+   "cache_read_input_tokens": 225807,
+   "output_tokens": 3683
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig2",
+   "agent": "a6701f38480b20901",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 27800,
+   "cache_read_input_tokens": 280227,
+   "output_tokens": 3722
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig3",
+   "agent": "aced1d251bcd931c8",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27305,
+   "cache_read_input_tokens": 279158,
+   "output_tokens": 3629
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig4",
+   "agent": "ae0f87dbded7780e6",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 24653,
+   "cache_read_input_tokens": 268377,
+   "output_tokens": 3261
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig5",
+   "agent": "a81be992ab9796345",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 30849,
+   "cache_read_input_tokens": 277460,
+   "output_tokens": 5259
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig6",
+   "agent": "ad73c8c11b3d8a42b",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 29192,
+   "cache_read_input_tokens": 338181,
+   "output_tokens": 4336
+  },
+  {
+   "paper": "P2",
+   "kind": "arg",
+   "agent": "a54d6c95f0b0056de",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 33372,
+   "cache_read_input_tokens": 286831,
+   "output_tokens": 2372
+  },
+  {
+   "paper": "P8",
+   "kind": "Fig7",
+   "agent": "afc884457917d42af",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28755,
+   "cache_read_input_tokens": 280771,
+   "output_tokens": 3495
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS1",
+   "agent": "afb84a7f60135337b",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27461,
+   "cache_read_input_tokens": 278852,
+   "output_tokens": 3752
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS2",
+   "agent": "a47d955d62756d5f4",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22780,
+   "cache_read_input_tokens": 219770,
+   "output_tokens": 2764
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS3",
+   "agent": "ac07fb3d667831388",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24737,
+   "cache_read_input_tokens": 221155,
+   "output_tokens": 4109
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS4",
+   "agent": "a9c837a9acff3853f",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26942,
+   "cache_read_input_tokens": 223662,
+   "output_tokens": 3518
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS5",
+   "agent": "abf460e4bce17e042",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 29784,
+   "cache_read_input_tokens": 279705,
+   "output_tokens": 4435
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS6",
+   "agent": "aa838b25567d309ac",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27057,
+   "cache_read_input_tokens": 222470,
+   "output_tokens": 3874
+  },
+  {
+   "paper": "P8",
+   "kind": "FigS7",
+   "agent": "a4f7547aafee39251",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22153,
+   "cache_read_input_tokens": 268273,
+   "output_tokens": 2481
+  },
+  {
+   "paper": "P12",
+   "kind": "Fig1",
+   "agent": "a5966077c32633baa",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27792,
+   "cache_read_input_tokens": 226203,
+   "output_tokens": 2564
+  },
+  {
+   "paper": "P12",
+   "kind": "Fig2",
+   "agent": "a2d7e73ed089a2c33",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26709,
+   "cache_read_input_tokens": 225128,
+   "output_tokens": 2791
+  },
+  {
+   "paper": "P12",
+   "kind": "Fig3",
+   "agent": "af8e9d2c573fea030",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26758,
+   "cache_read_input_tokens": 275235,
+   "output_tokens": 3343
+  },
+  {
+   "paper": "P12",
+   "kind": "Fig4",
+   "agent": "abc19b347d590c30d",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26758,
+   "cache_read_input_tokens": 223250,
+   "output_tokens": 2700
+  },
+  {
+   "paper": "P12",
+   "kind": "Fig5",
+   "agent": "a889dc4287e99dc0d",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26003,
+   "cache_read_input_tokens": 224631,
+   "output_tokens": 2698
+  },
+  {
+   "paper": "P3",
+   "kind": "arg",
+   "agent": "a297e20e5af10da41",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 36816,
+   "cache_read_input_tokens": 290120,
+   "output_tokens": 2667
+  },
+  {
+   "paper": "P12",
+   "kind": "Fig6",
+   "agent": "a9e06a9146f51d815",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25398,
+   "cache_read_input_tokens": 273531,
+   "output_tokens": 3346
+  },
+  {
+   "paper": "P12",
+   "kind": "FigS1",
+   "agent": "a7f8b546de30b73c3",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 21307,
+   "cache_read_input_tokens": 265586,
+   "output_tokens": 2721
+  },
+  {
+   "paper": "P12",
+   "kind": "FigS2",
+   "agent": "a39aceaa27d2e7872",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 24208,
+   "cache_read_input_tokens": 275263,
+   "output_tokens": 2580
+  },
+  {
+   "paper": "P12",
+   "kind": "FigS3",
+   "agent": "a9ca6f7dd6521f262",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21307,
+   "cache_read_input_tokens": 218922,
+   "output_tokens": 2509
+  },
+  {
+   "paper": "P12",
+   "kind": "FigS4",
+   "agent": "a04b31474802676d8",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 21703,
+   "cache_read_input_tokens": 267542,
+   "output_tokens": 2873
+  },
+  {
+   "paper": "P12",
+   "kind": "FigS5",
+   "agent": "aed37a713af536217",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 23938,
+   "cache_read_input_tokens": 273256,
+   "output_tokens": 2100
+  },
+  {
+   "paper": "P12",
+   "kind": "FigS6",
+   "agent": "a36041d40f8548497",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22229,
+   "cache_read_input_tokens": 268312,
+   "output_tokens": 2852
+  },
+  {
+   "paper": "P11",
+   "kind": "Fig1",
+   "agent": "a8cfe9545e342058d",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 19467,
+   "cache_read_input_tokens": 217836,
+   "output_tokens": 2391
+  },
+  {
+   "paper": "P11",
+   "kind": "Fig2",
+   "agent": "abde71dadeb372273",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 23251,
+   "cache_read_input_tokens": 271711,
+   "output_tokens": 3155
+  },
+  {
+   "paper": "P11",
+   "kind": "Fig3",
+   "agent": "ae6d7ff8d6c91019a",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24079,
+   "cache_read_input_tokens": 222799,
+   "output_tokens": 2330
+  },
+  {
+   "paper": "P11",
+   "kind": "Fig4",
+   "agent": "a023ccb9eca21b06c",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24057,
+   "cache_read_input_tokens": 222288,
+   "output_tokens": 3073
+  },
+  {
+   "paper": "P8",
+   "kind": "arg",
+   "agent": "a2629fb4bd1d1b5d4",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 32423,
+   "cache_read_input_tokens": 287150,
+   "output_tokens": 2275
+  },
+  {
+   "paper": "P11",
+   "kind": "FigS1",
+   "agent": "a797b7a9dd13d5caa",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21500,
+   "cache_read_input_tokens": 219458,
+   "output_tokens": 2420
+  },
+  {
+   "paper": "P11",
+   "kind": "FigS2",
+   "agent": "aebfce100a88fa65a",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21718,
+   "cache_read_input_tokens": 220086,
+   "output_tokens": 1999
+  },
+  {
+   "paper": "P11",
+   "kind": "FigS3",
+   "agent": "a5910ab79391ed8a6",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21476,
+   "cache_read_input_tokens": 218954,
+   "output_tokens": 2739
+  },
+  {
+   "paper": "P11",
+   "kind": "FigS4",
+   "agent": "a0fe1ba25abe2fbfb",
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 20172,
+   "cache_read_input_tokens": 168507,
+   "output_tokens": 2329
+  },
+  {
+   "paper": "P11",
+   "kind": "FigS5",
+   "agent": "a11ec580875eece44",
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 19362,
+   "cache_read_input_tokens": 168490,
+   "output_tokens": 1906
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig1",
+   "agent": "ad6bac7b3ca706b10",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 23722,
+   "cache_read_input_tokens": 222954,
+   "output_tokens": 2229
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig2",
+   "agent": "abd7d310d430f7ae9",
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 20170,
+   "cache_read_input_tokens": 169627,
+   "output_tokens": 1875
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig3",
+   "agent": "a9204626bdac63cbe",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21148,
+   "cache_read_input_tokens": 221254,
+   "output_tokens": 2149
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig4",
+   "agent": "a01d2b02f8dd38b6b",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24010,
+   "cache_read_input_tokens": 222539,
+   "output_tokens": 3026
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig5",
+   "agent": "ae8570325ea828072",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 23098,
+   "cache_read_input_tokens": 220375,
+   "output_tokens": 2676
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig6",
+   "agent": "a1e2a2c80ac57592a",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 20748,
+   "cache_read_input_tokens": 264731,
+   "output_tokens": 2273
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig7",
+   "agent": "aaf28beca8bdf7803",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22888,
+   "cache_read_input_tokens": 266163,
+   "output_tokens": 3075
+  },
+  {
+   "paper": "P12",
+   "kind": "arg",
+   "agent": "afa17cdc0012dec51",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 23534,
+   "cache_read_input_tokens": 213917,
+   "output_tokens": 1953
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig8",
+   "agent": "a5ac92d6fca38231c",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 22104,
+   "cache_read_input_tokens": 315040,
+   "output_tokens": 2959
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig1",
+   "agent": "aa4e7275104ac321c",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25884,
+   "cache_read_input_tokens": 224089,
+   "output_tokens": 3341
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig2",
+   "agent": "a6ee10618977b7330",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 23610,
+   "cache_read_input_tokens": 274557,
+   "output_tokens": 2726
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig3",
+   "agent": "a4b7d14f695f89a6c",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 27027,
+   "cache_read_input_tokens": 280685,
+   "output_tokens": 3412
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig4",
+   "agent": "acaa7e68ad2289423",
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 22055,
+   "cache_read_input_tokens": 168105,
+   "output_tokens": 3043
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig5",
+   "agent": "a09e6b55c083d3956",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 23880,
+   "cache_read_input_tokens": 222317,
+   "output_tokens": 3225
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig6",
+   "agent": "ae6d7d148e42c9e0c",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25478,
+   "cache_read_input_tokens": 223337,
+   "output_tokens": 3723
+  },
+  {
+   "paper": "P11",
+   "kind": "arg",
+   "agent": "a573f62a8480f921e",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 58730,
+   "cache_read_input_tokens": 209203,
+   "output_tokens": 1945
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS1",
+   "agent": "a47d6900f7404c5a2",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 63298,
+   "cache_read_input_tokens": 279949,
+   "output_tokens": 2900
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS2",
+   "agent": "a585cb066d560d4c4",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 63502,
+   "cache_read_input_tokens": 280463,
+   "output_tokens": 2831
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS3",
+   "agent": "ad3262a6c59da560f",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 61685,
+   "cache_read_input_tokens": 218770,
+   "output_tokens": 2217
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS4",
+   "agent": "afb4c192a9ef66e51",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 60833,
+   "cache_read_input_tokens": 276707,
+   "output_tokens": 2035
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS5",
+   "agent": "a93a8600175f476e0",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 61723,
+   "cache_read_input_tokens": 277811,
+   "output_tokens": 2504
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS6",
+   "agent": "a2828346d7dfa26ca",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 56747,
+   "cache_read_input_tokens": 211149,
+   "output_tokens": 1876
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS7",
+   "agent": "a65e15b1314d0d9a6",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 63431,
+   "cache_read_input_tokens": 280020,
+   "output_tokens": 3035
+  },
+  {
+   "paper": "P13",
+   "kind": "FigS8",
+   "agent": "a3e33d08fcf0da777",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 59323,
+   "cache_read_input_tokens": 215040,
+   "output_tokens": 2659
+  },
+  {
+   "paper": "P5",
+   "kind": "FigS1",
+   "agent": "ac5610650efa4de46",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 69755,
+   "cache_read_input_tokens": 351176,
+   "output_tokens": 6331
+  },
+  {
+   "paper": "P5",
+   "kind": "FigS2",
+   "agent": "a5fab44298213a194",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 65042,
+   "cache_read_input_tokens": 281940,
+   "output_tokens": 2749
+  },
+  {
+   "paper": "P5",
+   "kind": "FigS3",
+   "agent": "a16c48644af909996",
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 65282,
+   "cache_read_input_tokens": 462901,
+   "output_tokens": 4079
+  },
+  {
+   "paper": "P5",
+   "kind": "FigS4",
+   "agent": "afaf1a9bd0110cb8e",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 64890,
+   "cache_read_input_tokens": 280610,
+   "output_tokens": 3561
+  },
+  {
+   "paper": "P5",
+   "kind": "FigS5",
+   "agent": "a8b7318436efd85ee",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 58530,
+   "cache_read_input_tokens": 215634,
+   "output_tokens": 1928
+  },
+  {
+   "paper": "P5",
+   "kind": "FigS6",
+   "agent": "a79485a64edc7d140",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 64036,
+   "cache_read_input_tokens": 278973,
+   "output_tokens": 3186
+  },
+  {
+   "paper": "P6",
+   "kind": "Fig1",
+   "agent": "a41f2b05cd8935b94",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 62784,
+   "cache_read_input_tokens": 218578,
+   "output_tokens": 3523
+  },
+  {
+   "paper": "P6",
+   "kind": "Fig2",
+   "agent": "a3a17cba05b2b2691",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 64767,
+   "cache_read_input_tokens": 282374,
+   "output_tokens": 2904
+  },
+  {
+   "paper": "P6",
+   "kind": "Fig3",
+   "agent": "a802d94946527da76",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 68914,
+   "cache_read_input_tokens": 288302,
+   "output_tokens": 6201
+  },
+  {
+   "paper": "P6",
+   "kind": "Fig4",
+   "agent": "ae8039dd9fa69a735",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28128,
+   "cache_read_input_tokens": 320570,
+   "output_tokens": 4309
+  },
+  {
+   "paper": "P6",
+   "kind": "FigS2",
+   "agent": "a8a1ad41f7d36e8c1",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24935,
+   "cache_read_input_tokens": 257318,
+   "output_tokens": 2673
+  },
+  {
+   "paper": "P6",
+   "kind": "FigS3",
+   "agent": "af439ad14c3f5c50b",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21945,
+   "cache_read_input_tokens": 252253,
+   "output_tokens": 2778
+  },
+  {
+   "paper": "P13",
+   "kind": "arg",
+   "agent": "ae3fb5dfc7055bc4f",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 24936,
+   "cache_read_input_tokens": 308171,
+   "output_tokens": 2031
+  },
+  {
+   "paper": "P6",
+   "kind": "FigS4",
+   "agent": "af3892d7b50611822",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21302,
+   "cache_read_input_tokens": 254515,
+   "output_tokens": 1785
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig1",
+   "agent": "af4ddaf126ce45c20",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22058,
+   "cache_read_input_tokens": 254426,
+   "output_tokens": 2152
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig2",
+   "agent": "acfc532ad46dc4d0d",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 20499,
+   "cache_read_input_tokens": 253177,
+   "output_tokens": 1850
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig3",
+   "agent": "a83e14bef7becb15f",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22048,
+   "cache_read_input_tokens": 254054,
+   "output_tokens": 2481
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig4",
+   "agent": "a063558149dec06c0",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22226,
+   "cache_read_input_tokens": 254449,
+   "output_tokens": 2513
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig5",
+   "agent": "a0e9a5652a5332a43",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22692,
+   "cache_read_input_tokens": 312949,
+   "output_tokens": 2694
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig6",
+   "agent": "ad8c5a474b563f61b",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24465,
+   "cache_read_input_tokens": 255935,
+   "output_tokens": 3114
+  },
+  {
+   "paper": "P10",
+   "kind": "FigS1",
+   "agent": "a3c64b1d983e3597f",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 23046,
+   "cache_read_input_tokens": 313362,
+   "output_tokens": 2164
+  },
+  {
+   "paper": "P10",
+   "kind": "FigS2",
+   "agent": "aa5a35c694b3cc65d",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22160,
+   "cache_read_input_tokens": 254735,
+   "output_tokens": 1956
+  },
+  {
+   "paper": "P5",
+   "kind": "arg",
+   "agent": "a2108d4a6b17b5bf8",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26721,
+   "cache_read_input_tokens": 310441,
+   "output_tokens": 1999
+  },
+  {
+   "paper": "P6",
+   "kind": "arg",
+   "agent": "ac784fa210937aa8e",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 23058,
+   "cache_read_input_tokens": 252322,
+   "output_tokens": 2029
+  },
+  {
+   "paper": "P7",
+   "kind": "Fig1",
+   "agent": "ad3c539e0214d6d5e",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25816,
+   "cache_read_input_tokens": 258148,
+   "output_tokens": 2601
+  },
+  {
+   "paper": "P7",
+   "kind": "Fig2",
+   "agent": "a3cfcf487e1fed933",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 26228,
+   "cache_read_input_tokens": 258034,
+   "output_tokens": 3147
+  },
+  {
+   "paper": "P7",
+   "kind": "Fig3",
+   "agent": "a28731ef52ffe26ca",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27527,
+   "cache_read_input_tokens": 258644,
+   "output_tokens": 4135
+  },
+  {
+   "paper": "P7",
+   "kind": "Fig4",
+   "agent": "a1d8025c4d079cbef",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26198,
+   "cache_read_input_tokens": 317571,
+   "output_tokens": 2877
+  },
+  {
+   "paper": "P7",
+   "kind": "Fig5",
+   "agent": "a2601ff470a2d7207",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 31962,
+   "cache_read_input_tokens": 322584,
+   "output_tokens": 5310
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS1",
+   "agent": "a78e9c40ca095e7bd",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25597,
+   "cache_read_input_tokens": 316801,
+   "output_tokens": 3237
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS2",
+   "agent": "a44a2b526addbf8af",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28357,
+   "cache_read_input_tokens": 318044,
+   "output_tokens": 3541
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS3",
+   "agent": "aa635b6fa99dece9d",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26245,
+   "cache_read_input_tokens": 319009,
+   "output_tokens": 2878
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS4",
+   "agent": "a8518ccc015d764c9",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22900,
+   "cache_read_input_tokens": 313313,
+   "output_tokens": 2472
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS5",
+   "agent": "a4a6e0d977dc5e13c",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 24670,
+   "cache_read_input_tokens": 316007,
+   "output_tokens": 2761
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS6",
+   "agent": "a53ff7c87de45b145",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 23900,
+   "cache_read_input_tokens": 314880,
+   "output_tokens": 2661
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS7",
+   "agent": "a1aaad4ed4ae8afb1",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26017,
+   "cache_read_input_tokens": 317148,
+   "output_tokens": 3804
+  },
+  {
+   "paper": "P7",
+   "kind": "FigS8",
+   "agent": "a7e9a8699c1ffee0a",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28424,
+   "cache_read_input_tokens": 318733,
+   "output_tokens": 5240
+  },
+  {
+   "paper": "P10",
+   "kind": "arg",
+   "agent": "aa4e809203ffefe86",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 21192,
+   "cache_read_input_tokens": 303946,
+   "output_tokens": 2002
+  },
+  {
+   "paper": "P7",
+   "kind": "arg",
+   "agent": "a73b6f117cf290bb8",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 66922,
+   "cache_read_input_tokens": 228487,
+   "output_tokens": 1880
+  },
+  {
+   "paper": "P3",
+   "kind": "fill",
+   "agent": "aa6b1c474d24b0c60",
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 60237,
+   "cache_read_input_tokens": 498852,
+   "output_tokens": 4218
+  },
+  {
+   "paper": "P5",
+   "kind": "fill",
+   "agent": "ad12afc496ccf6631",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 50301,
+   "cache_read_input_tokens": 231892,
+   "output_tokens": 1272
+  },
+  {
+   "paper": "P6",
+   "kind": "fill",
+   "agent": "ad05b2ecade2b235b",
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 62718,
+   "cache_read_input_tokens": 396730,
+   "output_tokens": 3131
+  },
+  {
+   "paper": "P10",
+   "kind": "fill",
+   "agent": "a1d2694d075f8274d",
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 52489,
+   "cache_read_input_tokens": 384863,
+   "output_tokens": 2086
+  },
+  {
+   "paper": "P11",
+   "kind": "fill",
+   "agent": "a31516568786853c7",
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 53052,
+   "cache_read_input_tokens": 386159,
+   "output_tokens": 3030
+  },
+  {
+   "paper": "P13",
+   "kind": "fill",
+   "agent": "a407b4ee153d1edeb",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 50960,
+   "cache_read_input_tokens": 282929,
+   "output_tokens": 1595
+  },
+  {
+   "paper": "P1",
+   "kind": "audit",
+   "agent": "aa799c45a14b8daf2",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 69546,
+   "cache_read_input_tokens": 269306,
+   "output_tokens": 5236
+  },
+  {
+   "paper": "P2",
+   "kind": "audit",
+   "agent": "a09dc766e753ea58a",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 67305,
+   "cache_read_input_tokens": 306878,
+   "output_tokens": 4713
+  },
+  {
+   "paper": "P3",
+   "kind": "audit",
+   "agent": "a95dada4f6c95d6c3",
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 69044,
+   "cache_read_input_tokens": 381497,
+   "output_tokens": 4941
+  },
+  {
+   "paper": "P4",
+   "kind": "audit",
+   "agent": "a20a38585bc3dc6e8",
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 63582,
+   "cache_read_input_tokens": 360810,
+   "output_tokens": 4499
+  },
+  {
+   "paper": "P5",
+   "kind": "audit",
+   "agent": "a26ebaf3365b1cc94",
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 70322,
+   "cache_read_input_tokens": 420730,
+   "output_tokens": 5846
+  },
+  {
+   "paper": "P6",
+   "kind": "audit",
+   "agent": "aa4c8774af1fb975f",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 58792,
+   "cache_read_input_tokens": 245900,
+   "output_tokens": 3632
+  },
+  {
+   "paper": "P7",
+   "kind": "audit",
+   "agent": "a39c6c3f86e06d61e",
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 68597,
+   "cache_read_input_tokens": 475224,
+   "output_tokens": 6030
+  },
+  {
+   "paper": "P8",
+   "kind": "audit",
+   "agent": "a193ae593fd3b6965",
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 77421,
+   "cache_read_input_tokens": 584624,
+   "output_tokens": 7173
+  },
+  {
+   "paper": "P9",
+   "kind": "audit",
+   "agent": "a764508406a1fd908",
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 71669,
+   "cache_read_input_tokens": 494768,
+   "output_tokens": 5723
+  },
+  {
+   "paper": "P10",
+   "kind": "audit",
+   "agent": "a52002a860af2aa4c",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 59026,
+   "cache_read_input_tokens": 243253,
+   "output_tokens": 3360
+  },
+  {
+   "paper": "P11",
+   "kind": "audit",
+   "agent": "ab61f1806471b8cc6",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 58622,
+   "cache_read_input_tokens": 297462,
+   "output_tokens": 3187
+  },
+  {
+   "paper": "P12",
+   "kind": "audit",
+   "agent": "ac58fc627b0a94f89",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 64040,
+   "cache_read_input_tokens": 306590,
+   "output_tokens": 3648
+  },
+  {
+   "paper": "P13",
+   "kind": "audit",
+   "agent": "a343ebe451c143040",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 64230,
+   "cache_read_input_tokens": 305669,
+   "output_tokens": 3955
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig1v2",
+   "agent": "a4c8e3d20d684f143",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 21867,
+   "cache_read_input_tokens": 217549,
+   "output_tokens": 3219
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig2v2",
+   "agent": "a199f971ddfbe90d7",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22169,
+   "cache_read_input_tokens": 218995,
+   "output_tokens": 2800
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig3v2",
+   "agent": "ae8b412272381b209",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24243,
+   "cache_read_input_tokens": 220292,
+   "output_tokens": 3703
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig4v2",
+   "agent": "a52c471de1f9671d5",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 24528,
+   "cache_read_input_tokens": 274099,
+   "output_tokens": 3133
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig5v2",
+   "agent": "a4a4b355e4a00f915",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25007,
+   "cache_read_input_tokens": 273316,
+   "output_tokens": 3914
+  },
+  {
+   "paper": "P10",
+   "kind": "Fig6v2",
+   "agent": "aa9411a4156da1d65",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 29025,
+   "cache_read_input_tokens": 281749,
+   "output_tokens": 5042
+  },
+  {
+   "paper": "P10",
+   "kind": "FigS2v2",
+   "agent": "a14afab0d96151f39",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 25075,
+   "cache_read_input_tokens": 325891,
+   "output_tokens": 2839
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig1v2",
+   "agent": "a36636f269e8c4cab",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 22990,
+   "cache_read_input_tokens": 274180,
+   "output_tokens": 2670
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig2v2",
+   "agent": "aee9d651937fd3640",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25389,
+   "cache_read_input_tokens": 222558,
+   "output_tokens": 3415
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig3v2",
+   "agent": "aa4b84b89efb47a80",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 22016,
+   "cache_read_input_tokens": 219708,
+   "output_tokens": 2548
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig4v2",
+   "agent": "ae146b5f7e89980ae",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 30084,
+   "cache_read_input_tokens": 278903,
+   "output_tokens": 5399
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig5v2",
+   "agent": "a452cddaf3fa2c515",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 23357,
+   "cache_read_input_tokens": 222584,
+   "output_tokens": 2936
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig6v2",
+   "agent": "af9d448a6191ebfda",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 21530,
+   "cache_read_input_tokens": 272016,
+   "output_tokens": 2361
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig7v2",
+   "agent": "a73eaba0571b512cd",
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 33036,
+   "cache_read_input_tokens": 349525,
+   "output_tokens": 5824
+  },
+  {
+   "paper": "P13",
+   "kind": "Fig8v2",
+   "agent": "a5c19cdeaf9914814",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25002,
+   "cache_read_input_tokens": 221606,
+   "output_tokens": 4262
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig2v2",
+   "agent": "ab0b25abdbe199674",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26694,
+   "cache_read_input_tokens": 278043,
+   "output_tokens": 3961
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig3v2",
+   "agent": "a3dc184a00795b24a",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 28855,
+   "cache_read_input_tokens": 225521,
+   "output_tokens": 4995
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig4v2",
+   "agent": "a93a5412400d25a55",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 29840,
+   "cache_read_input_tokens": 278964,
+   "output_tokens": 5415
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig5v2",
+   "agent": "a28c69e29102ec7ee",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 25631,
+   "cache_read_input_tokens": 221137,
+   "output_tokens": 4429
+  },
+  {
+   "paper": "P5",
+   "kind": "Fig6v2",
+   "agent": "a30d1e9b70b1ed7f6",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28613,
+   "cache_read_input_tokens": 278186,
+   "output_tokens": 4994
+  },
+  {
+   "paper": "P6",
+   "kind": "Fig2v2",
+   "agent": "a87939b4660cad5ce",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 29412,
+   "cache_read_input_tokens": 224970,
+   "output_tokens": 4362
+  },
+  {
+   "paper": "P6",
+   "kind": "FigS2v2",
+   "agent": "ace8771f0c10ca126",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26627,
+   "cache_read_input_tokens": 272272,
+   "output_tokens": 4156
+  },
+  {
+   "paper": "P6",
+   "kind": "FigS3v2",
+   "agent": "a2f3b877d5876142d",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 26828,
+   "cache_read_input_tokens": 277420,
+   "output_tokens": 3596
+  },
+  {
+   "paper": "P6",
+   "kind": "FigS4v2",
+   "agent": "ab1e096131da6d874",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 20561,
+   "cache_read_input_tokens": 265839,
+   "output_tokens": 2763
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS1",
+   "agent": "a751c30b1121b1105",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 24653,
+   "cache_read_input_tokens": 219740,
+   "output_tokens": 3812
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS2",
+   "agent": "a78f63e48ae10470f",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27739,
+   "cache_read_input_tokens": 222670,
+   "output_tokens": 3971
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS3",
+   "agent": "a101fc13fd3fd9dad",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 28480,
+   "cache_read_input_tokens": 275998,
+   "output_tokens": 4051
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS4",
+   "agent": "a94580bf9294f2fda",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 25596,
+   "cache_read_input_tokens": 269963,
+   "output_tokens": 3920
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS5",
+   "agent": "acb02a020ae89a7a8",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27857,
+   "cache_read_input_tokens": 222067,
+   "output_tokens": 4866
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS6v2",
+   "agent": "aefdbc79c33e14388",
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 29797,
+   "cache_read_input_tokens": 284045,
+   "output_tokens": 3119
+  },
+  {
+   "paper": "P3",
+   "kind": "FigS7",
+   "agent": "a5442d8f894eeb344",
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 27542,
+   "cache_read_input_tokens": 222434,
+   "output_tokens": 4608
+  },
+  {
+   "paper": "aborted-workflow",
+   "kind": "prep",
+   "agent": "agent-a0ab88b53cce6c53e.jsonl",
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 28773,
+   "cache_read_input_tokens": 340838,
+   "output_tokens": 2051
+  },
+  {
+   "paper": "aborted-workflow",
+   "kind": "prep",
+   "agent": "agent-ac486ce20d4a8036c.jsonl",
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 66665,
+   "cache_read_input_tokens": 394942,
+   "output_tokens": 2845
+  }
+ ],
+ "updated": "2026-11-26T18:39:54Z"
+}

@@ -1,0 +1,719 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0010526",
+  "label": "Fabry disease",
+  "inheritance": "XL",
+  "chain_id": "FABRY-1",
+  "note": "Main chain curated through the kidney; cardiac and biomarker branches are side nodes."
+ },
+ "build": {
+  "started": "2026-12-01T18:55:53Z",
+  "finished": "2026-12-01T19:00:56Z",
+  "minutes": 5.0,
+  "note": "Gene GLA. All approved therapies act on the same node (lysosomal alpha-galactosidase A activity): two enzyme replacements and one chaperone."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "GLA loss-of-function variants (>900 reported)",
+   "xref": [
+    "HGNC:4296"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "X-linked; classic (null) vs later-onset (residual activity) alleles"
+   }
+  },
+  {
+   "id": "n_aga",
+   "kind": "protein",
+   "label": "Lysosomal alpha-galactosidase A activity",
+   "xref": [
+    "HGNC:4296",
+    "UniProt:P06280"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_gb3",
+   "kind": "metabolite",
+   "label": "Globotriaosylceramide (Gb3/GL-3) in lysosomes",
+   "xref": [
+    "CHEBI:17950"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "podocyte, vascular endothelium, cardiomyocyte",
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_lyso",
+   "kind": "organelle",
+   "label": "Secondary lysosomal dysfunction in Gb3-loaded cells",
+   "xref": [
+    "GO:0005764"
+   ],
+   "scale": "organelle",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "note": "alpha-synuclein accumulation identified as a mediator in podocytes"
+   }
+  },
+  {
+   "id": "n_podo",
+   "kind": "cell",
+   "label": "Podocyte and vascular endothelial injury and loss",
+   "xref": [
+    "CL:0000653"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "glomerulus, vascular endothelium"
+   }
+  },
+  {
+   "id": "n_neph",
+   "kind": "phenotype",
+   "label": "Proteinuria and progressive Fabry nephropathy",
+   "xref": [
+    "HP:0000083"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_fabry",
+   "kind": "disease",
+   "label": "Fabry disease",
+   "xref": [
+    "MONDO:0010526"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  },
+  {
+   "id": "n_lysogb3",
+   "kind": "metabolite",
+   "label": "Plasma globotriaosylsphingosine (lyso-Gb3)",
+   "xref": [
+    "CHEBI:144017"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma",
+    "note": "biomarker branch"
+   },
+   "sub": true
+  },
+  {
+   "id": "n_cardio",
+   "kind": "phenotype",
+   "label": "Hypertrophic cardiomyopathy, arrhythmia and stroke",
+   "xref": [
+    "HP:0001639"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "note": "other-organ branch"
+   },
+   "sub": true
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_aga",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3",
+    "ev4",
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_aga",
+   "target": "n_gb3",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev4b",
+    "ev6",
+    "ev7",
+    "ev8",
+    "ev1b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_gb3",
+   "target": "n_lyso",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev9",
+    "ev10",
+    "ev4b",
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_lyso",
+   "target": "n_podo",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10b",
+    "ev11",
+    "ev12",
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_podo",
+   "target": "n_neph",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev12",
+    "ev5",
+    "ev13",
+    "ev14",
+    "ev15"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_neph",
+   "target": "n_fabry",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_aga",
+   "target": "n_lysogb3",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev1b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_gb3",
+   "target": "n_cardio",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev16",
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_cardio",
+   "target": "n_fabry",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev16"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_agalbeta",
+   "label": "Agalsidase beta (Fabrazyme)",
+   "modality": "enzyme_replacement",
+   "acts_on": "n_aga",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2003, EMA 2001",
+   "note": null,
+   "evidence": [
+    "ev6",
+    "ev13"
+   ]
+  },
+  {
+   "id": "t_agalalfa",
+   "label": "Agalsidase alfa (Replagal)",
+   "modality": "enzyme_replacement",
+   "acts_on": "n_aga",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "EMA 2001 (not FDA approved)",
+   "note": null,
+   "evidence": [
+    "ev14"
+   ]
+  },
+  {
+   "id": "t_miga",
+   "label": "Migalastat (Galafold)",
+   "modality": "chaperone",
+   "acts_on": "n_aga",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "EMA 2016, FDA 2018; amenable variants only",
+   "note": null,
+   "evidence": [
+    "ev15"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "23935525",
+   "cite": "Lukas 2013 PLoS Genet",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "over 100 GLA missense variants expressed in vitro",
+   "system": {
+    "species": "human",
+    "model": "transient expression of GLA mutants"
+   },
+   "readout": "residual alpha-galactosidase A activity per variant",
+   "agrees": true,
+   "summary": "Measuring each GLA variant in vitro gives a graded loss of enzyme activity that tracks the clinical phenotype.",
+   "source_text": "abstract",
+   "quote": "In order to predict the metabolic consequence of a given mutation, we combined in vitro enzyme activity with in vivo biomarker data.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev1b",
+   "pmid": "23935525",
+   "cite": "Lukas 2013 PLoS Genet",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "over 100 GLA missense variants expressed in vitro, patients genotyped",
+   "system": {
+    "species": "human",
+    "model": "GLA mutants plus patient plasma"
+   },
+   "readout": "plasma lyso-Gb3 per variant",
+   "agrees": true,
+   "summary": "The substrate marker lyso-Gb3 rises in proportion to the impairment caused by each GLA variant.",
+   "source_text": "abstract",
+   "quote": "Additionally, we illustrate the consequences of different mutations on plasma lyso-globotriaosylsphingosine (lyso-Gb3) accumulation in the patients",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "25382311",
+   "cite": "Riera 2015 Proteins",
+   "year": "2015",
+   "design": "human_genetics",
+   "perturbation": "known pathological GLA mutations vs neutral sequence variants",
+   "system": {
+    "species": "human",
+    "model": "curated sets of Fabry and neutral GLA variants"
+   },
+   "readout": "structural and sequence damage, pathogenicity",
+   "agrees": true,
+   "summary": "Pathogenic GLA variants are loss-of-function changes and separate structurally from neutral variants.",
+   "source_text": "abstract",
+   "quote": "Loss-of-function mutations of the enzyme alpha-galactosidase A (GLA) causes Fabry disease (FD), that is a rare and potentially fatal disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "19287194",
+   "cite": "Park 2009 Exp Mol Med",
+   "year": "2009",
+   "design": "cell_genetic",
+   "perturbation": "ten GLA mutations cloned and expressed in COS-7 cells, with and without DGJ chaperone",
+   "system": {
+    "species": "human",
+    "model": "COS-7 cells expressing GLA mutants"
+   },
+   "readout": "GLA enzyme activity and protein by Western blot",
+   "agrees": true,
+   "summary": "Each cloned GLA mutation lowers enzyme activity, and a chaperone raises it again for some of them.",
+   "source_text": "abstract",
+   "quote": "DGJ enhanced GLA enzyme activity in the M42V, I91T, R112C and F113L mutants.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "9122231",
+   "cite": "Ohshima 1997 PNAS",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "gene targeting of mouse Gla",
+   "system": {
+    "species": "mouse",
+    "model": "alpha-Gal A knockout mouse"
+   },
+   "readout": "alpha-Gal A activity",
+   "agrees": true,
+   "summary": "Deleting the gene removes all alpha-galactosidase A activity.",
+   "source_text": "abstract",
+   "quote": "The knockout mice display a complete lack of alpha-Gal A activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4b",
+   "pmid": "9122231",
+   "cite": "Ohshima 1997 PNAS",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "gene targeting of mouse Gla",
+   "system": {
+    "species": "mouse",
+    "model": "alpha-Gal A knockout mouse"
+   },
+   "readout": "tissue glycosphingolipid content and ultrastructure",
+   "agrees": true,
+   "summary": "Loss of the enzyme alone produces lamellar lysosomal inclusions and marked Gb3 accumulation in kidney and liver.",
+   "source_text": "abstract",
+   "quote": "Ultrastructural analysis revealed concentric lamellar inclusions in the kidneys, and confocal microscopy using a fluorescent-labeled lectin specific for alpha-D-galactosyl residues showed accumulation of substrate in the kidneys as well as in cultured fibroblasts.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev5",
+   "pmid": "39058283",
+   "cite": "Monte Neto 2024 J Bras Nefrol",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of Fabry nephropathy"
+   },
+   "readout": "consensus mechanism from GLA variant to nephropathy",
+   "agrees": true,
+   "summary": "Review: GLA variants lower enzyme activity, Gb3 deposits accumulate, podocytes are the main target, and the result is proteinuria and progressive renal failure.",
+   "source_text": "abstract",
+   "quote": "Insufficient activity of this lysosomal enzyme generates deposits of unprocessed intermediate substrates, especially globotriaosylceramide (Gb3) and derivatives, triggering cellular injury and subsequently, multiple organ dysfunction, including chronic nephropathy.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev6",
+   "pmid": "12427118",
+   "cite": "Thurberg 2002 Kidney Int",
+   "year": "2002",
+   "design": "clinical_trial",
+   "perturbation": "recombinant human alpha-galactosidase A 1 mg/kg biweekly (phase 3 randomised placebo-controlled, with biopsies)",
+   "system": {
+    "species": "human",
+    "model": "58 Fabry patients, paired pre/post renal biopsies"
+   },
+   "readout": "GL-3 content of each renal cell type",
+   "agrees": true,
+   "summary": "Restoring the enzyme clears GL-3 from endothelium, mesangium and tubular epithelium in the human kidney.",
+   "source_text": "title",
+   "quote": "Globotriaosylceramide accumulation in the Fabry kidney is cleared from multiple cell types after enzyme replacement therapy.",
+   "figure_panel": null,
+   "perturbed_node": "n_aga",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev7",
+   "pmid": "17191071",
+   "cite": "Ziegler 2007 Mol Ther",
+   "year": "2007",
+   "design": "rescue",
+   "perturbation": "AAV8 vector encoding human alpha-galactosidase A, hepatic expression",
+   "system": {
+    "species": "mouse",
+    "model": "Fabry mice"
+   },
+   "readout": "tissue globotriaosylceramide and peripheral neuropathy",
+   "agrees": true,
+   "summary": "Hepatic AAV8 expression of the enzyme clears stored Gb3 and corrects the neuropathy in Fabry mice.",
+   "source_text": "abstract",
+   "quote": "This translated into improved clearance of globotriaosylceramide, the glycosphingolipid that accumulates in the lysosomes of affected Fabry cells, and to correction of the peripheral neuropathy shown associated with this disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_aga",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev8",
+   "pmid": "42102430",
+   "cite": "Kanai 2026 Mol Genet Metab",
+   "year": "2026",
+   "design": "rescue",
+   "perturbation": "intravenous AAV9 encoding human GLA",
+   "system": {
+    "species": "mouse",
+    "model": "TgG3S/GLA knockout Fabry mice, electron microscopy"
+   },
+   "readout": "podocyte and endothelial GL-3 inclusions",
+   "agrees": true,
+   "summary": "Gene transfer of GLA empties the GL-3 inclusions of podocytes and endothelial cells.",
+   "source_text": "abstract",
+   "quote": "In AAV9/hGLA-treated mice, GL-3 accumulation was markedly reduced in most podocytes, endothelial cells, and tubular epithelial cells, whereas it was evident in untreated mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_aga",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev9",
+   "pmid": "24158513",
+   "cite": "Choi 2014 Arterioscler Thromb Vasc Biol",
+   "year": "2014",
+   "design": "pharmacological",
+   "perturbation": "Gb3 loading of endothelial cells; Gla-knockout mouse endothelium",
+   "system": {
+    "species": "mouse",
+    "model": "mouse aortic and human umbilical vein endothelial cells, Gla-knockout mice"
+   },
+   "readout": "KCa3.1 channel level, endosome/lysosome markers, endothelium-dependent relaxation",
+   "agrees": true,
+   "summary": "Adding Gb3 to endothelial cells drives channel protein into the lysosome and raises lysosomal/endosomal markers, the same shift seen in knockout endothelium.",
+   "source_text": "abstract",
+   "quote": "Gb3-induced KCa3.1 downregulation was prevented by lysosomal inhibitors but not by a proteosomal inhibitor.",
+   "figure_panel": null,
+   "perturbed_node": "n_gb3"
+  },
+  {
+   "id": "ev10",
+   "pmid": "37014703",
+   "cite": "Braun 2023 J Clin Invest",
+   "year": "2023",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 alpha-galactosidase knockout podocyte line; ERT in human biopsies",
+   "system": {
+    "species": "human",
+    "model": "isogenic knockout podocytes and serial patient kidney biopsies"
+   },
+   "readout": "Gb3 content, lysosomal structure and function, proteome",
+   "agrees": true,
+   "summary": "Loss of the enzyme loads podocytes with Gb3 and leaves lysosomal dysfunction that clearing Gb3 by ERT does not resolve.",
+   "source_text": "abstract",
+   "quote": "Then, a CRISPR/Cas9-mediated \u03b1-galactosidase knockout podocyte cell line confirmed ERT-mediated reversal of Gb3 accumulation without resolution of lysosomal dysfunction.",
+   "figure_panel": null,
+   "perturbed_node": "n_aga"
+  },
+  {
+   "id": "ev10b",
+   "pmid": "37014703",
+   "cite": "Braun 2023 J Clin Invest",
+   "year": "2023",
+   "design": "cell_genetic",
+   "perturbation": "genetic and pharmacological inhibition of alpha-synuclein in Fabry podocytes",
+   "system": {
+    "species": "human",
+    "model": "Fabry podocytes"
+   },
+   "readout": "lysosomal structure and function, podocyte injury",
+   "agrees": true,
+   "summary": "Blocking the mediator that accumulates with lysosomal dysfunction improves podocyte lysosomes and injury more than ERT does.",
+   "source_text": "abstract",
+   "quote": "Genetic and pharmacological inhibition of SNCA improved lysosomal structure and function in Fabry podocytes, exceeding the benefits of ERT.",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso"
+  },
+  {
+   "id": "ev11",
+   "pmid": "18707907",
+   "cite": "Shen 2008 Mol Genet Metab",
+   "year": "2008",
+   "design": "pharmacological",
+   "perturbation": "Gb3 loading of cultured endothelial cells, and Gb3 depletion by synthase inhibitor or alpha-galactosidase A",
+   "system": {
+    "species": "human",
+    "model": "cultured vascular endothelial cells"
+   },
+   "readout": "reactive oxygen species, ICAM-1/VCAM-1/E-selectin",
+   "agrees": true,
+   "summary": "Raising intracellular Gb3 causes oxidative stress and adhesion-molecule induction in endothelium; lowering it reverses them.",
+   "source_text": "abstract",
+   "quote": "Gb(3)-loading resulted in increased intracellular ROS production in cultured vascular endothelial cells in a dose-dependent manner.",
+   "figure_panel": null,
+   "perturbed_node": "n_gb3"
+  },
+  {
+   "id": "ev12",
+   "pmid": "35483528",
+   "cite": "Najafian 2022 Kidney Int",
+   "year": "2022",
+   "design": "patient_observation",
+   "perturbation": "none (treatment-naive patients, quantitative electron microscopy)",
+   "system": {
+    "species": "human",
+    "model": "40 males and 28 females with Fabry disease, 99 glomeruli"
+   },
+   "readout": "podocyte GL3 inclusion volume, podocyte number density, proteinuria",
+   "agrees": true,
+   "summary": "The more GL3 a podocyte holds, the fewer podocytes remain and the greater the proteinuria.",
+   "source_text": "abstract",
+   "quote": "F+ podocyte GL3 volume was significantly inversely related to podocyte number density",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev13",
+   "pmid": "17179052",
+   "cite": "Banikazemi 2007 Ann Intern Med",
+   "year": "2007",
+   "design": "clinical_trial",
+   "perturbation": "agalsidase beta 1 mg/kg every 2 weeks vs placebo",
+   "system": {
+    "species": "human",
+    "model": "randomised double-blind trial, 82 adults with advanced Fabry disease"
+   },
+   "readout": "time to first renal, cardiac or cerebrovascular event or death",
+   "agrees": true,
+   "summary": "Enzyme replacement delayed renal, cardiac and cerebrovascular events in advanced disease, but did not prevent them.",
+   "source_text": "abstract",
+   "quote": "Primary intention-to-treat analysis that adjusted for an imbalance in baseline proteinuria showed that, compared with placebo, agalsidase beta delayed the time to first clinical event",
+   "figure_panel": null,
+   "perturbed_node": "n_aga",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev14",
+   "pmid": "11386930",
+   "cite": "Schiffmann 2001 JAMA",
+   "year": "2001",
+   "design": "clinical_trial",
+   "perturbation": "alpha-galactosidase A 0.2 mg/kg every other week vs placebo",
+   "system": {
+    "species": "human",
+    "model": "double-blind placebo-controlled trial, 26 hemizygous men"
+   },
+   "readout": "neuropathic pain, glomerular mesangial widening, inulin clearance",
+   "agrees": true,
+   "summary": "Enzyme replacement reduced glomerular mesangial widening and neuropathic pain against placebo.",
+   "source_text": "abstract",
+   "quote": "In the kidney, glomeruli with mesangial widening decreased by a mean of 12.5% for patients receiving alpha-gal vs a 16.5% increase for placebo (P =.01).",
+   "figure_panel": null,
+   "perturbed_node": "n_aga",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev15",
+   "pmid": "27509102",
+   "cite": "Germain 2016 NEJM (FACETS)",
+   "year": "2016",
+   "design": "clinical_trial",
+   "perturbation": "oral migalastat (pharmacological chaperone) vs placebo",
+   "system": {
+    "species": "human",
+    "model": "randomised double-blind trial, 67 patients, 50 with amenable variants"
+   },
+   "readout": "globotriaosylceramide inclusions per kidney interstitial capillary, renal and cardiac outcomes",
+   "agrees": true,
+   "summary": "The chaperone stabilises amenable mutant enzyme, but its primary kidney-inclusion endpoint was not met in the whole randomised set.",
+   "source_text": "abstract",
+   "quote": "The primary end-point analysis, involving patients with mutant \u03b1-galactosidase forms that were suitable or not suitable for migalastat therapy, did not show a significant treatment effect",
+   "figure_panel": null,
+   "perturbed_node": "n_aga",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev16",
+   "pmid": "36334424",
+   "cite": "Tondel 2022 Mol Genet Metab",
+   "year": "2022",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of GL3 accumulation and agalsidase beta effects in tissues"
+   },
+   "readout": "tissue GL3, organ structure and clinical outcomes",
+   "agrees": true,
+   "summary": "Review: GL3 accumulation in heart, vessels and kidney drives hypertrophy, fibrosis and ischaemic events, and agalsidase beta clears it from those cells.",
+   "source_text": "abstract",
+   "quote": "Accumulation of GL3 in the kidney, heart, vasculature, neurons, skin, gastrointestinal tract and auditory system correlates to cellular damage and irreversible organ damage, as a result of sclerosis, fibrosis, apoptosis, inflammation, and endothelial dysfunction.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  }
+ ]
+}

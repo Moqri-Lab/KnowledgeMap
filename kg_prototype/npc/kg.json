@@ -1,0 +1,1598 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0018982",
+  "label": "Niemann-Pick disease type C",
+  "inheritance": "AR",
+  "chain_id": "NPC-1",
+  "note": "Main chain curated through the neurological arm that matches the APOE4 H5 hypothesis: lysosomal cholesterol trapping to lysosomal dysfunction to Purkinje cell loss and ataxia. Microglial and oligodendrocyte/myelin branches are side arms."
+ },
+ "build": {
+  "started": "2026-12-01T19:40:20Z",
+  "finished": "2026-12-01T20:12:48Z",
+  "minutes": 11.0,
+  "note": "Genes NPC1 and NPC2. Approved therapies act on glycosphingolipid load and lysosomal function and all claim slowing or stabilisation, not normalisation. Four independent human corrective rescues now sit on the path: NPC1 cDNA transfection of patient fibroblasts (Carstea 1997), NPC1 re-expression rescuing autophagy in patient cells (Sarkar 2013), HDAC-inhibitor restoration of cholesterol homeostasis in I1061T fibroblasts (Pipalia 2011) and TALEN correction in patient iPSC-derived hepatic and neural cells (Maetzel 2014), so the solved label no longer rests on one paper."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "NPC1 (and NPC2) loss-of-function variants",
+   "xref": [
+    "HGNC:7897",
+    "HGNC:14537"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal recessive; NPC1 in ~95% of families, I1061T the commonest allele",
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_npc1",
+   "kind": "protein",
+   "label": "NPC1/NPC2-mediated cholesterol export from the late endosome/lysosome",
+   "xref": [
+    "UniProt:O15118",
+    "UniProt:P61916"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "organelle": "late endosome/lysosome",
+    "cell_type": "ubiquitous; studied in skin fibroblasts and neurons",
+    "cell_type_ids": [
+     "CL:0002620",
+     "CL:0000540"
+    ]
+   }
+  },
+  {
+   "id": "n_chol",
+   "kind": "metabolite",
+   "label": "Unesterified cholesterol trapped in late endosomes/lysosomes",
+   "xref": [
+    "CHEBI:16113"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "localization",
+    "change": "altered"
+   },
+   "context": {
+    "organelle": "late endosome/lysosome",
+    "cell_type": "skin fibroblast, neuron, cerebellar Purkinje neuron, oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0002620",
+     "CL:0000540",
+     "CL:0000121",
+     "CL:0000128"
+    ]
+   }
+  },
+  {
+   "id": "n_gsl",
+   "kind": "metabolite",
+   "label": "Secondary glycosphingolipid (GM2/GM3) and sphingosine storage in the acidic compartment",
+   "xref": [
+    "CHEBI:36498"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "organelle": "late endosome/lysosome",
+    "cell_type": "neuron (cerebral cortex, cerebellum, hippocampus)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   }
+  },
+  {
+   "id": "n_lyso",
+   "kind": "organelle",
+   "label": "Lysosomal and autophagic degradative function",
+   "xref": [
+    "GO:0005764"
+   ],
+   "scale": "organelle",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "note": "impaired autophagosome clearance and depleted lysosomal calcium store",
+    "cell_type": "skin fibroblast, neuron, cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0002620",
+     "CL:0000540",
+     "CL:0000121"
+    ]
+   }
+  },
+  {
+   "id": "n_pc",
+   "kind": "cell",
+   "label": "Cerebellar Purkinje neuron degeneration and loss",
+   "xref": [
+    "CL:0000121"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "cerebellum, anterior-to-posterior gradient",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   }
+  },
+  {
+   "id": "n_neuro",
+   "kind": "phenotype",
+   "label": "Progressive cerebellar ataxia, dysphagia and cognitive decline",
+   "xref": [
+    "HP:0001251",
+    "HP:0002169"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_npc",
+   "kind": "disease",
+   "label": "Niemann-Pick disease type C",
+   "xref": [
+    "MONDO:0018982"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_glia",
+   "kind": "cell",
+   "label": "Microglial activation and neuroinflammation",
+   "xref": [
+    "CL:0000129"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "cerebellum, thalamus",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "sub": true
+  },
+  {
+   "id": "n_olig",
+   "kind": "cell",
+   "label": "Premyelinating oligodendrocyte maturation arrest",
+   "xref": [
+    "CL:0000128"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "cerebral white matter, corpus callosum",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "sub": true
+  },
+  {
+   "id": "n_myel",
+   "kind": "tissue",
+   "label": "Myelination of central axons",
+   "xref": [
+    "GO:0042552"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "cerebral white matter",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "sub": true
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_npc1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_car1",
+    "ev_park",
+    "ev_loft",
+    "ev_naur1",
+    "ev_prag1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_npc1",
+   "target": "n_chol",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_car2",
+    "ev_naur2",
+    "ev_le1",
+    "ev_sham1",
+    "ev_van2",
+    "ev_pip1",
+    "ev_maet1",
+    "ev_munk"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_npc1",
+   "target": "n_gsl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_zer2",
+    "ev_le1b",
+    "ev_van3",
+    "ev_zer1b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_chol",
+   "target": "n_lyso",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_elr12",
+    "ev_sar1",
+    "ev_sar2",
+    "ev_le2",
+    "ev_sham2",
+    "ev_maet1",
+    "ev_maet2"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_gsl",
+   "target": "n_lyso",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_le3",
+    "ev_elr12b",
+    "ev_zer1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_lyso",
+   "target": "n_pc",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_elr10",
+    "ev_lop1",
+    "ev_kim",
+    "ev_vite1",
+    "ev_prag2"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_pc",
+   "target": "n_neuro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_elr10b",
+    "ev_lop2",
+    "ev_vite2",
+    "ev_van1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_neuro",
+   "target": "n_npc",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_van1"
+   ],
+   "support": null
+  },
+  {
+   "id": "eG1",
+   "source": "n_lyso",
+   "target": "n_glia",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_coug1",
+    "ev_lop3"
+   ],
+   "support": null
+  },
+  {
+   "id": "eG2",
+   "source": "n_glia",
+   "target": "n_pc",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev_coug2",
+    "ev_lop3"
+   ],
+   "support": null
+  },
+  {
+   "id": "eM1",
+   "source": "n_chol",
+   "target": "n_olig",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_tak1",
+    "ev_qiao"
+   ],
+   "support": null
+  },
+  {
+   "id": "eM2",
+   "source": "n_olig",
+   "target": "n_myel",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_tak2",
+    "ev_qiao"
+   ],
+   "support": null
+  },
+  {
+   "id": "eM3",
+   "source": "n_myel",
+   "target": "n_neuro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev_dt",
+    "ev_tak2"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_mig",
+   "label": "Miglustat (Zavesca)",
+   "modality": "substrate_reduction",
+   "acts_on": "n_gsl",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "EMA 2009 (progressive neurological manifestations of NPC in adults and children); not FDA-approved as monotherapy for NPC",
+   "note": "Iminosugar inhibitor of glucosylceramide synthase; lowers the secondary glycosphingolipid load rather than the primary cholesterol block.",
+   "evidence": [
+    "ev_mig",
+    "ev_zer1"
+   ]
+  },
+  {
+   "id": "t_ari",
+   "label": "Arimoclomol (Miplyffa)",
+   "modality": "small_molecule_activator",
+   "acts_on": "n_lyso",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "FDA 2024 (Miplyffa, in combination with miglustat); the cited abstracts state FDA approval (PMID 40215728) but do not state the EU status, which is therefore not asserted here",
+   "note": "Heat-shock-response amplifier; the mechanistic abstract attributes the effect to TFEB/TFE3 translocation, CLEAR-gene induction and a larger pool of matured NPC1, so it also acts upstream on n_npc1.",
+   "evidence": [
+    "ev_ari",
+    "ev_sham1"
+   ]
+  },
+  {
+   "id": "t_nall",
+   "label": "Levacetylleucine / N-acetyl-L-leucine (Aqneursa)",
+   "modality": "small_molecule_activator",
+   "acts_on": "n_lyso",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "FDA 2024 (Aqneursa); the cited abstracts report the trials but do not state the regulatory decisions, so the approval date is not drawn from them",
+   "note": "Mechanism not settled at abstract level; the NPC trials are clinical, and the node it is docked on is the lysosomal/autophagic function node that the mechanistic literature assigns it.",
+   "evidence": [
+    "ev_nall1",
+    "ev_nall2"
+   ]
+  },
+  {
+   "id": "t_hpbcd",
+   "label": "2-hydroxypropyl-beta-cyclodextrin (intrathecal HPbCD, adrabetadex)",
+   "modality": "scavenger_chelator",
+   "acts_on": "n_chol",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": "not approved; non-randomised open-label phase 1-2 intrathecal trial (PMID 28803710), phase 2b/3 did not lead to approval",
+   "note": "Same intervention class that rescues oligodendrocyte cholesterol transport and myelination in APOE4 mice (Blanchard 2022, Nature) - not curated here because that paper is about APOE4, not NPC. Status honestly trial-stage, and the human trial slowed rather than reversed progression.",
+   "evidence": [
+    "ev_ory",
+    "ev_vite1",
+    "ev_vite2"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_car1",
+   "pmid": "9211849",
+   "cite": "Carstea 1997 Science",
+   "year": "1997",
+   "design": "cell_genetic",
+   "perturbation": "positional cloning of NPC1; insertion, deletion and missense mutations found in NP-C patients",
+   "system": {
+    "species": "human",
+    "model": "NP-C patient fibroblasts and families",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "NPC1 sequence and lysosomal LDL-cholesterol storage",
+   "agrees": true,
+   "summary": "NPC1 was cloned and carries loss-of-function mutations in NP-C patients.",
+   "source_text": "abstract",
+   "quote": "By positional cloning methods, a gene (NPC1) with insertion, deletion, and missense mutations has been identified in NP-C patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_park",
+   "pmid": "12955717",
+   "cite": "Park 2003 Hum Mutat",
+   "year": "2003",
+   "design": "human_genetics",
+   "perturbation": "mutation screening of NPC1 and NPC2 in 143 unrelated NPC patients vs controls",
+   "system": {
+    "species": "human",
+    "model": "143 unrelated NPC patients",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "mutations per allele, biochemical phenotype severity",
+   "agrees": true,
+   "summary": "Most NPC disease alleles carry identifiable NPC1 (or NPC2) mutations whose severity tracks the biochemical phenotype.",
+   "source_text": "abstract",
+   "quote": "Correlation with biochemical data suggests classification of several mutations as severe and others as moderate or variable.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_loft",
+   "pmid": "9211850",
+   "cite": "Loftus 1997 Science",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "positional candidate identification of the mutated Npc1 gene in the BALB/c NPC mouse",
+   "system": {
+    "species": "mouse",
+    "model": "spontaneous Npc1 mutant mouse",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "Npc1 gene sequence and mouse phenotype",
+   "agrees": true,
+   "summary": "The murine NPC phenotype is caused by mutation of the Npc1 orthologue.",
+   "source_text": "abstract",
+   "quote": "An integrated human-mouse positional candidate approach was used to identify the gene responsible for the phenotypes observed in a mouse model of Niemann-Pick type C (NP-C) disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_naur1",
+   "pmid": "11125141",
+   "cite": "Naureckiene 2000 Science",
+   "year": "2000",
+   "design": "human_genetics",
+   "perturbation": "HE1/NPC2 sequencing and protein detection in NP-C2 patients vs controls and NP-C1 patients",
+   "system": {
+    "species": "human",
+    "model": "NP-C2 patient fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "HE1/NPC2 protein presence, gene mutations",
+   "agrees": true,
+   "summary": "NPC2 disease is caused by loss of the lysosomal cholesterol-binding protein HE1/NPC2.",
+   "source_text": "abstract",
+   "quote": "Mutations in the HE1 gene, which maps to chromosome 14q24.3, were found in NP-C2 patients but not in controls.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_prag1",
+   "pmid": "26019327",
+   "cite": "Praggastis 2015 J Neurosci",
+   "year": "2015",
+   "design": "model_genetic",
+   "perturbation": "knock-in of the commonest human allele NPC1 I1061T into mouse",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 I1061T knock-in mouse",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "NPC1 protein half-life, lipid storage, Purkinje cell death, motor coordination",
+   "agrees": true,
+   "summary": "Engineering the human I1061T allele into mouse shortens NPC1 protein half-life and reproduces the disease.",
+   "source_text": "abstract",
+   "quote": "The murine NPC1(I1061T) protein has a reduced half-life in vivo, consistent with protein misfolding and rapid ER-associated degradation, and can be stabilized by histone deacetylase inhibition.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_car2",
+   "pmid": "9211849",
+   "cite": "Carstea 1997 Science",
+   "year": "1997",
+   "design": "rescue",
+   "perturbation": "transfection of NP-C patient fibroblasts with wild-type NPC1 cDNA",
+   "system": {
+    "species": "human",
+    "model": "NP-C patient fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "lysosomal LDL-derived cholesterol storage",
+   "agrees": true,
+   "summary": "Putting wild-type NPC1 back into patient cells corrects their lysosomal cholesterol storage.",
+   "source_text": "abstract",
+   "quote": "Transfection of NP-C fibroblasts with wild-type NPC1 cDNA resulted in correction of their excessive lysosomal storage of LDL cholesterol, thereby defining the critical role of NPC1 in regulation of intracellular cholesterol trafficking.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_naur2",
+   "pmid": "11125141",
+   "cite": "Naureckiene 2000 Science",
+   "year": "2000",
+   "design": "rescue",
+   "perturbation": "exogenous recombinant HE1/NPC2 protein added to NP-C2 patient fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "NP-C2 patient fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "lysosomal LDL-derived cholesterol accumulation",
+   "agrees": true,
+   "summary": "Supplying the missing NPC2 protein lessens lysosomal cholesterol accumulation in patient cells.",
+   "source_text": "abstract",
+   "quote": "Treatment of NP-C2 fibroblasts with exogenous recombinant HE1 protein ameliorated lysosomal accumulation of low density lipoprotein-derived cholesterol.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_le1",
+   "pmid": "18953351",
+   "cite": "Lloyd-Evans 2008 Nat Med",
+   "year": "2008",
+   "design": "cell_genetic",
+   "perturbation": "NPC1-mutant cells compared with wild-type cells",
+   "system": {
+    "species": "human",
+    "model": "NPC1-mutant and wild-type cells",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "sphingosine, glycosphingolipid, sphingomyelin and cholesterol content",
+   "agrees": true,
+   "summary": "Loss of NPC1 function is followed by accumulation of cholesterol together with sphingolipids.",
+   "source_text": "abstract",
+   "quote": "The function of NPC1 is unknown, but when it is dysfunctional, sphingosine, glycosphingolipids, sphingomyelin and cholesterol accumulate.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1"
+  },
+  {
+   "id": "ev_sham1",
+   "pmid": "40215728",
+   "cite": "Shammas 2025 Mol Genet Metab",
+   "year": "2025",
+   "design": "rescue",
+   "perturbation": "arimoclomol applied to NPC patient fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "NPC patient fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "matured NPC1 pool, lysosomal cholesterol, lysosomal function",
+   "agrees": true,
+   "summary": "Raising the pool of matured NPC1 with arimoclomol reduces, but does not clear, the lysosomal lipid load in patient cells.",
+   "source_text": "abstract",
+   "quote": "In summary, the findings presented illustrate how arimoclomol improves lysosomal function and potentially autophagy flux to decrease lipid burden in NPC patient fibroblasts.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_van2",
+   "pmid": "20525256",
+   "cite": "Vanier 2010 Orphanet J Rare Dis",
+   "year": "2010",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of Niemann-Pick disease type C",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "consensus mechanism and diagnostic cell biology",
+   "agrees": true,
+   "summary": "Review: the diagnostic hallmark of NPC is unesterified cholesterol accumulated in lysosomes of patient fibroblasts.",
+   "source_text": "abstract",
+   "quote": "The primary laboratory diagnosis requires living skin fibroblasts to demonstrate accumulation of unesterified cholesterol in perinuclear vesicles (lysosomes) after staining with filipin.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_zer2",
+   "pmid": "11202175",
+   "cite": "Zervas 2001 J Neuropathol Exp Neurol",
+   "year": "2001",
+   "design": "patient_observation",
+   "perturbation": "murine, feline and human NPC brain and liver compared with controls",
+   "system": {
+    "species": "human",
+    "model": "murine, feline and human NPC tissue",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "ganglioside and unesterified cholesterol localisation, LAMP-1 colocalisation",
+   "agrees": true,
+   "summary": "In NPC neurons gangliosides and unesterified cholesterol are stored together in late endosomes/lysosomes.",
+   "source_text": "abstract",
+   "quote": "Double fluorescence labeling revealed that GM2 ganglioside and unesterified cholesterol were partially co-localized in vesicular structures, and triple fluorescence labeling utilizing a LAMP-1 antibody identified many of these organelles as part of the late endosomal/lysosomal pathway.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_le1b",
+   "pmid": "18953351",
+   "cite": "Lloyd-Evans 2008 Nat Med",
+   "year": "2008",
+   "design": "pharmacological",
+   "perturbation": "drug-induced NPC cellular model: sphingosine storage in the acidic compartment",
+   "system": {
+    "species": "human",
+    "model": "drug-induced NPC disease cellular model",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "acidic-compartment calcium, cholesterol, sphingomyelin and glycosphingolipid storage",
+   "agrees": true,
+   "summary": "Sphingosine storage comes first and drives the secondary storage of glycosphingolipids and cholesterol.",
+   "source_text": "abstract",
+   "quote": "Sphingosine storage is therefore an initiating factor in NPC1 disease pathogenesis that causes altered calcium homeostasis, leading to the secondary storage of sphingolipids and cholesterol.",
+   "figure_panel": null,
+   "perturbed_node": "n_gsl"
+  },
+  {
+   "id": "ev_van3",
+   "pmid": "20525256",
+   "cite": "Vanier 2010 Orphanet J Rare Dis",
+   "year": "2010",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of Niemann-Pick disease type C",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "stored lipid species in brain vs periphery",
+   "agrees": true,
+   "summary": "Review: in the NPC brain the dominant stored lipids are gangliosides, not cholesterol.",
+   "source_text": "abstract",
+   "quote": "NP-C is currently described as a cellular cholesterol trafficking defect but in the brain, the prominently stored lipids are gangliosides.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_zer1b",
+   "pmid": "11525744",
+   "cite": "Zervas 2001 Curr Biol",
+   "year": "2001",
+   "design": "biochemical",
+   "perturbation": "NPC1-deficient cells compared with controls",
+   "system": {
+    "species": "mouse",
+    "model": "murine and feline NPC models and NPC1-deficient cells",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "ganglioside and glycosphingolipid content",
+   "agrees": true,
+   "summary": "NPC1-deficient cells accumulate gangliosides and other glycosphingolipids as well as cholesterol.",
+   "source_text": "abstract",
+   "quote": "In addition to accumulating cholesterol, NPC1-deficient cells also accumulate gangliosides and other glycosphingolipids (GSLs), and neuropathological abnormalities in NPC disease closely resemble those seen in primary gangliosidoses.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1"
+  },
+  {
+   "id": "ev_elr12",
+   "pmid": "22872701",
+   "cite": "Elrick 2012 Hum Mol Genet",
+   "year": "2012",
+   "design": "cell_genetic",
+   "perturbation": "inhibition of autophagy in NPC1-deficient cells, lowering stored cholesterol",
+   "system": {
+    "species": "mouse",
+    "model": "NPC1-deficient cells and Npc1 mutant mouse tissue",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "cholesterol storage, lysosomal proteolysis, autophagosome clearance",
+   "agrees": true,
+   "summary": "Lowering the stored lipid restores lysosomal proteolysis, so the storage is what disables the lysosome.",
+   "source_text": "abstract",
+   "quote": "Inhibition of autophagy reduces cholesterol storage and restores normal lysosomal proteolysis in NPC1-deficient cells, supporting a model in which activation of the autophagic pathway promotes disease pathogenesis.",
+   "figure_panel": null,
+   "perturbed_node": "n_chol"
+  },
+  {
+   "id": "ev_sar1",
+   "pmid": "24290752",
+   "cite": "Sarkar 2013 Cell Rep",
+   "year": "2013",
+   "design": "rescue",
+   "perturbation": "re-expression of functional NPC1 protein in NPC1 patient cells",
+   "system": {
+    "species": "human",
+    "model": "NPC1 patient cells and Npc1 mutant mice",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "autophagosome maturation, amphisome formation, SNARE machinery",
+   "agrees": true,
+   "summary": "Autophagy is defective in NPC1 disease in step with cholesterol accumulation, and restoring NPC1 rescues it.",
+   "source_text": "abstract",
+   "quote": "Expression of functional NPC1 protein rescues this defect.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_sar2",
+   "pmid": "24290752",
+   "cite": "Sarkar 2013 Cell Rep",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "NPC1 patient cells vs controls, autophagic flux and lysosomal protease assays",
+   "system": {
+    "species": "human",
+    "model": "NPC1 patient cells",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "lysosomal proteolytic function",
+   "agrees": false,
+   "summary": "Contradicts the proteolysis claim: this study finds autophagosome maturation blocked but lysosomal proteolytic function intact.",
+   "source_text": "abstract",
+   "quote": "Here, we show defective autophagy in Niemann-Pick type C1 (NPC1) disease associated with cholesterol accumulation, where the maturation of autophagosomes is impaired because of defective amphisome formation caused by failure in SNARE machinery, whereas the lysosomal proteolytic function remains unaffected.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1"
+  },
+  {
+   "id": "ev_le2",
+   "pmid": "18953351",
+   "cite": "Lloyd-Evans 2008 Nat Med",
+   "year": "2008",
+   "design": "cell_genetic",
+   "perturbation": "NPC1-mutant cells vs wild-type cells; chelation of luminal endocytic calcium in normal cells",
+   "system": {
+    "species": "human",
+    "model": "NPC1-mutant and wild-type cells",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "acidic-compartment calcium store, NPC cellular phenotype",
+   "agrees": true,
+   "summary": "The lysosomal calcium store is depleted in NPC1-mutant cells, and emptying it in normal cells reproduces the NPC phenotype.",
+   "source_text": "abstract",
+   "quote": "Chelating luminal endocytic calcium in normal cells with high-affinity Rhod-dextran induced an NPC disease cellular phenotype.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_sham2",
+   "pmid": "40215728",
+   "cite": "Shammas 2025 Mol Genet Metab",
+   "year": "2025",
+   "design": "rescue",
+   "perturbation": "arimoclomol applied to NPC patient fibroblasts; TFEB/TFE3 translocation",
+   "system": {
+    "species": "human",
+    "model": "NPC patient fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "CLEAR-gene expression, lysosomal function, cholesterol accumulation",
+   "agrees": true,
+   "summary": "The stated disease state is lysosomal dysfunction caused by the stored cholesterol and glycosphingolipids.",
+   "source_text": "abstract",
+   "quote": "It is characterized by lysosomal dysfunction with cytotoxic accumulation of unesterified cholesterol and glycosphingolipids in lysosomes, which causes neurodegeneration and peripheral organ dysfunction.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_le3",
+   "pmid": "18953351",
+   "cite": "Lloyd-Evans 2008 Nat Med",
+   "year": "2008",
+   "design": "pharmacological",
+   "perturbation": "sphingosine loading of the acidic compartment in a drug-induced NPC cellular model",
+   "system": {
+    "species": "human",
+    "model": "drug-induced NPC disease cellular model",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "organellar calcium, subsequent lipid storage",
+   "agrees": true,
+   "summary": "Raising sphingosine in the acidic compartment depletes its calcium store, the functional defect of the NPC lysosome.",
+   "source_text": "abstract",
+   "quote": "In a drug-induced NPC disease cellular model, sphingosine storage in the acidic compartment led to calcium depletion in these organelles, which then resulted in cholesterol, sphingomyelin and glycosphingolipid storage in these compartments.",
+   "figure_panel": null,
+   "perturbed_node": "n_gsl"
+  },
+  {
+   "id": "ev_elr12b",
+   "pmid": "22872701",
+   "cite": "Elrick 2012 Hum Mol Genet",
+   "year": "2012",
+   "design": "cell_genetic",
+   "perturbation": "NPC1-deficient cells vs controls; lipid storage manipulated",
+   "system": {
+    "species": "mouse",
+    "model": "NPC1-deficient cells",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "lysosomal protease activity, autophagosome clearance",
+   "agrees": true,
+   "summary": "Stored lipid inhibits lysosomal protease activity, so autophagosomes are not cleared.",
+   "source_text": "abstract",
+   "quote": "Here, we additionally show that the clearance of autophagosomes in NPC1 deficiency is impaired due to inhibition of lysosomal protease activity by stored lipids.",
+   "figure_panel": null,
+   "perturbed_node": "n_gsl"
+  },
+  {
+   "id": "ev_zer1",
+   "pmid": "11525744",
+   "cite": "Zervas 2001 Curr Biol",
+   "year": "2001",
+   "design": "pharmacological",
+   "perturbation": "N-butyldeoxynojirimycin (glucosylceramide synthase inhibitor) given to murine and feline NPC models",
+   "system": {
+    "species": "mouse",
+    "model": "murine and feline NPC models",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "onset of neurological dysfunction, lifespan, ganglioside accumulation, neuropathology",
+   "agrees": true,
+   "summary": "Blocking glycosphingolipid synthesis delays neurological dysfunction and reduces ganglioside storage and neuropathology, without curing the animals.",
+   "source_text": "abstract",
+   "quote": "Treated animals showed delayed onset of neurological dysfunction, increased average life span (in mice), and reduced ganglioside accumulation and accompanying neuropathological changes.",
+   "figure_panel": null,
+   "perturbed_node": "n_gsl",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_elr10",
+   "pmid": "20007718",
+   "cite": "Elrick 2010 Hum Mol Genet",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "conditional deletion of Npc1 in mature cerebellar Purkinje cells",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 conditional null mouse",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "Purkinje cell survival, anterior-to-posterior gradient",
+   "agrees": true,
+   "summary": "Deleting Npc1 only in Purkinje cells kills them cell-autonomously, so the lysosomal defect inside the neuron is sufficient.",
+   "source_text": "abstract",
+   "quote": "This cell autonomous neurodegeneration occurs in a spatiotemporal pattern similar to that of global knockout mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lop1",
+   "pmid": "21430138",
+   "cite": "Lopez 2011 J Neurosci",
+   "year": "2011",
+   "design": "rescue",
+   "perturbation": "Tet-inducible Npc1-YFP transgene expressed in neurons of Npc1-/- mice",
+   "system": {
+    "species": "mouse",
+    "model": "cell-type-specific NPC1 rescue in Npc1 null mice",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuron degeneration, reactive glial activity, disease course",
+   "agrees": true,
+   "summary": "Restoring NPC1 in neurons alone prevents the neurodegeneration; restoring it in astrocytes or viscera does not.",
+   "source_text": "abstract",
+   "quote": "NPC1-YFP produced in neurons prevented neuron degeneration, slowed reactive glial activity, and ameliorated the disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_kim",
+   "pmid": "37024714",
+   "cite": "Kim 2023 Sci Rep",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Npc1 nmf164 mutant mice vs wild-type; Pten conditional heterozygous deletion as comparator",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 nmf164 mouse cerebellum",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "Purkinje dendrite and synapse development, dendritic mitochondria and lysosomes, mTORC1/TFEB signalling",
+   "agrees": true,
+   "summary": "Disrupted lysosomal-metabolic signalling in Purkinje cells precedes and promotes their degeneration.",
+   "source_text": "abstract",
+   "quote": "Our data suggest that disruption of the lysosomal-metabolic signaling in PCs causes dendritic and synaptic developmental deficits that precede and promote their early degeneration in NPC.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_vite1",
+   "pmid": "25717099",
+   "cite": "Vite 2015 Sci Transl Med",
+   "year": "2015",
+   "design": "rescue",
+   "perturbation": "intracisternal 2-hydroxypropyl-beta-cyclodextrin in presymptomatic NPC cats",
+   "system": {
+    "species": "cat",
+    "model": "feline NPC1 disease",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "cerebellar function, Purkinje cell loss, brain cholesterol and sphingolipid concentrations",
+   "agrees": true,
+   "summary": "Removing the trapped cholesterol from the CNS before symptoms prevents cerebellar dysfunction and reduces Purkinje cell loss.",
+   "source_text": "abstract",
+   "quote": "However, direct administration of HP\u03b2CD into the cisterna magna of presymptomatic cats with NPC disease prevented the onset of cerebellar dysfunction for greater than a year and resulted in a reduction in Purkinje cell loss and near-normal concentrations of cholesterol and sphingolipids.",
+   "figure_panel": null,
+   "perturbed_node": "n_chol",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_prag2",
+   "pmid": "26019327",
+   "cite": "Praggastis 2015 J Neurosci",
+   "year": "2015",
+   "design": "model_genetic",
+   "perturbation": "NPC1 I1061T knock-in mouse vs Npc1 null mouse",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 I1061T knock-in mouse",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "weight, motor coordination, Purkinje cell death, lipid storage, survival",
+   "agrees": true,
+   "summary": "A hypomorphic human allele gives a milder, delayed version of the same Purkinje cell death and motor decline.",
+   "source_text": "abstract",
+   "quote": "Niemann-Pick Type C1 (NPC1) disease is a rare neurovisceral, cholesterol-sphingolipid lysosomal storage disorder characterized by ataxia, motor impairment, progressive intellectual decline, and dementia.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_elr10b",
+   "pmid": "20007718",
+   "cite": "Elrick 2010 Hum Mol Genet",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "conditional deletion of Npc1 in mature cerebellar Purkinje cells; electrophysiology of vulnerable and resistant cells",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 conditional null mouse",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "rotarod and balance beam performance, Purkinje cell electrophysiology",
+   "agrees": true,
+   "summary": "Ataxia in NPC arises from Purkinje cell death itself rather than from reversible dysfunction.",
+   "source_text": "abstract",
+   "quote": "Our data establish that Npc1 deficiency leads to cell autonomous, selective neurodegeneration and suggest that the ataxic symptoms of NPC disease arise from Purkinje cell death rather than cellular dysfunction.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lop2",
+   "pmid": "21430138",
+   "cite": "Lopez 2011 J Neurosci",
+   "year": "2011",
+   "design": "rescue",
+   "perturbation": "Npc1-YFP transgene expressed specifically in cerebellar Purkinje neurons of Npc1-/- mice",
+   "system": {
+    "species": "mouse",
+    "model": "Purkinje-cell-specific NPC1 rescue in Npc1 null mice",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "ataxia, weight, lifespan",
+   "agrees": true,
+   "summary": "Saving the Purkinje cells reduces ataxia and prolongs life but does not stop the overall decline.",
+   "source_text": "abstract",
+   "quote": "NPC1-YFP produced specifically in cerebellar Purkinje neurons reduced ataxia, increased weight, and prolonged life, but it did not prevent the eventual decline and premature death of Npc1(-/-) mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_pc",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_vite2",
+   "pmid": "25717099",
+   "cite": "Vite 2015 Sci Transl Med",
+   "year": "2015",
+   "design": "rescue",
+   "perturbation": "intracisternal HPbCD in NPC cats with established cerebellar dysfunction",
+   "system": {
+    "species": "cat",
+    "model": "feline NPC1 disease",
+    "cell_type": "cerebellar Purkinje neuron",
+    "cell_type_ids": [
+     "CL:0000121"
+    ]
+   },
+   "readout": "disease progression, survival time, brain ganglioside accumulation",
+   "agrees": true,
+   "summary": "Treating after cerebellar dysfunction has begun only slows progression.",
+   "source_text": "abstract",
+   "quote": "Moreover, administration of intracisternal HP\u03b2CD to NPC cats with ongoing cerebellar dysfunction slowed disease progression, increased survival time, and decreased the accumulation of brain gangliosides.",
+   "figure_panel": null,
+   "perturbed_node": "n_chol",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_van1",
+   "pmid": "20525256",
+   "cite": "Vanier 2010 Orphanet J Rare Dis",
+   "year": "2010",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of Niemann-Pick disease type C",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "clinical neurological syndrome",
+   "agrees": true,
+   "summary": "Review: the NPC neurological disorder is cerebellar ataxia, dysarthria, dysphagia and progressive dementia.",
+   "source_text": "abstract",
+   "quote": "The neurological disorder consists mainly of cerebellar ataxia, dysarthria, dysphagia, and progressive dementia.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_coug1",
+   "pmid": "29617956",
+   "cite": "Cougnoux 2018 Hum Mol Genet",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "Npc1-/- mice vs wild-type; HPbCD treatment",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1-/- mouse microglia and NPC1 patient CSF",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial morphology, lineage markers, glycolytic shift, CSF CD22",
+   "agrees": true,
+   "summary": "NPC1 loss produces an atypical activated microglial phenotype that cyclodextrin reverses.",
+   "source_text": "abstract",
+   "quote": "Treatment with 2-hydroxypropyl-\u03b2-cyclodextrin (HP\u03b2CD), a drug currently being studied in a phase 2b/3 clinical trial, reversed all microglia-associated defects in Npc1-/- animals.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_coug2",
+   "pmid": "29617956",
+   "cite": "Cougnoux 2018 Hum Mol Genet",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "genetic deletion of IRF8 to impair microglia-mediated neuroinflammation in Npc1 mutant mice",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 mutant mice lacking IRF8",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "symptoms and lifespan",
+   "agrees": true,
+   "summary": "Disabling microglial neuroinflammation reduces symptoms and extends life, so the glial response contributes to the damage.",
+   "source_text": "abstract",
+   "quote": "In addition, impairing microglia mediated neuroinflammation by genetic deletion of IRF8 led to decreased symptoms and increased lifespan.",
+   "figure_panel": null,
+   "perturbed_node": "n_glia",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_lop3",
+   "pmid": "21430138",
+   "cite": "Lopez 2011 J Neurosci",
+   "year": "2011",
+   "design": "rescue",
+   "perturbation": "NPC1 restored in neurons, astrocytes or visceral cells of Npc1-/- mice",
+   "system": {
+    "species": "mouse",
+    "model": "cell-type-specific NPC1 rescue in Npc1 null mice",
+    "cell_type": "astrocyte, microglial cell, neuron",
+    "cell_type_ids": [
+     "CL:0000127",
+     "CL:0000129",
+     "CL:0000540"
+    ]
+   },
+   "readout": "reactive glial activity, thalamic inflammation, lifespan",
+   "agrees": true,
+   "summary": "Neuronal NPC1 restoration slows the reactive glial response, and the survival gain tracks reduced thalamic inflammation.",
+   "source_text": "abstract",
+   "quote": "Significant increase in lifespan correlated with sustained reduction of inflammation in the thalamus.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_tak1",
+   "pmid": "15217094",
+   "cite": "Takikita 2004 J Neuropathol Exp Neurol",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "BALB/c npc-nih mutant mice vs controls",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 mutant mouse white matter",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "NG2/O4 progenitors, mature oligodendrocyte counts, myelin basic protein",
+   "agrees": true,
+   "summary": "In NPC mice premyelinating oligodendrocytes accumulate while mature oligodendrocytes are lost.",
+   "source_text": "abstract",
+   "quote": "NG2- or O4-positive progenitor cells and premyelinating oligodendrocytes (OLs) were abundant.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_tak2",
+   "pmid": "15217094",
+   "cite": "Takikita 2004 J Neuropathol Exp Neurol",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "BALB/c npc-nih mutant mice vs controls",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 mutant mouse white matter",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "myelin basic protein immunohistochemistry, mature oligodendrocyte counts",
+   "agrees": true,
+   "summary": "Failure of oligodendrocyte maturation leaves severe hypomyelination of cortex and white matter.",
+   "source_text": "abstract",
+   "quote": "However, pi-glutathione-S-transferase-positive mature OLs were considerably reduced.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_qiao",
+   "pmid": "29956298",
+   "cite": "Qiao 2018 Histol Histopathol",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "Npc1 mutant mice vs wild-type during postnatal development",
+   "system": {
+    "species": "mouse",
+    "model": "Npc1 mutant mouse brain",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "myelin gene and protein expression, MBP immunohistochemistry",
+   "agrees": true,
+   "summary": "Npc1 mutation alone is enough to cause progressive myelination defects.",
+   "source_text": "abstract",
+   "quote": "Our results demonstrate that mutation of the Npc1 gene is sufficient to cause severe and progressive defects in myelination in the mouse brain.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_dt",
+   "pmid": "26939636",
+   "cite": "Davies-Thompson 2016 AJNR",
+   "year": "2016",
+   "design": "patient_observation",
+   "perturbation": "none (myelin water imaging in two NPC patients)",
+   "system": {
+    "species": "human",
+    "model": "2 patients with Niemann-Pick disease type C",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "myelin water fraction in white matter tracts",
+   "agrees": true,
+   "summary": "Myelin water imaging shows regional demyelination in NPC patients, but in only two cases and with no causal test.",
+   "source_text": "abstract",
+   "quote": "We used myelin water imaging to more directly examine demyelination in 2 patients with Niemann-Pick disease type C.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_mig",
+   "pmid": "17689147",
+   "cite": "Patterson 2007 Lancet Neurol",
+   "year": "2007",
+   "design": "clinical_trial",
+   "perturbation": "miglustat 200 mg three times daily vs standard care, randomised, 12 months",
+   "system": {
+    "species": "human",
+    "model": "29 NPC patients aged 12 or older plus 12 children",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "horizontal saccadic eye movement velocity, swallowing, ambulatory index",
+   "agrees": true,
+   "summary": "Substrate reduction improves or stabilises markers of NPC severity; it does not normalise them.",
+   "source_text": "abstract",
+   "quote": "Miglustat improves or stabilises several clinically relevant markers of NPC.",
+   "figure_panel": null,
+   "perturbed_node": "n_gsl",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_ari",
+   "pmid": "34418116",
+   "cite": "Mengel 2021 J Inherit Metab Dis",
+   "year": "2021",
+   "design": "clinical_trial",
+   "perturbation": "arimoclomol vs placebo, 2:1 randomised double-blind, 12 months, stratified by miglustat use",
+   "system": {
+    "species": "human",
+    "model": "50 NPC patients aged 2-18 years",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "5-domain NPC Clinical Severity Scale change from baseline",
+   "agrees": true,
+   "summary": "Arimoclomol slowed annual progression by about 65% and stabilised severity in the miglustat subgroup; progression continued.",
+   "source_text": "abstract",
+   "quote": "In the prespecified subgroup of patients receiving miglustat as routine care, arimoclomol resulted in stabilisation of disease severity over 12\u2009months with a treatment difference of -2.06 in favour of arimoclomol",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_nall1",
+   "pmid": "34387740",
+   "cite": "Bremova-Ertl 2022 J Neurol",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "N-acetyl-L-leucine 4 g/day for 6 weeks then 6-week washout, open-label rater-blinded",
+   "system": {
+    "species": "human",
+    "model": "33 NPC patients aged 7-64 years",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "Clinical Impression of Change in Severity, cerebellar rating scales, quality of life",
+   "agrees": true,
+   "summary": "N-acetyl-L-leucine improved symptoms within 6 weeks, and the benefit disappeared on washout, so the effect is symptomatic rather than corrective.",
+   "source_text": "abstract",
+   "quote": "NALL demonstrated a statistically significant and clinical meaningfully improvement in symptoms, functioning, and quality of life in 6\u00a0weeks, the clinical effect of which was lost after the 6-week washout period.",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_nall2",
+   "pmid": "40513057",
+   "cite": "Patterson 2025 Neurology",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "open-label extension of N-acetyl-L-leucine for 12 and 18 months vs historical natural-history cohort",
+   "system": {
+    "species": "human",
+    "model": "53 NPC patients aged 5-67 years",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "modified 5-domain NPC Clinical Severity Scale, SARA",
+   "agrees": true,
+   "summary": "Over 12-18 months N-acetyl-L-leucine reduced the rate of progression against a historical cohort; the comparison is not randomised.",
+   "source_text": "abstract",
+   "quote": "Treatment with NALL was associated with a significant reduction in NPC disease progression after 12 and 18 months, demonstrating a disease-modifying, neuroprotective effect.",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_ory",
+   "pmid": "28803710",
+   "cite": "Ory 2017 Lancet",
+   "year": "2017",
+   "design": "clinical_trial",
+   "perturbation": "monthly lumbar intrathecal 2-hydroxypropyl-beta-cyclodextrin, dose escalation, vs historical comparison cohort",
+   "system": {
+    "species": "human",
+    "model": "14 NPC1 patients at NIH plus 3 at Rush",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "NPC Neurological Severity Score, serum and CSF 24(S)-hydroxycholesterol",
+   "agrees": true,
+   "summary": "Intrathecal cyclodextrin slowed, but did not halt or reverse, neurological progression in patients.",
+   "source_text": "abstract",
+   "quote": "Patients with NPC1 treated with intrathecal HP\u03b2CD had slowed disease progression with an acceptable safety profile.",
+   "figure_panel": null,
+   "perturbed_node": "n_chol",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_pip1",
+   "pmid": "21436030",
+   "cite": "Pipalia 2011 PNAS",
+   "year": "2011",
+   "design": "rescue",
+   "perturbation": "HDAC inhibitor LBH589 (panobinostat) raising NPC1(I1061T) protein in patient fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "NPC1 I1061T patient fibroblasts (one or two copies)",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "unesterified cholesterol storage, NPC1 protein level",
+   "agrees": true,
+   "effect": "corrects",
+   "summary": "Restoring NPC1(I1061T) protein with an HDAC inhibitor returns cholesterol homeostasis in human NPC1 mutant fibroblasts to almost normal.",
+   "source_text": "abstract",
+   "quote": "It restores cholesterol homeostasis in cultured NPC1 mutant fibroblasts to almost normal levels within 72 h when used at 40 nM.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1"
+  },
+  {
+   "id": "ev_maet1",
+   "pmid": "24936472",
+   "cite": "Maetzel 2014 Stem Cell Reports",
+   "year": "2014",
+   "design": "rescue",
+   "perturbation": "TALEN correction of the disease-causing NPC1 mutation in patient iPSCs, isogenic pair",
+   "system": {
+    "species": "human",
+    "model": "isogenic NPC patient iPSC-derived hepatic and neural cells",
+    "cell_type": "hepatocyte, neuron",
+    "cell_type_ids": [
+     "CL:0000182",
+     "CL:0000540"
+    ]
+   },
+   "readout": "cholesterol accumulation, autophagic flux, cell viability",
+   "agrees": true,
+   "effect": "corrects",
+   "summary": "Correcting the NPC1 mutation in patient iPSC-derived hepatic and neural cells rescues cholesterol accumulation and autophagic flux.",
+   "source_text": "abstract",
+   "quote": "Genetic correction of a disease-causing mutation rescued these defects and directly linked NPC1 protein function to impaired cholesterol metabolism and autophagy.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_maet2",
+   "pmid": "24936472",
+   "cite": "Maetzel 2014 Stem Cell Reports",
+   "year": "2014",
+   "design": "cell_genetic",
+   "perturbation": "NPC1 deficiency vs isogenic corrected control in patient iPSC-derived hepatic and neural cells",
+   "system": {
+    "species": "human",
+    "model": "NPC1-deficient human iPSC-derived hepatic and neural cells",
+    "cell_type": "hepatocyte, neuron",
+    "cell_type_ids": [
+     "CL:0000182",
+     "CL:0000540"
+    ]
+   },
+   "readout": "cholesterol accumulation, autophagic flux, cell viability",
+   "agrees": true,
+   "summary": "NPC1-deficient human hepatic and neural cells show cholesterol accumulation together with dysfunctional autophagic flux.",
+   "source_text": "abstract",
+   "quote": "We observed decreased cell viability, cholesterol accumulation, and dysfunctional autophagic flux in NPC1-deficient human hepatic and neural cells.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_munk",
+   "pmid": "21489983",
+   "cite": "Munkacsi 2011 J Biol Chem",
+   "year": "2011",
+   "design": "rescue",
+   "perturbation": "HDAC inhibition (suberoylanilide hydroxamic acid) in three genetically distinct NP-C patient fibroblast lines",
+   "system": {
+    "species": "human",
+    "model": "three genetically distinct NP-C patient fibroblast lines",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "lysosomal cholesterol and sphingolipid storage, LDL-cholesterol esterification",
+   "agrees": true,
+   "effect": "attenuates",
+   "summary": "An HDAC inhibitor ameliorates, but the abstract does not say it normalises, the cholesterol and sphingolipid storage of NP-C patient fibroblasts.",
+   "source_text": "abstract",
+   "quote": "Consequently, three key cellular diagnostic criteria of NP-C disease are dramatically ameliorated as follows: lysosomal accumulation of both cholesterol and sphingolipids and defective esterification of LDL-derived cholesterol.",
+   "figure_panel": null,
+   "perturbed_node": "n_npc1"
+  }
+ ]
+}

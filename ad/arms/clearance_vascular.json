@@ -1,0 +1,1257 @@
+{
+ "arm": "clearance_vascular",
+ "label": "Sleep, glymphatic clearance and cerebrovascular disease",
+ "summary": "Sleep loss raises extracellular Abeta and tau (by increased release and reduced glymphatic/AQP4-dependent clearance), and ageing degrades glymphatic and meningeal lymphatic clearance, together feeding Abeta deposition and tau spread. Separately, midlife hypertension and diabetes drive cerebral small vessel disease, hypoperfusion and BBB/pericyte injury that lower cognition largely independent of Abeta and tau, while vascular Abeta (CAA) links amyloid to vessel injury. Strongest human evidence: in-human sleep-deprivation CSF/PET studies, SPRINT MIND (intensive BP control reduces MCI and WML growth), MR for T2D -> SVD, and BBB DCE-MRI cohorts. Main gaps: glymphatic and meningeal lymphatic steps rest almost entirely on rodent data, human sleep studies are acute, and MR does not support a causal blood pressure -> AD (Abeta) effect.",
+ "nodes": [
+  {
+   "id": "cv_sleep",
+   "kind": "exposure",
+   "label": "Sleep loss / sleep-wake disruption",
+   "scale": "organism",
+   "state": {
+    "property": "sleep duration and continuity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "cv_age",
+   "kind": "exposure",
+   "label": "Advanced age",
+   "scale": "organism",
+   "state": {
+    "property": "chronological age",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_htn",
+   "kind": "exposure",
+   "label": "Midlife hypertension",
+   "scale": "organism",
+   "state": {
+    "property": "systolic blood pressure",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_dm",
+   "kind": "exposure",
+   "label": "Type 2 diabetes mellitus",
+   "scale": "organism",
+   "state": {
+    "property": "glycaemia / T2D liability",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_isfab",
+   "kind": "molecular",
+   "label": "Interstitial fluid / CSF Abeta, increased",
+   "scale": "molecular",
+   "state": {
+    "property": "extracellular soluble Abeta concentration",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "cv_isftau",
+   "kind": "molecular",
+   "label": "Interstitial fluid / CSF tau, increased",
+   "scale": "molecular",
+   "state": {
+    "property": "extracellular tau concentration",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_glym",
+   "kind": "process",
+   "label": "Glymphatic CSF-ISF exchange and solute clearance, decreased",
+   "scale": "tissue",
+   "state": {
+    "property": "perivascular CSF-ISF convective clearance",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "cv_aqp4",
+   "kind": "protein",
+   "label": "Perivascular AQP4 polarization on astrocyte endfeet, decreased",
+   "scale": "protein",
+   "state": {
+    "property": "AQP4 localisation at astrocytic endfeet",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "cv_mlv",
+   "kind": "tissue",
+   "label": "Meningeal lymphatic drainage, decreased",
+   "scale": "tissue",
+   "state": {
+    "property": "meningeal lymphatic drainage to cervical nodes",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_svd",
+   "kind": "tissue",
+   "label": "Cerebral small vessel disease (WMH, lacunes, infarcts), increased",
+   "scale": "tissue",
+   "state": {
+    "property": "white matter lesion / lacune / infarct burden",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_cbf",
+   "kind": "tissue",
+   "label": "Cerebral blood flow, decreased (hypoperfusion)",
+   "scale": "tissue",
+   "state": {
+    "property": "whole-brain cerebral perfusion",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_caa",
+   "kind": "tissue",
+   "label": "Cerebral amyloid angiopathy (vascular Abeta), increased",
+   "scale": "tissue",
+   "state": {
+    "property": "Abeta deposition in cerebral vessel walls",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "beyond_review"
+  }
+ ],
+ "edges": [
+  {
+   "id": "cv_e1",
+   "source": "cv_sleep",
+   "target": "cv_isfab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev1",
+    "cv_ev3",
+    "cv_ev4",
+    "cv_ev5"
+   ],
+   "note": "Wake/sleep loss raises ISF/CSF Abeta in mice and humans; human SILK points to increased production",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "cv_e2",
+   "source": "cv_isfab",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev2",
+    "cv_ev14"
+   ],
+   "note": "Concentration-dependent aggregation: chronic sleep restriction increases plaques",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "cv_e3",
+   "source": "cv_sleep",
+   "target": "cv_isftau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev6",
+    "cv_ev5"
+   ],
+   "note": "Wakefulness and sleep deprivation raise ISF tau (mouse) and CSF tau (human)",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e4",
+   "source": "cv_isftau",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "cv_ev7"
+   ],
+   "note": "Chronic SD increases tau seeding/spread in mice; no human causal data",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e5",
+   "source": "cv_sleep",
+   "target": "cv_glym",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev8",
+    "cv_ev13",
+    "cv_ev5"
+   ],
+   "note": "Glymphatic clearance is sleep-dependent; sleep loss lowers clearance (state decreased)",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "cv_e6",
+   "source": "cv_glym",
+   "target": "cv_isfab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev9",
+    "cv_ev8",
+    "cv_ev14"
+   ],
+   "note": "Reduced glymphatic clearance raises ISF Abeta (sign: decreased clearance -> increased Abeta state)",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "cv_e7",
+   "source": "cv_aqp4",
+   "target": "cv_glym",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev10",
+    "cv_ev12"
+   ],
+   "note": "Loss of astrocytic AQP4 / its polarization reduces CSF-ISF exchange",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "cv_e8",
+   "source": "cv_age",
+   "target": "cv_aqp4",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev12"
+   ],
+   "note": "Ageing depolarizes perivascular AQP4 (mouse)",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e9",
+   "source": "cv_age",
+   "target": "cv_glym",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev11",
+    "cv_ev13"
+   ],
+   "note": "Aged mice clear Abeta 40% less; glymphatic flow slowed with age",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e10",
+   "source": "cv_age",
+   "target": "cv_mlv",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "cv_ev16"
+   ],
+   "note": "Meningeal lymphatic drainage declines with age; rescued by VEGF-C in mice",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e11",
+   "source": "cv_mlv",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "cv_ev15"
+   ],
+   "note": "Lymphatic ablation aggravates parenchymal Abeta in AD mice (decreased drainage -> more Abeta)",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e12",
+   "source": "cv_age",
+   "target": "h_bbb",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev18"
+   ],
+   "note": "Age-dependent hippocampal BBB breakdown in living humans (DCE-MRI)",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e13",
+   "source": "h_bbb",
+   "target": "h_cog",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev17",
+    "cv_ev19"
+   ],
+   "note": "BBB/pericyte injury predicts early cognitive dysfunction independent of Abeta/tau",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e14",
+   "source": "cv_htn",
+   "target": "cv_svd",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "cv_ev21"
+   ],
+   "note": "Intensive BP lowering slows WML progression (RCT)",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e15",
+   "source": "cv_dm",
+   "target": "cv_svd",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev29"
+   ],
+   "note": "MR: T2D liability -> lacunar stroke and white matter microstructural damage; not WMH volume",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e16",
+   "source": "cv_svd",
+   "target": "h_cog",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "cv_ev25",
+    "cv_ev24"
+   ],
+   "note": "Vascular pathology adds to amyloid in driving decline (additive, not synergistic)",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e17",
+   "source": "cv_htn",
+   "target": "cv_cbf",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev22"
+   ],
+   "note": "Intensive BP lowering increases CBF; hypertension associated with hypoperfusion (state decreased)",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e18",
+   "source": "cv_cbf",
+   "target": "h_cog",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev23"
+   ],
+   "note": "Lower CBF predicts accelerated decline and dementia incl. AD (observational)",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e19",
+   "source": "cv_svd",
+   "target": "h_bbb",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "cv_ev30"
+   ],
+   "note": "BBB leakage colocalises with SVD lesions; direction likely bidirectional",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e20",
+   "source": "cv_htn",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "contested",
+   "evidence": [
+    "cv_ev27",
+    "cv_ev28",
+    "cv_ev26"
+   ],
+   "note": "Midlife vascular risk associates with amyloid PET, but MR and SVD-amyloid independence argue against a direct effect",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "cv_e21",
+   "source": "h_ab",
+   "target": "cv_caa",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "cv_ev31",
+    "cv_ev32"
+   ],
+   "note": "Abeta deposits in vessel walls; APP Dutch mutation causes hereditary CAA",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "cv_e22",
+   "source": "cv_caa",
+   "target": "h_cog",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "cv_ev32"
+   ],
+   "note": "CAA independently predicts AD dementia and decline (autopsy)",
+   "review_section": "beyond_review"
+  }
+ ],
+ "interventions": [
+  {
+   "id": "cv_t1",
+   "label": "Intensive systolic BP control (<120 mm Hg)",
+   "modality": "small_molecule",
+   "acts_on": "cv_htn",
+   "sign": "-",
+   "status": "phase3_positive",
+   "note": "SPRINT MIND: MCI reduced (HR 0.81), probable dementia NS (HR 0.83, underpowered); slowed WML growth and raised CBF. Modality is antihypertensive drugs (small_molecule regimen).",
+   "evidence": [
+    "cv_ev20",
+    "cv_ev21",
+    "cv_ev22"
+   ]
+  },
+  {
+   "id": "cv_t2",
+   "label": "Suvorexant (dual orexin receptor antagonist)",
+   "modality": "small_molecule",
+   "acts_on": "cv_isfab",
+   "sign": "-",
+   "status": "experimental",
+   "note": "Approved for insomnia; single-night RCT lowered CSF Abeta 10-20% and pT181 ratio; no chronic or clinical-outcome data.",
+   "evidence": [
+    "cv_ev33",
+    "cv_ev1"
+   ]
+  },
+  {
+   "id": "cv_t3",
+   "label": "VEGF-C meningeal lymphatic augmentation",
+   "modality": "gene_therapy",
+   "acts_on": "cv_mlv",
+   "sign": "-",
+   "status": "experimental",
+   "note": "Mouse only: restored lymphatic drainage, perfusion and memory in aged mice.",
+   "evidence": [
+    "cv_ev16"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "cv_ev1",
+   "pmid": "19779148",
+   "cite": "Kang 2009, Science",
+   "year": "2009",
+   "design": "pharmacological",
+   "perturbation": "acute sleep deprivation, chronic sleep restriction, orexin / DORA infusion",
+   "system": {
+    "species": "mouse",
+    "model": "APP transgenic and wild-type mice, in vivo microdialysis",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "ISF Abeta, plaque formation",
+   "agrees": true,
+   "summary": "Wakefulness and sleep deprivation raise ISF Abeta; chronic sleep restriction increases plaques.",
+   "source_text": "abstract",
+   "quote": "The amount of ISF Abeta also significantly increased during acute sleep deprivation and during orexin infusion, but decreased with infusion of a dual orexin receptor antagonist.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev2",
+   "pmid": "19779148",
+   "cite": "Kang 2009, Science",
+   "year": "2009",
+   "design": "pharmacological",
+   "perturbation": "chronic sleep restriction; dual orexin receptor antagonist",
+   "system": {
+    "species": "mouse",
+    "model": "APP transgenic mice",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "Abeta plaque formation",
+   "agrees": true,
+   "summary": "Chronic sleep restriction increases plaque formation in APP mice.",
+   "source_text": "abstract",
+   "quote": "Chronic sleep restriction significantly increased, and a dual orexin receptor antagonist decreased, Abeta plaque formation in amyloid precursor protein transgenic mice.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev3",
+   "pmid": "29220873",
+   "cite": "Lucey 2018, Ann Neurol",
+   "year": "2018",
+   "design": "human_biomarker",
+   "perturbation": "one night of sleep deprivation vs sleep / sodium oxybate",
+   "system": {
+    "species": "human",
+    "model": "healthy adults, indwelling lumbar catheter, 13C6-leucine SILK",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CSF Abeta38/40/42 levels and kinetics",
+   "agrees": true,
+   "summary": "Human sleep deprivation raises overnight CSF Abeta 25-30%, attributed to increased production rather than reduced clearance.",
+   "source_text": "abstract",
+   "quote": "We found that sleep deprivation increased overnight amyloid β38, amyloid β40, and amyloid β42 levels by 25 to 30% via increased overnight amyloid β production relative to sleeping controls.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev4",
+   "pmid": "29632177",
+   "cite": "Shokri-Kojori 2018, PNAS",
+   "year": "2018",
+   "design": "human_biomarker",
+   "perturbation": "one night of sleep deprivation",
+   "system": {
+    "species": "human",
+    "model": "20 healthy adults, 18F-florbetaben PET",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "regional brain Abeta burden",
+   "agrees": true,
+   "summary": "One night of sleep deprivation increased PET Abeta signal in hippocampus and thalamus.",
+   "source_text": "abstract",
+   "quote": "We show that one night of sleep deprivation, relative to baseline, resulted in a significant increase in Aβ burden in the right hippocampus and thalamus.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev5",
+   "pmid": "36695437",
+   "cite": "Liu 2023, Alzheimers Dement",
+   "year": "2023",
+   "design": "human_biomarker",
+   "perturbation": "36 h sleep deprivation (cross-over)",
+   "system": {
+    "species": "human",
+    "model": "5 cognitively normal adults, serial CSF and plasma",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CSF and plasma Abeta, tau, p-tau; CSF/plasma ratios",
+   "agrees": true,
+   "summary": "Sleep loss raises CSF Abeta and tau while lowering plasma levels, consistent with reduced brain clearance.",
+   "source_text": "abstract",
+   "quote": "These findings show that sleep loss alters some plasma AD biomarkers by lowering brain clearance mechanisms and needs to be taken into account when interpreting individual plasma AD biomarkers but not ratios.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev6",
+   "pmid": "30679382",
+   "cite": "Holth 2019, Science",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "sleep deprivation; chemogenetic wakefulness; human SD",
+   "system": {
+    "species": "mouse",
+    "model": "wild-type and tau seeding-and-spreading mice; human CSF",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "ISF/CSF tau, tau spreading",
+   "agrees": true,
+   "summary": "Wake and sleep deprivation raise ISF tau in mice and CSF tau in humans.",
+   "source_text": "abstract",
+   "quote": "Mouse ISF tau was increased ~90% during normal wakefulness versus sleep and ~100% during SD. Human CSF tau also increased more than 50% during SD.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev7",
+   "pmid": "30679382",
+   "cite": "Holth 2019, Science",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "chronic sleep deprivation",
+   "system": {
+    "species": "mouse",
+    "model": "tau seeding-and-spreading model",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau pathology spread",
+   "agrees": true,
+   "summary": "Chronic sleep deprivation increased tau pathology spreading.",
+   "source_text": "abstract",
+   "quote": "Thus, the sleep-wake cycle regulates ISF tau, and SD increases ISF and CSF tau as well as tau pathology spreading.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev8",
+   "pmid": "24136970",
+   "cite": "Xie 2013, Science",
+   "year": "2013",
+   "design": "model_genetic",
+   "perturbation": "natural sleep / anesthesia vs wake",
+   "system": {
+    "species": "mouse",
+    "model": "wild-type mice, two-photon imaging and TMA diffusion",
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "interstitial space volume, CSF-ISF exchange, Abeta clearance",
+   "agrees": true,
+   "summary": "Sleep expands interstitial space ~60% and increases Abeta clearance; wake slows it.",
+   "source_text": "abstract",
+   "quote": "In turn, convective fluxes of interstitial fluid increased the rate of β-amyloid clearance during sleep.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev9",
+   "pmid": "22896675",
+   "cite": "Iliff 2012, Sci Transl Med",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "Aqp4 knockout",
+   "system": {
+    "species": "mouse",
+    "model": "Aqp4-/- mice, two-photon tracer imaging",
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "CSF influx, interstitial solute and Abeta clearance",
+   "agrees": true,
+   "summary": "Aqp4 deletion slows CSF influx, cuts solute clearance ~70% and suppresses soluble Abeta clearance.",
+   "source_text": "abstract",
+   "quote": "Fluorescent-tagged amyloid β, a peptide thought to be pathogenic in Alzheimer's disease, was transported along this route, and deletion of the Aqp4 gene suppressed the clearance of soluble amyloid β, suggesting that this pathway may remove amyloid β from the central nervous system.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev10",
+   "pmid": "22896675",
+   "cite": "Iliff 2012, Sci Transl Med",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "Aqp4 knockout",
+   "system": {
+    "species": "mouse",
+    "model": "Aqp4-/- mice",
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "CSF influx and interstitial solute clearance",
+   "agrees": true,
+   "summary": "Astrocytic AQP4 is required for efficient paravascular CSF-ISF exchange.",
+   "source_text": "abstract",
+   "quote": "Animals lacking the water channel aquaporin-4 (AQP4) in astrocytes exhibit slowed CSF influx through this system and a ~70% reduction in interstitial solute clearance",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev11",
+   "pmid": "25204284",
+   "cite": "Kress 2014, Ann Neurol",
+   "year": "2014",
+   "design": "model_genetic",
+   "perturbation": "ageing (2-3 vs 10-12 vs 18-20 months)",
+   "system": {
+    "species": "mouse",
+    "model": "wild-type mice",
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "CSF-ISF exchange, Abeta clearance, perivascular AQP4 polarization",
+   "agrees": true,
+   "summary": "Old mice clear injected Abeta 40% less, with loss of perivascular AQP4 polarization and arteriolar pulsatility.",
+   "source_text": "abstract",
+   "quote": "Relative to the young, clearance of intraparenchymally injected amyloid-β was impaired by 40% in the old mice.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev12",
+   "pmid": "25204284",
+   "cite": "Kress 2014, Ann Neurol",
+   "year": "2014",
+   "design": "model_genetic",
+   "perturbation": "ageing",
+   "system": {
+    "species": "mouse",
+    "model": "wild-type mice",
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "perivascular AQP4 polarization, arteriolar pulsatility",
+   "agrees": true,
+   "summary": "Age-related loss of AQP4 polarization accompanies glymphatic decline.",
+   "source_text": "abstract",
+   "quote": "A 27% reduction in the vessel wall pulsatility of intracortical arterioles and widespread loss of perivascular AQP4 polarization along the penetrating arteries accompanied the decline in CSF-ISF exchange.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev13",
+   "pmid": "29279202",
+   "cite": "Boespflug 2018, Biol Psychiatry",
+   "year": "2018",
+   "design": "human_observational",
+   "perturbation": "sleep, ageing (narrative review)",
+   "system": {
+    "species": "human",
+    "model": "review of rodent and human data",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "glymphatic function, ISF/CSF Abeta",
+   "agrees": true,
+   "summary": "Narrative review cited by anchor: glymphatic clearance is sleep-dependent and slowed with age.",
+   "source_text": "abstract",
+   "quote": "Glymphatic function is primarily a feature of the sleeping brain, rather than the waking brain, and is slowed in the aging and posttraumatic brain.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev14",
+   "pmid": "30353860",
+   "cite": "Rasmussen 2018, Lancet Neurol",
+   "year": "2018",
+   "design": "human_biomarker",
+   "perturbation": "none (narrative review of human PET/MRI)",
+   "system": {
+    "species": "human",
+    "model": "review incl. human PET CSF-clearance studies",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CSF clearance of Abeta/tau tracers, grey-matter Abeta",
+   "agrees": true,
+   "summary": "Narrative review cited by anchor: reduced human CSF clearance tracks with grey-matter Abeta.",
+   "source_text": "abstract",
+   "quote": "The observed reduction in CSF clearance was associated with increasing grey-matter concentrations of Aβ in the human brain, consistent with findings in mice showing that decreased glymphatic function leads to Aβ accumulation.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev15",
+   "pmid": "30046111",
+   "cite": "Da Mesquita 2018, Nature",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "meningeal lymphatic ablation; VEGF-C treatment in aged mice",
+   "system": {
+    "species": "mouse",
+    "model": "5xFAD / J20 and aged wild-type mice",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "meningeal and parenchymal Abeta, perfusion, learning",
+   "agrees": true,
+   "summary": "Disrupting meningeal lymphatics aggravates parenchymal Abeta; VEGF-C restores drainage and cognition in aged mice.",
+   "source_text": "abstract",
+   "quote": "Disruption of meningeal lymphatic vessels in transgenic mouse models of Alzheimer's disease promotes amyloid-β deposition in the meninges, which resembles human meningeal pathology, and aggravates parenchymal amyloid-β accumulation.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev16",
+   "pmid": "30046111",
+   "cite": "Da Mesquita 2018, Nature",
+   "year": "2018",
+   "design": "rescue",
+   "perturbation": "VEGF-C treatment of aged mice",
+   "system": {
+    "species": "mouse",
+    "model": "aged wild-type mice",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "meningeal lymphatic drainage, perfusion, memory",
+   "agrees": true,
+   "summary": "VEGF-C rescues age-impaired lymphatic drainage and cognition.",
+   "source_text": "abstract",
+   "quote": "Treatment of aged mice with vascular endothelial growth factor C enhances meningeal lymphatic drainage of macromolecules from the cerebrospinal fluid, improving brain perfusion and learning and memory performance.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev17",
+   "pmid": "25611508",
+   "cite": "Montagne 2015, Neuron",
+   "year": "2015",
+   "design": "human_biomarker",
+   "perturbation": "ageing; MCI status",
+   "system": {
+    "species": "human",
+    "model": "DCE-MRI and CSF sPDGFRbeta in living humans",
+    "cell_type": "pericyte",
+    "cell_type_ids": [
+     "CL:0000669"
+    ]
+   },
+   "readout": "hippocampal BBB permeability, pericyte injury",
+   "agrees": true,
+   "summary": "Hippocampal BBB breakdown increases with age and worsens with MCI, tracking pericyte injury.",
+   "source_text": "abstract",
+   "quote": "The BBB breakdown in the hippocampus and its CA1 and dentate gyrus subdivisions worsened with mild cognitive impairment that correlated with injury to BBB-associated pericytes, as shown by the cerebrospinal fluid analysis.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev18",
+   "pmid": "25611508",
+   "cite": "Montagne 2015, Neuron",
+   "year": "2015",
+   "design": "human_biomarker",
+   "perturbation": "ageing",
+   "system": {
+    "species": "human",
+    "model": "DCE-MRI in living humans",
+    "cell_type": "endothelial cell",
+    "cell_type_ids": [
+     "CL:0000115"
+    ]
+   },
+   "readout": "hippocampal BBB permeability",
+   "agrees": true,
+   "summary": "Age-dependent hippocampal BBB breakdown in living humans.",
+   "source_text": "abstract",
+   "quote": "we show an age-dependent BBB breakdown in the hippocampus, a region critical for learning and memory that is affected early in AD",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev19",
+   "pmid": "30643288",
+   "cite": "Nation 2019, Nat Med",
+   "year": "2019",
+   "design": "human_biomarker",
+   "perturbation": "none (observational, stratified by Abeta/tau status)",
+   "system": {
+    "species": "human",
+    "model": "DCE-MRI + CSF sPDGFRbeta cohort",
+    "cell_type": "pericyte",
+    "cell_type_ids": [
+     "CL:0000669"
+    ]
+   },
+   "readout": "cognitive dysfunction vs BBB breakdown",
+   "agrees": true,
+   "summary": "BBB breakdown and pericyte injury mark early cognitive dysfunction independent of Abeta and tau.",
+   "source_text": "abstract",
+   "quote": "Our data show that individuals with early cognitive dysfunction develop brain capillary damage and BBB breakdown in the hippocampus irrespective of Alzheimer's Aβ and/or tau biomarker changes",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev20",
+   "pmid": "30688979",
+   "cite": "SPRINT MIND 2019, JAMA",
+   "year": "2019",
+   "design": "clinical_trial",
+   "perturbation": "intensive (SBP<120) vs standard (SBP<140) BP control",
+   "system": {
+    "species": "human",
+    "model": "RCT, 9361 hypertensive adults",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "adjudicated probable dementia, MCI",
+   "agrees": true,
+   "summary": "Intensive BP control reduced MCI (HR 0.81); probable dementia not significant (HR 0.83), trial underpowered.",
+   "source_text": "abstract",
+   "quote": "Intensive BP control significantly reduced the risk of mild cognitive impairment (14.6 vs 18.3 cases per 1000 person-years; HR, 0.81; 95% CI, 0.69-0.95)",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev21",
+   "pmid": "31408137",
+   "cite": "SPRINT MIND 2019, JAMA (MRI)",
+   "year": "2019",
+   "design": "clinical_trial",
+   "perturbation": "intensive vs standard BP control",
+   "system": {
+    "species": "human",
+    "model": "SPRINT MRI substudy, n=670",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "white matter lesion volume, brain volume",
+   "agrees": true,
+   "summary": "Intensive BP control slowed WML growth (small effect) though brain volume fell slightly more.",
+   "source_text": "abstract",
+   "quote": "targeting an SBP of less than 120 mm Hg, compared with less than 140 mm Hg, was significantly associated with a smaller increase in cerebral white matter lesion volume",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev22",
+   "pmid": "35254390",
+   "cite": "Dolui 2022, JAMA Neurol",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "intensive vs standard BP control",
+   "system": {
+    "species": "human",
+    "model": "SPRINT MIND ASL-MRI substudy, n=547",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "whole-brain cerebral blood flow",
+   "agrees": true,
+   "summary": "Intensive BP lowering increased rather than decreased cerebral perfusion.",
+   "source_text": "abstract",
+   "quote": "Intensive vs standard antihypertensive treatment was associated with increased, rather than decreased, cerebral perfusion, most notably in participants with a history of cardiovascular disease.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev23",
+   "pmid": "28588075",
+   "cite": "Wolters 2017, Circulation",
+   "year": "2017",
+   "design": "human_observational",
+   "perturbation": "none (baseline CBF, prospective cohort)",
+   "system": {
+    "species": "human",
+    "model": "Rotterdam Study, n=4759, phase-contrast MRI",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "incident dementia / AD, cognitive decline",
+   "agrees": true,
+   "summary": "Lower CBF predicts dementia and AD, more so with severe WMH.",
+   "source_text": "abstract",
+   "quote": "Cerebral hypoperfusion is associated with accelerated cognitive decline and an increased risk of dementia in the general population.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev24",
+   "pmid": "28588075",
+   "cite": "Wolters 2017, Circulation",
+   "year": "2017",
+   "design": "human_observational",
+   "perturbation": "none (WMH severity as modifier)",
+   "system": {
+    "species": "human",
+    "model": "Rotterdam Study",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "dementia risk by WMH severity",
+   "agrees": true,
+   "summary": "WMH severity amplifies hypoperfusion-related dementia risk and decline.",
+   "source_text": "abstract",
+   "quote": "Risk of dementia with hypoperfusion was higher with increasing severity of white matter hyperintensities",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev25",
+   "pmid": "25595145",
+   "cite": "Vemuri 2015, Brain",
+   "year": "2015",
+   "design": "human_biomarker",
+   "perturbation": "none (PiB-PET and FLAIR, longitudinal)",
+   "system": {
+    "species": "human",
+    "model": "Mayo Clinic Study of Aging, n=393 CN elderly",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "cognitive decline by vascular / amyloid pathway",
+   "agrees": true,
+   "summary": "Vascular (WMH/infarct) pathology independently and additively accelerates cognitive decline.",
+   "source_text": "abstract",
+   "quote": "amyloid and vascular pathologies seem to be at least partly independent processes that both affect longitudinal cognitive trajectories adversely and are major drivers of cognitive decline in the elderly",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev26",
+   "pmid": "25595145",
+   "cite": "Vemuri 2015, Brain",
+   "year": "2015",
+   "design": "human_biomarker",
+   "perturbation": "none (cross-sectional co-occurrence)",
+   "system": {
+    "species": "human",
+    "model": "Mayo Clinic Study of Aging",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "amyloid PET positivity vs vascular pathology",
+   "agrees": false,
+   "summary": "No evidence that vascular pathology influences amyloid pathology (contradicts a vascular -> Abeta step).",
+   "source_text": "abstract",
+   "quote": "We found no evidence that the presence or absence of vascular pathology influenced the presence or absence of amyloid pathology and vice versa, suggesting that the two processes seem to be independent.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev27",
+   "pmid": "28399252",
+   "cite": "Gottesman 2017, JAMA",
+   "year": "2017",
+   "design": "human_observational",
+   "perturbation": "none (midlife vascular risk factors incl. hypertension, diabetes)",
+   "system": {
+    "species": "human",
+    "model": "ARIC-PET, n=322, florbetapir PET 23 y later",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "late-life amyloid SUVR",
+   "agrees": true,
+   "summary": "Number of midlife (not late-life) vascular risk factors associates with later amyloid PET.",
+   "source_text": "abstract",
+   "quote": "An increasing number of midlife vascular risk factors was significantly associated with elevated amyloid SUVR; this association was not significant for late-life risk factors.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "cv_ev28",
+   "pmid": "26079503",
+   "cite": "Ostergaard 2015, PLoS Med",
+   "year": "2015",
+   "design": "mendelian_randomization",
+   "perturbation": "genetically predicted SBP and T2D (IGAP)",
+   "system": {
+    "species": "human",
+    "model": "IGAP, 17,008 AD cases / 37,154 controls",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "clinical AD risk",
+   "agrees": false,
+   "summary": "Genetically higher SBP associated with LOWER AD risk; no causal effect of T2D or glycaemic traits.",
+   "source_text": "abstract",
+   "quote": "We found that genetically predicted higher SBP was associated with lower AD risk",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev29",
+   "pmid": "29686024",
+   "cite": "Liu 2018, Stroke",
+   "year": "2018",
+   "design": "mendelian_randomization",
+   "perturbation": "genetically predicted T2D",
+   "system": {
+    "species": "human",
+    "model": "GWAS summary data + UK Biobank",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "lacunar stroke, WMH, FA, MD, ICH",
+   "agrees": true,
+   "summary": "T2D liability causally associated with lacunar stroke and lower FA but not WMH volume.",
+   "source_text": "abstract",
+   "quote": "Our Mendelian randomization study provides evidence to suggest that T2D may be causally associated with CSVD, in particular with lacunar stroke and FA.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev30",
+   "pmid": "37132279",
+   "cite": "Rudilosso 2023, J Cereb Blood Flow Metab",
+   "year": "2023",
+   "design": "human_biomarker",
+   "perturbation": "none (DCE-MRI in sporadic and monogenic SVD)",
+   "system": {
+    "species": "human",
+    "model": "69 SVD patients",
+    "cell_type": "endothelial cell",
+    "cell_type_ids": [
+     "CL:0000115"
+    ]
+   },
+   "readout": "BBB leakage hotspots vs SVD lesions",
+   "agrees": true,
+   "summary": "BBB leakage hotspots colocalise with lacunes and WMH; direction of causality not resolved.",
+   "source_text": "abstract",
+   "quote": "In conclusion, SVD lesions frequently collocate with high BBB-leakage in patients with sporadic and monogenic forms of SVD.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev31",
+   "pmid": "2111584",
+   "cite": "Levy 1990, Science",
+   "year": "1990",
+   "design": "human_genetics",
+   "perturbation": "APP E693Q (Abeta E22Q, Dutch) mutation",
+   "system": {
+    "species": "human",
+    "model": "HCHWA-D families",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "vascular amyloid, haemorrhage",
+   "agrees": true,
+   "summary": "A single Abeta-domain mutation causes vascular Abeta deposition (hereditary CAA).",
+   "source_text": "abstract",
+   "quote": "The mutation may account for the deposition of this amyloid protein in the cerebral vessel walls of these patients, leading to cerebral hemorrhages and premature death.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev32",
+   "pmid": "26537052",
+   "cite": "Boyle 2015, Neurology",
+   "year": "2015",
+   "design": "human_postmortem",
+   "perturbation": "none (clinicopathologic cohorts)",
+   "system": {
+    "species": "human",
+    "model": "ROS/MAP, n=1113 autopsies",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "AD dementia, cognitive decline vs CAA",
+   "agrees": true,
+   "summary": "CAA is common, moderately related to AD pathology, and independently predicts AD dementia and decline.",
+   "source_text": "abstract",
+   "quote": "CAA is an important determinant of AD dementia and decline in multiple cognitive systems in old age.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "cv_ev33",
+   "pmid": "36897120",
+   "cite": "Lucey 2023, Ann Neurol",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "suvorexant 10/20 mg vs placebo (single night)",
+   "system": {
+    "species": "human",
+    "model": "RCT, 38 cognitively unimpaired adults, serial CSF",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CSF Abeta, tau, p-tau181/T181",
+   "agrees": true,
+   "summary": "Dual orexin antagonist acutely lowered CSF Abeta 10-20% and pT181 ratio.",
+   "source_text": "abstract",
+   "quote": "In this study, suvorexant acutely decreased tau phosphorylation and amyloid-β concentrations in the central nervous system.",
+   "quote_verified": true,
+   "cited_by_review": false
+  }
+ ]
+}

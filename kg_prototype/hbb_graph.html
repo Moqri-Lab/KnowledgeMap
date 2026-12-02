@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sickle Cell Graph</title>
+<style>
+:root{
+ --bg:#f7f6f2;--panel:#ffffff;--ink:#1d1d1b;--mute:#6b6a64;--line:#dcdad2;
+ --variant:#7a4cc2;--protein:#2f6fd6;--molecular:#0f8a8a;--cell:#c9771a;--pheno:#c2453b;--disease:#8a1f1f;--drug:#2f8a3e;
+ --mech:#4a4944;--mod:#2f6fd6;--drugedge:#2f8a3e;--sel:#e0a100;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#151513;--panel:#1f1f1c;--ink:#ecebe6;--mute:#a09f98;--line:#3a3934;
+ --variant:#a985e6;--protein:#6ea0f0;--molecular:#3fc2c2;--cell:#e6a050;--pheno:#ec7a70;--disease:#e05a5a;--drug:#5cc46c;
+ --mech:#bdbcb5;--mod:#6ea0f0;--drugedge:#5cc46c;--sel:#ffc83a;}}
+:root[data-theme="dark"]{
+ --bg:#151513;--panel:#1f1f1c;--ink:#ecebe6;--mute:#a09f98;--line:#3a3934;
+ --variant:#a985e6;--protein:#6ea0f0;--molecular:#3fc2c2;--cell:#e6a050;--pheno:#ec7a70;--disease:#e05a5a;--drug:#5cc46c;
+ --mech:#bdbcb5;--mod:#6ea0f0;--drugedge:#5cc46c;--sel:#ffc83a;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:20px 16px 8px;max-width:1400px;margin:0 auto}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:120px}
+.kpi b{display:block;font-size:20px}
+.kpi span{color:var(--mute);font-size:12px}
+.wrap{max-width:1400px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:14px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.graph{overflow-x:auto}
+svg{display:block;min-width:900px;width:100%;height:auto}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);font-size:13px}
+.controls label{display:flex;gap:4px;align-items:center;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:10px;padding:8px 12px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.node rect{stroke-width:1.5;cursor:pointer}
+.node text{pointer-events:none;fill:var(--ink)}
+.node .t1{font-size:12.5px;font-weight:600}
+.node .t2{font-size:10.5px;fill:var(--mute)}
+.edge path.hit{stroke:transparent;stroke-width:14;fill:none;cursor:pointer}
+.edge path.vis{fill:none}
+.edge .pill rect{fill:var(--panel);stroke:var(--line)}
+.edge .pill text{font-size:10px;font-weight:600;fill:var(--ink)}
+.dim{opacity:.18}
+.selected rect,.selected path.vis{stroke:var(--sel)!important}
+.colhead{font-size:11px;fill:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+aside{padding:14px;max-height:none}
+aside h2{font-size:15px;margin:0 0 6px}
+aside .muted{color:var(--mute);font-size:12.5px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);margin:0 4px 4px 0}
+.ev{border-top:1px solid var(--line);padding:8px 0}
+.ev a{color:var(--protein)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:var(--drug)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px}
+tr.row{cursor:pointer}
+tr.row:hover{background:color-mix(in srgb,var(--sel) 10%,transparent)}
+.steps{grid-column:1/-1;overflow-x:auto}
+.steps h2{font-size:15px;margin:12px 12px 4px}
+.note{font-size:12px;color:var(--mute);padding:0 12px 12px}
+button.theme{margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:3px 8px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+ <h1>Sickle cell disease (HBB E6V): solved mechanism chain</h1>
+ <p class="sub">Prototype of the gene-to-function disease graph. Each arrow is one causal claim with its own evidence and a solved score. Private draft, not for sharing.</p>
+ <div class="kpis" id="kpis"></div>
+</header>
+<div class="wrap">
+ <div class="card">
+  <div class="controls">
+   <label><input type="checkbox" data-k="mechanism" checked> Mechanism</label>
+   <label><input type="checkbox" data-k="modifier" checked> HbF modifier</label>
+   <label><input type="checkbox" data-k="drug" checked> Drugs</label>
+   <label><input type="checkbox" id="mainonly"> Main path only</label>
+   <button class="theme" id="theme">Theme</button>
+  </div>
+  <div class="graph"><svg id="g" viewBox="0 0 1220 640" role="img" aria-label="Sickle cell causal graph"></svg></div>
+  <div class="legend" id="legend"></div>
+ </div>
+ <aside class="card" id="panel"></aside>
+ <div class="card steps">
+  <h2>Evidence <span class="muted" id="evfilter" style="font-weight:400;font-size:13px"></span></h2>
+  <table id="evtab"><thead><tr><th>Year</th><th>Paper</th><th>Step</th><th>System</th><th>Finding</th></tr></thead><tbody></tbody></table>
+ </div>
+ <div class="card steps">
+  <h2>Every step and how solved it is</h2>
+  <table id="steps"><thead><tr><th>Step</th><th>Relation</th><th>Status</th><th>Class</th><th>Rescue</th><th>Score</th><th>Evidence</th></tr></thead><tbody></tbody></table>
+  <p class="note" id="scoring"></p>
+ </div>
+</div>
+<script>
+const D = {"schema_version": "0.2", "chain": {"id": "SCD-1", "name": "HBB E6V to sickle cell disease", "status": "solved", "disease": "MONDO:0011382", "solved_score": 0.9, "main_path": ["L1", "L2", "L3", "L5", "L6", "L8", "L9"]}, "entities": [{"id": "v", "type": "Variant", "label": "HBB c.20A>T", "sub": "p.Glu7Val (E6V), rs334", "ids": ["HGNC:4827", "dbSNP:rs334"], "lvl": 0, "x": 90, "y": 150, "drug": null, "lane": 1}, {"id": "p", "type": "GeneProductState", "label": "Hemoglobin S", "sub": "valine at beta 6, sticky patch", "ids": ["HGNC:4827"], "lvl": 1, "x": 265, "y": 150, "drug": null, "lane": 1}, {"id": "m", "type": "MolecularProcess", "label": "Deoxy-HbS polymer", "sub": "fibres form when O2 is released", "ids": [], "lvl": 2, "x": 440, "y": 150, "drug": null, "lane": 1}, {"id": "c1", "type": "CellularPhenotype", "label": "Red cells sickle", "sub": "rigid, fragile erythrocytes", "ids": ["CL:0000232", "HP:0030058"], "lvl": 3, "x": 615, "y": 110, "drug": null, "lane": 1}, {"id": "c2", "type": "CellularPhenotype", "label": "Cells stick to vessel wall", "sub": "P-selectin mediated adhesion", "ids": ["CL:0000232"], "lvl": 3, "x": 615, "y": 225, "drug": null, "lane": 2}, {"id": "ph1", "type": "Phenotype", "label": "Hemolytic anemia", "sub": "short red-cell life", "ids": ["HP:0001878"], "lvl": 4, "x": 795, "y": 95, "drug": null, "lane": 0.55}, {"id": "ph2", "type": "Phenotype", "label": "Vaso-occlusive crises", "sub": "pain, organ damage", "ids": [], "lvl": 4, "x": 795, "y": 215, "drug": null, "lane": 1.45}, {"id": "d", "type": "Disease", "label": "Sickle cell disease", "sub": "autosomal recessive", "ids": ["MONDO:0011382"], "lvl": 5, "x": 985, "y": 150, "drug": null, "lane": 1}, {"id": "gw", "type": "Variant", "label": "BCL11A enhancer variants", "sub": "GWAS hits for HbF level", "ids": ["HGNC:13221"], "lvl": 0, "x": 90, "y": 350, "mod": 1, "drug": null, "lane": 2.9}, {"id": "bcl", "type": "GeneProductState", "label": "BCL11A in red-cell precursors", "sub": "represses fetal globin", "ids": ["HGNC:13221"], "lvl": 1, "x": 265, "y": 350, "mod": 1, "drug": null, "lane": 2.9}, {"id": "hbf", "type": "MolecularEntity", "label": "Fetal hemoglobin (HbF)", "sub": "does not join the polymer", "ids": ["HGNC:4831", "HGNC:4832"], "lvl": 2, "x": 440, "y": 350, "mod": 1, "drug": null, "lane": 2.9}, {"id": "exa", "type": "Intervention", "label": "Exa-cel (Casgevy)", "sub": "CRISPR cuts BCL11A enhancer", "ids": [], "x": 265, "y": 490, "drug": "approved", "lvl": 1, "lane": 4}, {"id": "hu", "type": "Intervention", "label": "Hydroxyurea", "sub": "raises HbF", "ids": ["CHEBI:44423"], "x": 440, "y": 490, "drug": "approved", "lvl": 2, "lane": 4}, {"id": "lovo", "type": "Intervention", "label": "Lovo-cel (Lyfgenia)", "sub": "adds anti-sickling globin", "ids": [], "x": 90, "y": 490, "drug": "approved", "lvl": 1.25, "lane": -0.75}, {"id": "vox", "type": "Intervention", "label": "Voxelotor", "sub": "holds Hb in oxy state", "ids": [], "x": 615, "y": 490, "drug": "withdrawn", "lvl": 2.2, "lane": -0.75}, {"id": "criz", "type": "Intervention", "label": "Crizanlizumab", "sub": "anti-P-selectin antibody", "ids": [], "x": 795, "y": 490, "drug": "contested", "lvl": 3, "lane": 3.6}, {"id": "ox", "type": "CellularPhenotype", "label": "Oxidative stress in red cells", "sub": "low NAD redox potential", "ids": ["GO:0006979"], "drug": null, "lvl": 3, "lane": 0}, {"id": "glut", "type": "Intervention", "label": "L-glutamine (Endari)", "sub": "restores NAD redox", "ids": ["CHEBI:18050"], "drug": "approved", "lvl": 3.15, "lane": -0.75}], "links": [{"id": "L1", "s": "v", "o": "p", "pred": "causes", "dir": "altered", "status": "established", "cls": 1, "ev": ["E1", "E2"], "rescue": true, "score": 1, "kind": "mechanism"}, {"id": "L2", "s": "p", "o": "m", "pred": "causes", "dir": "up", "status": "established", "cls": 1, "ev": ["E3"], "rescue": true, "score": 0.9, "kind": "mechanism"}, {"id": "L3", "s": "m", "o": "c1", "pred": "causes", "dir": "up", "status": "established", "cls": 1, "ev": ["E3", "E4"], "rescue": true, "score": 1, "kind": "mechanism"}, {"id": "L4", "s": "c1", "o": "c2", "pred": "contributes to", "dir": "up", "status": "supported", "cls": 2, "ev": ["E14"], "rescue": false, "score": 0.45, "kind": "mechanism"}, {"id": "L5", "s": "c1", "o": "ph1", "pred": "causes", "dir": "up", "status": "established", "cls": 1, "ev": ["E4"], "rescue": true, "score": 0.9, "kind": "mechanism"}, {"id": "L6", "s": "c1", "o": "ph2", "pred": "causes", "dir": "up", "status": "established", "cls": 1, "ev": ["E4", "E10"], "rescue": true, "score": 1, "kind": "mechanism"}, {"id": "L7", "s": "c2", "o": "ph2", "pred": "contributes to", "dir": "up", "status": "supported", "cls": 2, "ev": ["E14"], "rescue": false, "score": 0.45, "kind": "mechanism"}, {"id": "L8", "s": "ph1", "o": "d", "pred": "part of", "dir": "", "status": "established", "cls": 1, "ev": ["E1"], "rescue": true, "score": 0.9, "kind": "mechanism"}, {"id": "L9", "s": "ph2", "o": "d", "pred": "part of", "dir": "", "status": "established", "cls": 1, "ev": ["E5"], "rescue": true, "score": 0.9, "kind": "mechanism"}, {"id": "L10", "s": "gw", "o": "bcl", "pred": "lowers", "dir": "down", "status": "established", "cls": 1, "ev": ["E7", "E8"], "rescue": true, "score": 1, "kind": "modifier"}, {"id": "L11", "s": "bcl", "o": "hbf", "pred": "represses", "dir": "down", "status": "established", "cls": 1, "ev": ["E6", "E8"], "rescue": true, "score": 1, "kind": "modifier"}, {"id": "L12", "s": "hbf", "o": "m", "pred": "inhibits", "dir": "down", "status": "established", "cls": 1, "ev": ["E5", "E10"], "rescue": true, "score": 1, "kind": "modifier"}, {"id": "L13", "s": "exa", "o": "bcl", "pred": "inhibits", "dir": "down", "status": "established", "cls": 1, "ev": ["E10", "E11"], "rescue": false, "score": 0.8, "kind": "drug"}, {"id": "L14", "s": "hu", "o": "hbf", "pred": "raises", "dir": "up", "status": "established", "cls": 1, "ev": ["E9"], "rescue": false, "score": 0.7, "kind": "drug"}, {"id": "L15", "s": "lovo", "o": "m", "pred": "inhibits", "dir": "down", "status": "established", "cls": 1, "ev": ["E12"], "rescue": false, "score": 0.7, "kind": "drug"}, {"id": "L16", "s": "vox", "o": "m", "pred": "inhibits", "dir": "down", "status": "contested", "cls": 2, "ev": ["E13"], "rescue": false, "score": 0.23, "kind": "drug"}, {"id": "L17", "s": "criz", "o": "c2", "pred": "inhibits", "dir": "down", "status": "contested", "cls": 2, "ev": ["E14"], "rescue": false, "score": 0.23, "kind": "drug"}, {"id": "L18", "s": "ox", "o": "c1", "pred": "contributes to", "dir": "up", "status": "supported", "cls": 3, "ev": ["E15"], "note": "Mechanism inferred; the trial measured crises, not red-cell redox.", "rescue": false, "score": 0.2, "kind": "mechanism"}, {"id": "L19", "s": "glut", "o": "ox", "pred": "inhibits", "dir": "down", "status": "supported", "cls": 3, "ev": ["E15"], "note": "Clinical benefit shown; the redox step itself was not measured in the trial.", "rescue": false, "score": 0.2, "kind": "drug"}], "evidence": [{"id": "E1", "pmid": "15395398", "cite": "Pauling et al. 1949, Science", "sys": "Hemoglobin from patients and carriers", "finding": "Sickle cell hemoglobin moves differently in an electric field from normal hemoglobin; carriers have both forms. First disease traced to a change in one protein.", "panel": "not extracted"}, {"id": "E2", "pmid": "13464827", "cite": "Ingram 1957, Nature", "sys": "Peptide fingerprinting of HbA vs HbS", "finding": "HbA and HbS differ by a single amino acid: glutamic acid replaced by valine in the beta chain.", "panel": "not extracted"}, {"id": "E3", "pmid": "4531026", "cite": "Hofrichter, Ross and Eaton 1974, PNAS", "sys": "Purified deoxy-HbS in solution", "finding": "Deoxy-HbS gels after a delay that shortens very steeply as concentration rises, explaining why cells sickle only when deoxygenated and slowed in small vessels.", "panel": "not extracted"}, {"id": "E4", "pmid": "9346488", "cite": "Paszty et al. 1997, Science", "sys": "Mice making only human HbS", "finding": "Mice with human HbS and no mouse globin develop sickled cells, hemolytic anemia and organ damage: the human variant alone is enough to cause the disease.", "panel": "not extracted"}, {"id": "E5", "pmid": "7993409", "cite": "Platt et al. 1994, NEJM", "sys": "Cohort of patients with sickle cell disease", "finding": "Higher fetal hemoglobin was associated with longer survival; acute chest syndrome and other crises predicted early death.", "panel": "not extracted"}, {"id": "E6", "pmid": "19056937", "cite": "Sankaran et al. 2008, Science", "sys": "Human erythroid progenitors", "finding": "BCL11A represses fetal globin; knocking it down raises fetal hemoglobin.", "panel": "not extracted"}, {"id": "E7", "pmid": "18245381", "cite": "Uda et al. 2008, PNAS", "sys": "GWAS, Sardinian cohort", "finding": "Common variants in BCL11A are associated with persistent fetal hemoglobin and milder beta-hemoglobin disorders.", "panel": "not extracted"}, {"id": "E8", "pmid": "24115442", "cite": "Bauer et al. 2013, Science", "sys": "Human and mouse erythroid cells, genome editing", "finding": "The HbF-associated variants sit in an erythroid-only enhancer of BCL11A; deleting it lowers BCL11A and raises HbF in red-cell precursors only.", "panel": "not extracted"}, {"id": "E9", "pmid": "7715639", "cite": "Charache et al. 1995, NEJM", "sys": "Randomised placebo-controlled trial in adults", "finding": "Hydroxyurea lowered the rate of painful crises, acute chest syndrome and transfusions compared with placebo.", "panel": "not extracted"}, {"id": "E10", "pmid": "33283989", "cite": "Frangoul et al. 2021, NEJM", "sys": "First patients given CRISPR-edited stem cells", "finding": "Editing the BCL11A erythroid enhancer raised HbF and pancellular expression, and vaso-occlusive episodes stopped.", "panel": "not extracted"}, {"id": "E11", "pmid": "38661449", "cite": "Frangoul et al. 2024, NEJM", "sys": "Phase 3, severe sickle cell disease", "finding": "Most treated patients were free of vaso-occlusive crises for at least 12 months, with sustained high HbF.", "panel": "not extracted"}, {"id": "E12", "pmid": "34898139", "cite": "Kanter et al. 2022, NEJM", "sys": "Lentiviral gene therapy trial", "finding": "Cells made anti-sickling HbA-T87Q, hemolysis fell, and severe vaso-occlusive events resolved.", "panel": "not extracted"}, {"id": "E13", "pmid": "31199090", "cite": "Vichinsky et al. 2019, NEJM", "sys": "Phase 3 randomised trial", "finding": "Voxelotor raised hemoglobin and lowered hemolysis markers. Withdrawn worldwide in 2024 after excess deaths and crises in later studies.", "panel": "not extracted"}, {"id": "E14", "pmid": "27959701", "cite": "Ataga et al. 2017, NEJM", "sys": "Phase 2 randomised trial", "finding": "Blocking P-selectin lowered the annual rate of pain crises. A later phase 3 trial did not confirm this, and the EU authorisation was revoked in 2023.", "panel": "not extracted"}, {"id": "E15", "pmid": "30021096", "cite": "Niihara et al. 2018, NEJM", "sys": "Phase 3 randomised trial", "finding": "Oral L-glutamine lowered the number of pain crises and hospitalisations compared with placebo over 48 weeks.", "panel": "not extracted"}], "scoring": "score = class base (1: 0.7, 2: 0.45, 3: 0.2) + 0.1 if 2+ independent findings + 0.2 if a human rescue reverses it; halved if contested; capped at 1. Chain score = weakest link on the main path."};
+const E = Object.fromEntries(D.entities.map(e=>[e.id,e]));
+const V = Object.fromEntries(D.evidence.map(e=>[e.id,e]));
+const L = Object.fromEntries(D.links.map(l=>[l.id,l]));
+const typeColor = {Variant:'--variant',GeneProductState:'--protein',MolecularProcess:'--molecular',MolecularEntity:'--molecular',CellularPhenotype:'--cell',Phenotype:'--pheno',Disease:'--disease',Intervention:'--drug'};
+const typeName = {Variant:'Variant',GeneProductState:'Gene product state',MolecularProcess:'Molecular process',MolecularEntity:'Molecular entity',CellularPhenotype:'Cellular phenotype',Phenotype:'Phenotype',Disease:'Disease',Intervention:'Intervention'};
+const kindColor = {mechanism:'--mech',modifier:'--mod',drug:'--drugedge'};
+const NW=158,NH=50, X=l=>24+l*198, Y=r=>60+(r+0.85)*98;
+const svg=document.getElementById('g'), NS='http://www.w3.org/2000/svg';
+const el=(t,a={},p=svg)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);p.appendChild(n);return n};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const inhib=p=>/inhibit|repress|lower/.test(p);
+const main=new Set(D.chain.main_path);
+let sel=null;
+
+function draw(){
+ svg.innerHTML='';
+ const defs=el('defs');
+ for(const k of ['mech','mod','drugedge','sel']){
+  const m=el('marker',{id:'a-'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);
+  el('path',{d:'M0,0L10,5L0,10z',fill:css('--'+k)},m);
+  const b=el('marker',{id:'b-'+k,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:8,markerHeight:8,orient:'auto'},defs);
+  el('path',{d:'M8,0L8,10',stroke:css('--'+k),'stroke-width':3},b);
+ }
+ ['Variant','Protein','Molecular','Cellular','Phenotype','Disease'].forEach((h,i)=>{const t=el('text',{x:X(i)+NW/2,y:22,'text-anchor':'middle',class:'colhead'});t.textContent=h});
+ const show=Object.fromEntries([...document.querySelectorAll('[data-k]')].map(c=>[c.dataset.k,c.checked]));
+ const mo=document.getElementById('mainonly').checked;
+ const vis=l=>show[l.kind]&&(!mo||main.has(l.id));
+ const visNodes=new Set();D.links.filter(vis).forEach(l=>{visNodes.add(l.s);visNodes.add(l.o)});
+ const eg=el('g');
+ for(const l of D.links){ if(!vis(l))continue;
+  const a=E[l.s],b=E[l.o];
+  let x1=X(a.lvl)+NW/2,y1=Y(a.lane)+NH/2,x2=X(b.lvl)+NW/2,y2=Y(b.lane)+NH/2;
+  // anchor on box edges
+  const clip=(x,y,tx,ty)=>{const dx=tx-x,dy=ty-y;const s=Math.min(Math.abs((NW/2+4)/(dx||1e-9)),Math.abs((NH/2+4)/(dy||1e-9)));return [x+dx*s,y+dy*s]};
+  [x1,y1]=clip(x1,y1,x2,y2);[x2,y2]=clip(x2,y2,x1,y1);
+  const mx=(x1+x2)/2,my=(y1+y2)/2, bend=(a.lane!==b.lane&&a.lvl!==b.lvl)?0:(a.lvl===b.lvl?0:0);
+  const d=`M${x1},${y1}L${x2},${y2}`;
+  const g=el('g',{class:'edge'+(sel&&sel.id===l.id?' selected':''),'data-id':l.id},eg);
+  const k=kindColor[l.kind].slice(2), mk=(sel&&sel.id===l.id)?'sel':k;
+  el('path',{class:'vis',d,stroke:css(sel&&sel.id===l.id?'--sel':kindColor[l.kind]),'stroke-width':1+l.score*3.2,
+   'stroke-dasharray':l.status==='contested'?'6 5':(l.cls===3?'2 4':''),'marker-end':`url(#${inhib(l.pred)?'b':'a'}-${mk})`},g);
+  el('path',{class:'hit',d},g);
+  const p=el('g',{class:'pill'},g);
+  el('rect',{x:mx-17,y:my-9,width:34,height:18,rx:9},p);
+  const t=el('text',{x:mx,y:my+3.5,'text-anchor':'middle'},p);t.textContent=l.score.toFixed(2);
+  g.onclick=()=>select('link',l.id);
+ }
+ for(const e of D.entities){ if(!visNodes.has(e.id))continue;
+  const g=el('g',{class:'node'+(sel&&sel.id===e.id?' selected':''),transform:`translate(${X(e.lvl)},${Y(e.lane)})`});
+  const c=css(typeColor[e.type]);
+  el('rect',{width:NW,height:NH,rx:8,fill:`color-mix(in srgb, ${c} 14%, ${css('--panel')})`,stroke:c,'stroke-dasharray':e.drug==='withdrawn'||e.drug==='contested'?'5 4':''},g);
+  const t1=el('text',{x:10,y:20,class:'t1'},g);t1.textContent=e.label;
+  const t2=el('text',{x:10,y:37,class:'t2'},g);t2.textContent=(e.drug&&e.drug!=='approved'?e.drug+' · ':'')+e.sub;
+  g.onclick=()=>select('node',e.id);
+ }
+ if(sel){ // dim unrelated
+  const rel=new Set();
+  if(sel.t==='link'){rel.add(sel.id);rel.add(L[sel.id].s);rel.add(L[sel.id].o)}
+  else{rel.add(sel.id);D.links.forEach(l=>{if(l.s===sel.id||l.o===sel.id){rel.add(l.id);rel.add(l.s);rel.add(l.o)}})}
+  svg.querySelectorAll('.edge').forEach(n=>{if(!rel.has(n.dataset.id))n.classList.add('dim')});
+  svg.querySelectorAll('.node').forEach((n,i)=>{});
+  D.entities.filter(e=>visNodes.has(e.id)).forEach((e,i)=>{if(!rel.has(e.id))svg.querySelectorAll('.node')[i].classList.add('dim')});
+ }
+}
+
+const pm=id=>`<a href="https://pubmed.ncbi.nlm.nih.gov/${id}/" target="_blank" rel="noopener">PMID ${id}</a>`;
+function evHTML(ids){return ids.map(i=>{const v=V[i];return `<div class="ev"><b>${v.cite}</b> · ${pm(v.pmid)}<br><span class="muted">${v.sys} · panel: ${v.panel}</span><div>${v.finding}</div></div>`}).join('')}
+function linkHTML(l){
+ const a=E[l.s],b=E[l.o];
+ const base={1:0.7,2:0.45,3:0.2}[l.cls];
+ return `<h2>${a.label} → ${b.label}</h2>
+ <div><span class="tag">${l.pred}</span>${l.dir?`<span class="tag">object ${l.dir}</span>`:''}<span class="tag">${l.status}</span><span class="tag">class ${l.cls}</span><span class="tag">${l.kind}</span>${main.has(l.id)?'<span class="tag">main path</span>':''}</div>
+ <div class="muted" style="margin-top:6px">Solved score ${l.score.toFixed(2)}</div><div class="bar"><i style="width:${l.score*100}%"></i></div>
+ <div class="muted">class ${l.cls} base ${base} ${l.ev.length>=2?'+ 0.1 replication ':''}${l.rescue?'+ 0.2 human rescue ':''}${l.status==='contested'?'× 0.5 contested':''}</div>
+ ${l.note?`<p>${l.note}</p>`:''}
+ <h2 style="margin-top:12px">Evidence (${l.ev.length})</h2>${evHTML(l.ev)}`;
+}
+function nodeHTML(e){
+ const io=D.links.filter(l=>l.s===e.id||l.o===e.id);
+ return `<h2>${e.label}</h2><div class="muted">${typeName[e.type]}${e.drug?' · '+e.drug:''}</div><p>${e.sub}</p>
+ <div>${(e.ids||[]).map(i=>`<span class="tag">${i}</span>`).join('')||'<span class="muted">no ontology id yet</span>'}</div>
+ <h2 style="margin-top:12px">Links</h2><table>${io.map(l=>`<tr class="row" data-l="${l.id}"><td>${l.s===e.id?'→ '+E[l.o].label:'← '+E[l.s].label}</td><td>${l.pred}</td><td>${l.score.toFixed(2)}</td></tr>`).join('')}</table>`;
+}
+function intro(){
+ return `<h2>How to read this</h2><p class="muted">Click any box or arrow. Arrows point from cause to effect; a flat bar end means the source lowers or blocks the target. Line width and the number on each arrow are the solved score. Dashed lines are contested (long dash) or class 3 evidence (dots).</p>
+ <p>The main path, variant to disease, scores <b>${D.chain.solved_score.toFixed(2)}</b> at its weakest link. Every main-path step has class 1 evidence and a human rescue: gene therapies that remove the polymer stop the crises.</p>
+ <p class="muted">The weak spots are off the main path: red-cell adhesion (crizanlizumab, whose phase 3 failed), voxelotor (withdrawn 2024) and the L-glutamine redox step, where a trial shows benefit but the mechanism was not measured.</p>`;
+}
+const yearOf=v=>v.year||((String(v.cite||'').match(/\b(1[89]\d\d|20\d\d)\b/)||[])[1])||'';
+function evRows(){
+ let links=D.links, label=null;
+ if(sel&&sel.t==='link'){links=[L[sel.id]];label=E[L[sel.id].s].label+' → '+E[L[sel.id].o].label}
+ else if(sel){links=D.links.filter(l=>l.s===sel.id||l.o===sel.id);label=E[sel.id].label}
+ const rows=[];links.forEach(l=>l.ev.forEach(i=>rows.push({l,v:V[i]})));
+ rows.sort((a,b)=>yearOf(a.v)-yearOf(b.v));
+ document.querySelector('#evtab tbody').innerHTML=rows.map(({l,v})=>`<tr class="row" data-l="${l.id}"><td><b>${yearOf(v)}</b></td><td>${v.cite}<br>${pm(v.pmid)}</td><td>${E[l.s].label} → ${E[l.o].label}</td><td class="muted">${v.sys}</td><td>${v.finding}</td></tr>`).join('');
+ document.getElementById('evfilter').innerHTML=label?`· ${rows.length} rows for <b>${label}</b> · <a href="#" id="evall">show all</a>`:`· all ${rows.length} rows, oldest first`;
+ const a=document.getElementById('evall');if(a)a.onclick=e=>{e.preventDefault();sel=null;document.getElementById('panel').innerHTML=intro();draw();evRows()};
+ document.querySelectorAll('#evtab tr.row').forEach(r=>r.onclick=e=>{if(e.target.tagName!=='A')select('link',r.dataset.l)});
+}
+function select(t,id){
+ sel=(sel&&sel.id===id)?null:{t,id};
+ document.getElementById('panel').innerHTML=!sel?intro():(t==='link'?linkHTML(L[id]):nodeHTML(E[id]));
+ document.querySelectorAll('#panel tr.row').forEach(r=>r.onclick=()=>select('link',r.dataset.l));
+ draw();evRows();
+}
+function steps(){
+ const order=['mechanism','modifier','drug'];
+ const rows=[...D.links].sort((a,b)=>(order.indexOf(a.kind)-order.indexOf(b.kind))||(main.has(b.id)-main.has(a.id)));
+ document.querySelector('#steps tbody').innerHTML=rows.map(l=>`<tr class="row" data-l="${l.id}"><td><b>${E[l.s].label}</b> → ${E[l.o].label}</td><td>${l.pred}${l.dir?' ('+l.dir+')':''}</td><td>${l.status}</td><td>${l.cls}</td><td>${l.rescue?'yes':''}</td><td style="min-width:90px">${l.score.toFixed(2)}<div class="bar" style="margin:2px 0"><i style="width:${l.score*100}%"></i></div></td><td>${l.ev.map(i=>pm(V[i].pmid)).join(', ')}</td></tr>`).join('');
+ document.querySelectorAll('#steps tr.row').forEach(r=>r.onclick=e=>{if(e.target.tagName!=='A'){select('link',r.dataset.l);window.scrollTo({top:0,behavior:'smooth'})}});
+ document.getElementById('scoring').textContent='Scoring: '+D.scoring+' Draft rule, to be replaced by the computed support score in the design doc.';
+}
+function kpis(){
+ const k=[[D.chain.solved_score.toFixed(2),'chain solved score'],[D.entities.length,'entities'],[D.links.length,'causal links'],[D.evidence.length,'evidence papers'],[D.entities.filter(e=>e.drug==='approved').length,'approved therapies']];
+ document.getElementById('kpis').innerHTML=k.map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+ const lg=[['Variant','--variant'],['Gene product','--protein'],['Molecular','--molecular'],['Cellular','--cell'],['Phenotype','--pheno'],['Disease','--disease'],['Intervention','--drug']];
+ document.getElementById('legend').innerHTML=lg.map(([n,v])=>`<span><i class="sw" style="background:var(${v})"></i>${n}</span>`).join('')+'<span>→ causes / raises</span><span>⊣ lowers / blocks</span><span>- - contested</span><span>··· class 3</span>';
+}
+document.querySelectorAll('.controls input').forEach(c=>c.onchange=draw);
+document.getElementById('theme').onclick=()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';draw()};
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+kpis();steps();evRows();document.getElementById('panel').innerHTML=intro();draw();
+</script>
+</body>
+</html>

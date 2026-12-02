@@ -1,0 +1,779 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0007103",
+  "label": "Hereditary transthyretin amyloidosis (ATTRv)",
+  "inheritance": "AD",
+  "chain_id": "ATTRv-1",
+  "note": "Gain of toxic function: the variant protein is made normally but misfolds. Wild-type ATTR (ATTRwt) cardiomyopathy is the same chain without the variant node. All TTR-lowering agents act by cutting hepatic synthesis, so they are wired to the circulating destabilised tetramer node."
+ },
+ "build": {
+  "started": "2026-12-01T18:47:32Z",
+  "finished": "2026-12-01T18:57:17Z",
+  "minutes": 9.8,
+  "note": "Gain-of-toxic-function test of the v0.6 rule: therapies remove the toxic protein rather than restore a lost one."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "TTR V30M / V122I (p.Val50Met / p.Val142Ile)",
+   "xref": [
+    "HGNC:12405",
+    "dbSNP:rs28933979",
+    "dbSNP:rs76992529"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal dominant, heterozygous; gain of toxic function"
+   }
+  },
+  {
+   "id": "n_tet",
+   "kind": "protein",
+   "label": "Destabilised TTR tetramer in plasma",
+   "xref": [
+    "HGNC:12405"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "tissue": "plasma; made in liver"
+   }
+  },
+  {
+   "id": "n_mono",
+   "kind": "protein",
+   "label": "Misfolded TTR monomer",
+   "xref": [
+    "HGNC:12405"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "note": "tetramer dissociation is rate limiting"
+   }
+  },
+  {
+   "id": "n_fib",
+   "kind": "process",
+   "label": "ATTR amyloid fibril deposits in nerve and myocardium",
+   "xref": [],
+   "scale": "molecular",
+   "state": {
+    "property": "aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "peripheral nerve, heart, GI tract"
+   }
+  },
+  {
+   "id": "n_nerve",
+   "kind": "cell",
+   "label": "Loss of small and large myelinated nerve fibres",
+   "xref": [
+    "CL:0000101"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "peripheral and autonomic nerve"
+   }
+  },
+  {
+   "id": "n_pn",
+   "kind": "phenotype",
+   "label": "Sensorimotor and autonomic polyneuropathy",
+   "xref": [
+    "HP:0007141"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_cminj",
+   "kind": "cell",
+   "label": "Cardiomyocyte injury and myocardial stiffening",
+   "xref": [
+    "CL:0000746"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "myocardium"
+   }
+  },
+  {
+   "id": "n_cm",
+   "kind": "phenotype",
+   "label": "Restrictive cardiomyopathy and heart failure",
+   "xref": [
+    "HP:0001723"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_dis",
+   "kind": "disease",
+   "label": "Hereditary transthyretin amyloidosis (ATTRv)",
+   "xref": [
+    "MONDO:0007103"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_tet",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3",
+    "ev17"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_tet",
+   "target": "n_mono",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev4",
+    "ev6",
+    "ev18"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_mono",
+   "target": "n_fib",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev4",
+    "ev5",
+    "ev12",
+    "ev13",
+    "ev14",
+    "ev6"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_fib",
+   "target": "n_nerve",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev15",
+    "ev16",
+    "ev7",
+    "ev8",
+    "ev6"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_nerve",
+   "target": "n_pn",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev16",
+    "ev15",
+    "ev7",
+    "ev8",
+    "ev10",
+    "ev18"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_pn",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev6",
+    "ev7"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_fib",
+   "target": "n_cminj",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev14",
+    "ev13",
+    "ev9",
+    "ev11",
+    "ev12",
+    "ev19"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_cminj",
+   "target": "n_cm",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev17",
+    "ev9",
+    "ev11",
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_cm",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev6",
+    "ev9"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_taf",
+   "label": "Tafamidis",
+   "modality": "chaperone",
+   "acts_on": "n_tet",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "EMA 2011 (ATTR-PN), FDA 2019 (ATTR-CM)",
+   "note": "kinetic stabiliser of the tetramer; both trials slow rather than reverse",
+   "evidence": [
+    "ev9",
+    "ev10"
+   ]
+  },
+  {
+   "id": "t_pat",
+   "label": "Patisiran",
+   "modality": "sirna",
+   "acts_on": "n_tet",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2018",
+   "note": "lowers hepatic TTR synthesis, so the destabilised tetramer pool falls",
+   "evidence": [
+    "ev7",
+    "ev13"
+   ]
+  },
+  {
+   "id": "t_vut",
+   "label": "Vutrisiran",
+   "modality": "sirna",
+   "acts_on": "n_tet",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2022 (ATTR-PN), FDA 2025 (ATTR-CM)",
+   "note": null,
+   "evidence": [
+    "ev11"
+   ]
+  },
+  {
+   "id": "t_ino",
+   "label": "Inotersen",
+   "modality": "aso",
+   "acts_on": "n_tet",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2018",
+   "note": null,
+   "evidence": [
+    "ev8"
+   ]
+  },
+  {
+   "id": "t_nex",
+   "label": "Nexiguran ziclumeran (nex-z, NTLA-2001)",
+   "modality": "gene_editing",
+   "acts_on": "n_tet",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "single-dose in vivo CRISPR-Cas9 knockout of TTR in the liver",
+   "evidence": [
+    "ev12"
+   ]
+  },
+  {
+   "id": "t_oltx",
+   "label": "Liver transplantation",
+   "modality": "cell_therapy",
+   "acts_on": "n_tet",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "standard of care from 1990",
+   "note": "historical; replaces the organ making variant TTR",
+   "evidence": [
+    "ev18"
+   ]
+  },
+  {
+   "id": "t_cor",
+   "label": "Coramitug (anti-misfolded-TTR antibody)",
+   "modality": "antibody",
+   "acts_on": "n_fib",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "the only agent acting on deposited amyloid rather than on TTR supply",
+   "evidence": [
+    "ev19"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "6736244",
+   "cite": "Saraiva 1984 J Clin Invest",
+   "year": "1984",
+   "design": "biochemical",
+   "perturbation": "natural variant TTR vs normal TTR (peptide mapping)",
+   "system": {
+    "species": "human",
+    "model": "amyloid fibril protein from patient tissue"
+   },
+   "readout": "tryptic peptide maps and microsequence",
+   "agrees": true,
+   "summary": "The amyloid fibril protein of FAP is TTR carrying a single amino-acid substitution.",
+   "source_text": "abstract",
+   "quote": "comparative tryptic peptide maps showed the presence of a single aberrant tryptic peptide (peptide 4, residues 22-34) in AFp as compared with TTR",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "6311926",
+   "cite": "Saraiva 1983 J Lab Clin Med",
+   "year": "1983",
+   "design": "patient_observation",
+   "perturbation": "FAP patients vs geographic controls (variant carriers)",
+   "system": {
+    "species": "human",
+    "model": "patient plasma"
+   },
+   "readout": "plasma TTR concentration and TTR characterisation",
+   "agrees": true,
+   "summary": "Carriers of the FAP variant have abnormal TTR metabolism and reduced plasma TTR.",
+   "source_text": "abstract",
+   "quote": "Significantly reduced (p less than 0.005) levels of TTR were found in patients with FAP.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "11752443",
+   "cite": "Jiang 2001 PNAS",
+   "year": "2001",
+   "design": "biochemical",
+   "perturbation": "V122I substitution introduced into recombinant TTR",
+   "system": {
+    "species": "human",
+    "model": "purified recombinant protein"
+   },
+   "readout": "tetramer stability and dissociation kinetics",
+   "agrees": true,
+   "summary": "The V122I variant lowers tetramer stability and speeds the rate-limiting dissociation to monomer.",
+   "source_text": "abstract",
+   "quote": "The substitution shifts the tetramer-folded monomer equilibrium toward monomer (lowers tetramer stability) and lowers the kinetic barrier associated with rate-limiting tetramer dissociation",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "22645360",
+   "cite": "Bulawa 2012 PNAS",
+   "year": "2012",
+   "design": "biochemical",
+   "perturbation": "tafamidis binding to the thyroxine sites of the tetramer",
+   "system": {
+    "species": "human",
+    "model": "purified TTR, patient-derived variants, crystallography"
+   },
+   "readout": "tetramer dissociation and fibril formation",
+   "agrees": true,
+   "summary": "Kinetic stabilisation of the tetramer by tafamidis blocks dissociation, monomer misfolding and fibril formation.",
+   "source_text": "abstract",
+   "quote": "Mutations within TTR that cause autosomal dominant forms of disease facilitate tetramer dissociation, monomer misfolding, and aggregation",
+   "figure_panel": null,
+   "perturbed_node": "n_tet"
+  },
+  {
+   "id": "ev5",
+   "pmid": "35393947",
+   "cite": "Gao 2022 JCI Insight",
+   "year": "2022",
+   "design": "biochemical",
+   "perturbation": "engineered multimeric TTR seeds added to monomer, dimer and tetramer pools",
+   "system": {
+    "species": "human",
+    "model": "recombinant TTR plus injection into mice"
+   },
+   "readout": "oligomer growth and tissue deposition",
+   "agrees": true,
+   "summary": "Seeds nucleate TTR monomers specifically, and injected multimers form TTR deposits in heart and kidney.",
+   "source_text": "abstract",
+   "quote": "these multimer seeds rapidly nucleated TTR monomers into larger complexes, while having less effect on dimers and tetramers",
+   "figure_panel": null,
+   "perturbed_node": "n_mono"
+  },
+  {
+   "id": "ev6",
+   "pmid": "36795354",
+   "cite": "Ioannou 2023 BioDrugs",
+   "year": "2023",
+   "design": "review",
+   "perturbation": "none (review of TTR-lowering and editing strategies)",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "consensus mechanism and therapeutic landscape",
+   "agrees": true,
+   "summary": "Review statement of the accepted chain: misfolded TTR forms fibrils that deposit in nerve and heart.",
+   "source_text": "abstract",
+   "quote": "TTR can misfold into pathogenic ATTR amyloid fibrils that deposit in the nerves and heart, causing a progressive and debilitating polyneuropathy (PN) and life-threatening cardiomyopathy (CM)",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev7",
+   "pmid": "29972753",
+   "cite": "Adams 2018 NEJM (APOLLO)",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "patisiran siRNA knockdown of hepatic TTR",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled trial, 225 patients"
+   },
+   "readout": "mNIS+7 neuropathy score at 18 months",
+   "agrees": true,
+   "summary": "Lowering TTR improved neuropathy below baseline, not merely slowed it.",
+   "source_text": "abstract",
+   "quote": "In this trial, patisiran improved multiple clinical manifestations of hereditary transthyretin amyloidosis.",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev8",
+   "pmid": "29972757",
+   "cite": "Benson 2018 NEJM (NEURO-TTR)",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "inotersen antisense knockdown of hepatic TTR",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled trial, 172 patients"
+   },
+   "readout": "mNIS+7 and Norfolk QOL-DN",
+   "agrees": true,
+   "summary": "Antisense lowering of TTR improved the course of the neuropathy.",
+   "source_text": "abstract",
+   "quote": "Inotersen improved the course of neurologic disease and quality of life in patients with hereditary transthyretin amyloidosis.",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev9",
+   "pmid": "30145929",
+   "cite": "Maurer 2018 NEJM (ATTR-ACT)",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "tafamidis stabilisation of the circulating tetramer",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled trial, 441 patients"
+   },
+   "readout": "mortality, CV hospitalisation, 6-minute walk",
+   "agrees": true,
+   "summary": "Stabilising the tetramer cut mortality and hospitalisation and slowed functional decline in ATTR cardiomyopathy.",
+   "source_text": "abstract",
+   "quote": "tafamidis was associated with reductions in all-cause mortality and cardiovascular-related hospitalizations and reduced the decline in functional capacity",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev10",
+   "pmid": "22843282",
+   "cite": "Coelho 2012 Neurology",
+   "year": "2012",
+   "design": "clinical_trial",
+   "perturbation": "tafamidis 20 mg vs placebo in V30M carriers",
+   "system": {
+    "species": "human",
+    "model": "randomised double-blind trial, early-stage V30M FAP"
+   },
+   "readout": "TTR stabilisation and NIS-LL",
+   "agrees": true,
+   "summary": "Tafamidis stabilised TTR in 98% of patients and reduced worsening of neurologic variables.",
+   "source_text": "abstract",
+   "quote": "supporting the hypothesis that preventing TTR dissociation can delay peripheral neurologic impairment",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev11",
+   "pmid": "39213194",
+   "cite": "Fontana 2025 NEJM (HELIOS-B)",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "vutrisiran siRNA knockdown of hepatic TTR",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled trial, 655 patients"
+   },
+   "readout": "death and recurrent cardiovascular events",
+   "agrees": true,
+   "summary": "TTR knockdown lowered death and cardiovascular events in ATTR cardiomyopathy.",
+   "source_text": "abstract",
+   "quote": "treatment with vutrisiran led to a lower risk of death from any cause and cardiovascular events than placebo and preserved functional capacity",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev12",
+   "pmid": "39555828",
+   "cite": "Fontana 2024 NEJM (nex-z)",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "single-dose CRISPR-Cas9 knockout of TTR in liver",
+   "system": {
+    "species": "human",
+    "model": "phase 1 open-label trial, 36 patients"
+   },
+   "readout": "serum TTR level, NT-proBNP, troponin, NYHA class",
+   "agrees": true,
+   "summary": "In vivo gene editing removed about 90% of circulating TTR, correcting the source state.",
+   "source_text": "abstract",
+   "quote": "The mean percent change from baseline in the serum TTR level was -89% (95% confidence interval [CI], -92 to -87) at 28 days and -90%",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev13",
+   "pmid": "33129740",
+   "cite": "Fontana 2021 JACC Cardiovasc Imaging",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "patisiran TTR knockdown in ATTR-CM patients (86% median knockdown)",
+   "system": {
+    "species": "human",
+    "model": "treated patient cohort vs matched untreated"
+   },
+   "readout": "CMR extracellular volume, bone scintigraphy, NT-proBNP",
+   "agrees": true,
+   "summary": "Knocking down TTR made existing cardiac amyloid regress and NT-proBNP fall.",
+   "source_text": "abstract",
+   "quote": "Reductions in ECV by cardiac magnetic resonance provided evidence for ATTR cardiac amyloid regression in a proportion of patients receiving patisiran.",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev14",
+   "pmid": "1992765",
+   "cite": "Yi 1991 Am J Pathol",
+   "year": "1991",
+   "design": "model_genetic",
+   "perturbation": "transgenic introduction of the human mutant TTR Met30 gene",
+   "system": {
+    "species": "mouse",
+    "model": "transgenic mice"
+   },
+   "readout": "amyloid deposition and its composition",
+   "agrees": true,
+   "summary": "Human variant TTR expressed in mice deposits as amyloid in heart, gut and kidney as in FAP.",
+   "source_text": "abstract",
+   "quote": "These results clearly indicate that human variant TTR produced in transgenic mice deposits is a major component of amyloid fibrils in various organs and tissues.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev15",
+   "pmid": "29423915",
+   "cite": "Kan 2018 Neuropathol Appl Neurobiol",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "knock-in of human TTR A97S replacing one mouse Ttr allele",
+   "system": {
+    "species": "mouse",
+    "model": "hTTRA97S knock-in vs hTTRwt knock-in mice"
+   },
+   "readout": "intraepidermal and sural nerve fibre density, nerve conduction, behaviour",
+   "agrees": true,
+   "summary": "Amyloidogenic TTR knock-in mice lose sensory nerve fibres and develop allodynia.",
+   "source_text": "abstract",
+   "quote": "ageing hTTRA97S mice showed small fibre neuropathy with decreased intraepidermal nerve fibre density and behavioural signs of mechanical allodynia",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev16",
+   "pmid": "32954271",
+   "cite": "Fernandes 2019 Brain Commun",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (sural nerve biopsies, carriers vs patients vs controls)",
+   "system": {
+    "species": "human",
+    "model": "98 patients, 37 asymptomatic V30M carriers, 31 controls"
+   },
+   "readout": "nerve fibre morphometry and amyloid deposition",
+   "agrees": true,
+   "summary": "Nerve amyloid tracks fibre loss and predicts earlier symptom onset in carriers.",
+   "source_text": "abstract",
+   "quote": "asymptomatic carriers with amyloid deposition already present in sural nerve biopsies developed symptoms earlier than those with no amyloid",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev17",
+   "pmid": "35377943",
+   "cite": "Parcha 2022 JAMA",
+   "year": "2022",
+   "design": "human_genetics",
+   "perturbation": "TTR Val122Ile genotype, 232 carriers vs 7282 noncarriers",
+   "system": {
+    "species": "human",
+    "model": "REGARDS population cohort of 7514 Black adults"
+   },
+   "readout": "incident heart failure over 11 years",
+   "agrees": true,
+   "summary": "Carrying Val122Ile raises incident heart failure 2.4-fold.",
+   "source_text": "abstract",
+   "quote": "being a carrier of the TTR Val122Ile variant was significantly associated with an increased risk of heart failure",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev18",
+   "pmid": "1685359",
+   "cite": "Holmgren 1991 Clin Genet",
+   "year": "1991",
+   "design": "rescue",
+   "perturbation": "liver transplantation removing the source of variant TTR",
+   "system": {
+    "species": "human",
+    "model": "two FAP met30 patients"
+   },
+   "readout": "circulating variant TTR, amyloid load, neuropathy progression",
+   "agrees": true,
+   "summary": "After liver transplant only normal TTR circulated and the neuropathy stopped progressing, though amyloid had not cleared at 6 months.",
+   "source_text": "abstract",
+   "quote": "After liver transplantation in two patients with severe symptomatic FAP, only normal TTR was detectable in circulation.",
+   "figure_panel": null,
+   "perturbed_node": "n_tet",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev19",
+   "pmid": "41212997",
+   "cite": "Fontana 2026 Circulation (coramitug)",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "coramitug antibody targeting misfolded TTR to clear existing amyloid deposits",
+   "system": {
+    "species": "human",
+    "model": "phase 2 randomised placebo-controlled trial, 104 patients"
+   },
+   "readout": "NT-proBNP and 6-minute walk at 52 weeks",
+   "agrees": true,
+   "summary": "Antibody clearance of deposited TTR amyloid cut NT-proBNP by 48%, though walk distance did not change.",
+   "source_text": "abstract",
+   "quote": "resulted in a statistically significant reduction in NT-proBNP, a validated marker of disease progression, with no statistically significant effect on 6-minute walk test within 52 weeks",
+   "figure_panel": null,
+   "perturbed_node": "n_fib",
+   "effect": "attenuates"
+  }
+ ]
+}

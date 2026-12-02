@@ -1,0 +1,881 @@
+{
+ "schema_version": "0.2",
+ "chain": {
+  "id": "FH-1",
+  "name": "LDLR loss of function to familial hypercholesterolemia"
+ },
+ "disease": {
+  "id": "MONDO:0005439",
+  "label": "Familial hypercholesterolemia",
+  "inheritance": "AD"
+ },
+ "build": {
+  "started": "2026-12-01T16:24:09Z",
+  "finished": "2026-12-01T16:29:15Z",
+  "minutes": 5
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "LDLR loss-of-function variants",
+   "xref": [
+    "HGNC:6547"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_ldlr",
+   "kind": "protein",
+   "label": "LDL receptors on liver cells",
+   "xref": [
+    "HGNC:6547"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000182"
+   }
+  },
+  {
+   "id": "n_clear",
+   "kind": "process",
+   "label": "LDL uptake and clearance",
+   "xref": [
+    "GO:0034383"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000182"
+   }
+  },
+  {
+   "id": "n_ldl",
+   "kind": "metabolite",
+   "label": "Plasma LDL cholesterol",
+   "xref": [
+    "HP:0003141"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma"
+   }
+  },
+  {
+   "id": "n_foam",
+   "kind": "cell",
+   "label": "Foam cells in artery wall",
+   "xref": [
+    "CL:0000891"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "arterial intima"
+   }
+  },
+  {
+   "id": "n_ath",
+   "kind": "tissue",
+   "label": "Atherosclerotic plaque",
+   "xref": [
+    "HP:0002621"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "artery"
+   }
+  },
+  {
+   "id": "n_xan",
+   "kind": "phenotype",
+   "label": "Tendon and skin xanthomas",
+   "xref": [
+    "HP:0010874"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_chd",
+   "kind": "phenotype",
+   "label": "Premature coronary heart disease",
+   "xref": [],
+   "scale": "organism",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_dis",
+   "kind": "disease",
+   "label": "Familial hypercholesterolemia",
+   "xref": [
+    "MONDO:0005439"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_apob_var",
+   "kind": "variant",
+   "label": "APOB variants (e.g. R3527Q)",
+   "xref": [
+    "HGNC:603"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_apob",
+   "kind": "protein",
+   "label": "ApoB-100 binding to LDLR",
+   "xref": [
+    "HGNC:603"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "plasma"
+   }
+  },
+  {
+   "id": "n_pcsk9_var",
+   "kind": "variant",
+   "label": "PCSK9 variants",
+   "xref": [
+    "HGNC:20001"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_pcsk9",
+   "kind": "protein",
+   "label": "PCSK9 activity",
+   "xref": [
+    "HGNC:20001"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma"
+   }
+  },
+  {
+   "id": "n_angptl3",
+   "kind": "protein",
+   "label": "ANGPTL3 activity",
+   "xref": [],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_ldlr",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev2",
+    "ev3",
+    "ev5",
+    "ev6"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_ldlr",
+   "target": "n_clear",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev4",
+    "ev6",
+    "ev7"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_clear",
+   "target": "n_ldl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev6",
+    "ev7",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_ldl",
+   "target": "n_foam",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_foam",
+   "target": "n_ath",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_ldl",
+   "target": "n_ath",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev11",
+    "ev10"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_ath",
+   "target": "n_chd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev11",
+    "ev13",
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_ldl",
+   "target": "n_xan",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_chd",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev9",
+    "ev20"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_xan",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e11",
+   "source": "n_apob_var",
+   "target": "n_apob",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e12",
+   "source": "n_apob",
+   "target": "n_clear",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e13",
+   "source": "n_pcsk9_var",
+   "target": "n_pcsk9",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev9",
+    "ev10"
+   ],
+   "support": null
+  },
+  {
+   "id": "e14",
+   "source": "n_pcsk9",
+   "target": "n_ldlr",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10",
+    "ev17",
+    "ev18"
+   ],
+   "support": null
+  },
+  {
+   "id": "e15",
+   "source": "n_angptl3",
+   "target": "n_ldl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": false,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev19"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_statin",
+   "label": "Statins",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_ldlr",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 1987 (lovastatin)",
+   "note": "block HMG-CoA reductase; SREBP2 then raises LDLR",
+   "evidence": [
+    "ev12",
+    "ev13",
+    "ev14"
+   ]
+  },
+  {
+   "id": "t_eze",
+   "label": "Ezetimibe",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_ldl",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2002",
+   "note": "blocks gut cholesterol uptake by NPC1L1",
+   "evidence": [
+    "ev15",
+    "ev16"
+   ]
+  },
+  {
+   "id": "t_evo",
+   "label": "Evolocumab",
+   "modality": "antibody",
+   "acts_on": "n_pcsk9",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2015",
+   "note": "anti-PCSK9 antibody",
+   "evidence": [
+    "ev17"
+   ]
+  },
+  {
+   "id": "t_ali",
+   "label": "Alirocumab",
+   "modality": "antibody",
+   "acts_on": "n_pcsk9",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2015",
+   "note": "anti-PCSK9 antibody",
+   "evidence": [
+    "ev18"
+   ]
+  },
+  {
+   "id": "t_inc",
+   "label": "Inclisiran",
+   "modality": "sirna",
+   "acts_on": "n_pcsk9",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "EMA 2020; FDA 2021",
+   "note": "siRNA against hepatic PCSK9; no outcome trial cited",
+   "evidence": [
+    "ev20"
+   ]
+  },
+  {
+   "id": "t_evi",
+   "label": "Evinacumab",
+   "modality": "antibody",
+   "acts_on": "n_angptl3",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2021 (homozygous FH)",
+   "note": "anti-ANGPTL3, works without LDLR",
+   "evidence": [
+    "ev19"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "4355366",
+   "cite": "Goldstein 1973 PNAS",
+   "design": "patient_observation",
+   "perturbation": "natural homozygous FH",
+   "system": {
+    "species": "human",
+    "model": "patient skin fibroblasts and clinical picture"
+   },
+   "readout": "HMG-CoA reductase activity and feedback by LDL",
+   "agrees": true,
+   "summary": "FH cells cannot switch off cholesterol synthesis in response to LDL; homozygous children have xanthomas and early coronary disease.",
+   "source_text": "abstract",
+   "quote": "The homozygous form of the autosomal dominant disorder, familial hypercholesterolemia, is characterized by the presence in children of profound hypercholesterolemia, cutaneous planar xanthomas, and rapidly progressive coronary vascular disease that usually results in death before age 30 years.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev2",
+   "pmid": "4366052",
+   "cite": "Brown 1974 Science",
+   "design": "patient_observation",
+   "perturbation": "natural heterozygous FH",
+   "system": {
+    "species": "human",
+    "model": "patient skin fibroblasts"
+   },
+   "readout": "LDL receptor binding",
+   "agrees": true,
+   "summary": "FH is caused by a deficiency of a cell-surface LDL receptor; heterozygous cells have about 60% fewer receptors.",
+   "source_text": "abstract",
+   "quote": "In cells from heterozygotes, a 60 percent reduction in LDL receptors leads to a concentration-dependent defect in regulation, so that attainment of equal rates of cholesterol synthesis and LDL degradation in normal and heterozygous cells requires a two- to threefold higher concentration of LDL in the heterozygote.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev3",
+   "pmid": "4368448",
+   "cite": "Goldstein 1974 J Biol Chem",
+   "design": "patient_observation",
+   "perturbation": "natural homozygous FH",
+   "system": {
+    "species": "human",
+    "model": "patient skin fibroblasts"
+   },
+   "readout": "LDL binding and degradation",
+   "agrees": true,
+   "summary": "Cells from a homozygous FH patient fail to bind and degrade LDL compared with normal cells.",
+   "source_text": "title",
+   "quote": "Binding and degradation of low density lipoproteins by cultured human fibroblasts. Comparison of cells from a normal subject and from a patient with homozygous familial hypercholesterolemia.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev4",
+   "pmid": "3513311",
+   "cite": "Brown 1986 Science",
+   "design": "biochemical",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "review of cell, patient and animal studies"
+   },
+   "readout": "LDL receptor pathway",
+   "agrees": true,
+   "summary": "Nobel lecture setting out how hepatic LDL receptors clear plasma LDL and how their loss raises LDL and drives atherosclerosis.",
+   "source_text": "title",
+   "quote": "A receptor-mediated pathway for cholesterol homeostasis.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev5",
+   "pmid": "6091915",
+   "cite": "Yamamoto 1984 Cell",
+   "design": "biochemical",
+   "perturbation": "cDNA expression",
+   "system": {
+    "species": "human",
+    "model": "cloned LDLR cDNA in COS cells"
+   },
+   "readout": "receptor structure and surface expression",
+   "agrees": true,
+   "summary": "Cloning of the human LDL receptor gene, which allowed FH mutations to be found.",
+   "source_text": "abstract",
+   "quote": "Transfection of simian COS cells with the human LDL receptor cDNA linked to the SV40 early promoter resulted in expression of functional cell surface receptors.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev6",
+   "pmid": "8349823",
+   "cite": "Ishibashi 1993 J Clin Invest",
+   "design": "model_genetic",
+   "perturbation": "Ldlr knockout",
+   "system": {
+    "species": "mouse",
+    "model": "LDLR-/- mice"
+   },
+   "readout": "plasma LDL and lipoprotein clearance",
+   "agrees": true,
+   "summary": "Mice without LDL receptors clear LDL slowly and have raised IDL and LDL.",
+   "source_text": "abstract",
+   "quote": "The half-lives for intravenously administered 125I-VLDL and 125I-LDL were prolonged by 30-fold and 2.5-fold, respectively, but the clearance of 125I-HDL was normal in the LDLR-/- mice.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev7",
+   "pmid": "8349823",
+   "cite": "Ishibashi 1993 J Clin Invest",
+   "design": "rescue",
+   "perturbation": "adenoviral human LDLR gene delivery",
+   "system": {
+    "species": "mouse",
+    "model": "LDLR-/- mice"
+   },
+   "readout": "plasma IDL/LDL and VLDL clearance",
+   "agrees": true,
+   "summary": "Putting the LDL receptor gene back into the liver restored LDL clearance and returned IDL/LDL to normal within 4 days.",
+   "source_text": "abstract",
+   "quote": "The elevated IDL/LDL level of LDLR-/- mice was reduced to normal 4 d after the intravenous injection of a recombinant replication-defective adenovirus encoding the human LDL receptor driven by the cytomegalovirus promoter.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev8",
+   "pmid": "3477815",
+   "cite": "Innerarity 1987 PNAS",
+   "design": "human_genetics",
+   "perturbation": "natural APOB variant (familial defective apoB-100)",
+   "system": {
+    "species": "human",
+    "model": "patient family and LDL binding assays"
+   },
+   "readout": "LDL receptor binding and plasma LDL",
+   "agrees": true,
+   "summary": "LDL with an inherited apoB-100 defect binds the receptor poorly, which slows clearance and raises LDL.",
+   "source_text": "abstract",
+   "quote": "These studies indicate that the defective receptor binding results in inefficient clearance of LDL and the hypercholesterolemia observed in these patients.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev9",
+   "pmid": "12730697",
+   "cite": "Abifadel 2003 Nat Genet",
+   "design": "human_genetics",
+   "perturbation": "natural PCSK9 gain-of-function mutations",
+   "system": {
+    "species": "human",
+    "model": "French families with dominant hypercholesterolemia"
+   },
+   "readout": "linkage and LDL-C",
+   "agrees": true,
+   "summary": "Mutations in PCSK9 are a third cause of autosomal dominant hypercholesterolemia.",
+   "source_text": "abstract",
+   "quote": "We mapped a third locus associated with ADH, HCHOLA3 at 1p32, and now report two mutations in the gene PCSK9 (encoding proprotein convertase subtilisin/kexin type 9) that cause ADH.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev10",
+   "pmid": "16554528",
+   "cite": "Cohen 2006 NEJM",
+   "design": "human_genetics",
+   "perturbation": "natural PCSK9 loss-of-function variants",
+   "system": {
+    "species": "human",
+    "model": "ARIC cohort"
+   },
+   "readout": "LDL-C and incident coronary heart disease",
+   "agrees": true,
+   "summary": "PCSK9 nonsense variants lowered LDL-C by 28% and coronary risk by 88% over 15 years.",
+   "source_text": "abstract",
+   "quote": "Of the 3363 black subjects examined, 2.6 percent had nonsense mutations in PCSK9; these mutations were associated with a 28 percent reduction in mean LDL cholesterol and an 88 percent reduction in the risk of CHD (P=0.008 for the reduction; hazard ratio, 0.11; 95 percent confidence interval, 0.02 to 0.81; P=0.03).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev11",
+   "pmid": "28444290",
+   "cite": "Ference 2017 Eur Heart J",
+   "design": "human_genetics",
+   "perturbation": "LDLR variants, Mendelian randomisation and LDL-lowering trials",
+   "system": {
+    "species": "human",
+    "model": "meta-analyses of genetic studies, cohorts and RCTs"
+   },
+   "readout": "atherosclerotic cardiovascular disease",
+   "agrees": true,
+   "summary": "Genetic, cohort and trial evidence together show LDL causes atherosclerotic disease in proportion to exposure.",
+   "source_text": "abstract",
+   "quote": "Rare genetic mutations that cause reduced LDL receptor function lead to markedly higher LDL-C and a dose-dependent increase in the risk of ASCVD, whereas rare variants leading to lower LDL-C are associated with a correspondingly lower risk of ASCVD.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev12",
+   "pmid": "9150132",
+   "cite": "Brown 1997 Cell",
+   "design": "biochemical",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "review of cell and mouse studies"
+   },
+   "readout": "SREBP processing and LDLR transcription",
+   "agrees": true,
+   "summary": "Low cell cholesterol releases SREBP, which turns on LDL receptor genes; this is how statins raise LDL receptors.",
+   "source_text": "title",
+   "quote": "The SREBP pathway: regulation of cholesterol metabolism by proteolysis of a membrane-bound transcription factor.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev13",
+   "pmid": "7968073",
+   "cite": "4S Group 1994 Lancet",
+   "design": "clinical_trial",
+   "perturbation": "simvastatin vs placebo",
+   "system": {
+    "species": "human",
+    "model": "RCT, 4444 patients with coronary disease"
+   },
+   "readout": "LDL-C, deaths and major coronary events",
+   "agrees": true,
+   "summary": "Simvastatin lowered LDL-C by 35% and cut coronary deaths and major coronary events.",
+   "source_text": "abstract",
+   "quote": "This study shows that long-term treatment with simvastatin is safe and improves survival in CHD patients.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev14",
+   "pmid": "7566020",
+   "cite": "Shepherd 1995 NEJM",
+   "design": "clinical_trial",
+   "perturbation": "pravastatin vs placebo",
+   "system": {
+    "species": "human",
+    "model": "RCT (WOSCOPS), 6595 men with hypercholesterolemia"
+   },
+   "readout": "LDL-C, myocardial infarction and coronary death",
+   "agrees": true,
+   "summary": "Pravastatin lowered LDL-C by 26% and reduced heart attacks and coronary deaths in men without prior infarction.",
+   "source_text": "abstract",
+   "quote": "Treatment with pravastatin significantly reduced the incidence of myocardial infarction and death from cardiovascular causes without adversely affecting the risk of death from noncardiovascular causes in men with moderate hypercholesterolemia and no history of myocardial infarction.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev15",
+   "pmid": "14976318",
+   "cite": "Altmann 2004 Science",
+   "design": "model_genetic",
+   "perturbation": "Npc1l1 knockout",
+   "system": {
+    "species": "mouse",
+    "model": "NPC1L1-deficient mice"
+   },
+   "readout": "cholesterol absorption and ezetimibe response",
+   "agrees": true,
+   "summary": "NPC1L1 is needed for gut cholesterol absorption and is the pathway ezetimibe blocks.",
+   "source_text": "abstract",
+   "quote": "Ezetimibe, a drug that inhibits cholesterol absorption, had no effect in NPC1L1 knockout mice, suggesting that NPC1L1 resides in an ezetimibe-sensitive pathway responsible for intestinal cholesterol absorption.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev16",
+   "pmid": "26039521",
+   "cite": "Cannon 2015 NEJM",
+   "design": "clinical_trial",
+   "perturbation": "ezetimibe plus simvastatin vs simvastatin",
+   "system": {
+    "species": "human",
+    "model": "RCT (IMPROVE-IT), 18,144 patients after acute coronary syndrome"
+   },
+   "readout": "LDL-C and cardiovascular events",
+   "agrees": true,
+   "summary": "Adding ezetimibe lowered LDL-C further and modestly reduced cardiovascular events.",
+   "source_text": "abstract",
+   "quote": "When added to statin therapy, ezetimibe resulted in incremental lowering of LDL cholesterol levels and improved cardiovascular outcomes.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev17",
+   "pmid": "28304224",
+   "cite": "Sabatine 2017 NEJM",
+   "design": "clinical_trial",
+   "perturbation": "evolocumab vs placebo on statins",
+   "system": {
+    "species": "human",
+    "model": "RCT (FOURIER), 27,564 patients"
+   },
+   "readout": "LDL-C and major cardiovascular events",
+   "agrees": true,
+   "summary": "Evolocumab cut LDL-C by 59% and reduced major cardiovascular events.",
+   "source_text": "abstract",
+   "quote": "In our trial, inhibition of PCSK9 with evolocumab on a background of statin therapy lowered LDL cholesterol levels to a median of 30 mg per deciliter (0.78 mmol per liter) and reduced the risk of cardiovascular events.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev18",
+   "pmid": "30403574",
+   "cite": "Schwartz 2018 NEJM",
+   "design": "clinical_trial",
+   "perturbation": "alirocumab vs placebo on statins",
+   "system": {
+    "species": "human",
+    "model": "RCT (ODYSSEY OUTCOMES), 18,924 patients after acute coronary syndrome"
+   },
+   "readout": "recurrent ischemic cardiovascular events",
+   "agrees": true,
+   "summary": "Alirocumab reduced recurrent ischemic events and deaths after acute coronary syndrome.",
+   "source_text": "abstract",
+   "quote": "Among patients who had a previous acute coronary syndrome and who were receiving high-intensity statin therapy, the risk of recurrent ischemic cardiovascular events was lower among those who received alirocumab than among those who received placebo.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev19",
+   "pmid": "32813947",
+   "cite": "Raal 2020 NEJM",
+   "design": "clinical_trial",
+   "perturbation": "evinacumab vs placebo",
+   "system": {
+    "species": "human",
+    "model": "RCT (ELIPSE HoFH), 65 patients with homozygous FH"
+   },
+   "readout": "LDL-C at 24 weeks",
+   "agrees": true,
+   "summary": "Blocking ANGPTL3 cut LDL-C by about half, even in patients with null LDLR alleles.",
+   "source_text": "abstract",
+   "quote": "The LDL cholesterol level was lower in the evinacumab group than in the placebo group in patients with null-null variants (-43.4% vs. +16.2%) and in those with non-null variants (-49.1% vs. -3.8%).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev20",
+   "pmid": "32197277",
+   "cite": "Raal 2020 NEJM",
+   "design": "clinical_trial",
+   "perturbation": "inclisiran vs placebo",
+   "system": {
+    "species": "human",
+    "model": "RCT (ORION-9), 482 adults with heterozygous FH"
+   },
+   "readout": "LDL-C at day 510",
+   "agrees": true,
+   "summary": "Twice-yearly inclisiran lowered LDL-C by about 40-48% versus placebo; heart outcomes were not tested.",
+   "source_text": "abstract",
+   "quote": "Familial hypercholesterolemia is characterized by an elevated level of low-density lipoprotein (LDL) cholesterol and an increased risk of premature atherosclerotic cardiovascular disease.",
+   "figure_panel": null
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0018982",
+  "ICD10": "E75.242",
+  "OMIM": "257220",
+  "Orphanet": "646",
+  "by_hand": [
+   "OMIM"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "MONDO:0018982 (Niemann-Pick disease type C) carries ICD10CM E75.242 and Orphanet 646 as obo_xrefs but no OMIM xref; OMIM 257220 was read from the obo_xref list of the child term MONDO:0009757 (Niemann-Pick disease, type C1) via the same OLS4 API, not from memory, and is listed in by_hand because it is not an xref of the disease id itself. NPC2 disease has its own OMIM entry (607625), not used here."
+ },
+ "drop_nodes": [],
+ "drop_reason": "nothing dropped: every node lies on a variant-to-disease causal path. The three side arms (microglia, oligodendrocyte maturation, myelin) all terminate on nodes of the main chain (n_pc, n_neuro).",
+ "notes": {
+  "apoe4_overlap": "n_chol is the same biological state as APOE4 n_ochol (cholesterol trapped inside the cell's endolysosomal system) and, in astrocytes, n_lip; n_lyso is the same state as APOE4 n_lys (endolysosome function decreased); n_glia matches n_glio; n_myel matches n_myel; n_neuro matches n_nd.",
+  "cyclodextrin": "2-hydroxypropyl-beta-cyclodextrin is the same intervention class that restores oligodendrocyte cholesterol transport and myelination in APOE4 knock-in mice (Blanchard 2022, Nature). That paper is not curated here because it is about APOE4, not NPC. In NPC the drug is trial-stage only: intrathecal dosing slowed progression in an open-label phase 1-2 trial (PMID 28803710) and the phase 2b/3 programme did not lead to approval.",
+  "effect_calls": "miglustat 'improves or stabilises' markers (attenuates); arimoclomol gives a 65% reduction in annual progression and stabilisation in the miglustat subgroup (attenuates); levacetylleucine improves symptoms within 6 weeks with the benefit lost on washout and reduces progression vs a historical cohort (attenuates); intrathecal HPbCD slowed progression (attenuates); HDAC inhibition in NP-C patient fibroblasts is 'dramatically ameliorated', not normalised, in Munkacsi 2011 (attenuates). Four human corrective rescues, from four independent papers, sit on the main path: NPC1 cDNA transfection correcting the lysosomal storage of patient fibroblasts (PMID 9211849), re-expression of functional NPC1 rescuing the autophagy defect of patient cells (PMID 24290752), LBH589 restoring cholesterol homeostasis in I1061T patient fibroblasts to almost normal levels (PMID 21436030) and TALEN correction of the mutation in patient iPSC-derived hepatic and neural cells (PMID 24936472). Neuronal NPC1 restoration preventing neurodegeneration in mice (PMID 21430138) stays corrective but is a model, so it does not license the label under v0.7.",
+  "sarkar_design": "ev_sar1 (Sarkar 2013, PMID 24290752) was curated as cell_genetic in the first build; its abstract sentence is 'Expression of functional NPC1 protein rescues this defect' in human NPC1 patient cells, which is a rescue design, so the design field was corrected to rescue. Its effect label ('corrects') and its quote are unchanged; no attenuating item was relabelled.",
+  "single_paper_dependence": "The first build's drop-one-paper check flipped solved to no when PMID 9211849 was removed, because Carstea 1997 was then the only human corrective rescue on the path. Three further independent human corrective items were curated (PMIDs 21436030, 24936472 and, after the design correction above, 24290752), and no single PMID now flips the label."
+ },
+ "node_context": {
+  "n_var": {
+   "rsid": "rs80358259",
+   "allele_freq": "0.023% of chromosomes in the general population (NPC1 c.3182T>C p.Ile1061Thr, gnomAD genomes G=0.0002278, 34 alleles)",
+   "allele_freq_pct": 0.0228,
+   "allele_freq_short": "0.023% in the population",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01 (record checked: gene NPC1, clinical significance pathogenic; NPC1 is on the minus strand, so c.3182T>C reads as A>G in the genomic SPDI NC_000018.10:23536735:A:G)",
+   "clinvar": "pathogenic",
+   "gene": "NPC1",
+   "frequency_note_by_hand": false,
+   "frequency": "Niemann-Pick C is rare: a combined incidence of classical NPC of 1/89,229 conceptions from exome allele frequencies (1/92,104 for NPC1 and 1/2,858,998 for NPC2), against a clinically ascertained minimal incidence of 1/120,000 live births; the same analysis predicts a far commoner unascertained late-onset NPC1 phenotype at 1/19,000 to 1/36,000. NPC1 I1061T is the commonest single disease allele: 33 of 230 (14.3%) disease-causing alleles in a worldwide panel of 115 unrelated patients and never seen in over 200 control alleles, with a Western European concentration (11/62 alleles in France, 9/32 in the United Kingdom) and a founder cluster among Upper Rio Grande Hispanic patients. A separate NPC1 founder mutation (G3097T, p.Gly992Trp) makes the disease relatively common in southwestern Nova Scotia. Note that 14.3% is a share of disease alleles in patients, not a population frequency: in the population the I1061T allele itself is at 0.023% of chromosomes.",
+   "frequency_pmid": "25764212",
+   "frequency_quote": "We determined a combined incidence of classical NPC of 1/89,229, or 1.12 affected patients per 100,000 conceptions, but predict incomplete ascertainment of a late-onset phenotype of NPC1.",
+   "frequency_source": "incidence: Wassif 2016, Genet Med (PMID 25764212) and Vanier 2010, Orphanet J Rare Dis (PMID 20525256), abstracts; I1061T share of disease alleles: Millat 1999, Am J Hum Genet (PMID 10521297), abstract; Nova Scotia founder cluster: Greer 1998, Am J Hum Genet (PMID 9634529), abstract; population allele frequency: gnomAD genomes via NCBI dbSNP esummary, 2026-12-01",
+   "frequency_evidence": [
+    {
+     "pmid": "25764212",
+     "cite": "Wassif 2016, Genet Med",
+     "quote": "We determined a combined incidence of classical NPC of 1/89,229, or 1.12 affected patients per 100,000 conceptions, but predict incomplete ascertainment of a late-onset phenotype of NPC1."
+    },
+    {
+     "pmid": "25764212",
+     "cite": "Wassif 2016, Genet Med",
+     "quote": "Our data suggest an incidence rate for NPC1 and NPC2 of 1/92,104 and 1/2,858,998, respectively."
+    },
+    {
+     "pmid": "20525256",
+     "cite": "Vanier 2010, Orphanet J Rare Dis",
+     "quote": "Niemann-Pick C disease (NP-C) is a neurovisceral atypical lysosomal lipid storage disorder with an estimated minimal incidence of 1/120,000 live births."
+    },
+    {
+     "pmid": "10521297",
+     "cite": "Millat 1999, Am J Hum Genet",
+     "quote": "The I1061T allele constituted 33 (14.3%) of the 230 disease-causing alleles and was never found in controls (>200 alleles)."
+    },
+    {
+     "pmid": "10521297",
+     "cite": "Millat 1999, Am J Hum Genet",
+     "quote": "The mutation was particularly frequent in patients with NPC from Western Europe, especially France (11/62 alleles) and the United Kingdom (9/32 alleles), and in Hispanic patients whose roots were in the Upper Rio Grande valley of the United States."
+    },
+    {
+     "pmid": "9634529",
+     "cite": "Greer 1998, Am J Hum Genet",
+     "quote": "This disorder is relatively common in southwestern Nova Scotia, because of a founder effect."
+    }
+   ],
+   "note": "autosomal recessive; NPC1 in ~95% of families, I1061T the commonest allele"
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

@@ -1,0 +1,1007 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0010679",
+  "label": "Duchenne muscular dystrophy",
+  "inheritance": "XLR",
+  "note": "Exon-skipping ASOs and AAV micro-dystrophin are curated as attenuating: eteplirsen raises dystrophin from near zero to a few percent and EMBARK missed its primary endpoint. Full-length dystrophin transgene in mdx mice is the only corrective rescue in the graph."
+ },
+ "build": {
+  "started": "2026-12-01T18:47:32Z",
+  "finished": "2026-12-01T19:09:59Z",
+  "minutes": 22.4,
+  "note": "2026-12-01: added England 1990 (in-frame Becker allele) as the human protective-allele item for the v0.7 rescue test."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "DMD out-of-frame deletion / nonsense mutation",
+   "xref": [
+    "HGNC:2928"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "X-linked; reading-frame rule separates DMD from BMD"
+   }
+  },
+  {
+   "id": "n_dys",
+   "kind": "protein",
+   "label": "Dystrophin absent from the sarcolemma",
+   "xref": [
+    "HGNC:2928"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000187",
+    "tissue": "skeletal muscle"
+   }
+  },
+  {
+   "id": "n_dgc",
+   "kind": "complex",
+   "label": "Dystrophin-glycoprotein complex lost from the sarcolemma",
+   "xref": [
+    "GO:0016010"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000187"
+   }
+  },
+  {
+   "id": "n_frag",
+   "kind": "process",
+   "label": "Sarcolemma mechanically fragile: contraction-induced rupture and Ca2+ influx",
+   "xref": [],
+   "scale": "molecular",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "condition": "eccentric contraction"
+   }
+  },
+  {
+   "id": "n_necro",
+   "kind": "cell",
+   "label": "Myofibre necrosis with inflammatory infiltration",
+   "xref": [
+    "CL:0000187"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "skeletal muscle and diaphragm"
+   }
+  },
+  {
+   "id": "n_fib",
+   "kind": "tissue",
+   "label": "Fibrotic and fatty replacement of muscle",
+   "xref": [],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "tissue": "skeletal muscle"
+   }
+  },
+  {
+   "id": "n_weak",
+   "kind": "phenotype",
+   "label": "Progressive muscle weakness and loss of ambulation",
+   "xref": [
+    "HP:0003701"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_cardio",
+   "kind": "phenotype",
+   "label": "Dilated cardiomyopathy",
+   "xref": [
+    "HP:0001644"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "myocardium"
+   },
+   "sub": "side branch"
+  },
+  {
+   "id": "n_dmd",
+   "kind": "disease",
+   "label": "Duchenne muscular dystrophy",
+   "xref": [
+    "MONDO:0010679"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_dys",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "evP1",
+    "ev_exon5",
+    "ev_hoffman",
+    "ev_koenig",
+    "ev_leiden"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_dys",
+   "target": "n_dgc",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evP1",
+    "ev_ervasti",
+    "ev_matsumura",
+    "ev_proteom"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_dgc",
+   "target": "n_frag",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_sarcospan",
+    "ev_lgmd2f",
+    "ev_petrof",
+    "ev_menke",
+    "ev_mech"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_frag",
+   "target": "n_necro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_dantrolene",
+    "ev_nifedipine",
+    "ev_polox",
+    "ev_poloxdog",
+    "ev_rime",
+    "ev_ca",
+    "ev_cromolyn",
+    "ev_tnf"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_necro",
+   "target": "n_weak",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_vamo",
+    "ev_steroid",
+    "ev_cox",
+    "ev_euk"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_necro",
+   "target": "n_fib",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_cox",
+    "ev_fibmdx"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_fib",
+   "target": "n_weak",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_loa",
+    "ev_fibmdx"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_necro",
+   "target": "n_cardio",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_grmd",
+    "ev_cox",
+    "ev_polox",
+    "ev_poloxdog"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_weak",
+   "target": "n_dmd",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_steroid"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_cardio",
+   "target": "n_dmd",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_grmd"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_etep",
+   "label": "Eteplirsen (Exondys 51)",
+   "modality": "aso",
+   "acts_on": "n_dys",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2016 (accelerated)",
+   "note": "restores a low level of internally deleted dystrophin; clinical benefit remains contested",
+   "evidence": [
+    "ev_eteplirsen"
+   ]
+  },
+  {
+   "id": "t_casi",
+   "label": "Casimersen (Amondys 45)",
+   "modality": "aso",
+   "acts_on": "n_dys",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2021 (accelerated)",
+   "note": "exon 45 skipping; approved on dystrophin expression as a surrogate endpoint",
+   "evidence": [
+    "ev_eteplirsen"
+   ]
+  },
+  {
+   "id": "t_dela",
+   "label": "Delandistrogene moxeparvovec (Elevidys)",
+   "modality": "gene_addition",
+   "acts_on": "n_dys",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2023 (accelerated), 2024 (broadened)",
+   "note": "EMBARK missed its primary NSAA endpoint; micro-dystrophin lacks most of the rod domain",
+   "evidence": [
+    "ev_embark",
+    "ev_md1"
+   ]
+  },
+  {
+   "id": "t_polox",
+   "label": "Poloxamer 188 (membrane sealant, preclinical)",
+   "modality": "small_molecule_activator",
+   "acts_on": "n_frag",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "chemical membrane sealant; corrective in mouse and dog, not approved",
+   "evidence": [
+    "ev_polox",
+    "ev_poloxdog"
+   ]
+  },
+  {
+   "id": "t_rime",
+   "label": "Rimeporide (NHE-1 inhibitor)",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_frag",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "phase Ib only, biomarker endpoints",
+   "evidence": [
+    "ev_rime"
+   ]
+  },
+  {
+   "id": "t_ster",
+   "label": "Deflazacort / prednisone / vamorolone",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_necro",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2017 (deflazacort), FDA 2023 (vamorolone)",
+   "note": "anti-inflammatory; slows decline, does not correct the state",
+   "evidence": [
+    "ev_vamo",
+    "ev_steroid"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_koenig",
+   "pmid": "2491009",
+   "cite": "Koenig 1989 Am J Hum Genet",
+   "year": "1989",
+   "design": "human_genetics",
+   "perturbation": "natural DMD deletions, in-frame vs frame-shifting, compared across 258 patients",
+   "system": {
+    "species": "human",
+    "model": "patients with DMD or BMD"
+   },
+   "readout": "deletion type vs clinical severity",
+   "agrees": true,
+   "summary": "In 258 deletions the reading frame of the deletion predicted Duchenne versus Becker severity in 92% of cases.",
+   "source_text": "abstract",
+   "quote": "The correlation between phenotype and type of deletion mutation is in agreement with the \"reading frame\" theory in 92% of cases and is of diagnostic and prognostic significance.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_hoffman",
+   "pmid": "3285207",
+   "cite": "Hoffman 1988 NEJM",
+   "year": "1988",
+   "design": "patient_observation",
+   "perturbation": "natural DMD/BMD mutations compared with 20 other neuromuscular disorders",
+   "system": {
+    "species": "human",
+    "model": "muscle biopsies from 103 patients"
+   },
+   "readout": "dystrophin level and molecular weight on immunoblot",
+   "agrees": true,
+   "summary": "Severe Duchenne phenotype has under 3% of normal dystrophin, while other myopathies have normal dystrophin.",
+   "source_text": "abstract",
+   "quote": "We found very low levels (less than 3 percent of normal levels) or no dystrophin in the severe Duchenne phenotype (35 of 38 patients)",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_leiden",
+   "pmid": "16770791",
+   "cite": "Aartsma-Rus 2006 Muscle Nerve",
+   "year": "2006",
+   "design": "human_genetics",
+   "perturbation": "4700 natural DMD-gene mutations classified as frame-shifting or in-frame",
+   "system": {
+    "species": "human",
+    "model": "Leiden DMD mutation database"
+   },
+   "readout": "genotype vs Duchenne or Becker phenotype",
+   "agrees": true,
+   "summary": "Across 4700 reported mutations, 91% follow the reading-frame rule, frame-shifting mutations giving truncated dysfunctional dystrophin.",
+   "source_text": "abstract",
+   "quote": "Currently, over 4700 mutations have been reported in the Leiden DMD mutation database, of which 91% are in agreement with this rule.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_exon5",
+   "pmid": "26745801",
+   "cite": "Toh 2016 PLoS One",
+   "year": "2016",
+   "design": "human_genetics",
+   "perturbation": "natural in-frame deletion of DMD exon 5, plus induction of the same isoform in mouse muscle",
+   "system": {
+    "species": "human",
+    "model": "patient RNA and mouse muscle in vivo"
+   },
+   "readout": "splicing outcome, dystrophin isoform function, severity",
+   "agrees": true,
+   "summary": "An in-frame exon 5 deletion can still disrupt the open reading frame through further mis-splicing, matching a severe phenotype.",
+   "source_text": "abstract",
+   "quote": "the loss of this in-frame exon in one patient led to multiple splicing events, including omission of exon 6, that disrupts the open reading frame and is consistent with a severe phenotype",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_ervasti",
+   "pmid": "2188135",
+   "cite": "Ervasti 1990 Nature",
+   "year": "1990",
+   "design": "biochemical",
+   "perturbation": "dystrophin-deficient DMD muscle compared with normal muscle",
+   "system": {
+    "species": "human",
+    "model": "muscle membrane preparations"
+   },
+   "readout": "abundance of dystrophin-associated glycoproteins",
+   "agrees": true,
+   "summary": "Loss of dystrophin is accompanied by a large reduction in an integral glycoprotein of its complex.",
+   "source_text": "abstract",
+   "quote": "We show here that four glycoproteins are integral components of the dystrophin complex and that the concentration of one of these is greatly reduced in DMD patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_matsumura",
+   "pmid": "8462697",
+   "cite": "Matsumura 1993 FEBS Lett",
+   "year": "1993",
+   "design": "rescue",
+   "perturbation": "dystrophin transgene expressed in mdx mouse skeletal muscle",
+   "system": {
+    "species": "mouse",
+    "model": "mdx mice transgenic for dystrophin"
+   },
+   "readout": "sarcolemmal dystrophin-associated proteins",
+   "agrees": true,
+   "summary": "Putting dystrophin back restores the whole glycoprotein complex to the sarcolemma.",
+   "source_text": "abstract",
+   "quote": "Our results demonstrate that transfer of dystrophin gene restores all of the DAPs together with dystrophin",
+   "figure_panel": null,
+   "perturbed_node": "n_dys",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_proteom",
+   "pmid": "26067837",
+   "cite": "Murphy 2015 Biology",
+   "year": "2015",
+   "design": "model_genetic",
+   "perturbation": "mdx-4cv dystrophin-null mouse muscle membranes compared with wild type",
+   "system": {
+    "species": "mouse",
+    "model": "mdx-4cv hind limb muscle microsomal fraction"
+   },
+   "readout": "label-free mass spectrometry of the membrane proteome",
+   "agrees": true,
+   "summary": "In dystrophin-null muscle the dystrophin-glycoprotein complex is reduced along with 281 secondary changes.",
+   "source_text": "abstract",
+   "quote": "The introduction of a simple pre-fractionation step enabled the simultaneous proteomic comparison of the reduction in the dystrophin-glycoprotein complex and secondary changes in the mdx-4cv mouse model of dystrophinopathy in a single analytical run.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_sarcospan",
+   "pmid": "17311848",
+   "cite": "Peter 2007 J Cell Sci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "sarcospan overexpression destabilising the dystrophin-glycoprotein complex in mouse muscle",
+   "system": {
+    "species": "mouse",
+    "model": "sarcospan transgenic mice"
+   },
+   "readout": "alpha-dystroglycan stability, matrix assembly, muscle histology",
+   "agrees": true,
+   "summary": "Destabilising the complex itself, with dystrophin present, is enough to cause severe dystrophy.",
+   "source_text": "title",
+   "quote": "Disrupted mechanical stability of the dystrophin-glycoprotein complex causes severe muscular dystrophy in sarcospan transgenic mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_dgc"
+  },
+  {
+   "id": "ev_petrof",
+   "pmid": "8475120",
+   "cite": "Petrof 1993 PNAS",
+   "year": "1993",
+   "design": "model_genetic",
+   "perturbation": "dystrophin-deficient mdx muscle compared with normal during graded contractions",
+   "system": {
+    "species": "mouse",
+    "model": "mdx mouse muscle fibres"
+   },
+   "readout": "contraction-induced sarcolemmal rupture vs mechanical stress",
+   "agrees": true,
+   "summary": "Without dystrophin the sarcolemma tears in proportion to the mechanical stress of contraction.",
+   "source_text": "abstract",
+   "quote": "we demonstrate that dystrophin-deficient muscle fibers of the mdx mouse exhibit an increased susceptibility to contraction-induced sarcolemmal rupture",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_menke",
+   "pmid": "1985268",
+   "cite": "Menke 1991 Nature",
+   "year": "1991",
+   "design": "model_genetic",
+   "perturbation": "dystrophin-less mdx myotubes and fibres compared with normal under hypo-osmotic shock",
+   "system": {
+    "species": "mouse",
+    "model": "mdx myotubes and isolated fibres"
+   },
+   "readout": "osmotic stress resistance",
+   "agrees": true,
+   "summary": "Dystrophin-less muscle cells are mechanically less stable, the first direct evidence of a structural role.",
+   "source_text": "abstract",
+   "quote": "we show that functional dystrophin contributes to the stability of both cultured myotubes and isolated mature muscle fibres",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_mech",
+   "pmid": "1791198",
+   "cite": "Hutter 1991 Muscle Nerve",
+   "year": "1991",
+   "design": "biochemical",
+   "perturbation": "mdx versus normal sarcolemma tested mechanically",
+   "system": {
+    "species": "mouse",
+    "model": "isolated mouse sarcolemma"
+   },
+   "readout": "tensile strength and area expansion modulus of the sarcolemma",
+   "agrees": true,
+   "summary": "Dystrophin is proposed to maintain the membrane folding that protects the sarcolemma from mechanical damage; raw tensile strength differs little.",
+   "source_text": "abstract",
+   "quote": "We postulate that dystrophin functions as an element of the submembrane cytoskeleton so as to maintain the normal folding which safeguards the sarcolemma against mechanical damage.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_lgmd2f",
+   "pmid": "8841194",
+   "cite": "Nigro 1996 Nat Genet",
+   "year": "1996",
+   "design": "human_genetics",
+   "perturbation": "homozygous frameshift deletion in delta-sarcoglycan, a component of the dystrophin-associated sarcoglycan complex",
+   "system": {
+    "species": "human",
+    "model": "two Brazilian LGMD2F families"
+   },
+   "readout": "genotype versus limb-girdle muscular dystrophy phenotype",
+   "agrees": true,
+   "summary": "Breaking one glycoprotein of the complex, with dystrophin intact, is itself enough to cause a muscular dystrophy.",
+   "source_text": "abstract",
+   "quote": "We now show that a homozygous mutation in the delta SG gene (a single nucleotide deletion that alters its reading frame) is the cause of LGMD2F.",
+   "figure_panel": null,
+   "perturbed_node": "n_dgc"
+  },
+  {
+   "id": "ev_dantrolene",
+   "pmid": "2320049",
+   "cite": "Quinlan 1990 Muscle Nerve",
+   "year": "1990",
+   "design": "pharmacological",
+   "perturbation": "dantrolene, blocking sarcoplasmic Ca2+ release, given to mdx mice",
+   "system": {
+    "species": "mouse",
+    "model": "mdx mice"
+   },
+   "readout": "serum creatine kinase as a marker of fibre breakdown",
+   "agrees": true,
+   "summary": "Damping calcium release normalises the serum creatine kinase that reports myofibre breakdown.",
+   "source_text": "title",
+   "quote": "Dantrolene normalizes serum creatine kinase in MDX mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_frag"
+  },
+  {
+   "id": "ev_nifedipine",
+   "pmid": "24349043",
+   "cite": "Altamirano 2013 PLoS One",
+   "year": "2013",
+   "design": "pharmacological",
+   "perturbation": "nifedipine lowering resting [Ca2+] in mdx myotubes and mdx mice",
+   "system": {
+    "species": "mouse",
+    "model": "mdx myotubes and mdx mice in vivo"
+   },
+   "readout": "resting calcium, apoptotic and oxidative gene expression, muscle function",
+   "agrees": true,
+   "summary": "Lowering the raised resting calcium of dystrophic fibres reduces death-related gene expression and improves function.",
+   "source_text": "title",
+   "quote": "Nifedipine treatment reduces resting calcium concentration, oxidative and apoptotic gene expression, and improves muscle function in dystrophic mdx mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_frag"
+  },
+  {
+   "id": "ev_cromolyn",
+   "pmid": "16798005",
+   "cite": "Radley 2006 Neurobiol Dis",
+   "year": "2006",
+   "design": "pharmacological",
+   "perturbation": "cromolyn blocking mast cell degranulation in mdx mice",
+   "system": {
+    "species": "mouse",
+    "model": "young and exercised adult mdx mice"
+   },
+   "readout": "extent of myofibre necrosis",
+   "agrees": true,
+   "summary": "Membrane tears become necrosis partly through the inflammatory response, which can be blocked.",
+   "source_text": "abstract",
+   "quote": "Damage initially occurs as 'tears' in the membrane, this damage can be exacerbated by the inflammatory response leading to myofibre necrosis rather than repair.",
+   "figure_panel": null,
+   "perturbed_node": "n_necro"
+  },
+  {
+   "id": "ev_tnf",
+   "pmid": "18207402",
+   "cite": "Radley 2008 Neuromuscul Disord",
+   "year": "2008",
+   "design": "pharmacological",
+   "perturbation": "cV1q antibody neutralising murine TNF in mdx mice",
+   "system": {
+    "species": "mouse",
+    "model": "young and exercised adult mdx mice"
+   },
+   "readout": "myofibre necrosis, serum creatine kinase",
+   "agrees": true,
+   "summary": "Neutralising TNF protects dystrophic fibres from necrosis after damage.",
+   "source_text": "abstract",
+   "quote": "cV1q administration protected dystrophic skeletal myofibres against necrosis in both young and adult mdx mice",
+   "figure_panel": null,
+   "perturbed_node": "n_necro"
+  },
+  {
+   "id": "ev_vamo",
+   "pmid": "36036925",
+   "cite": "Guglieri 2022 JAMA Neurol",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "vamorolone or prednisone versus placebo in steroid-naive boys with DMD",
+   "system": {
+    "species": "human",
+    "model": "randomised placebo-controlled trial, 133 boys"
+   },
+   "readout": "time to stand from supine, 6-minute walk, timed function tests",
+   "agrees": true,
+   "summary": "Anti-inflammatory steroid treatment of dystrophic muscle improves motor function against placebo.",
+   "source_text": "abstract",
+   "quote": "Randomized, double-blind, placebo- and prednisone-controlled 24-week clinical trial",
+   "figure_panel": null,
+   "perturbed_node": "n_necro",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_steroid",
+   "pmid": "35723111",
+   "cite": "Biggar 2022 J Neuromuscul Dis",
+   "year": "2022",
+   "design": "review",
+   "perturbation": "review of randomised trials of deflazacort and prednisone in DMD",
+   "system": {
+    "species": "human",
+    "model": "trials, prospective studies and meta-analyses"
+   },
+   "readout": "muscle strength, timed function, loss of ambulation, survival",
+   "agrees": true,
+   "summary": "Corticosteroids improve strength and delay loss of ambulation, linking muscle damage to weakness in patients.",
+   "source_text": "abstract",
+   "quote": "based on evidence that they improve muscle strength, improve timed motor function, delay loss of ambulation, improve pulmonary function, reduce the need for scoliosis surgery, delay onset of cardiomyopathy, and increase survival",
+   "figure_panel": null,
+   "perturbed_node": "n_necro",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_cox",
+   "pmid": "8355788",
+   "cite": "Cox 1993 Nature",
+   "year": "1993",
+   "design": "rescue",
+   "perturbation": "full-length dystrophin transgene expressed in mdx mouse muscle",
+   "system": {
+    "species": "mouse",
+    "model": "transgenic mdx mice"
+   },
+   "readout": "myofibre degeneration, fibrosis, mechanical properties of muscle",
+   "agrees": true,
+   "summary": "Restoring dystrophin eliminates degeneration and fibrosis and prevents the abnormal mechanics of dystrophic muscle.",
+   "source_text": "abstract",
+   "quote": "We find that expression of dystrophin in muscles of transgenic mdx mice eliminates the morphological and immunohistological symptoms of muscular dystrophy.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_euk",
+   "pmid": "22330042",
+   "cite": "Kim 2012 Free Radic Biol Med",
+   "year": "2012",
+   "design": "pharmacological",
+   "perturbation": "EUK-134 superoxide dismutase/catalase mimetic given to mdx mice",
+   "system": {
+    "species": "mouse",
+    "model": "mdx mouse diaphragm"
+   },
+   "readout": "oxidative stress markers, muscle damage markers, contractile force",
+   "agrees": true,
+   "summary": "Reducing the damage markers of dystrophic diaphragm partially restores contractile force.",
+   "source_text": "abstract",
+   "quote": "Finally, impairment of contractile force was partially rescued by EUK-134 in the diaphragm of mdx mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_necro",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_polox",
+   "pmid": "16025101",
+   "cite": "Yasuda 2005 Nature",
+   "year": "2005",
+   "design": "pharmacological",
+   "perturbation": "poloxamer 188 membrane sealant applied to dystrophin-deficient cardiac myocytes and mice",
+   "system": {
+    "species": "mouse",
+    "model": "isolated dystrophic myocytes and mdx mice in vivo"
+   },
+   "readout": "cell compliance, stretch-induced calcium overload, contracture and death, ventricular geometry",
+   "agrees": true,
+   "summary": "Sealing the fragile membrane corrects stretch-induced calcium overload and the cell death that follows it.",
+   "source_text": "abstract",
+   "quote": "Here we show that intact, isolated dystrophin-deficient cardiac myocytes have reduced compliance and increased susceptibility to stretch-mediated calcium overload, leading to cell contracture and death, and that application of the membrane sealant poloxamer 188 corrects these defects in vitro.",
+   "figure_panel": null,
+   "perturbed_node": "n_frag",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_poloxdog",
+   "pmid": "20234088",
+   "cite": "Townsend 2010 J Clin Invest",
+   "year": "2010",
+   "design": "pharmacological",
+   "perturbation": "chronic infusion of membrane-sealing poloxamer into dystrophin-deficient dogs",
+   "system": {
+    "species": "dog",
+    "model": "severely affected dystrophic dogs"
+   },
+   "readout": "myocardial fibrosis, serum troponin I and BNP, ventricular remodelling",
+   "agrees": true,
+   "summary": "Stabilising the membrane chemically prevents the injury markers and remodelling of dystrophic heart muscle.",
+   "source_text": "abstract",
+   "quote": "Here we have shown that chronic infusion of membrane-sealing poloxamer to severely affected dystrophic dogs reduced myocardial fibrosis, blocked increased serum cardiac troponin I (cTnI) and brain type natriuretic peptide (BNP), and fully prevented left-ventricular remodeling.",
+   "figure_panel": null,
+   "perturbed_node": "n_frag",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_rime",
+   "pmid": "32535224",
+   "cite": "Previtali 2020 Pharmacol Res",
+   "year": "2020",
+   "design": "clinical_trial",
+   "perturbation": "rimeporide, an NHE-1 inhibitor lowering sodium and calcium overload, in 20 ambulant boys with DMD",
+   "system": {
+    "species": "human",
+    "model": "phase Ib multiple ascending dose trial"
+   },
+   "readout": "safety, pharmacokinetics, fibrosis and inflammation biomarkers",
+   "agrees": true,
+   "summary": "Blocking the sodium/calcium overload step in patients moved fibrosis and inflammation biomarkers after four weeks; function was not tested.",
+   "source_text": "abstract",
+   "quote": "Exploratory PD biomarkers showed positive effect upon a 4-week treatment, supporting",
+   "figure_panel": null,
+   "perturbed_node": "n_frag",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_ca",
+   "pmid": "3995772",
+   "cite": "Jackson 1985 Clin Chim Acta",
+   "year": "1985",
+   "design": "patient_observation",
+   "perturbation": "none: needle biopsies from DMD patients and controls analysed by atomic absorption",
+   "system": {
+    "species": "human",
+    "model": "human muscle needle biopsies"
+   },
+   "readout": "muscle calcium, magnesium, sodium and potassium content",
+   "agrees": true,
+   "summary": "Muscle from DMD patients carries a raised calcium content.",
+   "source_text": "abstract",
+   "quote": "The calcium content of muscle from both patients with Duchenne Muscular Dystrophy and other myopathies was significantly elevated compared to both normal and patient control subjects.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_fibmdx",
+   "pmid": "35955872",
+   "cite": "Giovarelli 2022 Int J Mol Sci",
+   "year": "2022",
+   "design": "model_genetic",
+   "perturbation": "mdx versus age-matched wild-type muscle at successive ages",
+   "system": {
+    "species": "mouse",
+    "model": "mdx mouse muscles and primary fibroblasts"
+   },
+   "readout": "collagen content and turnover, degeneration score",
+   "agrees": true,
+   "summary": "Collagen accumulates progressively in dystrophic muscle and tracks the degree of degeneration.",
+   "source_text": "abstract",
+   "quote": "Collagen significantly increased particularly in the diaphragm, quadriceps, and gastrocnemius in adult mdx, with fibrosis significantly correlating with muscle degeneration.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_loa",
+   "pmid": "42913715",
+   "cite": "Liu 2026 J Cachexia Sarcopenia Muscle",
+   "year": "2026",
+   "design": "patient_observation",
+   "perturbation": "none: prospective observation of 188 boys with DMD",
+   "system": {
+    "species": "human",
+    "model": "prospective cohort with quantitative MRI"
+   },
+   "readout": "muscle fat fraction and time to loss of ambulation",
+   "agrees": true,
+   "summary": "Muscle fat fraction measured by MRI predicts when a boy with DMD stops walking.",
+   "source_text": "abstract",
+   "quote": "Six predictors were retained: NSAA score, MRC%, age and three FF parameters",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_grmd",
+   "pmid": "31411085",
+   "cite": "Guo 2019 J Am Heart Assoc",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "dystrophin-deficient golden retriever muscular dystrophy dogs versus age",
+   "system": {
+    "species": "dog",
+    "model": "adult GRMD dogs"
+   },
+   "readout": "echocardiography and cardiac MRI, late gadolinium enhancement",
+   "agrees": true,
+   "summary": "Dystrophin-deficient dogs develop a dilated cardiomyopathy with fibrotic lesions like the human disease.",
+   "source_text": "abstract",
+   "quote": "Evidence of left ventricular chamber dilatation provided proof of dilated cardiomyopathy.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys"
+  },
+  {
+   "id": "ev_eteplirsen",
+   "pmid": "29752304",
+   "cite": "Charleston 2018 Neurology",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "eteplirsen antisense oligonucleotide skipping DMD exon 51 in patients",
+   "system": {
+    "species": "human",
+    "model": "open-label extension, muscle biopsies at week 180"
+   },
+   "readout": "dystrophin by Western blot and percent dystrophin-positive fibres",
+   "agrees": true,
+   "summary": "Eteplirsen produces the skipped transcript and an 11.6-fold rise in dystrophin, but from a near-zero base.",
+   "source_text": "abstract",
+   "quote": "Western blot analysis of dystrophin content demonstrated an 11.6-fold increase (p = 0.007)",
+   "figure_panel": null,
+   "perturbed_node": "n_dys",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_embark",
+   "pmid": "39385046",
+   "cite": "Mendell 2025 Nat Med",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "delandistrogene moxeparvovec AAV micro-dystrophin versus placebo",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised trial, 125 ambulatory boys"
+   },
+   "readout": "NSAA change at 52 weeks, micro-dystrophin expression",
+   "agrees": true,
+   "summary": "Micro-dystrophin reached 34% expression but the primary motor endpoint was not met; timed function tests improved modestly.",
+   "source_text": "abstract",
+   "quote": "At week 52, the primary endpoint, change from baseline in NSAA score, was not met",
+   "figure_panel": null,
+   "perturbed_node": "n_dys",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_md1",
+   "pmid": "32539076",
+   "cite": "Mendell 2020 JAMA Neurol",
+   "year": "2020",
+   "design": "clinical_trial",
+   "perturbation": "single intravenous dose of rAAVrh74.MHCK7.micro-dystrophin in four boys with DMD",
+   "system": {
+    "species": "human",
+    "model": "phase 1/2a open-label trial"
+   },
+   "readout": "micro-dystrophin expression, creatine kinase, NSAA",
+   "agrees": true,
+   "summary": "Systemic AAV micro-dystrophin is expressed in patient muscle and lowers creatine kinase.",
+   "source_text": "abstract",
+   "quote": "Secondary outcomes included micro-dystrophin expression by Western blot and immunohistochemistry.",
+   "figure_panel": null,
+   "perturbed_node": "n_dys",
+   "effect": "attenuates"
+  },
+  {
+   "id": "evP1",
+   "pmid": "2404210",
+   "cite": "England 1990, Nature",
+   "year": "1990",
+   "design": "human_genetics",
+   "perturbation": "in-frame DMD deletion removing 46% of the coding sequence (natural human allele)",
+   "system": {
+    "species": "human",
+    "model": "a man with a 46% dystrophin deletion, very mild disease"
+   },
+   "readout": "dystrophin size and amount, clinical severity",
+   "agrees": true,
+   "summary": "An in-frame deletion that still makes a shortened dystrophin leaves a very mild phenotype, which is the natural equivalent of exon skipping.",
+   "source_text": "abstract",
+   "quote": "whereas BMD patients have deletions that retain the translational reading frame and enable the muscle cells to produce altered dystrophin products",
+   "figure_panel": null,
+   "perturbed_node": "n_dys",
+   "effect": "corrects"
+  }
+ ]
+}

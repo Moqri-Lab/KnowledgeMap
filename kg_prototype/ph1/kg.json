@@ -1,0 +1,565 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0009823",
+  "label": "Primary hyperoxaluria type 1",
+  "inheritance": "AR",
+  "note": "Both approved siRNAs are curated as attenuating: lumasiran gives a 54% fall in urinary oxalate at 60 months and nedosiran halves the stone rate, neither normalises the state. The corrective rescues are liver repopulation in Agxt-/- mice and pre-emptive liver transplantation in patients."
+ },
+ "build": {
+  "started": "2026-12-01T19:00:59Z",
+  "finished": "2026-12-01T19:09:59Z",
+  "minutes": 9.0
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "AGXT biallelic variants (G170R on the minor haplotype, I244T)",
+   "xref": [
+    "HGNC:341"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal recessive"
+   }
+  },
+  {
+   "id": "n_agt",
+   "kind": "protein",
+   "label": "Peroxisomal alanine:glyoxylate aminotransferase mistargeted to mitochondria, activity lost",
+   "xref": [
+    "HGNC:341"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000182",
+    "organelle": "peroxisome"
+   }
+  },
+  {
+   "id": "n_glyox",
+   "kind": "metabolite",
+   "label": "Glyoxylate accumulates in hepatocytes instead of being transaminated to glycine",
+   "xref": [
+    "CHEBI:16891"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000182"
+   }
+  },
+  {
+   "id": "n_ox",
+   "kind": "metabolite",
+   "label": "Oxalate overproduction: plasma and urinary oxalate raised",
+   "xref": [
+    "CHEBI:16995"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "liver, blood, urine"
+   }
+  },
+  {
+   "id": "n_caox",
+   "kind": "tissue",
+   "label": "Calcium oxalate crystal deposition: stones and nephrocalcinosis",
+   "xref": [
+    "HP:0000787"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "kidney and urinary tract"
+   }
+  },
+  {
+   "id": "n_ckd",
+   "kind": "phenotype",
+   "label": "Progressive chronic kidney disease and kidney failure",
+   "xref": [
+    "HP:0003774"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_oxalosis",
+   "kind": "phenotype",
+   "label": "Systemic oxalosis once kidney clearance fails",
+   "xref": [
+    "HP:0012622"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "sub": "side branch"
+  },
+  {
+   "id": "n_ph1",
+   "kind": "disease",
+   "label": "Primary hyperoxaluria type 1",
+   "xref": [
+    "MONDO:0009823"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_agt",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev_purdue",
+    "ev_hepg2",
+    "ev_oppici",
+    "ev_lhotta"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_agt",
+   "target": "n_glyox",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_hepg2",
+    "ev_mrna",
+    "ev_repop",
+    "ev_oppici"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_glyox",
+   "target": "n_ox",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_dutta",
+    "ev_lnp",
+    "ev_luma",
+    "ev_hepg2",
+    "ev_mrna"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_ox",
+   "target": "n_caox",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_nedo",
+    "ev_ldha",
+    "ev_dutta",
+    "ev_luma",
+    "ev_lnp"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_caox",
+   "target": "n_ckd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_plt",
+    "ev_nedo",
+    "ev_luma",
+    "ev_dutta",
+    "ev_ldha"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_ckd",
+   "target": "n_oxalosis",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_nedo",
+    "ev_plt"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_ckd",
+   "target": "n_ph1",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_luma"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_oxalosis",
+   "target": "n_ph1",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_nedo"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_luma",
+   "label": "Lumasiran (Oxlumo)",
+   "modality": "sirna",
+   "acts_on": "n_glyox",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA and EMA 2020",
+   "note": "siRNA against HAO1/glycolate oxidase; substrate reduction upstream of glyoxylate",
+   "evidence": [
+    "ev_luma",
+    "ev_dutta"
+   ]
+  },
+  {
+   "id": "t_nedo",
+   "label": "Nedosiran (Rivfloza)",
+   "modality": "sirna",
+   "acts_on": "n_ox",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2023",
+   "note": "siRNA against LDHA, the enzyme that makes oxalate from glyoxylate",
+   "evidence": [
+    "ev_nedo",
+    "ev_ldha"
+   ]
+  },
+  {
+   "id": "t_lt",
+   "label": "Liver transplantation (pre-emptive or combined liver-kidney)",
+   "modality": "cell_therapy",
+   "acts_on": "n_agt",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "standard of care before RNAi became available",
+   "note": "the only treatment that restores AGT itself",
+   "evidence": [
+    "ev_plt",
+    "ev_repop"
+   ]
+  },
+  {
+   "id": "t_mrna",
+   "label": "AGT mRNA / enzyme replacement (preclinical)",
+   "modality": "protein_replacement",
+   "acts_on": "n_agt",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": null,
+   "evidence": [
+    "ev_mrna"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_purdue",
+   "pmid": "1703535",
+   "cite": "Purdue 1990 J Cell Biol",
+   "year": "1990",
+   "design": "human_genetics",
+   "perturbation": "AGXT alleles sequenced and screened in PH1 patients with mitochondrial AGT versus patients without it and controls",
+   "system": {
+    "species": "human",
+    "model": "PH1 patients and controls"
+   },
+   "readout": "AGT subcellular targeting versus genotype",
+   "agrees": true,
+   "summary": "The G170R substitution, on a common polymorphic haplotype, is what reroutes AGT from peroxisome to mitochondrion.",
+   "source_text": "abstract",
+   "quote": "This revealed that all eight PH1 patients with mAGT carried at least one allele with the same three mutations.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_hepg2",
+   "pmid": "35964771",
+   "cite": "Gatticchi 2022 Biochimie",
+   "year": "2022",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 knock-out of AGXT1 in HepG2 cells, then re-expression of pathogenic variants",
+   "system": {
+    "species": "human",
+    "model": "AGXT1-KO HepG2 hepatoma cells"
+   },
+   "readout": "AGT1 expression, transaminase activity, oxalate secretion after glycolate challenge",
+   "agrees": true,
+   "summary": "Removing AGT from human hepatocyte-like cells lowers transaminase activity and makes them secrete more oxalate when challenged with glycolate.",
+   "source_text": "abstract",
+   "quote": "AGXT1-KO HepG2 displayed null AGT1 expression and significantly reduced transaminase activity leading to an enhanced secretion of oxalate upon glycolate challenge.",
+   "figure_panel": null,
+   "perturbed_node": "n_agt"
+  },
+  {
+   "id": "ev_oppici",
+   "pmid": "25620715",
+   "cite": "Oppici 2015 Biochim Biophys Acta",
+   "year": "2015",
+   "design": "review",
+   "perturbation": "review of biochemical and cellular effects of AGXT polymorphic and pathogenic mutations",
+   "system": {
+    "species": "human",
+    "model": "purified AGT and cell models"
+   },
+   "readout": "enzyme folding, activity and targeting by genotype",
+   "agrees": true,
+   "summary": "AGXT mutations act through folding, activity and targeting defects whose combination sets the enzymatic phenotype.",
+   "source_text": "abstract",
+   "quote": "Here we describe the results obtained on the biochemical features of AGT as well as on the molecular and cellular effects of polymorphic and pathogenic mutations.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lhotta",
+   "pmid": "8941594",
+   "cite": "Lhotta 1996 Nephrol Dial Transplant",
+   "year": "1996",
+   "design": "patient_observation",
+   "perturbation": "natural AGXT genotype in a PH1 patient with peroxisome-to-mitochondrion mistargeting",
+   "system": {
+    "species": "human",
+    "model": "patient liver"
+   },
+   "readout": "AGT subcellular localisation",
+   "agrees": true,
+   "summary": "A patient case in which PH1 is caused by mistargeting of AGT from peroxisome to mitochondrion.",
+   "source_text": "title",
+   "quote": "Primary hyperoxaluria type 1 caused by peroxisome-to-mitochondrion mistargeting of alanine: glyoxylate aminotransferase.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_mrna",
+   "pmid": "30676254",
+   "cite": "Kukreja 2019 Nucleic Acid Ther",
+   "year": "2019",
+   "design": "rescue",
+   "perturbation": "codon-optimised human AGT mRNA dosed into Agxt-/- mice",
+   "system": {
+    "species": "mouse",
+    "model": "Agxt-/- mouse model of PH1"
+   },
+   "readout": "liver AGT expression and activity, urinary oxalate",
+   "agrees": true,
+   "summary": "Putting AGT enzyme back into AGT-null mouse liver cuts urinary oxalate by 40%.",
+   "source_text": "abstract",
+   "quote": "Repeat dosing in Agxt-/- mice resulted in a 40% reduction in urinary oxalate, suggesting therapeutic benefit.",
+   "figure_panel": null,
+   "perturbed_node": "n_agt",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_repop",
+   "pmid": "18475180",
+   "cite": "Jiang 2008 Transplantation",
+   "year": "2008",
+   "design": "rescue",
+   "perturbation": "AGT-competent hepatocytes used to repopulate the liver of Agxt-deleted mice",
+   "system": {
+    "species": "mouse",
+    "model": "Agxt-/- mice after irradiation-based liver repopulation"
+   },
+   "readout": "fraction of AGT-competent hepatocytes, urinary oxalate excretion",
+   "agrees": true,
+   "summary": "Replacing enough AGT-deficient hepatocytes with AGT-competent ones corrects urinary oxalate excretion.",
+   "source_text": "abstract",
+   "quote": "The procedure resulted in progressive replacement of the mutant host hepatocytes with the AGT-competent hepatocytes, leading to correction of urinary oxalate excretion",
+   "figure_panel": null,
+   "perturbed_node": "n_agt",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_dutta",
+   "pmid": "26758691",
+   "cite": "Dutta 2016 Mol Ther",
+   "year": "2016",
+   "design": "rescue",
+   "perturbation": "Dicer-substrate siRNA against HAO1 knocking down glycolate oxidase in mice and non-human primates",
+   "system": {
+    "species": "mouse",
+    "model": "preclinical mouse model of PH1"
+   },
+   "readout": "GO mRNA and protein, urine oxalate, calcium oxalate deposition in kidney",
+   "agrees": true,
+   "summary": "Cutting off glyoxylate production upstream normalises urine oxalate and reduces calcium oxalate deposition in the kidney.",
+   "source_text": "abstract",
+   "quote": "Reduction of hepatic GO leads to normalization of urine oxalate levels and reduces CaOx deposition in a preclinical mouse model of PH1.",
+   "figure_panel": null,
+   "perturbed_node": "n_glyox",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_lnp",
+   "pmid": "39385468",
+   "cite": "Jiang 2025 Mol Ther",
+   "year": "2025",
+   "design": "rescue",
+   "perturbation": "LNP-delivered CRISPR-Cas9 disrupting Hao1 (glycolate oxidase) in PH1 mice",
+   "system": {
+    "species": "mouse",
+    "model": "PH1 mouse model and humanised mouse model"
+   },
+   "readout": "GO expression, urinary oxalate over 12 months, off-target and toxicity readouts",
+   "agrees": true,
+   "summary": "A single dose of Hao1 editing lowers urinary oxalate for a year.",
+   "source_text": "abstract",
+   "quote": "The LNP-CRISPR-Cas9 system exhibited efficient editing of the Hao1 gene, significantly reducing GO expression and lowering urinary oxalate levels in treated PH1 mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_glyox",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_luma",
+   "pmid": "41343248",
+   "cite": "Frishberg 2026 Clin J Am Soc Nephrol",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "lumasiran, siRNA against HAO1/glycolate oxidase, versus placebo then open label for 60 months in 39 PH1 patients",
+   "system": {
+    "species": "human",
+    "model": "ILLUMINATE-A phase 3 trial"
+   },
+   "readout": "24-hour urinary oxalate, plasma oxalate, clinical outcomes",
+   "agrees": true,
+   "summary": "Lumasiran gives a sustained 54% fall in urinary oxalate over five years, a reduction rather than a normalisation.",
+   "source_text": "abstract",
+   "quote": "At month 60 relative to study baseline, the mean (SEM) 24-hour UOx percentage reductions were 54 (6) and 54% (8%)",
+   "figure_panel": null,
+   "perturbed_node": "n_glyox",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_nedo",
+   "pmid": "40630298",
+   "cite": "Lieske 2025 Kidney Int Rep",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "nedosiran, siRNA against lactate dehydrogenase A, monthly for up to 42 months in 40 PH1 patients",
+   "system": {
+    "species": "human",
+    "model": "PHYOX3 open-label extension"
+   },
+   "readout": "urinary oxalate, eGFR, annualised kidney stone event rate",
+   "agrees": true,
+   "summary": "Blocking the final glyoxylate-to-oxalate step cuts urinary oxalate by over 60% and halves the stone event rate, with eGFR held flat.",
+   "source_text": "abstract",
+   "quote": "The mean eGFR range throughout the study was 71.1 to 81.5 ml/min per 1.73 m2, and mean 24-hour Uox excretion declined by \u02c3 60%, maintained from month 4 to month 42.",
+   "figure_panel": null,
+   "perturbed_node": "n_ox",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_ldha",
+   "pmid": "33377632",
+   "cite": "Zheng 2020 Clin Transl Med",
+   "year": "2020",
+   "design": "rescue",
+   "perturbation": "AAV-delivered CRISPR/Cas9 disrupting hepatic Ldha, the enzyme that makes oxalate from glyoxylate, in PH1 rats",
+   "system": {
+    "species": "rat",
+    "model": "PH1 neonatal rats, 6-month follow-up"
+   },
+   "readout": "LDH expression, urinary oxalate, renal calcium oxalate deposition",
+   "agrees": true,
+   "summary": "Cutting oxalate production at the last step lowers urinary oxalate and largely prevents renal calcium oxalate deposition.",
+   "source_text": "abstract",
+   "quote": "urinary oxalate levels were significantly decreased, and renal calcium oxalate precipitation was largely mitigated in the treatment group throughout the entire 6-month study period",
+   "figure_panel": null,
+   "perturbed_node": "n_ox",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_plt",
+   "pmid": "36449101",
+   "cite": "Shasha-Lavsky 2023 Pediatr Nephrol",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "pre-emptive liver transplantation, restoring hepatic AGT, versus conservative treatment in PH1 patients with preserved kidney function",
+   "system": {
+    "species": "human",
+    "model": "single-centre cohort, 14-20 year follow-up"
+   },
+   "readout": "eGFR, progression to stage 5 CKD, death",
+   "agrees": true,
+   "summary": "Restoring hepatic AGT before the kidneys fail keeps eGFR normal, while 8 of 11 untreated patients reached stage 5 CKD.",
+   "source_text": "abstract",
+   "quote": "and no patient died or reached stage 5 CKD",
+   "figure_panel": null,
+   "perturbed_node": "n_agt",
+   "effect": "corrects"
+  }
+ ]
+}

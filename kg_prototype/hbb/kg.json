@@ -1,0 +1,755 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0011382",
+  "label": "Sickle cell disease",
+  "inheritance": "AR",
+  "gene": "HBB (HGNC:4827)"
+ },
+ "summary": "One missense variant (E6V) makes hemoglobin polymerise when deoxygenated; sickled cells drive hemolysis and vaso-occlusion. Fetal hemoglobin, set by BCL11A, blocks the polymer and is the main therapeutic lever.",
+ "notes": "Converted from hbb_kg_v1.json. Support is null here and computed by the viewer from evidence. Pauling 1949 and Ingram 1957 have no PubMed abstract, so their quote is the title.",
+ "nodes": [
+  {
+   "id": "n_v",
+   "kind": "variant",
+   "label": "HBB c.20A>T",
+   "sub": "p.Glu7Val (E6V), rs334",
+   "xref": [
+    "HGNC:4827",
+    "dbSNP:rs334"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_p",
+   "kind": "protein",
+   "label": "Hemoglobin S (beta Glu6Val)",
+   "sub": "valine at beta 6, sticky patch",
+   "xref": [
+    "HGNC:4827"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "CL:0000232 erythrocyte"
+   }
+  },
+  {
+   "id": "n_m",
+   "kind": "process",
+   "label": "HbS polymerisation",
+   "sub": "fibres form when O2 is released",
+   "xref": [],
+   "scale": "molecular",
+   "state": {
+    "property": "aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000232 erythrocyte",
+    "condition": "deoxygenated"
+   }
+  },
+  {
+   "id": "n_c1",
+   "kind": "cell",
+   "label": "Red cells sickle (rigid, fragile)",
+   "sub": "rigid, fragile erythrocytes",
+   "xref": [
+    "CL:0000232",
+    "HP:0030058"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "CL:0000232 erythrocyte"
+   }
+  },
+  {
+   "id": "n_c2",
+   "kind": "cell",
+   "label": "Red-cell adhesion to vessel wall",
+   "sub": "P-selectin mediated adhesion",
+   "xref": [
+    "CL:0000232"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000232 erythrocyte; endothelium"
+   }
+  },
+  {
+   "id": "n_ox",
+   "kind": "cell",
+   "label": "Oxidative stress in red cells",
+   "sub": "low NAD redox potential",
+   "xref": [
+    "GO:0006979"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000232 erythrocyte"
+   }
+  },
+  {
+   "id": "n_ph1",
+   "kind": "phenotype",
+   "label": "Hemolytic anemia",
+   "sub": "short red-cell life",
+   "xref": [
+    "HP:0001878"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_ph2",
+   "kind": "phenotype",
+   "label": "Vaso-occlusive crises",
+   "sub": "pain, organ damage",
+   "xref": [],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_d",
+   "kind": "disease",
+   "label": "Sickle cell disease",
+   "sub": "autosomal recessive",
+   "xref": [
+    "MONDO:0011382"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "gained"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_gw",
+   "kind": "variant",
+   "label": "BCL11A enhancer variants (high-HbF alleles)",
+   "sub": "GWAS hits for HbF level",
+   "xref": [
+    "HGNC:13221"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "role": "modifier"
+  },
+  {
+   "id": "n_bcl",
+   "kind": "protein",
+   "label": "BCL11A in erythroid precursors",
+   "sub": "represses fetal globin",
+   "xref": [
+    "HGNC:13221"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000765 erythroblast"
+   },
+   "role": "modifier"
+  },
+  {
+   "id": "n_hbf",
+   "kind": "protein",
+   "label": "Fetal hemoglobin (HbF)",
+   "sub": "does not join the polymer",
+   "xref": [
+    "HGNC:4831",
+    "HGNC:4832"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000232 erythrocyte"
+   },
+   "role": "modifier"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_v",
+   "target": "n_p",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_p",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_m",
+   "target": "n_c1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_c1",
+   "target": "n_c2",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_c1",
+   "target": "n_ph1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_c1",
+   "target": "n_ph2",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev4",
+    "ev10"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_c2",
+   "target": "n_ph2",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_ph1",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_ph2",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev5",
+    "ev9"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_gw",
+   "target": "n_bcl",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev7",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e11",
+   "source": "n_bcl",
+   "target": "n_hbf",
+   "sign": "+",
+   "relation": "represses",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev6",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e12",
+   "source": "n_hbf",
+   "target": "n_m",
+   "sign": "-",
+   "relation": "inhibits",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev5",
+    "ev10"
+   ],
+   "support": null
+  },
+  {
+   "id": "e18",
+   "source": "n_ox",
+   "target": "n_c1",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev15"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_exa",
+   "label": "Exa-cel (Casgevy)",
+   "sub": "CRISPR cuts BCL11A enhancer",
+   "modality": "gene_editing",
+   "acts_on": "n_bcl",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2023",
+   "evidence": [
+    "ev10",
+    "ev11"
+   ]
+  },
+  {
+   "id": "t_hu",
+   "label": "Hydroxyurea",
+   "sub": "raises HbF",
+   "modality": "small_molecule_activator",
+   "acts_on": "n_hbf",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "FDA 1998",
+   "evidence": [
+    "ev9"
+   ]
+  },
+  {
+   "id": "t_lovo",
+   "label": "Lovo-cel (Lyfgenia)",
+   "sub": "adds anti-sickling globin",
+   "modality": "gene_addition",
+   "acts_on": "n_m",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2023",
+   "evidence": [
+    "ev12"
+   ]
+  },
+  {
+   "id": "t_vox",
+   "label": "Voxelotor",
+   "sub": "holds Hb in oxy state",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_m",
+   "sign": "-",
+   "status": "withdrawn",
+   "approval_ref": "FDA 2019; withdrawn 2024",
+   "evidence": [
+    "ev13"
+   ]
+  },
+  {
+   "id": "t_criz",
+   "label": "Crizanlizumab",
+   "sub": "anti-P-selectin antibody",
+   "modality": "antibody",
+   "acts_on": "n_c2",
+   "sign": "-",
+   "status": "contested",
+   "approval_ref": "FDA 2019; EU authorisation revoked 2023",
+   "evidence": [
+    "ev14"
+   ]
+  },
+  {
+   "id": "t_glut",
+   "label": "L-glutamine (Endari)",
+   "sub": "restores NAD redox",
+   "modality": "cofactor_product_replacement",
+   "acts_on": "n_ox",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2017",
+   "evidence": [
+    "ev15"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "15395398",
+   "cite": "Pauling et al. 1949, Science",
+   "title": "Sickle cell anemia a molecular disease.",
+   "design": "patient_observation",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Hemoglobin from patients and carriers"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Sickle cell hemoglobin moves differently in an electric field from normal hemoglobin; carriers have both forms. First disease traced to a change in one protein.",
+   "source_text": "title",
+   "quote": "Sickle cell anemia a molecular disease.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev2",
+   "pmid": "13464827",
+   "cite": "Ingram 1957, Nature",
+   "title": "Gene mutations in human haemoglobin: the chemical difference between normal and sickle cell haemoglobin.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Peptide fingerprinting of HbA vs HbS"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "HbA and HbS differ by a single amino acid: glutamic acid replaced by valine in the beta chain.",
+   "source_text": "title",
+   "quote": "Gene mutations in human haemoglobin: the chemical difference between normal and sickle cell haemoglobin.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev3",
+   "pmid": "4531026",
+   "cite": "Hofrichter, Ross and Eaton 1974, PNAS",
+   "title": "Kinetics and mechanism of deoxyhemoglobin S gelation: a new approach to understanding sickle cell disease.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Purified deoxy-HbS in solution"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Deoxy-HbS gels after a delay that shortens very steeply as concentration rises, explaining why cells sickle only when deoxygenated and slowed in small vessels.",
+   "source_text": "abstract",
+   "quote": "The delay time is formally dependent on approximately the 30th power of the deoxyhemoglobin S concentration; a decrease in concentration from 23 to 22 g/dl increases the delay time by a factor of four.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev4",
+   "pmid": "9346488",
+   "cite": "Paszty et al. 1997, Science",
+   "title": "Transgenic knockout mice with exclusively human sickle hemoglobin and sickle cell disease.",
+   "design": "model_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "mouse",
+    "model": "Mice making only human HbS"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Mice with human HbS and no mouse globin develop sickled cells, hemolytic anemia and organ damage: the human variant alone is enough to cause the disease.",
+   "source_text": "abstract",
+   "quote": "These sickle cell mice have the major features (irreversibly sickled red cells, anemia, multiorgan pathology) found in humans with sickle cell disease and, as such, represent a useful in vivo system to accelerate the development of improved therapies for this common genetic disease.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev5",
+   "pmid": "7993409",
+   "cite": "Platt et al. 1994, NEJM",
+   "title": "Mortality in sickle cell disease. Life expectancy and risk factors for early death.",
+   "design": "patient_observation",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Cohort of patients with sickle cell disease"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Higher fetal hemoglobin was associated with longer survival; acute chest syndrome and other crises predicted early death.",
+   "source_text": "abstract",
+   "quote": "A high level of fetal hemoglobin predicted improved survival and is probably a reliable childhood forecaster of adult life expectancy.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev6",
+   "pmid": "19056937",
+   "cite": "Sankaran et al. 2008, Science",
+   "title": "Human fetal hemoglobin expression is regulated by the developmental stage-specific repressor BCL11A.",
+   "design": "cell_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Human erythroid progenitors"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "BCL11A represses fetal globin; knocking it down raises fetal hemoglobin.",
+   "source_text": "abstract",
+   "quote": "Down-regulation of BCL11A expression in primary adult erythroid cells leads to robust HbF expression.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev7",
+   "pmid": "18245381",
+   "cite": "Uda et al. 2008, PNAS",
+   "title": "Genome-wide association study shows BCL11A associated with persistent fetal hemoglobin and amelioration of the phenotype of beta-thalassemia.",
+   "design": "human_genetics",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "GWAS, Sardinian cohort"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Common variants in BCL11A are associated with persistent fetal hemoglobin and milder beta-hemoglobin disorders.",
+   "source_text": "abstract",
+   "quote": "We also show that the same BCL11A variant is strongly associated with HbF levels in a large cohort of sickle cell patients.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev8",
+   "pmid": "24115442",
+   "cite": "Bauer et al. 2013, Science",
+   "title": "An erythroid enhancer of BCL11A subject to genetic variation determines fetal hemoglobin level.",
+   "design": "cell_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human and mouse",
+    "model": "Human and mouse erythroid cells, genome editing"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "The HbF-associated variants sit in an erythroid-only enhancer of BCL11A; deleting it lowers BCL11A and raises HbF in red-cell precursors only.",
+   "source_text": "abstract",
+   "quote": "Genome engineering reveals the enhancer is required in erythroid but not B-lymphoid cells for BCL11A expression.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev9",
+   "pmid": "7715639",
+   "cite": "Charache et al. 1995, NEJM",
+   "title": "Effect of hydroxyurea on the frequency of painful crises in sickle cell anemia. Investigators of the Multicenter Study of Hydroxyurea in Sickle Cell Anemia.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Randomised placebo-controlled trial in adults"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Hydroxyurea lowered the rate of painful crises, acute chest syndrome and transfusions compared with placebo.",
+   "source_text": "abstract",
+   "quote": "the 152 patients assigned to hydroxyurea treatment had lower annual rates of crises than the 147 patients given placebo (median, 2.5 vs. 4.5 crises per year",
+   "figure_panel": null
+  },
+  {
+   "id": "ev10",
+   "pmid": "33283989",
+   "cite": "Frangoul et al. 2021, NEJM",
+   "title": "CRISPR-Cas9 Gene Editing for Sickle Cell Disease and \u03b2-Thalassemia.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "First patients given CRISPR-edited stem cells"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Editing the BCL11A erythroid enhancer raised HbF and pancellular expression, and vaso-occlusive episodes stopped.",
+   "source_text": "abstract",
+   "quote": "More than a year later, both patients had high levels of allelic editing in bone marrow and blood, increases in fetal hemoglobin that were distributed pancellularly, transfusion independence, and (in the patient with SCD) elimination of vaso-occlusive episodes.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev11",
+   "pmid": "38661449",
+   "cite": "Frangoul et al. 2024, NEJM",
+   "title": "Exagamglogene Autotemcel for Severe Sickle Cell Disease.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, severe sickle cell disease"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Most treated patients were free of vaso-occlusive crises for at least 12 months, with sustained high HbF.",
+   "source_text": "abstract",
+   "quote": "Of the 30 patients who had sufficient follow-up to be evaluated, 29 (97%; 95% confidence interval [CI], 83 to 100) were free from vaso-occlusive crises for at least 12 consecutive months, and all 30 (100%; 95% CI, 88 to 100) were free from hospitalizations for vaso-occlusive crises for at least 12 consecutive months (P Conclusions Treatment with exa-cel eliminated vaso-occlusive crises in 97% of patients with sickle cell disease for a period of 12 months or more.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev12",
+   "pmid": "34898139",
+   "cite": "Kanter et al. 2022, NEJM",
+   "title": "Biologic and Clinical Efficacy of LentiGlobin for Sickle Cell Disease.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Lentiviral gene therapy trial"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Cells made anti-sickling HbA-T87Q, hemolysis fell, and severe vaso-occlusive events resolved.",
+   "source_text": "abstract",
+   "quote": "Conclusions One-time treatment with LentiGlobin resulted in sustained production of HbA T87Q in most red cells, leading to reduced hemolysis and complete resolution of severe vaso-occlusive events.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev13",
+   "pmid": "31199090",
+   "cite": "Vichinsky et al. 2019, NEJM",
+   "title": "A Phase 3 Randomized Trial of Voxelotor in Sickle Cell Disease.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3 randomised trial"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Voxelotor raised hemoglobin and lowered hemolysis markers. Withdrawn worldwide in 2024 after excess deaths and crises in later studies.",
+   "source_text": "abstract",
+   "quote": "In the intention-to-treat analysis, a significantly higher percentage of participants had a hemoglobin response in the 1500-mg voxelotor group (51%; 95% confidence interval [CI], 41 to 61) than in the placebo group (7%; 95% CI, 1 to 12).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev14",
+   "pmid": "27959701",
+   "cite": "Ataga et al. 2017, NEJM",
+   "title": "Crizanlizumab for the Prevention of Pain Crises in Sickle Cell Disease.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 2 randomised trial"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Blocking P-selectin lowered the annual rate of pain crises. A later phase 3 trial did not confirm this, and the EU authorisation was revoked in 2023.",
+   "source_text": "abstract",
+   "quote": "The median rate of crises per year was 1.63 with high-dose crizanlizumab versus 2.98 with placebo (indicating a 45.3% lower rate with high-dose crizanlizumab, P=0.01).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev15",
+   "pmid": "30021096",
+   "cite": "Niihara et al. 2018, NEJM",
+   "title": "A Phase 3 Trial of l-Glutamine in Sickle Cell Disease.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3 randomised trial"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Oral L-glutamine lowered the number of pain crises and hospitalisations compared with placebo over 48 weeks.",
+   "source_text": "abstract",
+   "quote": "The patients in the l-glutamine group had significantly fewer pain crises than those in the placebo group (P=0.005), with a median of 3.0 in the l-glutamine group and 4.0 in the placebo group.",
+   "figure_panel": null
+  }
+ ]
+}

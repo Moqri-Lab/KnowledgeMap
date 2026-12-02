@@ -1,0 +1,171 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0007100",
+  "ICD10": "E85.1",
+  "OMIM": "105210",
+  "Orphanet": "271861",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "graph previously carried MONDO:0007103, which is amyotrophic lateral sclerosis type 1; corrected to MONDO:0007100 (familial amyloid neuropathy, TTR). OMIM 105210 is an OMIM phenotypic series"
+ },
+ "disease_id": "MONDO:0007100",
+ "node_context": {
+  "n_tet": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_mono": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_fib": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_nerve": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_pn": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cminj": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cm": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "rsid": "rs28933979",
+   "allele_freq": "0.00469% of chromosomes in the general population (A allele, 7 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic",
+   "gene": "TTR",
+   "frequency_note": "V30M is endemic in northern Portugal, Sweden and Japan; V122I (rs76992529, about 0.5% globally) is carried by about 3 to 4% of people of West African ancestry and is the commonest amyloidogenic TTR allele worldwide.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.00469,
+   "allele_freq_short": "rare, under 0.01%"
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ]
+  },
+  "ev8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev10": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev15": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ]
+  },
+  "ev16": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ]
+  },
+  "ev17": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev18": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ]
+  },
+  "ev19": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

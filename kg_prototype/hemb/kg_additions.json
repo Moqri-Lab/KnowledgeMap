@@ -1,0 +1,162 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0010604",
+  "ICD10": "D67",
+  "OMIM": "306900",
+  "Orphanet": "98879",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs"
+ },
+ "drop_nodes": [
+  "n_inh"
+ ],
+ "drop_reason": "neutralising anti-factor IX inhibitors: a complication of treatment, not of the variant",
+ "effect": {
+  "ev14": "attenuates"
+ },
+ "node_context": {
+  "n_fix": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_thr": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_plug": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_arthro": {
+   "cell_type": "synovial cell",
+   "cell_type_ids": [
+    "CL:0000214"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "Over 1,000 F9 variants. Haemophilia B affects about 1 in 30,000 male births, about a fifth of all haemophilia.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev9": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ]
+  },
+  "ev10": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ]
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev22": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev15": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev17": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev18": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev19": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev20": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev21": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev23": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev24": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev25": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ]
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

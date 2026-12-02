@@ -1,0 +1,1496 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0018868",
+  "label": "Metachromatic leukodystrophy",
+  "inheritance": "AR",
+  "chain_id": "MLD-1",
+  "note": "Main chain curated through the oligodendrocyte/Schwann cell myelinating arm; microglial and neuronal arms are parallel branches onto the same demyelination and decline nodes."
+ },
+ "build": {
+  "started": "2026-12-01T19:40:20Z",
+  "finished": "2026-12-01T19:55:17Z",
+  "minutes": 14.9,
+  "note": "Gene ARSA. Solved analogue of the APOE4 oligodendrocyte/myelin arm: lysosomal sulfatide storage in myelinating cells and microglia, corrected in humans by autologous HSC gene therapy (atidarsagene autotemcel)."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "ARSA biallelic loss-of-function variants (>200 reported)",
+   "xref": [
+    "HGNC:713"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "note": "autosomal recessive germline; allele severity sets late-infantile vs juvenile vs adult onset"
+   }
+  },
+  {
+   "id": "n_arsa",
+   "kind": "protein",
+   "label": "Lysosomal arylsulfatase A activity",
+   "xref": [
+    "HGNC:713",
+    "UniProt:P15289"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "organelle": "lysosome",
+    "cell_type": "oligodendrocyte, Schwann cell, microglia, neuron (ubiquitous lysosomal sulfatase)",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573",
+     "CL:0000129",
+     "CL:0000540"
+    ]
+   }
+  },
+  {
+   "id": "n_sulf",
+   "kind": "metabolite",
+   "label": "Sulfatide (3-O-sulfogalactosylceramide) accumulation",
+   "xref": [
+    "CHEBI:18318"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "organelle": "lysosome",
+    "cell_type": "oligodendrocyte, Schwann cell, microglia, neuron",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573",
+     "CL:0000129",
+     "CL:0000540"
+    ]
+   }
+  },
+  {
+   "id": "n_lyso",
+   "kind": "organelle",
+   "label": "Lysosomal sulfatide inclusions (metachromatic granules) in myelinating cells and phagocytes",
+   "xref": [
+    "GO:0005764"
+   ],
+   "scale": "organelle",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "oligodendrocyte, Schwann cell, microglia",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573",
+     "CL:0000129"
+    ]
+   }
+  },
+  {
+   "id": "n_glia",
+   "kind": "cell",
+   "label": "Oligodendrocyte and Schwann cell injury and loss",
+   "xref": [
+    "CL:0000128",
+    "CL:0002573"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "CNS white matter, peripheral nerve",
+    "cell_type": "oligodendrocyte, Schwann cell",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573"
+    ]
+   }
+  },
+  {
+   "id": "n_micro",
+   "kind": "cell",
+   "label": "Microglial sulfatide loading, activation and phagocyte loss",
+   "xref": [
+    "CL:0000129"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "CNS white matter",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   }
+  },
+  {
+   "id": "n_axon",
+   "kind": "cell",
+   "label": "Neuronal sulfatide storage with axonal degeneration and neuron loss",
+   "xref": [
+    "CL:0000540"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "spinal cord, auditory pathway nuclei",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   }
+  },
+  {
+   "id": "n_dem",
+   "kind": "phenotype",
+   "label": "Demyelination of CNS white matter and peripheral nerve",
+   "xref": [
+    "HP:0007305"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "cerebral white matter, corpus callosum, peripheral nerve",
+    "cell_type": "myelin of oligodendrocytes and Schwann cells",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573"
+    ]
+   }
+  },
+  {
+   "id": "n_decl",
+   "kind": "phenotype",
+   "label": "Progressive motor deterioration and cognitive decline",
+   "xref": [
+    "HP:0002376"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_mld",
+   "kind": "disease",
+   "label": "Metachromatic leukodystrophy",
+   "xref": [
+    "MONDO:0018868"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_arsa",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_polten",
+    "ev_cesani",
+    "ev_ozkan"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_arsa",
+   "target": "n_sulf",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_hess_b",
+    "ev_wittke_a",
+    "ev_sarav_a",
+    "ev_farah_a",
+    "ev_rev_a"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_sulf",
+   "target": "n_lyso",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_ram_a",
+    "ev_wittke_b",
+    "ev_sarav_b",
+    "ev_piguet",
+    "ev_farah_b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_lyso",
+   "target": "n_glia",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_ram_b",
+    "ev_berg_c",
+    "ev_farah_d",
+    "ev_piguet",
+    "ev_beere_a"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_glia",
+   "target": "n_dem",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_ram_c",
+    "ev_sessa_c",
+    "ev_fum_c",
+    "ev_farah_c",
+    "ev_dali",
+    "ev_gro16",
+    "ev_rev_b",
+    "ev_wittke_dis"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_dem",
+   "target": "n_decl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_gro11",
+    "ev_till",
+    "ev_kehrer",
+    "ev_gro16",
+    "ev_rev_b",
+    "ev_fum_b",
+    "ev_fum_d"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_decl",
+   "target": "n_mld",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_kehrer",
+    "ev_rev_b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_lyso",
+   "target": "n_micro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_wittke_c",
+    "ev_hess_c",
+    "ev_berg_a"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_micro",
+   "target": "n_dem",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_berg_b",
+    "ev_biffi06_a",
+    "ev_biffi06_b",
+    "ev_beere_b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_lyso",
+   "target": "n_axon",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_eck_a",
+    "ev_hess_d",
+    "ev_wittke_b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e11",
+   "source": "n_axon",
+   "target": "n_decl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_eck_b",
+    "ev_hess_e",
+    "ev_rev_b"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_arsacel",
+   "label": "Atidarsagene autotemcel (Libmeldy / Lenmeldy)",
+   "modality": "gene_addition",
+   "acts_on": "n_arsa",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "EMA 2020 (Libmeldy); FDA 2024 (Lenmeldy)",
+   "note": "autologous CD34+ HSPCs transduced ex vivo with a lentiviral vector encoding human ARSA; licensed for presymptomatic late-infantile/early-juvenile and early-symptomatic early-juvenile MLD",
+   "evidence": [
+    "ev_biffi13",
+    "ev_sessa_a",
+    "ev_sessa_b",
+    "ev_sessa_c",
+    "ev_fum_b",
+    "ev_fum_c",
+    "ev_fum_d"
+   ]
+  },
+  {
+   "id": "t_hsct",
+   "label": "Allogeneic haematopoietic stem cell transplantation",
+   "modality": "cell_therapy",
+   "acts_on": "n_arsa",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "established clinical practice since the 1990s, not a licensed medicinal product",
+   "note": "enzyme-competent donor graft; benefit confined to presymptomatic or early-symptomatic juvenile disease",
+   "evidence": [
+    "ev_gro16"
+   ]
+  },
+  {
+   "id": "t_rhasa",
+   "label": "Intravenous recombinant human arylsulfatase A (rhASA)",
+   "modality": "enzyme_replacement",
+   "acts_on": "n_arsa",
+   "sign": "+",
+   "status": "trial",
+   "approval_ref": "phase 1/2 only; not approved",
+   "note": "lowers CSF sulfatide but does not restore CNS enzyme; no approval",
+   "evidence": [
+    "ev_farah_a"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_polten",
+   "pmid": "1670590",
+   "cite": "Polten 1991 NEJM",
+   "year": "1991",
+   "design": "human_genetics",
+   "perturbation": "arylsulfatase A alleles I and A compared between 68 MLD patients and across clinical forms",
+   "system": {
+    "species": "human",
+    "model": "68 patients with metachromatic leukodystrophy, allele typing",
+    "cell_type": "leukocytes and fibroblasts of patients (cohort study)",
+    "cell_type_ids": []
+   },
+   "readout": "residual arylsulfatase A activity per genotype, age at onset",
+   "agrees": true,
+   "summary": "The different ARSA alleles leave different levels of residual enzyme activity, and that level sets which form of the disease appears.",
+   "source_text": "abstract",
+   "quote": "The clinical variability can be explained by the different levels of residual arylsulfatase A activity associated with these genotypes.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_cesani",
+   "pmid": "26462614",
+   "cite": "Cesani 2016 Hum Mutat",
+   "year": "2016",
+   "design": "human_genetics",
+   "perturbation": "all published ARSA and PSAP disease alleles collected (200 ARSA allele types)",
+   "system": {
+    "species": "human",
+    "model": "literature-wide variant review with LOVD database curation",
+    "cell_type": "patient cohorts (no single cell type)",
+    "cell_type_ids": []
+   },
+   "readout": "variant spectrum and the enzyme or activator affected",
+   "agrees": true,
+   "summary": "Disease-causing variants map to ARSA, the gene for the lysosomal enzyme arylsulfatase A, or rarely to its activator saposin B.",
+   "source_text": "abstract",
+   "quote": "The disease is caused by variants in the ARSA gene, which codes for the lysosomal enzyme arylsulfatase A, or, more rarely, in the PSAP gene, which codes for the activator protein saposin B.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_ozkan",
+   "pmid": "27904824",
+   "cite": "Ozkan 2016 Intractable Rare Dis Res",
+   "year": "2016",
+   "design": "cell_genetic",
+   "perturbation": "two ARSA missense mutations constructed on wild-type cDNA and transiently transfected into CHO cells",
+   "system": {
+    "species": "human",
+    "model": "human ARSA cDNA mutants expressed in CHO cells",
+    "cell_type": "Chinese hamster ovary cell line expressing human ARSA",
+    "cell_type_ids": []
+   },
+   "readout": "arylsulfatase A enzyme activity in cell homogenate",
+   "agrees": true,
+   "summary": "Introducing either missense mutation alone abolishes arylsulfatase A activity, so the variant is sufficient to destroy the enzyme.",
+   "source_text": "abstract",
+   "quote": "In this study, we showed that both mutations result in null ASA activity in CHO cells making the protein nonfunctional.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_hess_b",
+   "pmid": "8962139",
+   "cite": "Hess 1996 PNAS",
+   "year": "1996",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse arylsulfatase A gene",
+   "system": {
+    "species": "mouse",
+    "model": "arylsulfatase A-deficient mice",
+    "cell_type": "neuronal and non-neuronal tissues",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tissue cerebroside-3-sulfate (sulfatide) storage",
+   "agrees": true,
+   "summary": "Removing the enzyme alone is enough to make sulfatide accumulate across neuronal and non-neuronal tissues.",
+   "source_text": "abstract",
+   "quote": "Deficient animals store the sphingolipid cerebroside-3-sulfate in various neuronal and nonneuronal tissues.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_wittke_a",
+   "pmid": "15322834",
+   "cite": "Wittke 2004 Acta Neuropathol",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "disruption of the ASA gene in mice, storage followed from a few days to 24 months",
+   "system": {
+    "species": "mouse",
+    "model": "ASA(-/-) mice",
+    "cell_type": "CNS cells including oligodendroglia, neurons and microglia",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000540",
+     "CL:0000129"
+    ]
+   },
+   "readout": "lysosomal sulfatide storage compared with human MLD",
+   "agrees": true,
+   "summary": "Loss of the enzyme in mice reproduces the lysosomal sulfatide storage seen in human MLD.",
+   "source_text": "abstract",
+   "quote": "As an animal model, ASA(-/-) mice have previously been generated by disruption of the ASA gene and are known to develop lysosomal sulfatide storage similar to that in human MLD",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_sarav_a",
+   "pmid": "17204333",
+   "cite": "Saravanan 2007 J Neurosci Methods",
+   "year": "2007",
+   "design": "rescue",
+   "perturbation": "ASA-deficient Schwann cell lines treated with arylsulfatase A enzyme",
+   "system": {
+    "species": "mouse",
+    "model": "immortalised Schwann cell lines from ASA-deficient mice",
+    "cell_type": "Schwann cell",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "sulfatide content of the cells",
+   "agrees": true,
+   "summary": "Giving the missing enzyme back to ASA-deficient Schwann cells degrades the stored sulfatide.",
+   "source_text": "abstract",
+   "quote": "The accumulated sulfatide was degraded in response to ASA treatment and first examination revealed that alteration on the molecular level found in ASA-deficient mice can also be observed in the presented cell culture model.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_farah_a",
+   "pmid": "38146590",
+   "cite": "Farah 2024 Ann Clin Transl Neurol",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "intravenous recombinant human arylsulfatase A, phase 1/2, high-dose continuous treatment",
+   "system": {
+    "species": "human",
+    "model": "13 children with MLD in a phase 1/2 rhASA study",
+    "cell_type": "CSF and sural nerve (Schwann cells, myelinated fibres)",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "CSF sulfatide level and nerve conduction",
+   "agrees": true,
+   "summary": "Supplying the enzyme intravenously lowers CSF sulfatide, and the fall tracks better nerve conduction.",
+   "source_text": "abstract",
+   "quote": "CSF sulfatide levels decreased with continuous high-dose treatment; this change correlated with improved nerve conduction.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_rev_a",
+   "pmid": "40577679",
+   "cite": "Asbreuk 2025 Neurology",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of MLD natural history, mechanism and therapy",
+    "cell_type": "oligodendrocytes, Schwann cells and neurons of the CNS and PNS",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573",
+     "CL:0000540"
+    ]
+   },
+   "readout": "consensus route from ARSA variant to sulfatide storage",
+   "agrees": true,
+   "summary": "Review: ARSA variants lower enzyme activity and sulfatides accumulate as a result.",
+   "source_text": "abstract",
+   "quote": "Metachromatic leukodystrophy (MLD) is a rare autosomal recessive lysosomal storage disorder caused by disease-causing variants in the gene coding for arylsulfatase A, leading to deficient enzyme activity and subsequent accumulation of sulfatides.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_ram_a",
+   "pmid": "17728461",
+   "cite": "Ramakrishnan 2007 J Neurosci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "transgenic overexpression of galactose-3-O-sulfotransferase-1 in myelinating cells of ASA(-/-) mice to raise sulfatide synthesis",
+   "system": {
+    "species": "mouse",
+    "model": "tg/ASA(-/-) mice",
+    "cell_type": "myelinating cells (oligodendrocytes and Schwann cells)",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573"
+    ]
+   },
+   "readout": "sulfatide storage in brain and peripheral nerve",
+   "agrees": true,
+   "summary": "Driving sulfatide synthesis up in myelinating cells of enzyme-deficient mice raises the stored load further.",
+   "source_text": "abstract",
+   "quote": "Indeed, these tg/ASA(-/-) mice displayed a significant increase in sulfatide storage in brain and peripheral nerves.",
+   "figure_panel": null,
+   "perturbed_node": "n_sulf"
+  },
+  {
+   "id": "ev_wittke_b",
+   "pmid": "15322834",
+   "cite": "Wittke 2004 Acta Neuropathol",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "ASA gene disruption; ultrastructural and alcian blue detection of storage",
+   "system": {
+    "species": "mouse",
+    "model": "ASA(-/-) mice aged a few days to 24 months",
+    "cell_type": "oligodendroglia, neurons, microglia",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000540",
+     "CL:0000129"
+    ]
+   },
+   "readout": "ultrastructural sulfatide inclusions and histochemical staining",
+   "agrees": true,
+   "summary": "The accumulating sulfatide is seen as ultrastructural storage material inside the cells that lack the enzyme.",
+   "source_text": "abstract",
+   "quote": "Sulfatide accumulation was detected on the ultrastructural level and by histochemical staining with alcian blue.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_sarav_b",
+   "pmid": "17204333",
+   "cite": "Saravanan 2007 J Neurosci Methods",
+   "year": "2007",
+   "design": "cell_genetic",
+   "perturbation": "Schwann cell lines established from ASA-deficient mice, with and without extra sulfatide loading",
+   "system": {
+    "species": "mouse",
+    "model": "immortalised ASA-deficient Schwann cell lines",
+    "cell_type": "Schwann cell",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "compartment of sulfatide storage",
+   "agrees": true,
+   "summary": "In enzyme-deficient Schwann cells the sulfatide piles up specifically in the late endosomal and lysosomal compartment.",
+   "source_text": "abstract",
+   "quote": "Cells showed marked sulfatide storage in the late endosomal/lysosomal compartment.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa"
+  },
+  {
+   "id": "ev_farah_b",
+   "pmid": "38146590",
+   "cite": "Farah 2024 Ann Clin Transl Neurol",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "none (correlation of nerve storage material with nerve sulfatide across patients)",
+   "system": {
+    "species": "human",
+    "model": "sural nerve biopsies from children with MLD",
+    "cell_type": "sural nerve Schwann cell units",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "endoneural storage litter versus sulfatide and lysosulfatide content",
+   "agrees": true,
+   "summary": "The more sulfatide a human nerve holds, the more lysosomal storage material it contains.",
+   "source_text": "abstract",
+   "quote": "Quantity of endoneural litter positively correlated with sural nerve sulfatide/lysosulfatide levels.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_ram_b",
+   "pmid": "17728461",
+   "cite": "Ramakrishnan 2007 J Neurosci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "transgenic increase of sulfatide synthesis in myelinating cells of ASA(-/-) mice",
+   "system": {
+    "species": "mouse",
+    "model": "tg/ASA(-/-) mice",
+    "cell_type": "Schwann cells of peripheral nerve",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "nerve conduction velocity, myelin status of axons",
+   "agrees": true,
+   "summary": "Loading myelinating cells with more sulfatide makes them fail: conduction slows and axons become hypomyelinated or demyelinated.",
+   "source_text": "abstract",
+   "quote": "Nerve conduction velocity was significantly reduced in tg/ASA(-/-) mice because of a peripheral neuropathy characterized by hypomyelinated and demyelinated axons.",
+   "figure_panel": null,
+   "perturbed_node": "n_sulf"
+  },
+  {
+   "id": "ev_berg_c",
+   "pmid": "30980503",
+   "cite": "Bergner 2019 Glia",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (human autopsy lesion staging in MLD and X-ALD)",
+   "system": {
+    "species": "human",
+    "model": "autopsy cases of MLD and X-linked adrenoleukodystrophy",
+    "cell_type": "oligodendrocytes and microglia of cerebral white matter",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000129"
+    ]
+   },
+   "readout": "lesion stage, myelin and glial cell state",
+   "agrees": true,
+   "summary": "In human MLD the undegraded lipid load is what destroys white matter, with the lipid-rich myelinating cells at the centre.",
+   "source_text": "abstract",
+   "quote": "In both conditions, accumulation of nondegraded lipids leads to the destruction of cerebral white matter.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_farah_d",
+   "pmid": "38146590",
+   "cite": "Farah 2024 Ann Clin Transl Neurol",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "none (storage distribution compared between nerve types in an untreated MLD mouse model)",
+   "system": {
+    "species": "mouse",
+    "model": "untreated MLD mouse model, sciatic and urethral nerves",
+    "cell_type": "myelinating and non-myelinating Schwann cells",
+    "cell_type_ids": [
+     "CL:0002573",
+     "CL:0000218"
+    ]
+   },
+   "readout": "sulfatide storage by Schwann cell type",
+   "agrees": true,
+   "summary": "The storage sits in the Schwann cells that handle myelin lipids, not in nerves without them.",
+   "source_text": "abstract",
+   "quote": "In mice, abnormal sulfatide storage was observed in non-myelinating Schwann cells in Remak bundles of sciatic nerves but not in unmyelinated urethral nerves.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_beere_a",
+   "pmid": "31684987",
+   "cite": "Beerepoot 2019 Orphanet J Rare Dis",
+   "year": "2019",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of MLD with emphasis on peripheral neuropathy",
+    "cell_type": "oligodendrocytes and Schwann cells of CNS and PNS",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573"
+    ]
+   },
+   "readout": "consensus route from enzyme deficiency to demyelination",
+   "agrees": true,
+   "summary": "Review: sulfatide accumulation in neural tissue is what causes demyelination of both central and peripheral nervous system.",
+   "source_text": "abstract",
+   "quote": "Its deficiency results in accumulation of sulfatides in neural and visceral tissues, and causes demyelination of the central and peripheral nervous system.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_ram_c",
+   "pmid": "17728461",
+   "cite": "Ramakrishnan 2007 J Neurosci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "transgenic increase of sulfatide synthesis in myelinating cells of ASA(-/-) mice",
+   "system": {
+    "species": "mouse",
+    "model": "tg/ASA(-/-) mice",
+    "cell_type": "oligodendrocytes of corpus callosum and optic nerve",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "myelin thickness, demyelinated axon frequency, myelin basic protein",
+   "agrees": true,
+   "summary": "Overloaded oligodendrocytes lose myelin: thinner and patchier sheaths and much less myelin basic protein.",
+   "source_text": "abstract",
+   "quote": "Inhomogeneous myelin thickness in the corpus callosum, increased frequency of hypomyelinated and demyelinated axons in corpus callosum and optic nerve, and substantially reduced myelin basic protein levels are in accordance with loss of myelin in the CNS.",
+   "figure_panel": null,
+   "perturbed_node": "n_sulf"
+  },
+  {
+   "id": "ev_sessa_c",
+   "pmid": "27289174",
+   "cite": "Sessa 2016 Lancet",
+   "year": "2016",
+   "design": "clinical_trial",
+   "perturbation": "autologous HSCs transduced with a lentiviral vector encoding ARSA cDNA after busulfan conditioning",
+   "system": {
+    "species": "human",
+    "model": "nine children with early-onset MLD, phase 1/2",
+    "cell_type": "haematopoietic stem cells delivering ARSA to CNS and PNS myelinating tissue",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000128",
+     "CL:0002573"
+    ]
+   },
+   "readout": "CNS demyelination on MRI, peripheral nerve abnormality, remyelination",
+   "agrees": true,
+   "summary": "Restoring the enzyme protects the white matter from demyelinating and even lets myelin come back.",
+   "source_text": "abstract",
+   "quote": "Treatment resulted in protection from CNS demyelination in eight patients and, in at least three patients, amelioration of peripheral nervous system abnormalities, with signs of remyelination at both sites.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_fum_c",
+   "pmid": "35065785",
+   "cite": "Fumagalli 2022 Lancet",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "atidarsagene autotemcel (autologous HSPCs transduced with lentiviral ARSA) vs matched untreated natural history cohort",
+   "system": {
+    "species": "human",
+    "model": "29 treated children with early-onset MLD vs 31 untreated controls",
+    "cell_type": "haematopoietic stem and progenitor cells; CNS and PNS myelin as readout",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000128",
+     "CL:0002573"
+    ]
+   },
+   "readout": "cognitive development, central and peripheral demyelination, brain atrophy",
+   "agrees": true,
+   "summary": "Gene therapy given before symptoms prevents the demyelination and keeps cognitive development normal.",
+   "source_text": "abstract",
+   "quote": "Further, most displayed normal cognitive development and prevention or delay of central and peripheral demyelination and brain atrophy throughout follow-up; treatment benefits were particularly apparent in patients treated before symptom onset.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_farah_c",
+   "pmid": "38146590",
+   "cite": "Farah 2024 Ann Clin Transl Neurol",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "none (longitudinal correlation of sulfatide with nerve function in treated and untreated children)",
+   "system": {
+    "species": "human",
+    "model": "13 children with MLD",
+    "cell_type": "peripheral nerve Schwann cells and myelinated fibres",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "nerve conduction, myelinated fibre morphometry, remyelination",
+   "agrees": true,
+   "summary": "Across children, less sulfatide means better nerve function, and lowering it is followed by signs of remyelination.",
+   "source_text": "abstract",
+   "quote": "Lower sulfatide levels in the CSF and peripheral nerves correlate with better peripheral nerve function in children with MLD; intravenous rhASA treatment may reduce CSF sulfatide levels and enhance sulfatide/lysosulfatide processing and remyelination in peripheral nerves.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_wittke_dis",
+   "pmid": "15322834",
+   "cite": "Wittke 2004 Acta Neuropathol",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "ASA gene disruption, CNS examined to 24 months",
+   "system": {
+    "species": "mouse",
+    "model": "aged ASA(-/-) mice",
+    "cell_type": "white matter tracts, sulfatide-storing phagocytes",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000128"
+    ]
+   },
+   "readout": "presence of demyelination in the CNS",
+   "agrees": false,
+   "summary": "Contradicting item: enzyme-deficient mice store sulfatide in myelinating cells and phagocytes yet their CNS does not demyelinate within two years.",
+   "source_text": "abstract",
+   "quote": "An important difference, however, which remains unexplained at present, is the absence of obvious demyelination from the CNS of ASA(-/-) mice up to the age of 2 years.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_hess_c",
+   "pmid": "8962139",
+   "cite": "Hess 1996 PNAS",
+   "year": "1996",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse arylsulfatase A gene",
+   "system": {
+    "species": "mouse",
+    "model": "arylsulfatase A-deficient mice aged 1-2 years",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial activation over age",
+   "agrees": true,
+   "summary": "Enzyme loss is followed by microglial activation that spreads through the brain with age.",
+   "source_text": "abstract",
+   "quote": "activation of microglia started at 1 year and was generalized at 2 years.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_wittke_c",
+   "pmid": "15322834",
+   "cite": "Wittke 2004 Acta Neuropathol",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "ASA gene disruption; cellular localisation of storage by age",
+   "system": {
+    "species": "mouse",
+    "model": "ASA(-/-) mice, young and adult",
+    "cell_type": "oligodendroglia, neurons, activated microglia",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000540",
+     "CL:0000129"
+    ]
+   },
+   "readout": "which cells hold the sulfatide at each age",
+   "agrees": true,
+   "summary": "The stored sulfatide moves into activated microglia as the animals age, so phagocytes take on the load.",
+   "source_text": "abstract",
+   "quote": "Sulfatide storage was found in oligodendroglia and neurons in young mice, and in activated microglia (phagocytes) in adult mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_berg_a",
+   "pmid": "30980503",
+   "cite": "Bergner 2019 Glia",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (microglia markers applied to human MLD and X-ALD autopsy lesions)",
+   "system": {
+    "species": "human",
+    "model": "human autopsy cases of MLD and X-ALD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial immune phenotype, microglial density, myelin degeneration stage",
+   "agrees": true,
+   "summary": "In human MLD lesions the microglia are altered and then lost before myelin breaks down.",
+   "source_text": "abstract",
+   "quote": "The immune-phenotype of microglia was altered already early in lesion evolution, and microglia loss preceded full-blown myelin degeneration both in X-ALD and MLD.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_berg_b",
+   "pmid": "30980503",
+   "cite": "Bergner 2019 Glia",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (lesion staging in human autopsy tissue)",
+   "system": {
+    "species": "human",
+    "model": "human autopsy cases of MLD and X-ALD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "phagocyte death, lesion evolution",
+   "agrees": true,
+   "summary": "Microglial damage is early and severe and is argued to be central to how the lesion forms.",
+   "source_text": "abstract",
+   "quote": "In summary, the present study shows an early and severe damage to microglia in the pathogenesis of X-ALD and MLD.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_biffi06_a",
+   "pmid": "17080200",
+   "cite": "Biffi 2006 J Clin Invest",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "transplantation of ARSA-overexpressing gene-corrected haematopoietic stem progenitor cells into symptomatic MLD mice",
+   "system": {
+    "species": "mouse",
+    "model": "affected MLD mice with overt neurological disease",
+    "cell_type": "microglia derived from transplanted HSPCs",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000037"
+    ]
+   },
+   "readout": "neurological deficits and neuropathology",
+   "agrees": true,
+   "summary": "Delivering the enzyme through the microglial progeny of transplanted stem cells reverses established neurological damage in MLD mice.",
+   "source_text": "abstract",
+   "quote": "Here we show that HSC gene therapy can reverse neurological deficits and neuropathological damage in affected mice, thus correcting an overt neurological disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_biffi06_b",
+   "pmid": "17080200",
+   "cite": "Biffi 2006 J Clin Invest",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "ARSA overexpression restricted to the microglia progeny of transplanted HSPCs, compared with ARSA-overexpressing hepatocyte grafts",
+   "system": {
+    "species": "mouse",
+    "model": "MLD mice; microglial versus hepatic enzyme source",
+    "cell_type": "microglia derived from transplanted HSPCs",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "dose-dependence of benefit on microglial ARSA, enzyme delivery to CNS",
+   "agrees": true,
+   "summary": "The benefit is carried specifically by enzyme-loaded microglia, and a peripheral enzyme source does not work.",
+   "source_text": "abstract",
+   "quote": "The efficacy of gene therapy was dependent on and proportional to arylsulfatase A (ARSA) overexpression in the microglia progeny of transplanted HSPCs.",
+   "figure_panel": null,
+   "perturbed_node": "n_micro",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_beere_b",
+   "pmid": "31684987",
+   "cite": "Beerepoot 2019 Orphanet J Rare Dis",
+   "year": "2019",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of MLD peripheral neuropathy",
+    "cell_type": "microglia and nerve macrophages",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "role of neuroinflammation in demyelinating pathology",
+   "agrees": true,
+   "summary": "Review: histopathology and clinical course both point to neuroinflammation driving the demyelinating pathology.",
+   "source_text": "abstract",
+   "quote": "However, histopathological and clinical findings also suggest a role of neuroinflammation in the pathology of peripheral neuropathy in MLD.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_eck_a",
+   "pmid": "17715338",
+   "cite": "Eckhardt 2007 J Neurosci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "transgenic overexpression of UDP-galactose:ceramide galactosyltransferase in neurons of ASA(-/-) mice to force neuronal sulfatide storage",
+   "system": {
+    "species": "mouse",
+    "model": "CGT/ASA(-/-) mice",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "nerve fibre degeneration in spinal cord, sulfolipid storage in neurons",
+   "agrees": true,
+   "summary": "Forcing more sulfatide into neurons of enzyme-deficient mice degenerates their axons.",
+   "source_text": "abstract",
+   "quote": "Light and electron microscopic analyses demonstrated nerve fiber degeneration in the spinal cord of CGT/ASA(-/-) mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_sulf"
+  },
+  {
+   "id": "ev_hess_d",
+   "pmid": "8962139",
+   "cite": "Hess 1996 PNAS",
+   "year": "1996",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse arylsulfatase A gene",
+   "system": {
+    "species": "mouse",
+    "model": "arylsulfatase A-deficient mice",
+    "cell_type": "neurons of the acoustic ganglion",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuron and myelinated fibre counts, brainstem auditory-evoked potentials",
+   "agrees": true,
+   "summary": "Enzyme loss costs neurons and their myelinated fibres, with loss of the evoked response.",
+   "source_text": "abstract",
+   "quote": "In the acoustic ganglion numbers of neurons and myelinated fibers are severely decreased, which is accompanied by a loss of brainstem auditory-evoked potentials.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_eck_b",
+   "pmid": "17715338",
+   "cite": "Eckhardt 2007 J Neurosci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "neuronal sulfatide storage forced by CGT or CST transgenes on the ASA(-/-) background",
+   "system": {
+    "species": "mouse",
+    "model": "CGT/ASA(-/-) and CST/ASA(-/-) mice",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuromotor coordination, limb weakness, cortical hyperexcitability",
+   "agrees": true,
+   "summary": "Neuronal storage alone produces the motor deficits and hyperexcitability of the disease phenotype.",
+   "source_text": "abstract",
+   "quote": "These observations suggest that SGalCer accumulation in neurons contributes to disease phenotype.",
+   "figure_panel": null,
+   "perturbed_node": "n_sulf"
+  },
+  {
+   "id": "ev_hess_e",
+   "pmid": "8962139",
+   "cite": "Hess 1996 PNAS",
+   "year": "1996",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse arylsulfatase A gene",
+   "system": {
+    "species": "mouse",
+    "model": "arylsulfatase A-deficient mice",
+    "cell_type": "whole animal (neurological examination)",
+    "cell_type_ids": []
+   },
+   "readout": "neuromotor coordination",
+   "agrees": true,
+   "summary": "Enzyme-deficient mice end up with a measurable motor coordination deficit.",
+   "source_text": "abstract",
+   "quote": "Neurologic examination reveals significant impairment of neuromotor coordination.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_gro11",
+   "pmid": "21698385",
+   "cite": "Groeschel 2011 J Inherit Metab Dis",
+   "year": "2011",
+   "design": "patient_observation",
+   "perturbation": "none (natural history, 113 MR images of 68 patients scored against motor deterioration)",
+   "system": {
+    "species": "human",
+    "model": "68 patients with late-infantile or juvenile MLD",
+    "cell_type": "cerebral white matter (no single cell type assayed)",
+    "cell_type_ids": []
+   },
+   "readout": "MRI severity score versus motor deterioration score",
+   "agrees": true,
+   "summary": "How far the white matter has demyelinated on MRI tracks how far motor function has deteriorated.",
+   "source_text": "abstract",
+   "quote": "In late-infantile patients, MRI changes correlated highly with motor deterioration (rho = 0.73, p < 0.001), this was less remarkable in the juvenile form (rho = 0.50, p < 0.01).",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_till",
+   "pmid": "26401514",
+   "cite": "Tillema 2015 Ann Clin Transl Neurol",
+   "year": "2015",
+   "design": "patient_observation",
+   "perturbation": "none (volumetric MRI in 20 MLD patients vs 20 controls)",
+   "system": {
+    "species": "human",
+    "model": "20 patients with MLD and 20 controls",
+    "cell_type": "cerebral white and grey matter",
+    "cell_type_ids": []
+   },
+   "readout": "IQ versus white matter severity score and lesion volume",
+   "agrees": true,
+   "summary": "Cognitive level in MLD follows the white matter lesion burden rather than global atrophy measures.",
+   "source_text": "abstract",
+   "quote": "IQ correlates with WM severity scores and lesion volume, but not with volumetric measures.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_kehrer",
+   "pmid": "21707604",
+   "cite": "Kehrer 2011 Dev Med Child Neurol",
+   "year": "2011",
+   "design": "patient_observation",
+   "perturbation": "none (nationwide natural history survey of 59 patients)",
+   "system": {
+    "species": "human",
+    "model": "59 patients with late-infantile or juvenile MLD",
+    "cell_type": "whole patient (gross motor function classification)",
+    "cell_type_ids": []
+   },
+   "readout": "gross motor function over time",
+   "agrees": true,
+   "summary": "Untreated late-infantile MLD takes every gross motor function away by about three years of age.",
+   "source_text": "abstract",
+   "quote": "In late-infantile MLD, all patients showed loss of all gross motor function until 3 years 4 months of age.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_gro16",
+   "pmid": "27400410",
+   "cite": "Groeschel 2016 JAMA Neurol",
+   "year": "2016",
+   "design": "patient_observation",
+   "perturbation": "allogeneic haematopoietic stem cell transplantation versus no transplantation in juvenile MLD (case-control)",
+   "system": {
+    "species": "human",
+    "model": "24 transplanted and 41 non-transplanted patients with juvenile MLD",
+    "cell_type": "donor haematopoietic cells supplying ARSA to CNS",
+    "cell_type_ids": [
+     "CL:0000037"
+    ]
+   },
+   "readout": "gross motor and language function, MRI severity score",
+   "agrees": true,
+   "summary": "Transplanting an enzyme-competent graft lowers the MRI white matter score and spares motor and language function, but many still progress.",
+   "source_text": "abstract",
+   "quote": "Compared with the nontransplanted patients, the transplanted patients were less likely to lose their gross motor or language function and demonstrated significantly lower MRI severity scores at the latest examination.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_rev_b",
+   "pmid": "40577679",
+   "cite": "Asbreuk 2025 Neurology",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of MLD natural history and treatment",
+    "cell_type": "CNS and PNS myelinating cells and neurons",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0002573",
+     "CL:0000540"
+    ]
+   },
+   "readout": "consensus link from demyelination to clinical decline",
+   "agrees": true,
+   "summary": "Review: the demyelination and neurodegeneration of MLD present as progressive motor and cognitive deficits.",
+   "source_text": "abstract",
+   "quote": "MLD is characterized by demyelination and neurodegeneration of the central and peripheral nervous system, manifesting as progressive motor and cognitive defects in affected individuals.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_fum_b",
+   "pmid": "35065785",
+   "cite": "Fumagalli 2022 Lancet",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "atidarsagene autotemcel vs age- and subtype-matched untreated natural history cohort",
+   "system": {
+    "species": "human",
+    "model": "29 treated children with early-onset MLD vs 31 untreated controls",
+    "cell_type": "haematopoietic stem and progenitor cells (ARSA source)",
+    "cell_type_ids": [
+     "CL:0000037"
+    ]
+   },
+   "readout": "gross motor function measure versus healthy range",
+   "agrees": true,
+   "summary": "Treated children go on acquiring motor skills inside the range of healthy children, or at least hold what they have.",
+   "source_text": "abstract",
+   "quote": "Most treated patients progressively acquired motor skills within the predicted range of healthy children or had stabilised motor performance (maintaining the ability to walk).",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_fum_d",
+   "pmid": "35065785",
+   "cite": "Fumagalli 2022 Lancet",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "atidarsagene autotemcel, integrated phase 1/2 and expanded access analysis",
+   "system": {
+    "species": "human",
+    "model": "26 surviving treated children, median follow-up 3.16 years",
+    "cell_type": "haematopoietic stem and progenitor cells (ARSA source)",
+    "cell_type_ids": [
+     "CL:0000037"
+    ]
+   },
+   "readout": "cognitive function, motor development, demyelination and brain atrophy",
+   "agrees": true,
+   "summary": "The trial's own summary of the white matter effect is slowing rather than abolition, even though motor and cognitive function are preserved.",
+   "source_text": "abstract",
+   "quote": "Treatment with arsa-cel resulted in sustained, clinically relevant benefits in children with early-onset MLD by preserving cognitive function and motor development in most patients, and slowing demyelination and brain atrophy.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_biffi13",
+   "pmid": "23845948",
+   "cite": "Biffi 2013 Science",
+   "year": "2013",
+   "design": "clinical_trial",
+   "perturbation": "lentiviral transfer of a functional ARSA gene into autologous HSCs of three presymptomatic late-infantile MLD children",
+   "system": {
+    "species": "human",
+    "model": "three presymptomatic children with late-infantile MLD",
+    "cell_type": "haematopoietic stem cells and their progeny",
+    "cell_type_ids": [
+     "CL:0000037"
+    ]
+   },
+   "readout": "disease onset and progression beyond the predicted age of onset",
+   "agrees": true,
+   "summary": "In presymptomatic children the gene therapy stopped the disease from appearing at all past the age it was due.",
+   "source_text": "abstract",
+   "quote": "The disease did not manifest or progress in the three patients 7 to 21 months beyond the predicted age of symptom onset.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_sessa_a",
+   "pmid": "27289174",
+   "cite": "Sessa 2016 Lancet",
+   "year": "2016",
+   "design": "clinical_trial",
+   "perturbation": "autologous HSCs transduced with lentiviral ARSA cDNA after busulfan conditioning",
+   "system": {
+    "species": "human",
+    "model": "nine children with early-onset MLD",
+    "cell_type": "circulating haematopoietic cells, CSF, peripheral nerve",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0002573"
+    ]
+   },
+   "readout": "ARSA activity in blood and CSF, storage material in peripheral nerve",
+   "agrees": true,
+   "summary": "Gene therapy rebuilds ARSA activity in blood and CSF and the nerve storage material falls with it.",
+   "source_text": "abstract",
+   "quote": "A progressive reconstitution of ARSA activity in circulating haemopoietic cells and in the cerebrospinal fluid was documented in all patients in association with a reduction of the storage material in peripheral nerve samples in six of seven patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_sessa_b",
+   "pmid": "27289174",
+   "cite": "Sessa 2016 Lancet",
+   "year": "2016",
+   "design": "clinical_trial",
+   "perturbation": "HSC gene therapy given mostly before symptom onset, compared with historical untreated controls",
+   "system": {
+    "species": "human",
+    "model": "nine children with early-onset MLD vs historical controls",
+    "cell_type": "haematopoietic stem cells (ARSA source)",
+    "cell_type_ids": [
+     "CL:0000037"
+    ]
+   },
+   "readout": "disease onset and progression, gross motor function",
+   "agrees": true,
+   "summary": "Treated before symptoms, most children simply did not develop the disease, or stopped progressing.",
+   "source_text": "abstract",
+   "quote": "Eight patients, seven of whom received treatment when presymptomatic, had prevention of disease onset or halted disease progression as per clinical and instrumental assessment, compared with historical untreated control patients with early-onset disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_dali",
+   "pmid": "26000324",
+   "cite": "Dali 2015 Ann Clin Transl Neurol",
+   "year": "2015",
+   "design": "patient_observation",
+   "perturbation": "none (13 children with late-infantile MLD, nerve and CSF sulfatide measured against nerve structure and function)",
+   "system": {
+    "species": "human",
+    "model": "13 children aged 2-5 years with severe motor impairment",
+    "cell_type": "sural nerve Schwann cells and large myelinated fibres",
+    "cell_type_ids": [
+     "CL:0002573"
+    ]
+   },
+   "readout": "nerve conduction, large myelinated fibre loss on sural nerve histopathology, CNS measures",
+   "agrees": true,
+   "summary": "In children, the sulfatide load in nerve and CSF grades the loss of large myelinated fibres and the demyelinating neuropathy, though it does not track CNS involvement.",
+   "source_text": "abstract",
+   "quote": "Sural nerve and CSF (lyso)sulfatide levels strongly correlated with abnormalities in electrophysiological parameters and large myelinated fiber loss in the sural nerve, but there were no associations between (lyso)sulfatide levels and measures of central nervous system (CNS) involvement (GMFM-88 score, SSEP, and MR spectroscopy).",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_piguet",
+   "pmid": "22642214",
+   "cite": "Piguet 2012 Hum Gene Ther",
+   "year": "2012",
+   "design": "rescue",
+   "perturbation": "single intrastriatal injection of AAVrh.10 encoding human ARSA into 8-month-old MLD mice with established storage and brain pathology",
+   "system": {
+    "species": "mouse",
+    "model": "MLD (ARSA-deficient) mice with marked sulfatide accumulation",
+    "cell_type": "brain oligodendrocytes and neurons",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000540"
+    ]
+   },
+   "readout": "brain sulfatide storage, oligodendrocyte sulfatide species, brain pathology",
+   "agrees": true,
+   "summary": "Delivering the enzyme into the brain of mice that already store sulfatide corrects the storage in oligodendrocytes and the brain pathology that came with it.",
+   "source_text": "abstract",
+   "quote": "Within 2 months, and in contrast to results with the AAV5-PGK-ARSA vector, a single intrastriatal injection of AAVrh.10cuARSA resulted in correction of brain sulfatide storage, accumulation of specific sulfatide species in oligodendrocytes, and associated brain pathology in the injected hemisphere.",
+   "figure_panel": null,
+   "perturbed_node": "n_arsa",
+   "effect": "corrects"
+  }
+ ]
+}

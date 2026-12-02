@@ -1,0 +1,553 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0007467",
+  "label": "Hereditary angioedema, type I/II (C1-INH deficiency)",
+  "inheritance": "AD",
+  "chain_id": "HAE-1",
+  "note": "Loss of function with a downstream gain: C1-INH haploinsufficiency releases plasma kallikrein, which overproduces bradykinin. Four approved drugs act on three different nodes of the same short chain, which is why every step after the variant has a direct human perturbation."
+ },
+ "build": {
+  "started": "2026-12-01T19:06:00Z",
+  "finished": "2026-12-01T19:09:44Z",
+  "minutes": 3.7,
+  "note": "Short chain with approved drugs on three separate nodes; the B2 antagonist is wired to the bradykinin node."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "SERPING1 loss-of-function variants (heterozygous; type I and type II)",
+   "xref": [
+    "HGNC:1228"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal dominant; type I low protein, type II dysfunctional protein"
+   }
+  },
+  {
+   "id": "n_c1inh",
+   "kind": "protein",
+   "label": "Functional C1-inhibitor in plasma",
+   "xref": [
+    "HGNC:1228"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "plasma",
+    "note": "typically 5-30% of normal"
+   }
+  },
+  {
+   "id": "n_kal",
+   "kind": "protein",
+   "label": "Plasma kallikrein activity (contact system activation)",
+   "xref": [
+    "HGNC:9700"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma",
+    "readout": "cleaved high-molecular-weight kininogen"
+   }
+  },
+  {
+   "id": "n_bk",
+   "kind": "metabolite",
+   "label": "Bradykinin",
+   "xref": [
+    "CHEBI:3165"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma and interstitium"
+   }
+  },
+  {
+   "id": "n_perm",
+   "kind": "cell",
+   "label": "Endothelial B2-receptor signalling and vascular permeability",
+   "xref": [
+    "CL:0000115"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {
+    "note": "bradykinin B2 receptor on endothelium"
+   }
+  },
+  {
+   "id": "n_attack",
+   "kind": "phenotype",
+   "label": "Recurrent subcutaneous and submucosal swelling attacks",
+   "xref": [
+    "HP:0100665"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "increased"
+   },
+   "context": {
+    "note": "skin, abdomen, larynx"
+   }
+  },
+  {
+   "id": "n_dis",
+   "kind": "disease",
+   "label": "Hereditary angioedema, type I/II (C1-INH deficiency)",
+   "xref": [
+    "MONDO:0007467"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_c1inh",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_c1inh",
+   "target": "n_kal",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev4",
+    "ev5",
+    "ev7",
+    "ev3"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_kal",
+   "target": "n_bk",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev6",
+    "ev8",
+    "ev3",
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_bk",
+   "target": "n_perm",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev9",
+    "ev10",
+    "ev3",
+    "ev7"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_perm",
+   "target": "n_attack",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10",
+    "ev11",
+    "ev12",
+    "ev13",
+    "ev3"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_attack",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev13"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_c1inh",
+   "label": "Plasma-derived C1-inhibitor concentrate (IV and SC)",
+   "modality": "protein_replacement",
+   "acts_on": "n_c1inh",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2008 (IV, Cinryze/Berinert), FDA 2017 (SC, Haegarda)",
+   "note": null,
+   "evidence": [
+    "ev13"
+   ]
+  },
+  {
+   "id": "t_lana",
+   "label": "Lanadelumab",
+   "modality": "antibody",
+   "acts_on": "n_kal",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2018",
+   "note": null,
+   "evidence": [
+    "ev11"
+   ]
+  },
+  {
+   "id": "t_bero",
+   "label": "Berotralstat",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_kal",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2020",
+   "note": null,
+   "evidence": [
+    "ev12"
+   ]
+  },
+  {
+   "id": "t_ica",
+   "label": "Icatibant",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_bk",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2011",
+   "note": "bradykinin B2 receptor antagonist: acts on the receptor, wired to the bradykinin node it signals through",
+   "evidence": [
+    "ev10"
+   ]
+  },
+  {
+   "id": "t_eca",
+   "label": "Ecallantide (DX-88)",
+   "modality": "protein_replacement",
+   "acts_on": "n_kal",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2009",
+   "note": "Kunitz-domain kallikrein inhibitor; the mouse arm of Han 2002 is the same molecule",
+   "evidence": [
+    "ev8"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "3818946",
+   "cite": "Cicardi 1987 J Clin Invest",
+   "year": "1987",
+   "design": "human_genetics",
+   "perturbation": "type I HANE patient monocytes vs normal monocytes (inherited defect)",
+   "system": {
+    "species": "human",
+    "model": "cultured patient monocytes, biosynthetic labelling, Northern and Southern blot"
+   },
+   "readout": "C1-INH synthesis, secretion and mRNA level",
+   "agrees": true,
+   "summary": "In type I disease the inherited defect is pretranslational: half the normal C1-INH mRNA and a fifth of the secreted protein.",
+   "source_text": "abstract",
+   "quote": "a message of normal size is present at about half the concentration of that from normal cells",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "36587848",
+   "cite": "Ren 2023 J Allergy Clin Immunol",
+   "year": "2023",
+   "design": "human_genetics",
+   "perturbation": "SERPING1 variants from 20 patients, each recombinantly expressed",
+   "system": {
+    "species": "human",
+    "model": "whole-exome and whole-genome sequencing plus recombinant protein expression"
+   },
+   "readout": "C1-INH synthesis, folding, glycosylation and function",
+   "agrees": true,
+   "summary": "Sequencing plus expression of each variant shows how individual SERPING1 alleles destroy C1-INH synthesis, folding or inhibitory function.",
+   "source_text": "abstract",
+   "quote": "Our data indicate that C130W, N272del, P399A, and F471C are poorly synthesized, I224S prevents proper C1-INH folding, and K273del impairs C1-INH function by adding an additional oligosaccharide.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "32181278",
+   "cite": "Banday 2020 Genes Dis",
+   "year": "2020",
+   "design": "review",
+   "perturbation": "none (review of HAE genetics and pathogenesis)",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "consensus mechanism",
+   "agrees": true,
+   "summary": "Review statement of the accepted chain: the HAE mutations raise bradykinin production and so B2-receptor signalling.",
+   "source_text": "abstract",
+   "quote": "These mutations lead to increased bradykinin 2 receptor mediated signalling via increased production of bradykinin",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev4",
+   "pmid": "6173399",
+   "cite": "Schapira 1982 J Clin Invest",
+   "year": "1982",
+   "design": "biochemical",
+   "perturbation": "purified kallikrein added to normal plasma versus plasma congenitally deficient in C1-INH",
+   "system": {
+    "species": "human",
+    "model": "normal and C1-INH-deficient human plasma"
+   },
+   "readout": "kallikrein inactivation rate constant and inhibitor complexes",
+   "agrees": true,
+   "summary": "Removing C1-INH slows plasma kallikrein inactivation; C1-INH accounts for about 42% of it.",
+   "source_text": "abstract",
+   "quote": "This rate constant was reduced to 0.35, 0.30, and 0.06 min(-1), in plasma deficient respectively in Cl-INH, alpha(2)M, or both inhibitors.",
+   "figure_panel": null,
+   "perturbed_node": "n_c1inh"
+  },
+  {
+   "id": "ev5",
+   "pmid": "39391687",
+   "cite": "Sexton 2024 Front Allergy",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "none (HAE-C1INH plasma, quiescent and during attack, vs healthy controls)",
+   "system": {
+    "species": "human",
+    "model": "patient plasma, HKa-specific ELISA"
+   },
+   "readout": "cleaved high-molecular-weight kininogen as a marker of kallikrein activity",
+   "agrees": true,
+   "summary": "Kallikrein-kinin activation is raised in HAE patients even between attacks and rises further during an attack.",
+   "source_text": "abstract",
+   "quote": "HKa levels in plasma collected from HAE-C1INH patients in a disease quiescent state were higher than in plasma from healthy controls and increased further in HAE-C1INH plasma collected during an angioedema attack.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev6",
+   "pmid": "35386662",
+   "cite": "Marceau 2022 Front Allergy",
+   "year": "2022",
+   "design": "patient_observation",
+   "perturbation": "none (HAE-C1INH and HAE-FXII patients in remission vs healthy volunteers)",
+   "system": {
+    "species": "human",
+    "model": "patient plasma, LC-MS/MS of eleven bradykinin-related peptides"
+   },
+   "readout": "bradykinin and fragment concentrations",
+   "agrees": true,
+   "summary": "Bradykinin and its fragments are several-fold raised in C1-INH-deficient plasma, consistent with continuous kallikrein activity.",
+   "source_text": "abstract",
+   "quote": "consistent with the previous evidence of permanent plasma kallikrein activity in this disease",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev7",
+   "pmid": "11956243",
+   "cite": "Han 2002 J Clin Invest",
+   "year": "2002",
+   "design": "model_genetic",
+   "perturbation": "gene-trap disruption of the C1INH gene, homozygous and heterozygous vs wild-type littermates",
+   "system": {
+    "species": "mouse",
+    "model": "C1INH-deficient mice, Evans blue extravasation"
+   },
+   "readout": "vascular permeability",
+   "agrees": true,
+   "summary": "Losing C1-INH is enough to raise vascular permeability, in heterozygotes as well as homozygotes.",
+   "source_text": "abstract",
+   "quote": "both homozygous and heterozygous C1INH-deficient mice revealed increased vascular permeability in comparison with wild-type littermates",
+   "figure_panel": null,
+   "perturbed_node": "n_c1inh"
+  },
+  {
+   "id": "ev8",
+   "pmid": "11956243",
+   "cite": "Han 2002 J Clin Invest (DX88 arm)",
+   "year": "2002",
+   "design": "rescue",
+   "perturbation": "Kunitz-domain plasma kallikrein inhibitor DX88 given to C1INH-deficient mice",
+   "system": {
+    "species": "mouse",
+    "model": "C1INH-deficient mice"
+   },
+   "readout": "reversal of vascular permeability",
+   "agrees": true,
+   "summary": "Inhibiting plasma kallikrein in C1-INH-deficient mice reverses the permeability defect.",
+   "source_text": "abstract",
+   "quote": "This increased vascular permeability was reversed by treatment with intravenous human C1INH, with a Kunitz domain plasma kallikrein inhibitor (DX88)",
+   "figure_panel": null,
+   "perturbed_node": "n_kal",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev9",
+   "pmid": "11956243",
+   "cite": "Han 2002 J Clin Invest (B2 arm)",
+   "year": "2002",
+   "design": "rescue",
+   "perturbation": "bradykinin B2 receptor antagonist Hoe140, and C1INH/Bk2R double-deficient mice",
+   "system": {
+    "species": "mouse",
+    "model": "C1INH-deficient and C1INH/Bk2R double-deficient mice"
+   },
+   "readout": "reversal of vascular permeability",
+   "agrees": true,
+   "summary": "Blocking or deleting the B2 receptor removes the permeability caused by C1-INH deficiency, so bradykinin is the mediator.",
+   "source_text": "abstract",
+   "quote": "Mice with deficiency of both C1INH and Bk2R demonstrated diminished vascular permeability in comparison with C1INH-deficient, Bk2R-sufficient mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_bk",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev10",
+   "pmid": "20818888",
+   "cite": "Cicardi 2010 NEJM (FAST-1/FAST-2)",
+   "year": "2010",
+   "design": "clinical_trial",
+   "perturbation": "icatibant, a selective bradykinin B2 receptor antagonist, given during acute attacks",
+   "system": {
+    "species": "human",
+    "model": "two randomised double-blind trials, 56 and 74 patients"
+   },
+   "readout": "time to clinically significant symptom relief",
+   "agrees": true,
+   "summary": "Blocking the B2 receptor during an attack resolves the swelling in about 2 hours instead of 12.",
+   "source_text": "abstract",
+   "quote": "The primary end point was reached in 2.5 hours with icatibant versus 4.6 hours with placebo in the FAST-1 trial (P=0.14) and in 2.0 hours with icatibant versus 12.0 hours with tranexamic acid in the FAST-2 trial",
+   "figure_panel": null,
+   "perturbed_node": "n_bk",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev11",
+   "pmid": "30480729",
+   "cite": "Banerji 2018 JAMA (HELP)",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "lanadelumab, a monoclonal antibody inhibiting active plasma kallikrein",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled trial, 125 patients"
+   },
+   "readout": "investigator-confirmed attack rate over 26 weeks",
+   "agrees": true,
+   "summary": "Inhibiting plasma kallikrein cut the attack rate by about 1.5 attacks a month versus placebo.",
+   "source_text": "abstract",
+   "quote": "treatment with subcutaneous lanadelumab for 26 weeks significantly reduced the attack rate compared with placebo",
+   "figure_panel": null,
+   "perturbed_node": "n_kal",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev12",
+   "pmid": "33247955",
+   "cite": "Ohsawa 2021 Allergy (APeX-J)",
+   "year": "2021",
+   "design": "clinical_trial",
+   "perturbation": "oral berotralstat, a selective plasma kallikrein inhibitor, vs placebo",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled trial in Japan, 19 patients"
+   },
+   "readout": "monthly attack rate",
+   "agrees": true,
+   "summary": "An oral kallikrein inhibitor halved the attack rate.",
+   "source_text": "abstract",
+   "quote": "significantly reduced HAE attacks relative to placebo (1.11 vs. 2.18 attacks/month",
+   "figure_panel": null,
+   "perturbed_node": "n_kal",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev13",
+   "pmid": "31485239",
+   "cite": "Li 2019 Allergy Asthma Clin Immunol (COMPACT)",
+   "year": "2019",
+   "design": "clinical_trial",
+   "perturbation": "twice-weekly subcutaneous plasma-derived C1-inhibitor replacement vs placebo",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised placebo-controlled crossover study, 90 patients"
+   },
+   "readout": "time-normalised number of attacks and rescue medication use",
+   "agrees": true,
+   "summary": "Replacing the missing inhibitor prevents attacks across every patient subgroup.",
+   "source_text": "abstract",
+   "quote": "the prophylactic use of a subcutaneous C1 inhibitor (C1-INH [SC], HAEGARDA\u00ae, CSL Behring) twice weekly significantly reduced the frequency of acute edema attacks",
+   "figure_panel": null,
+   "perturbed_node": "n_c1inh",
+   "effect": "corrects"
+  }
+ ]
+}

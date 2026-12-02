@@ -1,0 +1,442 @@
+{
+ "note": "Overlay from the 2026-12-01 calibration pass; merged by score.load(); kg.json untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "21098288",
+   "cite": "Lu 2010, PNAS",
+   "year": "2010",
+   "design": "biochemical",
+   "perturbation": "GD patient fibroblasts of all three types vs control",
+   "system": {
+    "species": "human",
+    "model": "cultured skin fibroblasts"
+   },
+   "readout": "GCase catalytic activity and protein amount",
+   "agrees": true,
+   "summary": "Lost GCase activity in Gaucher cells comes from less enzyme protein, not from a worse enzyme.",
+   "source_text": "abstract",
+   "quote": "The findings indicate that the loss of catalytic activity of GCase correlates with its quantitative reduction, rather than a decrease in functional capacity of mutant enzyme.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA2",
+   "pmid": "19217815",
+   "cite": "Liou 2009, Mol Genet Metab",
+   "year": "2009",
+   "design": "biochemical",
+   "perturbation": "site-directed substitutions at N370 and E235",
+   "system": {
+    "species": "human",
+    "model": "heterologously expressed enzyme"
+   },
+   "readout": "glucosylation and deglucosylation steps",
+   "agrees": true,
+   "summary": "N370S, the common type 1 allele, impairs both catalytic half-reactions of acid beta-glucosidase.",
+   "source_text": "abstract",
+   "quote": "Specific substitutions at N370 selectively altered only the glucosylation step whereas N370S altered this and the deglucosylation steps.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA3",
+   "pmid": "21106416",
+   "cite": "Bendikov-Bar 2011, Blood Cells Mol Dis",
+   "year": "2011",
+   "design": "biochemical",
+   "perturbation": "L444P GBA1 genotype, patient fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "GD patient fibroblasts homozygous for L444P"
+   },
+   "readout": "GCase level, ER fraction, ubiquitination",
+   "agrees": true,
+   "summary": "In L444P cells GCase is 12-21% of normal and at least half of it sits in the ER, polyubiquitinated and degraded.",
+   "source_text": "abstract",
+   "quote": "In skin fibroblasts, originated from GD patients homozygous for L444P mutation, the level of GCase is 12%-21% of normal and at least 50% of it is in the ER.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "25126989",
+   "cite": "Tan 2014, Chem Biol",
+   "year": "2014",
+   "design": "rescue",
+   "perturbation": "ERdj3 depletion plus diltiazem in patient fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "GD patient-derived fibroblasts"
+   },
+   "readout": "GCase degradation, trafficking, lysosomal function",
+   "agrees": true,
+   "summary": "Blocking ER degradation of mutant GCase while helping it fold restores lysosomal GCase function.",
+   "source_text": "abstract",
+   "quote": "Depleting ERdj3 reduced the rate of mutant GCase degradation in patient-derived fibroblasts, while increasing folding, trafficking, and function",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA5",
+   "pmid": "30066229",
+   "cite": "Zimran 2018, J Inherit Metab Dis",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "enzyme replacement (taliglucerase alfa)",
+   "system": {
+    "species": "human",
+    "model": "26 type 1 GD patients, quantitative chemical shift imaging"
+   },
+   "readout": "bone marrow fat fraction",
+   "agrees": true,
+   "summary": "Clearing Gaucher cells from marrow with enzyme replacement raises the marrow fat fraction, reversing bone-at-risk infiltration.",
+   "source_text": "abstract",
+   "quote": "In this investigator-initiated study, we report the impact of taliglucerase alfa on the bone marrow fat fraction (FF) in 26 patients assessed by quantitative chemical shift imaging (QCSI).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA6",
+   "pmid": "25056340",
+   "cite": "van Dussen 2014, Orphanet J Rare Dis",
+   "year": "2014",
+   "design": "clinical_trial",
+   "perturbation": "long-term enzyme replacement vs untreated course (modelled)",
+   "system": {
+    "species": "human",
+    "model": "type 1 GD cohort model"
+   },
+   "readout": "splenectomy and bone complication incidence",
+   "agrees": true,
+   "summary": "Long-term enzyme replacement lowers the incidence of splenectomy and bone complications.",
+   "source_text": "title",
+   "quote": "Modelling Gaucher disease progression: long-term enzyme replacement therapy reduces the incidence of splenectomy and bone complications.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA7",
+   "pmid": "36782327",
+   "cite": "Giuffrida 2023, Orphanet J Rare Dis",
+   "year": "2023",
+   "design": "review",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "narrative review"
+   },
+   "readout": "lyso-Gb1 as a disease biomarker",
+   "agrees": true,
+   "summary": "Review: lyso-Gb1 is the sensitive and specific marker of Gaucher disease activity and tracks organ involvement.",
+   "source_text": "abstract",
+   "quote": "Conversely, the deacylated form of glucosylceramide, glucosylsphingosine (also known as lyso-Gb1), represents a more reliable biomarker characterized by its high sensitivity and specificity in GD.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA8",
+   "pmid": "24756352",
+   "cite": "Alcalay 2014, JAMA Neurol",
+   "year": "2014",
+   "design": "human_genetics",
+   "perturbation": "type 1 Gaucher disease vs GBA heterozygotes vs non-carrier controls",
+   "system": {
+    "species": "human",
+    "model": "427 GD patients and 77 controls, Ashkenazi Jewish"
+   },
+   "readout": "age-specific Parkinson disease risk",
+   "agrees": true,
+   "summary": "Age-specific Parkinson risk is raised both in Gaucher patients and in GBA1 heterozygotes.",
+   "source_text": "abstract",
+   "quote": "To estimate the age-specific risk for PD in Ashkenazi Jewish patients with type 1 GD and in GBA heterozygotes.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA9",
+   "pmid": "22935721",
+   "cite": "Rana 2013, Genet Med",
+   "year": "2013",
+   "design": "human_genetics",
+   "perturbation": "obligate GBA mutation carriers (parents of GD patients), not ascertained by PD family history",
+   "system": {
+    "species": "human",
+    "model": "119 GD families"
+   },
+   "readout": "age-specific Parkinson penetrance",
+   "agrees": true,
+   "summary": "Obligate GBA1 carriers show measurable age-specific Parkinson penetrance without family-history bias.",
+   "source_text": "abstract",
+   "quote": "We sought to estimate age-specific risk of Parkinson disease in relatives of patients with Gaucher disease, who are obligate carriers of GBA mutations and who were not ascertained by family history of Parkinson disease.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  }
+ ],
+ "attach": {
+  "e3": [
+   "evA1",
+   "evA2"
+  ],
+  "e1": [
+   "evA3",
+   "evA4"
+  ],
+  "e9": [
+   "evA5",
+   "evA6"
+  ],
+  "e2": [
+   "evA4"
+  ],
+  "e10": [
+   "evA7"
+  ],
+  "e15": [
+   "evA8",
+   "evA9"
+  ]
+ },
+ "perturbed": {
+  "ev1": "none",
+  "ev2": "n_var",
+  "ev3": "n_var",
+  "ev4": "n_var",
+  "ev5": "none",
+  "ev6": "none",
+  "ev7": "n_gcase",
+  "ev8": "n_gcase",
+  "ev9": "n_gcase",
+  "ev10": "n_gcase",
+  "ev11": "n_glccer",
+  "ev12": "n_glccer",
+  "ev13": "n_var",
+  "ev14": "n_er",
+  "ev15": "n_glccer",
+  "ev16": "n_er",
+  "evA1": "n_var",
+  "evA2": "n_var",
+  "evA3": "n_var",
+  "evA4": "n_er",
+  "evA5": "n_gc",
+  "evA6": "n_gc",
+  "evA7": "none",
+  "evA8": "n_var",
+  "evA9": "n_var"
+ },
+ "label2": {
+  "n_var": [
+   "p.N409S / p.L483P",
+   "GBA1, legacy N370S / L444P"
+  ],
+  "n_er": [
+   "GCase retained in ER",
+   "misfolded enzyme"
+  ],
+  "n_gd1": [
+   null,
+   "ICD10 E75.22 \u00b7 OMIM 230800"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0009265",
+  "ICD10": "E75.22",
+  "OMIM": "230800",
+  "Orphanet": "77259",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "ICD-10-CM E75.22 (Gaucher disease) not in MONDO xrefs"
+ },
+ "drop_nodes": [
+  "n_pd"
+ ],
+ "drop_reason": "Parkinson risk in GBA1 carriers: a different disease",
+ "effect": {
+  "ev8": "corrects",
+  "ev9": "attenuates",
+  "ev11": "attenuates",
+  "ev12": "attenuates",
+  "ev15": "attenuates",
+  "ev14": "attenuates",
+  "ev16": "attenuates"
+ },
+ "node_context": {
+  "n_er": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_gcase": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_glccer": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_gc": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_hsm": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "rsid": "rs76763715",
+   "allele_freq": "0.176% of chromosomes in the general population (C allele, 263 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "risk-factor,pathogenic-likely-pathogenic,uncertain-significance,pathogenic,not-provided,likely-pathogenic",
+   "gene": "GBA",
+   "frequency_note": "N370S (p.N409S) carrier frequency is about 1 in 15 among Ashkenazi Jews, where type 1 Gaucher disease affects about 1 in 800; L444P (rs421016) is the commoner severe allele elsewhere.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.17647,
+   "allele_freq_short": "0.176% in the population"
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ]
+  },
+  "ev7": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ]
+  },
+  "ev8": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ]
+  },
+  "ev9": {
+   "cell_type": "platelet",
+   "cell_type_ids": [
+    "CL:0000233"
+   ]
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev12": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev15": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ]
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA1": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "evA2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA3": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "evA4": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "evA5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

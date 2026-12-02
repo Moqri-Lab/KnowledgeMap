@@ -1,0 +1,181 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0009290",
+  "ICD10": "E74.02",
+  "OMIM": "232300",
+  "Orphanet": "365",
+  "by_hand": [
+   "OMIM"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "MONDO has no OMIM xref for this term; OMIM 232300 (glycogen storage disease II) added by hand"
+ },
+ "node_context": {
+  "n_gaa": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_glyc": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_lyso": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_myo": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_weak": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cardio": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "rsid": "rs386834236",
+   "allele_freq": "0.38% of chromosomes in the general population (G allele, 567 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic-likely-pathogenic,pathogenic,uncertain-significance",
+   "gene": "GAA",
+   "frequency_note": "c.-32-13T>G is on about half of late-onset alleles in Europeans and never causes infantile disease; Pompe disease affects about 1 in 40,000 overall.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.37999,
+   "allele_freq_short": "0.38% in the population"
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3b": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev3c": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev4": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev4b": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev6": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev10": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev10b": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12b": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12c": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev15": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  },
+  "ev15b": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ]
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev17": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ]
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

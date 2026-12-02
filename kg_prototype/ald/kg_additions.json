@@ -1,0 +1,65 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0010247",
+  "ICD10": "E71.520",
+  "OMIM": "300100",
+  "Orphanet": "139396",
+  "by_hand": [
+   "ICD10",
+   "OMIM"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "MONDO:0010247 carries xrefs only to GARD, MedGen, NANDO, Orphanet, UMLS and ICD-11 foundation (1105019687); Orphanet:139396 is the looked-up code. MONDO has no OMIM and no ICD-10 xref on this term: OMIM 300100 (adrenoleukodystrophy, the single X-ALD entry covering the cerebral form) is taken from the description field of the Orphanet xref and filled by hand, and ICD-10 has no code for the cerebral form in the base classification, so ICD-10-CM E71.520 (childhood cerebral X-linked adrenoleukodystrophy) is filled by hand and not verified against MONDO."
+ },
+ "drop_nodes": [],
+ "drop_reason": "nothing dropped: every node lies on a variant-to-disease path. Plasma C26:0-lysoPC was deliberately not given its own node (it would be a dead-end biomarker like Fabry's lyso-Gb3); it is folded into n_vlcfa, the state it measures. Adrenal insufficiency, adrenomyeloneuropathy and the treatment complication of insertional oncogenesis after eli-cel were all left out of the graph.",
+ "node_context": {
+  "n_var": {
+   "frequency": "Birth prevalence from newborn screening, males: 1 in 14,397 in California (1,854,631 newborns, 2016-2020), 1 in 10,583 in Nebraska, 1 in 3,878 in Minnesota's first year, and 4 boys in 71,208 newborns in the Dutch SCAN pilot; across 13 published programmes detection rates span 1:3118 to 1:51,081. Minnesota puts its own figure at more than five times previously reported incidences, so screening finds X-ALD several times more often than clinical ascertainment did. No ABCD1 variant is common: the variant database holds 940 pathogenic variants over 3400 cases and most X-ALD kindreds carry their own, with no genotype-phenotype correlation, so a cerebral phenotype cannot be read off the allele.",
+   "frequency_pmid": "33920672",
+   "frequency_quote": "After modifying cutoffs, we observed an ALD birth prevalence of 1 in 14,397 males.",
+   "frequency_source": "2026-12-01, Europe PMC abstracts: PMID 33920672 (California), 35645283 (Nebraska), 36256460 (SCAN, the Netherlands), 31074578 (Minnesota), 42924757 (systematic review of 13 programmes), 11748843 and 35053399 (ABCD1 variant database). Each figure is quoted verbatim below.",
+   "frequency_evidence": [
+    {
+     "cite": "Matteson 2021 Int J Neonatal Screen (California NBS)",
+     "pmid": "33920672",
+     "quote": "After modifying cutoffs, we observed an ALD birth prevalence of 1 in 14,397 males."
+    },
+    {
+     "cite": "Baker 2022 Int J Neonatal Screen (Nebraska NBS)",
+     "pmid": "35645283",
+     "quote": "giving a birth prevalence of 1:10,583 in males and 1:4510 in females"
+    },
+    {
+     "cite": "Albersen 2023 J Inherit Metab Dis (SCAN, the Netherlands)",
+     "pmid": "36256460",
+     "quote": "Screening of 71\u2009208 newborns resulted in the identification of four boys with ALD"
+    },
+    {
+     "cite": "Wiens 2019 Am J Med Genet A (Minnesota NBS)",
+     "pmid": "31074578",
+     "quote": "The birth prevalence of X-ALD in screened infants was 1 in 4,845 and 1 in 3,878 males, more than five times previous reported incidences."
+    },
+    {
+     "cite": "Cabrera-Gonzalez 2026 Int J Neonatal Screen (systematic review of 13 NBS programmes)",
+     "pmid": "42924757",
+     "quote": "screening detection rates varied from 1:3118 to 1:51,081"
+    },
+    {
+     "cite": "Kemp 2001 Hum Mutat (ABCD1 mutation database)",
+     "pmid": "11748843",
+     "quote": "Since most X-ALD kindreds have a unique mutation, a great number of mutations have been identified in the ABCD1 gene in the last seven years."
+    },
+    {
+     "cite": "Mallack 2022 Cells (ABCD1 Variant Database, 20-year update)",
+     "pmid": "35053399",
+     "quote": "20 Years, 940 Pathogenic Variants, and 3400 Cases of Adrenoleukodystrophy."
+    }
+   ],
+   "frequency_unsourced": "Two things are still not sourced. The share of ABCD1 variants that arise de novo: no Europe PMC abstract gives a figure, only Kemp's qualitative statement that most kindreds have a unique variant. And the pre-screening prevalence estimate: the figure often quoted from knowledge (about 1 in 20,000) is left out, and the comparison rests on Minnesota's own 'more than five times previous reported incidences'. ABCD1 has no common allele, so there is no rsID or population allele frequency to look up; gnomAD and Ensembl are blocked from this container and dbSNP esummary is global-only."
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

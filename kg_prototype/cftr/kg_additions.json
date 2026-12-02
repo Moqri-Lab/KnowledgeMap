@@ -1,0 +1,1077 @@
+{
+ "note": "Overlay added in the 2026-12-01 calibration pass. score.py and build_viewer_v2.py merge it into kg.json at load time; kg.json itself is untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "22711878",
+   "cite": "Gustafsson 2012, J Exp Med",
+   "year": "2012",
+   "design": "rescue",
+   "perturbation": "high bicarbonate buffer added to CF ileal mucus",
+   "system": {
+    "species": "mouse",
+    "model": "Cftr\u0394508 mouse ileum"
+   },
+   "readout": "mucus adherence, density, penetrability",
+   "agrees": true,
+   "summary": "Bicarbonate restores normal properties to CF intestinal mucus.",
+   "source_text": "abstract",
+   "quote": "In addition, bicarbonate added to already formed CF mucus almost completely restored the mucus properties.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA2",
+   "pmid": "19726884",
+   "cite": "Garcia 2009, J Clin Invest",
+   "year": "2009",
+   "design": "pharmacological",
+   "perturbation": "removal or block of HCO3- transport",
+   "system": {
+    "species": "mouse",
+    "model": "mouse small intestine ex vivo"
+   },
+   "readout": "stimulated mucus release",
+   "agrees": true,
+   "summary": "Without bicarbonate secretion, stimulated mucus release halves; CF mice release almost none.",
+   "source_text": "abstract",
+   "quote": "These data suggest that normal mucus release requires concurrent HCO3- secretion and that the characteristically aggregated mucus observed in mucin-secreting organs in individuals with CF may be a consequence of defective HCO3- transport.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA6",
+   "pmid": "22057257",
+   "cite": "Abu-El-Haija 2011, Pancreatology",
+   "year": "2011",
+   "design": "model_genetic",
+   "perturbation": "CFTR-/- and CFTR-dF508/dF508 pigs vs CFTR+ littermates",
+   "system": {
+    "species": "pig",
+    "model": "newborn CF pigs"
+   },
+   "readout": "pancreatic histopathology, leukocyte subsets",
+   "agrees": true,
+   "summary": "Newborn CF pig pancreas shows dilated acini with neutrophils and macrophages, and inflammation confined to the pancreas.",
+   "source_text": "abstract",
+   "quote": "CF pig pancreas had patchy distribution of inflammatory cells with neutrophils/macrophages in dilated acini, and lymphocytes in the interstitium compared to non-CF.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA7",
+   "pmid": "26967454",
+   "cite": "Jonczyk-Potoczna 2016, Pancreas",
+   "year": "2016",
+   "design": "patient_observation",
+   "perturbation": "pancreatic-sufficient CF vs healthy volunteers, secretin-stimulated MRCP",
+   "system": {
+    "species": "human",
+    "model": "16 PS-CF patients, 17 controls"
+   },
+   "readout": "pancreatic duct width after secretin",
+   "agrees": true,
+   "summary": "Even in pancreatic-sufficient CF, the stimulated pancreatic duct stays narrower than in controls.",
+   "source_text": "abstract",
+   "quote": "The width of the pancreatic duct in the head of the pancreas did not differ between the groups at the baseline; after 10 minutes of secretin stimulation, it was smaller in PS-CF patients",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA8",
+   "pmid": "40750484",
+   "cite": "Sathe 2025, J Cyst Fibros",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "randomized dose-ranging pancreatic enzyme replacement (ANG003)",
+   "system": {
+    "species": "human",
+    "model": "people with CF, randomized"
+   },
+   "readout": "fat, fatty-acid and amino-acid absorption",
+   "agrees": true,
+   "summary": "Replacing pancreatic enzymes raises fat and protein absorption in CF, dose-dependently.",
+   "source_text": "abstract",
+   "quote": "ANG003 improved DHA+EPA absorption with a statistically significant increase with 80 mg and 120 mg lipase doses compared to 20 mg (p = 0.03; p = 0.004).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA3",
+   "pmid": "7541274",
+   "cite": "Will 1995, Hum Mutat",
+   "year": "1995",
+   "design": "biochemical",
+   "perturbation": "nine CFTR nonsense mutations, patient cells",
+   "system": {
+    "species": "human",
+    "model": "patient lymphocytes and nasal epithelial cells"
+   },
+   "readout": "CFTR transcript level and splicing",
+   "agrees": true,
+   "summary": "Nonsense mutations cut CFTR mRNA to 30% or less of wild type, so no full-length protein is made.",
+   "source_text": "abstract",
+   "quote": "In addition to aberrant splicing, the reduction of transcripts is the most common effect of nonsense and frameshift mutations within the CFTR gene.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "12226741",
+   "cite": "Du 2002, J Mol Med",
+   "year": "2002",
+   "design": "rescue",
+   "perturbation": "gentamicin or tobramycin read-through of G542X",
+   "system": {
+    "species": "mouse",
+    "model": "Cftr-/- mouse carrying human CFTR-G542X"
+   },
+   "readout": "CFTR protein at the apical surface",
+   "agrees": true,
+   "summary": "Reading through the G542X stop codon restores apical CFTR protein in vivo.",
+   "source_text": "abstract",
+   "quote": "Immunofluorescence staining of intestinal tissues from Cftr-/- hCFTR-G542X mice revealed that gentamicin treatment resulted in the appearance of hCFTR protein at the apical surface of the glands of treated mice.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA5",
+   "pmid": "15699697",
+   "cite": "Walkowiak 2005, J Pediatr Gastroenterol Nutr",
+   "year": "2005",
+   "design": "patient_observation",
+   "perturbation": "class 1 or 2 CFTR genotype, newborn-screened infants",
+   "system": {
+    "species": "human",
+    "model": "27 CF infants followed from diagnosis"
+   },
+   "readout": "faecal elastase-1, faecal fat",
+   "agrees": true,
+   "summary": "In class 1 and 2 genotypes, pancreatic insufficiency is already present in the first months of life.",
+   "source_text": "abstract",
+   "quote": "In patients carrying class 1 or 2 CFTR mutations, pancreatic insufficiency develops in the first months of life.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA9",
+   "pmid": "23676501",
+   "cite": "Stoltz 2013, J Clin Invest",
+   "year": "2013",
+   "design": "rescue",
+   "perturbation": "intestine-restricted porcine CFTR transgene in CFTR-/- pigs",
+   "system": {
+    "species": "pig",
+    "model": "CFTR-/-;TgFABP>pCFTR pigs"
+   },
+   "readout": "meconium ileus, intestinal anion transport",
+   "agrees": true,
+   "summary": "Putting CFTR back in the intestine alone relieves meconium ileus while the rest of the CF disease stays.",
+   "source_text": "abstract",
+   "quote": "In 3 lines, intestinal expression of CFTR at least partially restored CFTR-mediated anion transport and improved the intestinal phenotype.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA10",
+   "pmid": "26087176",
+   "cite": "Dupuis 2016, Genet Med",
+   "year": "2016",
+   "design": "human_genetics",
+   "perturbation": "CFTR genotype (severe alleles vs p.F508del reference) across four national registries",
+   "system": {
+    "species": "human",
+    "model": "51,000 CF patients in four registries"
+   },
+   "readout": "meconium ileus prevalence by genotype",
+   "agrees": true,
+   "summary": "Meconium ileus prevalence tracks CFTR allele severity, highest in pancreatic-insufficient severe genotypes.",
+   "source_text": "abstract",
+   "quote": "MI was predominantly prevalent in patients with pancreatic insufficiency carrying \"severe\" CFTR mutations.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA11",
+   "pmid": "25170420",
+   "cite": "Xu 2014, J Clin Bioinforma",
+   "year": "2014",
+   "design": "human_genetics",
+   "perturbation": "CFTR 5T, F508del and M470V genotypes, case-control meta-analysis",
+   "system": {
+    "species": "human",
+    "model": "1,562 CBAVD patients and 1,139 controls"
+   },
+   "readout": "CBAVD risk by variant",
+   "agrees": true,
+   "summary": "CFTR variants, 5T and F508del in particular, raise the risk of congenital absence of the vas deferens across populations.",
+   "source_text": "abstract",
+   "quote": "In the current study, we demonstrated a significant association between CFTR variations and CBAVD.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA12",
+   "pmid": "16460283",
+   "cite": "Tarran 2006, Annu Rev Physiol",
+   "year": "2006",
+   "design": "review",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "airway surface liquid volume regulation",
+   "agrees": true,
+   "summary": "Review: airway liquid volume is set by ENaC absorption against CFTR and calcium-activated chloride secretion, and CF airways deplete it.",
+   "source_text": "abstract",
+   "quote": "ASL volume is maintained by the predominantly ciliated epithelium via coordinated regulation of (a) absorption, by the epithelial Na+ channel, and (b) secretion, by the Ca2+-activated Cl- channel (CaCC) and CFTR.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA13",
+   "pmid": "26932931",
+   "cite": "Haggie 2016, FASEB J",
+   "year": "2016",
+   "design": "pharmacological",
+   "perturbation": "small-molecule pendrin inhibitors on CF airway epithelia",
+   "system": {
+    "species": "human",
+    "model": "primary human CF and non-CF airway cultures"
+   },
+   "readout": "airway surface liquid volume",
+   "agrees": true,
+   "summary": "Blocking a competing anion exchanger raises airway surface liquid volume in CF cells, showing the volume is set by anion transport.",
+   "source_text": "abstract",
+   "quote": "Here we identified small-molecule pendrin inhibitors and demonstrated their efficacy in increasing ASL volume.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA14",
+   "pmid": "35324331",
+   "cite": "Pino-Argumedo 2022, PNAS",
+   "year": "2022",
+   "design": "rescue",
+   "perturbation": "aerosolized disulfide-reducing agent in CF pigs",
+   "system": {
+    "species": "pig",
+    "model": "CF pigs, microdisk clearance"
+   },
+   "readout": "mucociliary clearance, mucus strand rupture",
+   "agrees": true,
+   "summary": "CF mucus strands are abnormally elastic and stay anchored; breaking their disulfide bonds lets cilia clear them.",
+   "source_text": "abstract",
+   "quote": "Aerosolizing a reducing agent to break disulfide bonds linking mucins ruptured mucus strands, freeing them from submucosal gland ducts and allowing cilia to propel them up the airways.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA15",
+   "pmid": "24520399",
+   "cite": "Char 2014, PLoS One",
+   "year": "2014",
+   "design": "clinical_trial",
+   "perturbation": "oral ivacaftor in G551D and R117H-5T subjects, optical sweat-gland measurement",
+   "system": {
+    "species": "human",
+    "model": "8 CF subjects, 1,758 gland measurements"
+   },
+   "readout": "CFTR-dependent sweat secretion per gland",
+   "agrees": true,
+   "summary": "Restoring CFTR gating restores CFTR-dependent sweat secretion, which is otherwise absent in CF glands.",
+   "source_text": "abstract",
+   "quote": "Absent ivacaftor, almost all CF glands produced M-sweat on all tests, but only 1/593 glands produced C-sweat (10 tests, 5 subjects).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA16",
+   "pmid": "21507732",
+   "cite": "de Nooijer 2011, J Cyst Fibros",
+   "year": "2011",
+   "design": "patient_observation",
+   "perturbation": "homozygous R117H-7T genotype",
+   "system": {
+    "species": "human",
+    "model": "2 homozygous R117H-7T individuals"
+   },
+   "readout": "sweat chloride, nasal potential difference, intestinal current",
+   "agrees": true,
+   "summary": "A mild residual-function allele leaves nose and gut near normal but still gives a borderline sweat test and infertility.",
+   "source_text": "abstract",
+   "quote": "The CFTR activity in airways and intestine was within the normal range. However both individuals presented with a borderline sweat test and the male patient was infertile.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA17",
+   "pmid": "40476459",
+   "cite": "Massie 2025, Clin Chem Lab Med",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "guideline"
+   },
+   "readout": "sweat chloride decision limits",
+   "agrees": true,
+   "summary": "Guideline: sweat chloride is the biological marker of CFTR dysfunction, with values above 59 mmol/L diagnostic.",
+   "source_text": "abstract",
+   "quote": "The sweat test is used as a biological marker of cystic fibrosis transmembrane conductance regulator (CFTR) dysfunction, but there is growing recognition that sweat chloride concentrations of people with cystic fibrosis (CF) can overlap with those without CF.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA18",
+   "pmid": "20595578",
+   "cite": "Okiyoneda 2010, Science",
+   "year": "2010",
+   "design": "cell_genetic",
+   "perturbation": "siRNA screen of chaperones and ubiquitin machinery on rescued F508del CFTR",
+   "system": {
+    "species": "human",
+    "model": "cell lines expressing F508del CFTR"
+   },
+   "readout": "surface CFTR internalization and lysosomal degradation",
+   "agrees": true,
+   "summary": "Rescued F508del CFTR is recognized as unfolded at the cell surface and ubiquitinated for lysosomal degradation, so it stays short-lived.",
+   "source_text": "abstract",
+   "quote": "Ubiquitination of nonnative CFTR was required for efficient internalization and lysosomal degradation.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA19",
+   "pmid": "32244302",
+   "cite": "Favia 2020, Int J Mol Sci",
+   "year": "2020",
+   "design": "clinical_trial",
+   "perturbation": "lumacaftor-ivacaftor in F508del homozygotes, 12 months",
+   "system": {
+    "species": "human",
+    "model": "14 F508del/F508del patients"
+   },
+   "readout": "ex vivo CFTR chloride efflux, sweat chloride, FEV1",
+   "agrees": true,
+   "summary": "Correcting and potentiating F508del CFTR raises measured CFTR chloride efflux and lowers sweat chloride in patients.",
+   "source_text": "abstract",
+   "quote": "Sweat chloride and CFTR-dependent chloride efflux were found to decrease and increase, respectively, as compared with pre-therapy values.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA20",
+   "pmid": "16421365",
+   "cite": "Donaldson 2006, N Engl J Med",
+   "year": "2006",
+   "design": "clinical_trial",
+   "perturbation": "inhaled 7% hypertonic saline, with or without amiloride",
+   "system": {
+    "species": "human",
+    "model": "24 patients with cystic fibrosis, randomized"
+   },
+   "readout": "mucus clearance rate, lung function",
+   "agrees": true,
+   "summary": "Adding liquid to the airway surface restores mucus clearance, which is what the depleted-liquid step predicts.",
+   "source_text": "abstract",
+   "quote": "Through osmotic forces, hypertonic saline may increase the volume of airway surface liquid, restore mucus clearance, and improve lung function.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA21",
+   "pmid": "16421364",
+   "cite": "Elkins 2006, N Engl J Med",
+   "year": "2006",
+   "design": "clinical_trial",
+   "perturbation": "inhaled 7% hypertonic saline vs 0.9% saline for 48 weeks",
+   "system": {
+    "species": "human",
+    "model": "164 patients with cystic fibrosis, randomized"
+   },
+   "readout": "lung function slope, exacerbations",
+   "agrees": true,
+   "summary": "A 48-week trial of airway rehydration improved lung function and cut exacerbations.",
+   "source_text": "abstract",
+   "quote": "Inhaled hypertonic saline acutely increases mucociliary clearance and, in short-term trials, improves lung function in people with cystic fibrosis.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  }
+ ],
+ "attach": {
+  "e24": [
+   "evA1",
+   "evA2"
+  ],
+  "e29": [
+   "evA5",
+   "evA6",
+   "evA7"
+  ],
+  "e34": [
+   "evA8"
+  ],
+  "e1": [
+   "evA3",
+   "evA4"
+  ],
+  "e30": [
+   "evA10",
+   "evA9"
+  ],
+  "e31": [
+   "evA11"
+  ],
+  "e21": [
+   "evA12",
+   "evA13"
+  ],
+  "e20": [
+   "evA14"
+  ],
+  "e25": [
+   "evA15",
+   "evA16"
+  ],
+  "e32": [
+   "evA16",
+   "evA17"
+  ],
+  "e4": [
+   "evA16"
+  ],
+  "e28": [
+   "ev17",
+   "ev23",
+   "evA20",
+   "evA21"
+  ],
+  "e7": [
+   "evA19"
+  ],
+  "e8": [
+   "evA18"
+  ],
+  "e22": [
+   "evA20",
+   "evA21"
+  ]
+ },
+ "relabel": {
+  "n_c1": "Class I variants (e.g. G542X nonsense)",
+  "n_c2": "Class II variants (e.g. F508del)",
+  "n_c3": "Class III variants (e.g. G551D)",
+  "n_c4": "Class IV variants (e.g. R117H)",
+  "n_c5": "Class V variants (e.g. 5T splice allele)",
+  "n_c6": "Class VI variants (C-terminal truncations)"
+ },
+ "perturbed": {
+  "ev1": "none",
+  "ev2": "n_c2",
+  "ev3": "n_c2",
+  "ev4": "none",
+  "ev5": "none",
+  "ev6": "n_c4",
+  "ev7": "none",
+  "ev8": "n_p2",
+  "ev9": "n_p1",
+  "ev10": "n_c4",
+  "ev11": "n_c6",
+  "ev12": "n_c2",
+  "ev13": "n_c2",
+  "ev14": "n_c5",
+  "ev15": "n_m",
+  "ev16": "n_t2",
+  "ev17": "n_x1",
+  "ev18": "n_x1",
+  "ev19": "none",
+  "ev20": "n_m",
+  "ev21": "n_t3",
+  "ev22": "n_p1",
+  "ev23": "n_p1",
+  "ev24": "n_p1",
+  "ev25": "n_c2",
+  "ev26": "n_c2",
+  "ev27": "n_p1",
+  "ev28": "n_p1",
+  "ev29": "n_p3",
+  "ev30": "n_p3",
+  "ev31": "n_p3",
+  "ev32": "n_p4",
+  "ev33": "n_p2",
+  "ev34": "n_p2",
+  "ev35": "n_p2",
+  "ev36": "n_p5",
+  "ev37": "n_p2",
+  "ev38": "n_p2",
+  "ev39": "n_p2",
+  "ev40": "n_p2",
+  "ev41": "n_p2",
+  "ev42": "none",
+  "ev43": "n_m",
+  "ev44": "n_m",
+  "ev45": "n_p2",
+  "ev46": "n_p1",
+  "evA1": "n_t2",
+  "evA2": "n_t2",
+  "evA3": "n_c1",
+  "evA4": "n_c1",
+  "evA5": "n_c1",
+  "evA6": "n_p1",
+  "evA7": "none",
+  "evA8": "n_h2",
+  "evA9": "n_p1",
+  "evA10": "n_c1",
+  "evA11": "n_c1",
+  "evA12": "none",
+  "evA13": "n_t1",
+  "evA14": "n_x2",
+  "evA15": "n_t1",
+  "evA16": "n_c4",
+  "evA17": "none",
+  "evA18": "n_p2",
+  "evA19": "n_p2",
+  "evA20": "n_x3",
+  "evA21": "n_x3"
+ },
+ "label2": {
+  "n_c1": [
+   "p.G542X",
+   "Class I, nonsense"
+  ],
+  "n_c2": [
+   "p.F508del",
+   "Class II, misfolded"
+  ],
+  "n_c3": [
+   "p.G551D",
+   "Class III, gating"
+  ],
+  "n_c4": [
+   "p.R117H",
+   "Class IV, conductance"
+  ],
+  "n_c5": [
+   "5T splice allele",
+   "Class V, too little made"
+  ],
+  "n_c6": [
+   "C-terminal truncations",
+   "Class VI, unstable"
+  ],
+  "n_d": [
+   null,
+   "ICD10 E84 \u00b7 OMIM 219700"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0009061",
+  "ICD10": "E84",
+  "OMIM": "219700",
+  "Orphanet": "586",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs"
+ },
+ "effect": {
+  "ev27": "attenuates",
+  "ev28": "none",
+  "ev33": "attenuates",
+  "ev34": "attenuates",
+  "ev35": "attenuates",
+  "ev45": "attenuates",
+  "ev37": "attenuates",
+  "ev38": "attenuates",
+  "ev39": "attenuates",
+  "ev29": "attenuates",
+  "ev30": "attenuates",
+  "ev31": "attenuates",
+  "ev32": "attenuates",
+  "ev36": "attenuates",
+  "ev8": "corrects",
+  "ev9": "corrects",
+  "ev44": "attenuates"
+ },
+ "node_context": {
+  "n_p1": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_p2": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_p3": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_p4": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_p5": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_p6": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_m": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_t1": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_t2": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_t3": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_x1": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_x2": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_x3": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_x4": {
+   "cell_type": "pancreatic ductal cell",
+   "cell_type_ids": [
+    "CL:0002079"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_x5": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_c1": {
+   "rsid": "rs113993959",
+   "allele_freq": "0.0295% of chromosomes in the general population (T allele, 44 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "not-provided,pathogenic,uncertain-significance",
+   "gene": "CFTR",
+   "frequency_note": "Class I accounts for roughly 5 to 10% of CF alleles; G542X is the commonest nonsense allele at about 2 to 3%.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.0295,
+   "allele_freq_short": "0.0295% in the population"
+  },
+  "n_c2": {
+   "rsid": "rs113993960",
+   "allele_freq": "0.793% of chromosomes in the general population (- allele, 1183 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "risk-factor,pathogenic,likely-pathogenic,drug-response",
+   "gene": "CFTR,CFTR-AS1",
+   "frequency_note": "F508del is about 70% of CF alleles worldwide and is present in about 85% of patients; carrier frequency about 1 in 25 in northern Europe.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.79298,
+   "allele_freq_short": "0.793% in the population"
+  },
+  "n_c3": {
+   "rsid": "rs75527207",
+   "allele_freq": "0.0444% of chromosomes in the general population (A allele, 103 alleles seen)",
+   "allele_freq_source": "ALFA, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic,drug-response,likely-pathogenic,not-provided",
+   "gene": "CFTR",
+   "frequency_note": "Class III is about 5% of alleles; G551D about 2 to 4%, higher in Ireland.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.04439,
+   "allele_freq_short": "0.0444% in the population"
+  },
+  "n_c4": {
+   "rsid": "rs78655421",
+   "allele_freq": "0% of chromosomes in the general population (T allele, 0 alleles seen)",
+   "allele_freq_source": "ALFA, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic-likely-pathogenic,drug-response,no-classifications-from-unflagged-records,pathogenic,not-provided,likely-pathogenic",
+   "gene": "CFTR",
+   "frequency_note": "Class IV is a few percent of alleles; R117H is the commonest, often with a mild or non-classic phenotype.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.0,
+   "allele_freq_short": "rare, under 0.01%"
+  },
+  "n_c5": {
+   "rsid": "rs1805177",
+   "allele_freq": "7.07% of chromosomes in the general population (T allele, 354 alleles seen)",
+   "allele_freq_source": "1000 Genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "uncertain-significance,risk-factor,not-provided,likely-benign,benign,no-classifications-from-unflagged-records,benign-likely-benign,likely-pathogenic,conflicting-interpretations-of-pathogenicity,pathogenic",
+   "gene": "CFTR,CFTR-AS1",
+   "frequency_note": "The 5T tract is a common polymorphism (about 5 to 10% of chromosomes); it causes disease only with a severe allele in trans and a short TG repeat.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 7.06869,
+   "allele_freq_short": "7.07% in the population"
+  },
+  "n_c6": {
+   "frequency_note": "Class VI C-terminal truncations are rare, well under 1% of alleles.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ]
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ]
+  },
+  "ev8": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ]
+  },
+  "ev9": {
+   "cell_type": "pancreatic ductal cell",
+   "cell_type_ids": [
+    "CL:0002079"
+   ]
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev15": {
+   "cell_type": "pancreatic ductal cell",
+   "cell_type_ids": [
+    "CL:0002079"
+   ]
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev17": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev18": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev19": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ]
+  },
+  "ev20": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev21": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev22": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev23": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev24": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev25": {
+   "cell_type": "pancreatic ductal cell",
+   "cell_type_ids": [
+    "CL:0002079"
+   ]
+  },
+  "ev26": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev27": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev28": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev29": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ]
+  },
+  "ev30": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev31": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev32": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev33": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ]
+  },
+  "ev34": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev35": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev36": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev37": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev38": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev39": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev40": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev41": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev42": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev43": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev44": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev45": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev46": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA1": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "evA2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA6": {
+   "cell_type": "pancreatic ductal cell",
+   "cell_type_ids": [
+    "CL:0002079"
+   ]
+  },
+  "evA7": {
+   "cell_type": "pancreatic ductal cell",
+   "cell_type_ids": [
+    "CL:0002079"
+   ]
+  },
+  "evA8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA3": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ]
+  },
+  "evA4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA13": {
+   "cell_type": "bronchial epithelial cell",
+   "cell_type_ids": [
+    "CL:0002328"
+   ]
+  },
+  "evA14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA15": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ]
+  },
+  "evA16": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ]
+  },
+  "evA17": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ]
+  },
+  "evA18": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA19": {
+   "cell_type": "epithelial cell of sweat gland",
+   "cell_type_ids": [
+    "CL:1000448"
+   ]
+  },
+  "evA20": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA21": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_c1": "mendelian",
+  "n_c2": "mendelian",
+  "n_c3": "mendelian",
+  "n_c4": "mendelian",
+  "n_c5": "mendelian",
+  "n_c6": "mendelian"
+ }
+}

@@ -1,0 +1,1133 @@
+{
+ "arm": "tau",
+ "label": "Tau hyperphosphorylation, trans-synaptic spread and network-guided neurodegeneration",
+ "summary": "Tau becomes hyperphosphorylated and forms soluble, seed-competent species that are released in an activity-dependent manner, taken up by neighbouring neurons via LRP1, and propagated trans-synaptically along connected networks. Tauopathy begins in the medial temporal lobe (and can persist there as primary age-related tauopathy without amyloid), but spread into neocortex requires brain Abeta; human tau-PET follows functional connectivity and predicts the topography and rate of atrophy and cognitive decline better than amyloid-PET. Soluble tau silences cortical circuits (dominating over Abeta-driven hyperactivity) and, with APOE/TREM2-dependent microglial activation, drives neurodegeneration. Key open gaps are the molecular trigger coupling Abeta to neocortical tau and the repeated failure of anti-tau antibodies (semorinemab, gosuranemab) and the aggregation inhibitor LMTM, leaving tau-lowering ASOs (BIIB080) as the leading unproven strategy.",
+ "nodes": [
+  {
+   "id": "ta_ptm",
+   "kind": "molecular",
+   "label": "Tau hyperphosphorylation and pathogenic PTMs",
+   "scale": "molecular",
+   "state": {
+    "property": "tau phosphorylation / PTMs",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_sol",
+   "kind": "molecular",
+   "label": "Soluble seed-competent tau oligomers, increased",
+   "scale": "molecular",
+   "state": {
+    "property": "soluble oligomeric/seeding tau",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_rel",
+   "kind": "process",
+   "label": "Activity-dependent tau release to extracellular space",
+   "scale": "cell",
+   "state": {
+    "property": "extracellular tau release",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_lrp1",
+   "kind": "process",
+   "label": "LRP1-mediated neuronal tau uptake",
+   "scale": "cell",
+   "state": {
+    "property": "tau endocytosis via LRP1",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_spread",
+   "kind": "process",
+   "label": "Trans-synaptic tau spread along connected networks",
+   "scale": "tissue",
+   "state": {
+    "property": "connectivity-guided tau propagation",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_mtl",
+   "kind": "tissue",
+   "label": "Medial temporal lobe tauopathy (neurofibrillary tangles)",
+   "scale": "tissue",
+   "state": {
+    "property": "MTL tangle burden",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_neo",
+   "kind": "tissue",
+   "label": "Neocortical tau spread beyond medial temporal lobe",
+   "scale": "tissue",
+   "state": {
+    "property": "neocortical tau burden",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_silence",
+   "kind": "cell",
+   "label": "Tau-dependent silencing of cortical circuits",
+   "scale": "cell",
+   "state": {
+    "property": "neuronal firing / circuit activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_dmn",
+   "kind": "tissue",
+   "label": "Default mode network failure / cascading network failure",
+   "scale": "tissue",
+   "state": {
+    "property": "functional network integrity",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_mg",
+   "kind": "cell",
+   "label": "Microglial activation driving tau neurodegeneration",
+   "scale": "cell",
+   "state": {
+    "property": "microglial reactivity (APOE/TREM2-dependent)",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  }
+ ],
+ "edges": [
+  {
+   "id": "ta_e1",
+   "source": "ta_ptm",
+   "target": "ta_sol",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ta_ev21"
+   ],
+   "note": "Hyperphosphorylation yields soluble seed-competent tau",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e2",
+   "source": "ta_sol",
+   "target": "ta_rel",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev1",
+    "ta_ev2"
+   ],
+   "note": "Neuronal activity releases soluble tau extracellularly",
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_e3",
+   "source": "ta_rel",
+   "target": "ta_lrp1",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev5"
+   ],
+   "note": "Released tau is taken up by neurons via LRP1",
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_e4",
+   "source": "ta_lrp1",
+   "target": "ta_spread",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev5",
+    "ta_ev2"
+   ],
+   "note": "LRP1 uptake enables trans-synaptic tau spread",
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_e5",
+   "source": "ta_sol",
+   "target": "ta_spread",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ta_ev3",
+    "ta_ev4"
+   ],
+   "note": "Tau propagates along synaptic circuits (mouse)",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e6",
+   "source": "ta_spread",
+   "target": "ta_mtl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ta_ev3",
+    "ta_ev17"
+   ],
+   "note": "Tauopathy initiates in medial temporal lobe",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e7",
+   "source": "h_ab",
+   "target": "ta_neo",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev7",
+    "ta_ev15",
+    "ta_ev8"
+   ],
+   "note": "Neocortical tau spread requires brain Abeta (human PET)",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e8",
+   "source": "ta_mtl",
+   "target": "ta_neo",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev4",
+    "ta_ev22"
+   ],
+   "note": "Tau expands from MTL to connected isocortex",
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_e9",
+   "source": "h_abo",
+   "target": "ta_ptm",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev11",
+    "ta_ev23",
+    "ta_ev28"
+   ],
+   "note": "Abeta promotes tau changes; tau reduction blocks Abeta deficits",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e10",
+   "source": "ta_ptm",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ta_ev21"
+   ],
+   "note": "Hyperphosphorylated/seeding tau is the hub tau state",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e11",
+   "source": "ta_spread",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ta_ev12",
+    "ta_ev22"
+   ],
+   "note": "Connectivity-guided spread realises hub tau pathology",
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_e12",
+   "source": "h_tau",
+   "target": "ta_silence",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev6"
+   ],
+   "note": "Soluble tau silences cortical neurons, dominating Abeta",
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_e13",
+   "source": "ta_silence",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev6"
+   ],
+   "note": "Tau-driven circuit silencing is synaptic dysfunction",
+   "review_section": "Loss of synaptic homeostasis"
+  },
+  {
+   "id": "ta_e14",
+   "source": "ta_dmn",
+   "target": "ta_neo",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "ta_ev14",
+    "ta_ev8"
+   ],
+   "note": "Network failure/connectivity guides tau spread",
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_e15",
+   "source": "h_ab",
+   "target": "ta_dmn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "ta_ev14"
+   ],
+   "note": "Amyloid mediates network failure linked to tau",
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_e16",
+   "source": "h_tau",
+   "target": "h_neur",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev9",
+    "ta_ev13"
+   ],
+   "note": "Tau-PET predicts topography and rate of atrophy (human)",
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_e17",
+   "source": "h_tau",
+   "target": "h_cog",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev10",
+    "ta_ev11"
+   ],
+   "note": "Tau-PET predicts cognitive decline (human)",
+   "review_section": "Aβ, tau and cortical networks"
+  },
+  {
+   "id": "ta_e18",
+   "source": "h_ab",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev7",
+    "ta_ev8",
+    "ta_ev16"
+   ],
+   "note": "Abeta accelerates/enables neocortical tau spread",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e19",
+   "source": "h_tau",
+   "target": "ta_mg",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev19",
+    "ta_ev18"
+   ],
+   "note": "Tauopathy activates microglia (APOE/TREM2)",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e20",
+   "source": "ta_mg",
+   "target": "h_neur",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ta_ev19",
+    "ta_ev18",
+    "ta_ev20"
+   ],
+   "note": "Microglia drive APOE-dependent tau neurodegeneration",
+   "review_section": "Alzheimer disease (tau mechanisms)"
+  },
+  {
+   "id": "ta_e21",
+   "source": "ta_neo",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ta_ev13",
+    "ta_ev15"
+   ],
+   "note": "Neocortical tau spread constitutes hub tau pathology (human tau-PET)",
+   "review_section": "Aβ, tau and cortical networks"
+  }
+ ],
+ "interventions": [
+  {
+   "id": "ta_t1",
+   "label": "BIIB080 (MAPTRx tau ASO)",
+   "modality": "antisense",
+   "acts_on": "h_tau",
+   "sign": "-",
+   "status": "phase2",
+   "note": "Intrathecal MAPT knockdown lowered CSF total-tau dose-dependently (phase 1b)",
+   "evidence": [
+    "ta_ev24"
+   ]
+  },
+  {
+   "id": "ta_t2",
+   "label": "Semorinemab (anti-tau antibody)",
+   "modality": "antibody",
+   "acts_on": "ta_spread",
+   "sign": "-",
+   "status": "phase3_failed",
+   "note": "Did not slow clinical progression in prodromal-mild AD (Tauriel, phase 2)",
+   "evidence": [
+    "ta_ev25"
+   ]
+  },
+  {
+   "id": "ta_t3",
+   "label": "Gosuranemab (anti-N-terminal tau antibody)",
+   "modality": "antibody",
+   "acts_on": "ta_spread",
+   "sign": "-",
+   "status": "phase3_failed",
+   "note": "Lowered CSF free N-terminal tau but no clinical benefit (TANGO, phase 2)",
+   "evidence": [
+    "ta_ev26"
+   ]
+  },
+  {
+   "id": "ta_t4",
+   "label": "Hydromethylthionine / LMTM (tau aggregation inhibitor)",
+   "modality": "small_molecule",
+   "acts_on": "ta_sol",
+   "sign": "-",
+   "status": "phase3_failed",
+   "note": "No benefit on co-primary cognitive/functional outcomes (phase 3)",
+   "evidence": [
+    "ta_ev27"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ta_ev1",
+   "pmid": "24534188",
+   "cite": "Yamada 2014, J Exp Med",
+   "year": "2014",
+   "design": "model_genetic",
+   "perturbation": "increase neuronal activity (in vivo microdialysis)",
+   "system": {
+    "species": "mouse",
+    "model": "in vivo microdialysis",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "extracellular tau",
+   "agrees": true,
+   "summary": "Neuronal activity drives tau release into the extracellular space in vivo",
+   "source_text": "abstract",
+   "quote": "Increasing neuronal activity rapidly increased the steady-state levels of extracellular tau in vivo",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev2",
+   "pmid": "27322420",
+   "cite": "Wu 2016, Nat Neurosci",
+   "year": "2016",
+   "design": "model_genetic",
+   "perturbation": "optogenetic/chemogenetic increase of neuronal activity",
+   "system": {
+    "species": "mouse",
+    "model": "rTgTauEC / in vitro",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau release and tau pathology spread",
+   "agrees": true,
+   "summary": "Neuronal activity enhances tau secretion and tau propagation in vivo",
+   "source_text": "abstract",
+   "quote": "increased neuronal activity stimulates the release of tau in vitro and enhances tau pathology in vivo",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev3",
+   "pmid": "22365544",
+   "cite": "de Calignon 2012, Neuron",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "EC-II-restricted human P301L tau overexpression",
+   "system": {
+    "species": "mouse",
+    "model": "EC-restricted tau transgenic",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "spatial spread of tau pathology along synaptic circuit",
+   "agrees": true,
+   "summary": "Tau pathology propagates from entorhinal cortex to synaptically connected neurons",
+   "source_text": "abstract",
+   "quote": "Tau pathology progresses from EC transgene-expressing neurons to neurons without detectable transgene expression",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev4",
+   "pmid": "22312444",
+   "cite": "Liu 2012, PLoS One",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "EC-restricted pathological human tau expression",
+   "system": {
+    "species": "mouse",
+    "model": "EC tau transgenic",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "anatomical distribution of tau pathology over age",
+   "agrees": true,
+   "summary": "Tau pathology spreads trans-synaptically along anatomically connected networks",
+   "source_text": "abstract",
+   "quote": "support a trans-synaptic mechanism of spread along anatomically connected networks",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev5",
+   "pmid": "32296178",
+   "cite": "Rauch 2020, Nature",
+   "year": "2020",
+   "design": "cell_genetic",
+   "perturbation": "LRP1 knockdown in H4 cells and iPSC neurons; in vivo LRP1 downregulation",
+   "system": {
+    "species": "human/mouse",
+    "model": "H4 cells, iPSC-neurons, mouse",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau uptake and propagation",
+   "agrees": true,
+   "summary": "LRP1 mediates neuronal tau uptake and spread",
+   "source_text": "abstract",
+   "quote": "Knockdown of LRP1 significantly reduced tau uptake in H4 neuroglioma cells and in induced pluripotent stem cell-derived neurons",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev6",
+   "pmid": "30559471",
+   "cite": "Busche 2019, Nat Neurosci",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "human Abeta and tau expression; tau gene suppression",
+   "system": {
+    "species": "mouse",
+    "model": "APP/tau mice, 2-photon Ca2+ imaging",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "cortical neuronal activity (silencing)",
+   "agrees": true,
+   "summary": "Soluble tau silences cortical neurons, dominating over Abeta hyperactivity",
+   "source_text": "abstract",
+   "quote": "a dramatic tau-dependent suppression of activity and silencing of many neurons, which dominates over A",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev7",
+   "pmid": "31501889",
+   "cite": "Jack 2019, Brain",
+   "year": "2019",
+   "design": "human_biomarker",
+   "perturbation": "amyloid and tau PET across clinical groups",
+   "system": {
+    "species": "human",
+    "model": "Mayo Clinic cohorts (n=1343)",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "bivariate amyloid/tau PET distribution",
+   "agrees": true,
+   "summary": "In humans abnormal tau PET rarely occurs without abnormal amyloid PET",
+   "source_text": "abstract",
+   "quote": "abnormal tau PET rarely occurred in the absence of abnormal amyloid PET",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev8",
+   "pmid": "32457389",
+   "cite": "Vogel 2020, Nat Commun",
+   "year": "2020",
+   "design": "human_biomarker",
+   "perturbation": "epidemic spreading model vs tau-PET (n=312)",
+   "system": {
+    "species": "human",
+    "model": "ADNI/BioFINDER tau-PET",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "spatial pattern of tau; role of Abeta",
+   "agrees": true,
+   "summary": "Tau spreads through connected neurons in humans, accelerated by Abeta",
+   "source_text": "abstract",
+   "quote": "regions with greater A",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev9",
+   "pmid": "31894103",
+   "cite": "La Joie 2020, Sci Transl Med",
+   "year": "2020",
+   "design": "human_biomarker",
+   "perturbation": "baseline amyloid- and tau-PET predicting 15-month atrophy (n=32)",
+   "system": {
+    "species": "human",
+    "model": "early symptomatic AD",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "subsequent brain atrophy rate and topography",
+   "agrees": true,
+   "summary": "Baseline tau-PET, not amyloid-PET, predicts rate and topography of future atrophy",
+   "source_text": "abstract",
+   "quote": "the global intensity of tau-PET, but not",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev10",
+   "pmid": "34180956",
+   "cite": "Ossenkoppele 2021, JAMA Neurol",
+   "year": "2021",
+   "design": "human_biomarker",
+   "perturbation": "tau-PET vs amyloid-PET/MRI predicting MMSE change (n=1431)",
+   "system": {
+    "species": "human",
+    "model": "8 cohorts, head-to-head",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "longitudinal cognitive change (MMSE)",
+   "agrees": true,
+   "summary": "Tau PET predicts cognitive decline better than amyloid PET or MRI",
+   "source_text": "abstract",
+   "quote": "tau PET is a promising tool for predicting cognitive change that is superior to amyloid PET and MRI",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev11",
+   "pmid": "31157827",
+   "cite": "Hanseeuw 2019, JAMA Neurol",
+   "year": "2019",
+   "design": "human_biomarker",
+   "perturbation": "longitudinal Abeta and tau PET in clinically normal (n=60)",
+   "system": {
+    "species": "human",
+    "model": "Harvard Aging Brain Study",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "tau change and cognitive change",
+   "agrees": true,
+   "summary": "Rising Abeta drives tau change, and tau change drives cognitive decline",
+   "source_text": "abstract",
+   "quote": "Tau changes were associated with cognitive changes",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev12",
+   "pmid": "31953405",
+   "cite": "Franzmeier 2020, Nat Commun",
+   "year": "2020",
+   "design": "human_biomarker",
+   "perturbation": "resting-state fMRI connectivity + longitudinal tau-PET",
+   "system": {
+    "species": "human",
+    "model": "ADNI+BioFINDER",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "rate of tau accumulation by connectivity",
+   "agrees": true,
+   "summary": "Higher functional connectivity predicts correlated tau accumulation in connected regions",
+   "source_text": "abstract",
+   "quote": "higher fMRI-assessed connectivity between 400 regions of interest (ROIs) is associated with correlated tau-PET accumulation",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev13",
+   "pmid": "26962052",
+   "cite": "Ossenkoppele 2016, Brain",
+   "year": "2016",
+   "design": "human_biomarker",
+   "perturbation": "tau/amyloid/FDG PET across AD phenotypes (n=20)",
+   "system": {
+    "species": "human",
+    "model": "AV1451 tau-PET",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "regional tau vs clinical/anatomical pattern",
+   "agrees": true,
+   "summary": "Tau PET maps onto clinical and neurodegeneration patterns, unlike diffuse amyloid",
+   "source_text": "abstract",
+   "quote": "tau imaging-contrary to amyloid-",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev14",
+   "pmid": "29102243",
+   "cite": "Jones 2017, Cortex",
+   "year": "2017",
+   "design": "human_biomarker",
+   "perturbation": "tau/amyloid/functional network imaging (n=218)",
+   "system": {
+    "species": "human",
+    "model": "Mayo cohort",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "network failure, tau and amyloid relationship",
+   "agrees": true,
+   "summary": "Amyloid partially mediates the link between network failure and tau deposition",
+   "source_text": "abstract",
+   "quote": "amyloid is a partial mediator of the relationship between functional network failure and tau deposition",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev15",
+   "pmid": "28077397",
+   "cite": "Pontecorvo 2017, Brain",
+   "year": "2017",
+   "design": "human_biomarker",
+   "perturbation": "flortaucipir tau and amyloid PET (n=217)",
+   "system": {
+    "species": "human",
+    "model": "AV-1451 PET",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "neocortical tau vs amyloid and cognition",
+   "agrees": true,
+   "summary": "Neocortical tau development is associated with and may depend on amyloid",
+   "source_text": "abstract",
+   "quote": "development of tau beyond the mesial temporal lobe is associated with, and may be dependent on, amyloid accumulation",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev16",
+   "pmid": "23477989",
+   "cite": "Villemagne 2013, Lancet Neurol",
+   "year": "2013",
+   "design": "human_biomarker",
+   "perturbation": "longitudinal PiB-PET, MRI, cognition (n=200)",
+   "system": {
+    "species": "human",
+    "model": "AIBL cohort",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "sequence of Abeta, atrophy, memory",
+   "agrees": true,
+   "summary": "Abeta deposition precedes hippocampal atrophy and memory decline by years",
+   "source_text": "abstract",
+   "quote": "hippocampal atrophy at 4",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev17",
+   "pmid": "25348064",
+   "cite": "Crary 2014, Acta Neuropathol",
+   "year": "2014",
+   "design": "human_postmortem",
+   "perturbation": "autopsy NFT without amyloid (PART definition)",
+   "system": {
+    "species": "human",
+    "model": "autopsy series",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "medial temporal NFT without amyloid",
+   "agrees": true,
+   "summary": "Medial temporal tauopathy (PART) occurs commonly without amyloid plaques",
+   "source_text": "abstract",
+   "quote": "the NFTs are mostly restricted to structures in the medial temporal lobe",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev18",
+   "pmid": "28959956",
+   "cite": "Shi 2017, Nature",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "P301S tau on human ApoE KI/KO backgrounds",
+   "system": {
+    "species": "mouse",
+    "model": "P301S x ApoE KI/KO",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "tau levels, atrophy, neuroinflammation",
+   "agrees": true,
+   "summary": "ApoE4 exacerbates and ApoE absence protects against tau-mediated neurodegeneration",
+   "source_text": "abstract",
+   "quote": "ApoE affects tau pathogenesis, neuroinflammation, and tau-mediated neurodegeneration independently of amyloid-",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev19",
+   "pmid": "31601677",
+   "cite": "Shi 2019, J Exp Med",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "microglial depletion / ApoE in P301S tauopathy",
+   "system": {
+    "species": "mouse",
+    "model": "P301S tauopathy",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "neurodegeneration driver",
+   "agrees": true,
+   "summary": "Microglia drive APOE-dependent neurodegeneration in tauopathy",
+   "source_text": "abstract",
+   "quote": "microglia-mediated damage, rather than pathological tau-induced direct neurotoxicity, is the leading force driving neurodegeneration",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev20",
+   "pmid": "31235932",
+   "cite": "Leyns 2019, Nat Neurosci",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "Trem2 KO / R47H with amyloid+tau",
+   "system": {
+    "species": "mouse",
+    "model": "amyloid + tau seeding",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "peri-plaque tau seeding",
+   "agrees": true,
+   "summary": "Loss of TREM2 function facilitates seeding of neuritic-plaque tau",
+   "source_text": "title",
+   "quote": "TREM2 and microglia in limiting the development of peri-plaque tau pathologies",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev21",
+   "pmid": "32572268",
+   "cite": "Dujardin 2020, Nat Med",
+   "year": "2020",
+   "design": "human_postmortem",
+   "perturbation": "biochemical characterization of tau from 32 AD patients",
+   "system": {
+    "species": "human",
+    "model": "AD brain tau",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "tau seeding activity vs clinical aggressiveness",
+   "agrees": true,
+   "summary": "Soluble tau seeding activity and PTMs correlate with clinical aggressiveness",
+   "source_text": "abstract",
+   "quote": "Tau seeding activity correlates with the aggressiveness of the clinical disease",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev22",
+   "pmid": "33246962",
+   "cite": "Franzmeier 2020, Sci Adv",
+   "year": "2020",
+   "design": "human_biomarker",
+   "perturbation": "connectivity-based tau spread model, longitudinal tau-PET",
+   "system": {
+    "species": "human",
+    "model": "longitudinal tau-PET",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "tau accumulation rate by epicenter connectivity",
+   "agrees": true,
+   "summary": "Connectivity to tau epicenters predicts individual tau accumulation rates",
+   "source_text": "abstract",
+   "quote": "tau accumulation rates to correlate with connectivity strength to patient-specific tau epicenters",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev23",
+   "pmid": "17478722",
+   "cite": "Roberson 2007, Science",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "endogenous tau reduction in hAPP mice",
+   "system": {
+    "species": "mouse",
+    "model": "hAPP transgenic",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "Abeta-induced deficits and excitotoxicity",
+   "agrees": true,
+   "summary": "Reducing tau blocks Abeta-induced deficits, linking tau downstream of Abeta",
+   "source_text": "abstract",
+   "quote": "reducing endogenous tau levels prevented behavioral deficits in transgenic mice expressing human amyloid precursor protein",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "ta_ev24",
+   "pmid": "37095250",
+   "cite": "Mummery 2023, Nat Med",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "intrathecal MAPT ASO (BIIB080) vs placebo, phase 1b",
+   "system": {
+    "species": "human",
+    "model": "mild AD (n=46)",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CSF total-tau",
+   "agrees": true,
+   "summary": "Tau ASO BIIB080 produced dose-dependent CSF total-tau reduction in mild AD",
+   "source_text": "abstract",
+   "quote": "Dose-dependent reduction in the CSF total-tau concentration was observed",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "ta_ev25",
+   "pmid": "35696185",
+   "cite": "Teng 2022, JAMA Neurol",
+   "year": "2022",
+   "design": "clinical_trial",
+   "perturbation": "anti-tau antibody semorinemab vs placebo, phase 2",
+   "system": {
+    "species": "human",
+    "model": "prodromal-mild AD (n=422)",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CDR-SB progression",
+   "agrees": false,
+   "summary": "Semorinemab did not slow clinical AD progression (failed phase 2)",
+   "source_text": "abstract",
+   "quote": "semorinemab did not slow clinical AD progression compared with placebo",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "ta_ev26",
+   "pmid": "38012285",
+   "cite": "Shulman 2023, Nat Aging",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "anti-N-terminal-tau antibody gosuranemab, phase 2",
+   "system": {
+    "species": "human",
+    "model": "early AD (n=654)",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "CDR-SB; CSF N-terminal tau",
+   "agrees": false,
+   "summary": "Gosuranemab lowered CSF free N-terminal tau but showed no clinical benefit",
+   "source_text": "abstract",
+   "quote": "no dose resulted in a favorable change from the baseline CDR-SB score at week 78 compared to placebo",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "ta_ev27",
+   "pmid": "27863809",
+   "cite": "Gauthier 2016, Lancet",
+   "year": "2016",
+   "design": "clinical_trial",
+   "perturbation": "tau aggregation inhibitor LMTM, phase 3",
+   "system": {
+    "species": "human",
+    "model": "mild-moderate AD (n=891)",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "ADAS-Cog, ADCS-ADL",
+   "agrees": false,
+   "summary": "LMTM (hydromethylthionine) showed no benefit as add-on therapy (failed phase 3)",
+   "source_text": "abstract",
+   "quote": "did not show any treatment benefit at either of the doses tested for the coprimary outcomes",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "ta_ev28",
+   "pmid": "29733334",
+   "cite": "DeVos 2018, Brain",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "tau transgene suppression with concurrent amyloid",
+   "system": {
+    "species": "mouse",
+    "model": "APP/PS1 x rTg4510",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau pathology and neuronal loss",
+   "agrees": true,
+   "summary": "Lowering tau prevents tau pathology and neuronal death even with amyloid present",
+   "source_text": "abstract",
+   "quote": "lowering total tau levels is still an effective strategy for the treatment of tau pathology and neuronal loss even in the presence of amyloid-",
+   "quote_verified": true,
+   "cited_by_review": true
+  }
+ ]
+}

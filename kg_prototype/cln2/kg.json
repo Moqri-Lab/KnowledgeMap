@@ -1,0 +1,1434 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0008769",
+  "label": "CLN2 disease (late-infantile neuronal ceroid lipofuscinosis, TPP1 deficiency)",
+  "inheritance": "AR",
+  "chain_id": "CLN2-1",
+  "note": "Main chain curated through the brain (storage -> neuron loss -> atrophy -> psychomotor regression); the retinal arm is a second route to the vision phenotype."
+ },
+ "build": {
+  "started": "2026-12-01T19:40:20Z",
+  "finished": "2026-12-01T19:54:23Z",
+  "minutes": 14.1,
+  "note": "Gene TPP1/CLN2. One approved therapy, cerliponase alfa, acts on the enzyme node; its trials claim slowing against natural history (attenuates), so the corrective rescue on the path is human: AAV TPP1 in patient hiPSC retinal organoids."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "TPP1 (CLN2) biallelic loss-of-function variants",
+   "xref": [
+    "HGNC:2073"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "note": "autosomal recessive; classic late-infantile alleles are null, residual-activity alleles give later-onset disease"
+   }
+  },
+  {
+   "id": "n_tpp1",
+   "kind": "protein",
+   "label": "Lysosomal tripeptidyl peptidase 1 (TPP1) activity",
+   "xref": [
+    "HGNC:2073",
+    "UniProt:O14773"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "ubiquitous lysosomal enzyme; measured in neurons and skin fibroblasts",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0002620"
+    ],
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_stor",
+   "kind": "complex",
+   "label": "Undegraded peptides and subunit c of mitochondrial ATP synthase (SCMAS) in lysosomes",
+   "xref": [
+    "GO:0005764"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron, retinal photoreceptor cell",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000210"
+    ],
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_incl",
+   "kind": "organelle",
+   "label": "Autofluorescent storage bodies and curvilinear inclusions distending the lysosomal-endosomal compartment, with disturbed autophagy",
+   "xref": [
+    "GO:0005764"
+   ],
+   "scale": "organelle",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ],
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_neu",
+   "kind": "cell",
+   "label": "Loss of cortical neurons, interneurons and cerebellar Purkinje cells, with microglial activation and astrogliosis",
+   "xref": [
+    "CL:0000540",
+    "CL:0010011",
+    "CL:0000121",
+    "CL:0000129",
+    "CL:0000127"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "cortical neuron, cerebral cortex GABAergic interneuron, cerebellar Purkinje cell, microglial cell, astrocyte",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0010011",
+     "CL:0000121",
+     "CL:0000129",
+     "CL:0000127"
+    ],
+    "tissue": "cerebral cortex, thalamus, cerebellum, hippocampus"
+   }
+  },
+  {
+   "id": "n_atr",
+   "kind": "tissue",
+   "label": "Progressive grey matter atrophy and epileptiform cortical network dysfunction",
+   "xref": [
+    "HP:0002283"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "tissue": "cerebral and cerebellar grey matter"
+   }
+  },
+  {
+   "id": "n_clin",
+   "kind": "phenotype",
+   "label": "Psychomotor regression, seizures and childhood dementia",
+   "xref": [
+    "HP:0002376"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_ret",
+   "kind": "cell",
+   "label": "Outer retinal photoreceptor degeneration",
+   "xref": [
+    "CL:0000210",
+    "CL:0000573"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "retinal photoreceptor cell, retinal cone cell",
+    "cell_type_ids": [
+     "CL:0000210",
+     "CL:0000573"
+    ],
+    "tissue": "outer retina"
+   }
+  },
+  {
+   "id": "n_vis",
+   "kind": "phenotype",
+   "label": "Vision loss and blindness",
+   "xref": [
+    "HP:0000505"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_cln2",
+   "kind": "disease",
+   "label": "CLN2 disease (late-infantile neuronal ceroid lipofuscinosis)",
+   "xref": [
+    "MONDO:0008769"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_tpp1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev1b",
+    "ev2",
+    "ev3",
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_tpp1",
+   "target": "n_stor",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev2b",
+    "ev3b",
+    "ev4b",
+    "ev5",
+    "ev6"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_stor",
+   "target": "n_incl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3b",
+    "ev4c",
+    "ev5b",
+    "ev6b",
+    "ev18"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_incl",
+   "target": "n_neu",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev2c",
+    "ev3c",
+    "ev4d",
+    "ev7",
+    "ev8",
+    "ev9",
+    "ev16",
+    "ev17",
+    "ev22"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_neu",
+   "target": "n_atr",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev8b",
+    "ev8c",
+    "ev9b",
+    "ev10",
+    "ev11",
+    "ev18",
+    "ev22"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_atr",
+   "target": "n_clin",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10b",
+    "ev12",
+    "ev14",
+    "ev15",
+    "ev18b",
+    "ev22b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_clin",
+   "target": "n_cln2",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev15",
+    "ev21"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_incl",
+   "target": "n_ret",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev6c",
+    "ev19",
+    "ev20",
+    "ev23"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_ret",
+   "target": "n_vis",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev6d",
+    "ev19",
+    "ev20b",
+    "ev18b",
+    "ev23b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_vis",
+   "target": "n_cln2",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev20b",
+    "ev21"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_cerli",
+   "label": "Cerliponase alfa (Brineura)",
+   "modality": "enzyme_replacement",
+   "acts_on": "n_tpp1",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "FDA 2017, EMA 2017 (intracerebroventricular)",
+   "note": "Infused into the lateral ventricle every 2 weeks; slows motor-language decline against natural history but does not reverse it, and does not reach the retina.",
+   "evidence": [
+    "ev12",
+    "ev13",
+    "ev14",
+    "ev11",
+    "ev20",
+    "ev22"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "9295267",
+   "cite": "Sleat 1997 Science",
+   "year": "1997",
+   "design": "human_genetics",
+   "perturbation": "LINCL patients and autopsy specimens compared with normal controls, using mannose 6-phosphate affinity capture of lysosomal enzymes",
+   "system": {
+    "species": "human",
+    "model": "LINCL autopsy brain specimens and patient DNA",
+    "cell_type": "brain autopsy tissue (mixed cell types)",
+    "cell_type_ids": []
+   },
+   "readout": "presence of the lysosomal protein, its peptidase activity, and CLN2 gene mutations",
+   "agrees": true,
+   "summary": "The protein missing in LINCL is a lysosomal peptidase whose activity is deficient in patient tissue.",
+   "source_text": "abstract",
+   "quote": "Sequence comparisons suggest that this protein is a pepstatin-insensitive lysosomal peptidase, and a corresponding enzymatic activity was deficient in LINCL autopsy specimens.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev1b",
+   "pmid": "9295267",
+   "cite": "Sleat 1997 Science",
+   "year": "1997",
+   "design": "human_genetics",
+   "perturbation": "mutation screening of the gene encoding the missing lysosomal protein in LINCL patients vs normal controls",
+   "system": {
+    "species": "human",
+    "model": "LINCL patient DNA and normal controls",
+    "cell_type": "patient leukocytes/fibroblast DNA (not cell-type specific)",
+    "cell_type_ids": []
+   },
+   "readout": "CLN2 gene mutations in patients vs controls",
+   "agrees": true,
+   "summary": "Mutations in the gene encoding this protein are found in patients and not in controls.",
+   "source_text": "abstract",
+   "quote": "Mutations in the gene encoding this protein were identified in LINCL patients but not in normal controls.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "9989590",
+   "cite": "Vines 1999 FEBS Lett",
+   "year": "1999",
+   "design": "biochemical",
+   "perturbation": "fibroblasts from LINCL patients compared with normal fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "cultured skin fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "tripeptidyl peptidase I activity and other lysosomal enzyme activities",
+   "agrees": true,
+   "summary": "Patient fibroblasts retain under 5% of normal TPP-I activity while other lysosomal enzymes are normal.",
+   "source_text": "abstract",
+   "quote": "Fibroblasts from LINCL patients have less than 5% of the normal TPP-I activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2b",
+   "pmid": "9989590",
+   "cite": "Vines 1999 FEBS Lett",
+   "year": "1999",
+   "design": "pharmacological",
+   "perturbation": "a specific TPP-I inhibitor added to normal fibroblasts, and LINCL fibroblasts vs normal",
+   "system": {
+    "species": "human",
+    "model": "cultured skin fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "degradation of short polypeptides",
+   "agrees": true,
+   "summary": "Blocking TPP-I in normal cells reproduces the failure of patient cells to degrade short peptides.",
+   "source_text": "abstract",
+   "quote": "LINCL fibroblasts are also defective at degrading short polypeptides and this defect can be induced in normal fibroblasts by treatment with a specific inhibitor or TPP-I.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev2c",
+   "pmid": "9989590",
+   "cite": "Vines 1999 FEBS Lett",
+   "year": "1999",
+   "design": "biochemical",
+   "perturbation": "TPP-I inhibition and LINCL patient fibroblasts vs normal",
+   "system": {
+    "species": "human",
+    "model": "cultured skin fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "peptide degradation and inferred neuronal damage",
+   "agrees": true,
+   "summary": "The authors conclude that neuronal damage in LINCL follows from lysosomal storage of undegraded small peptides.",
+   "source_text": "abstract",
+   "quote": "These results suggest that the cell damage, especially neuronal, observed in LINCL results from the defective degradation and consequent lysosomal storage of small peptides.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev3",
+   "pmid": "15483130",
+   "cite": "Sleat 2004 J Neurosci",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse CLN2 gene",
+   "system": {
+    "species": "mouse",
+    "model": "CLN2-targeted knockout mouse",
+    "cell_type": "brain neurons including cerebellar Purkinje cells",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000121"
+    ]
+   },
+   "readout": "TPP I activity in tissue",
+   "agrees": true,
+   "summary": "Deleting CLN2 in the mouse removes detectable TPP I activity from birth.",
+   "source_text": "abstract",
+   "quote": "CLN2-targeted mice were fertile and apparently healthy at birth despite an absence of detectable TPP I activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3b",
+   "pmid": "15483130",
+   "cite": "Sleat 2004 J Neurosci",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse CLN2 gene",
+   "system": {
+    "species": "mouse",
+    "model": "CLN2-targeted knockout mouse",
+    "cell_type": "brain neurons including cerebellar Purkinje cells",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000121"
+    ]
+   },
+   "readout": "cytoplasmic storage material in the lysosomal-endosomal compartment, Purkinje cell number, axonal degeneration",
+   "agrees": true,
+   "summary": "Loss of the enzyme alone fills the lysosomal-endosomal compartment with storage material.",
+   "source_text": "abstract",
+   "quote": "Lifespan of the affected mice was greatly reduced (median survival, 138 d), and extensive neuronal pathology was observed including a prominent accumulation of cytoplasmic storage material within the lysosomal-endosomal compartment, a loss of cerebellar Purkinje cells, and widespread axonal degeneration.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3c",
+   "pmid": "15483130",
+   "cite": "Sleat 2004 J Neurosci",
+   "year": "2004",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse CLN2 gene",
+   "system": {
+    "species": "mouse",
+    "model": "CLN2-targeted knockout mouse",
+    "cell_type": "cerebellar Purkinje cell, brain neuron",
+    "cell_type_ids": [
+     "CL:0000121",
+     "CL:0000540"
+    ]
+   },
+   "readout": "tremor, ataxia, lifespan, neuronal pathology",
+   "agrees": true,
+   "summary": "The storage-laden knockout brain loses Purkinje cells and degenerates axons, with tremor and ataxia.",
+   "source_text": "abstract",
+   "quote": "The CLN2-targeted mouse therefore recapitulates much of the pathology and clinical features of cLINCL and represents an animal model that should provide clues to the normal cellular function of TPP I and the pathogenic processes that underlie neuronal death in its absence.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "42102651",
+   "cite": "Walus 2026 Mol Genet Metab",
+   "year": "2026",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 knockout of CLN2 in human SH-SY5Y neuroblastoma cells",
+   "system": {
+    "species": "human",
+    "model": "CLN2 knockout SH-SY5Y neuroblastoma cell line",
+    "cell_type": "SH-SY5Y neuroblastoma cells (neuron-like; no exact CL term)",
+    "cell_type_ids": []
+   },
+   "readout": "TPP1 deficiency in the knockout line",
+   "agrees": true,
+   "summary": "A human CRISPR knockout of CLN2 produces a TPP1-deficient neuronal cell model.",
+   "source_text": "abstract",
+   "quote": "We developed an in vitro model of CLN2 disease by knocking out CLN2 in the human neuroblastoma cells SH-SY5Y by using CRISPR/cas9 technology.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4b",
+   "pmid": "42102651",
+   "cite": "Walus 2026 Mol Genet Metab",
+   "year": "2026",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 knockout of CLN2 in human SH-SY5Y cells, with and without differentiation and autophagy modulation",
+   "system": {
+    "species": "human",
+    "model": "CLN2 knockout SH-SY5Y neuroblastoma cell line",
+    "cell_type": "SH-SY5Y neuroblastoma cells (neuron-like; no exact CL term)",
+    "cell_type_ids": []
+   },
+   "readout": "subunit c of mitochondrial ATP synthase levels and inclusions",
+   "agrees": true,
+   "summary": "Knocking out TPP1 in human neuronal cells raises subunit c and builds subunit c inclusions.",
+   "source_text": "abstract",
+   "quote": "Implementation of acetone for cell fixation allowed us to: i. identify higher levels of subunit c in the mitochondria of KO cells than controls; ii. characterize in detail subunit c inclusions, also present in controls; iii. identify other mitochondrial proteins colocalizing with subunit c in inclusions; and iv. detect mitochondrial pathology in degenerating cells often accompanied by deposition of subunit c.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4c",
+   "pmid": "42102651",
+   "cite": "Walus 2026 Mol Genet Metab",
+   "year": "2026",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 knockout of CLN2 in human SH-SY5Y cells, basal and induced autophagy",
+   "system": {
+    "species": "human",
+    "model": "CLN2 knockout SH-SY5Y neuroblastoma cell line",
+    "cell_type": "SH-SY5Y neuroblastoma cells (neuron-like; no exact CL term)",
+    "cell_type_ids": []
+   },
+   "readout": "number and size of autophagy-marker-positive vesicular structures, autophagy-related protein levels",
+   "agrees": true,
+   "summary": "TPP1 loss changes the number and size of autophagic vesicular structures.",
+   "source_text": "abstract",
+   "quote": "Finally, subcellular morphometry showed differences in the number and size of vesicular structures immunostained for autophagy-related proteins between KO cells and controls upon both induced and basal autophagy, further supporting the association of TPP1 deficiency with autophagy.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4d",
+   "pmid": "42102651",
+   "cite": "Walus 2026 Mol Genet Metab",
+   "year": "2026",
+   "design": "cell_genetic",
+   "perturbation": "none for this statement (background on the human disease)",
+   "system": {
+    "species": "human",
+    "model": "human brain in CLN2 disease",
+    "cell_type": "neuron, glial cells",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000127"
+    ]
+   },
+   "readout": "autofluorescent storage and neuron loss with gliosis",
+   "agrees": true,
+   "summary": "Autofluorescent lysosomal storage in the classic disease is accompanied by massive neuron loss and gliosis.",
+   "source_text": "abstract",
+   "quote": "The classic form of CLN2 disease leads to the accumulation of autofluorescent lysosomal storage and a massive loss of neurons with gliosis in the brain.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev5",
+   "pmid": "16452657",
+   "cite": "Passini 2006 J Neurosci",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "stereotaxic injection of AAV2 or AAV5 vectors carrying human CLN2 cDNA into cortex, thalamus and cerebellum",
+   "system": {
+    "species": "mouse",
+    "model": "CLN2(-/-) mice",
+    "cell_type": "brain neurons (cortex, thalamus, cerebellum, striatum, hippocampus)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "TPP1 activity, autofluorescent storage, curvilinear bodies by electron microscopy",
+   "agrees": true,
+   "summary": "Putting the enzyme back by AAV corrects the hallmark storage pathology of the mouse disease.",
+   "source_text": "abstract",
+   "quote": "This study demonstrates that AAV-mediated TPP1 enzyme replacement corrects the hallmark cellular pathologies of cLINCL in the mouse model and raises the possibility of using AAV gene therapy to treat cLINCL patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev5b",
+   "pmid": "16452657",
+   "cite": "Passini 2006 J Neurosci",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "stereotaxic injection of AAV2 or AAV5 vectors carrying human CLN2 cDNA",
+   "system": {
+    "species": "mouse",
+    "model": "CLN2(-/-) mice",
+    "cell_type": "brain neurons (cortex, thalamus, cerebellum, striatum, hippocampus)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "autofluorescent storage material and curvilinear bodies",
+   "agrees": true,
+   "summary": "Restoring the enzyme clears autofluorescent storage and the curvilinear inclusion bodies.",
+   "source_text": "abstract",
+   "quote": "Analysis by electron microscopy confirmed a significant decrease in pathological curvilinear bodies in cells.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev6",
+   "pmid": "40706588",
+   "cite": "Corti 2025 Cell Rep Med",
+   "year": "2025",
+   "design": "rescue",
+   "perturbation": "AAV9-mediated TPP1 gene transfer into CLN2 patient hiPSC-derived retinal organoids and retina-on-chip",
+   "system": {
+    "species": "human",
+    "model": "hiPSC-derived retinal organoids, retinal pigment epithelium and retina-on-chip from CLN2 patients",
+    "cell_type": "retinal cone cell, retinal pigment epithelial cell",
+    "cell_type_ids": [
+     "CL:0000573",
+     "CL:0002586"
+    ]
+   },
+   "readout": "TPP1 expression and SCMAS accumulation",
+   "agrees": true,
+   "summary": "Restoring TPP1 in human CLN2 retinal tissue decreases and can prevent the SCMAS storage accumulations.",
+   "source_text": "abstract",
+   "quote": "Finally, adeno-associated virus (AAV)-mediated TPP1 gene therapy can restore TPP1 expression and decrease and even prevent SCMAS accumulations.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev6b",
+   "pmid": "40706588",
+   "cite": "Corti 2025 Cell Rep Med",
+   "year": "2025",
+   "design": "cell_genetic",
+   "perturbation": "CLN2 patient-derived hiPSC retinal organoids and retina-on-chip compared with controls",
+   "system": {
+    "species": "human",
+    "model": "hiPSC-derived retinal organoids and retina-on-chip",
+    "cell_type": "retinal cone cell, retinal pigment epithelial cell, photoreceptor cell",
+    "cell_type_ids": [
+     "CL:0000573",
+     "CL:0002586",
+     "CL:0000210"
+    ]
+   },
+   "readout": "SCMAS and lipid accumulation in the outer retina",
+   "agrees": true,
+   "summary": "Human CLN2 retinal tissue reproduces the storage hallmark: SCMAS and lipid accumulation in the outer retina.",
+   "source_text": "abstract",
+   "quote": "Leveraging human induced pluripotent stem cell (hiPSC)-derived retinal organoids (ROs), retinal pigmented epithelial cells, and the retina-on-chip system, we establish an in vitro CLN2 model that recreates the principal histological hallmarks, namely the accumulation of subunit C of mitochondrial ATP synthase (SCMAS) and lipids mainly in the outer retina.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev6c",
+   "pmid": "40706588",
+   "cite": "Corti 2025 Cell Rep Med",
+   "year": "2025",
+   "design": "cell_genetic",
+   "perturbation": "CLN2 patient-derived hiPSC retinal organoids vs controls, single-cell RNA sequencing",
+   "system": {
+    "species": "human",
+    "model": "hiPSC-derived retinal organoids",
+    "cell_type": "retinal cone cell",
+    "cell_type_ids": [
+     "CL:0000573"
+    ]
+   },
+   "readout": "transcriptional dysregulation of translational and mitochondrial function in cones",
+   "agrees": true,
+   "summary": "Storage-laden human CLN2 cones show dysregulated translation and mitochondrial function.",
+   "source_text": "abstract",
+   "quote": "Furthermore, single-cell RNA sequencing reveals a dysregulation of translational and mitochondrial function in CLN2 cones.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev6d",
+   "pmid": "40706588",
+   "cite": "Corti 2025 Cell Rep Med",
+   "year": "2025",
+   "design": "patient_observation",
+   "perturbation": "none for this statement (description of the ocular phenotype)",
+   "system": {
+    "species": "human",
+    "model": "CLN2 patients",
+    "cell_type": "retinal photoreceptor cell (outer retina)",
+    "cell_type_ids": [
+     "CL:0000210"
+    ]
+   },
+   "readout": "outer retinal degeneration and vision",
+   "agrees": true,
+   "summary": "Outer retinal degeneration is what causes vision loss in CLN2 disease.",
+   "source_text": "abstract",
+   "quote": "The ocular phenotype is characterized by outer retinal degeneration that leads to vision loss.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev7",
+   "pmid": "18343701",
+   "cite": "Sleat 2008 Mol Genet Metab",
+   "year": "2008",
+   "design": "model_genetic",
+   "perturbation": "mouse CLN2 mutants engineered to express graded residual TPPI activity (0.2%, 3%, 6% of normal)",
+   "system": {
+    "species": "mouse",
+    "model": "CLN2 hypomorphic mouse allelic series",
+    "cell_type": "brain (TPPI activity in brain); whole animal",
+    "cell_type_ids": []
+   },
+   "readout": "disease onset, severity and lifespan against residual TPPI activity",
+   "agrees": true,
+   "summary": "A few percent of normal TPPI activity delays onset and greatly extends lifespan, so neurodegeneration tracks enzyme dose.",
+   "source_text": "abstract",
+   "quote": "Approximately 3% of normal TPPI activity in brain delayed disease onset and doubled lifespan to a median of approximately 9 months compared to mice expressing approximately 0.2% of normal levels.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev8",
+   "pmid": "37104037",
+   "cite": "Takahashi 2023 J Clin Invest",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "neonatal AAV9-mediated gene therapy in Cln2R207X mice",
+   "system": {
+    "species": "mouse",
+    "model": "Cln2R207X knock-in mouse",
+    "cell_type": "cortical neuron, cerebral cortex GABAergic interneuron, microglial cell, astrocyte",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0010011",
+     "CL:0000129",
+     "CL:0000127"
+    ]
+   },
+   "readout": "spontaneous seizures on EEG, gait, lifespan, neuropathology",
+   "agrees": true,
+   "summary": "Gene therapy ameliorates the seizures and gait phenotype and attenuates most of the neuropathology.",
+   "source_text": "abstract",
+   "quote": "Neonatal administration of adeno-associated virus serotype 9-mediated gene therapy ameliorated the seizure and gait phenotypes and prolonged the life span of Cln2R207X mice, attenuating most pathological changes.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev8b",
+   "pmid": "37104037",
+   "cite": "Takahashi 2023 J Clin Invest",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Cln2R207X knock-in mice compared with wild-type, long-term EEG and histology",
+   "system": {
+    "species": "mouse",
+    "model": "Cln2R207X knock-in mouse",
+    "cell_type": "cortical neuron, cerebral cortex GABAergic interneuron",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0010011"
+    ]
+   },
+   "readout": "spontaneous seizures on EEG alongside cortical neuron counts",
+   "agrees": true,
+   "summary": "Spontaneous seizures appear together with the loss of several cortical neuron populations, interneurons included.",
+   "source_text": "abstract",
+   "quote": "These seizures were accompanied by the loss of multiple cortical neuron populations, including those stained for interneuron markers.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev8c",
+   "pmid": "37104037",
+   "cite": "Takahashi 2023 J Clin Invest",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Cln2R207X knock-in mice compared with wild-type, histological staging",
+   "system": {
+    "species": "mouse",
+    "model": "Cln2R207X knock-in mouse",
+    "cell_type": "microglial cell, astrocyte, cortical neuron",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000127",
+     "CL:0000540"
+    ]
+   },
+   "readout": "microglial activation, astrogliosis and timing of neuron loss in the thalamocortical system",
+   "agrees": true,
+   "summary": "Microglial activation and astrogliosis precede neuron loss in the thalamocortical system.",
+   "source_text": "abstract",
+   "quote": "Further histological analysis revealed early localized microglial activation months before neuron loss started in the thalamocortical system and spinal cord, which was accompanied by astrogliosis.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev9",
+   "pmid": "15605981",
+   "cite": "Tyynela 2004 Brain Pathol",
+   "year": "2004",
+   "design": "patient_observation",
+   "perturbation": "post-mortem hippocampus of CLN1, CLN2, CLN3, CLN5 and CLN8 patients examined by histochemistry and immunohistochemistry",
+   "system": {
+    "species": "human",
+    "model": "human NCL autopsy hippocampus",
+    "cell_type": "hippocampal neuron, cerebral cortex GABAergic interneuron, microglial cell, astrocyte",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0010011",
+     "CL:0000129",
+     "CL:0000127"
+    ]
+   },
+   "readout": "storage deposition, neurodegeneration and glial activation by hippocampal sector",
+   "agrees": true,
+   "summary": "In patient brain, storage deposition goes with a selective pattern of neuronal degeneration.",
+   "source_text": "abstract",
+   "quote": "These different forms of NCL shared distinct patterns of neuronal degeneration in the hippocampus, with heavy involvement of sectors CA2-CA4 but relative sparing of CA1.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev9b",
+   "pmid": "15605981",
+   "cite": "Tyynela 2004 Brain Pathol",
+   "year": "2004",
+   "design": "patient_observation",
+   "perturbation": "post-mortem hippocampus of NCL patients vs temporal lobe epilepsy",
+   "system": {
+    "species": "human",
+    "model": "human NCL autopsy hippocampus",
+    "cell_type": "microglial cell, astrocyte, hippocampal neuron",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000127",
+     "CL:0000540"
+    ]
+   },
+   "readout": "regional glial activation relative to neuronal loss",
+   "agrees": true,
+   "summary": "Microglial activation is heaviest where neurons are most depleted, giving a tissue-level pathology distinct from epilepsy.",
+   "source_text": "abstract",
+   "quote": "Furthermore, glial activation was also regionally specific, with microglial activation most pronounced in areas of greatest neuronal loss, and astrocyte activation prominent in areas where neuronal loss was less evident.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev10",
+   "pmid": "42175674",
+   "cite": "Petersen 2026 J Inherit Metab Dis",
+   "year": "2026",
+   "design": "patient_observation",
+   "perturbation": "none (prospective longitudinal MRI and clinical phenotyping of 27 patients on intraventricular enzyme therapy)",
+   "system": {
+    "species": "human",
+    "model": "27 CLN2 patients, 170 timepoints of biannual MRI and clinical assessment",
+    "cell_type": "cerebral grey matter (cortical and subcortical); not cell-type resolved",
+    "cell_type_ids": []
+   },
+   "readout": "cortical thickness and subcortical volumes over time",
+   "agrees": true,
+   "summary": "Grey matter atrophy in CLN2 patients is widespread across cortex and subcortical structures.",
+   "source_text": "abstract",
+   "quote": "Regional analysis revealed a widespread pattern of cortical and subcortical gray matter atrophy.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev10b",
+   "pmid": "42175674",
+   "cite": "Petersen 2026 J Inherit Metab Dis",
+   "year": "2026",
+   "design": "patient_observation",
+   "perturbation": "none (longitudinal correlation of regional morphometry with clinical scales)",
+   "system": {
+    "species": "human",
+    "model": "27 CLN2 patients on intraventricular enzyme therapy",
+    "cell_type": "cerebral grey matter; not cell-type resolved",
+    "cell_type_ids": []
+   },
+   "readout": "latent dimension relating regional atrophy to motor, language and movement-disorder scores",
+   "agrees": true,
+   "summary": "How much grey matter a patient loses, and where, tracks how bad their clinical state becomes.",
+   "source_text": "abstract",
+   "quote": "Multivariate statistics identified a significant latent dimension relating regional morphometric abnormalities to worse clinical outcomes, accounting for 82% of the shared variance.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev11",
+   "pmid": "38977290",
+   "cite": "Gaur 2024 AJNR Am J Neuroradiol",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "intraventricular cerliponase alfa enzyme replacement in 19 patients compared with a 12-patient natural history cohort, serial 3D T1 MRI",
+   "system": {
+    "species": "human",
+    "model": "19 treated CLN2 patients vs 12 natural history controls",
+    "cell_type": "cerebral and cerebellar grey and white matter; not cell-type resolved",
+    "cell_type_ids": []
+   },
+   "readout": "segmented brain region volumes over 1-9 years",
+   "agrees": true,
+   "summary": "Restoring the enzyme slows, but does not stop, the loss of brain volume.",
+   "source_text": "abstract",
+   "quote": "Brain volume loss of all segmented brain regions was much slower in treated patients compared with the natural history cohort.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev12",
+   "pmid": "29688815",
+   "cite": "Schulz 2018 NEJM",
+   "year": "2018",
+   "design": "clinical_trial",
+   "perturbation": "intraventricular infusion of cerliponase alfa every 2 weeks (30, 100 or 300 mg, then 300 mg) in 24 children, compared with 42 historical controls",
+   "system": {
+    "species": "human",
+    "model": "open-label multicentre study, 24 children with CLN2 disease",
+    "cell_type": "whole patient (motor and language function)",
+    "cell_type_ids": []
+   },
+   "readout": "time to a 2-point decline and rate of decline in the CLN2 motor-language score",
+   "agrees": true,
+   "summary": "Enzyme replacement slows the rate of motor-language decline against historical controls but does not restore function.",
+   "source_text": "abstract",
+   "quote": "Intraventricular infusion of cerliponase alfa in patients with CLN2 disease resulted in less decline in motor and language function than that in historical controls.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev13",
+   "pmid": "38101904",
+   "cite": "Schulz 2024 Lancet Neurol",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "intracerebroventricular cerliponase alfa 300 mg every 2 weeks for a mean of 272 weeks, vs untreated DEM-CHILD historical controls",
+   "system": {
+    "species": "human",
+    "model": "open-label extension, 23 children with CLN2 disease",
+    "cell_type": "whole patient (motor and language function)",
+    "cell_type_ids": []
+   },
+   "readout": "time to unreversed 2-point decline or score of 0 in the CLN2 motor-language score",
+   "agrees": true,
+   "summary": "Over more than five years the therapy gives a clinically meaningful slowing of decline, not a reversal.",
+   "source_text": "abstract",
+   "quote": "Cerliponase alfa over a mean treatment period of more than 5 years was seen to confer a clinically meaningful slowing of decline of motor and language function in children with CLN2 disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev14",
+   "pmid": "40162009",
+   "cite": "Schulz 2025 Front Neurol",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "cerliponase alfa started outside clinical trials in 24 patients, matched 1:1 with natural history controls from DEM-CHILD",
+   "system": {
+    "species": "human",
+    "model": "real-world DEM-CHILD cohort, 21 matched pairs",
+    "cell_type": "whole patient (motor and language function)",
+    "cell_type_ids": []
+   },
+   "readout": "rate of motor-language score decline and time to a 2-point decline",
+   "agrees": true,
+   "summary": "In routine care the therapy slows motor-language decline, confirming the trial result outside a trial.",
+   "source_text": "abstract",
+   "quote": "Cerliponase alfa for real-world CLN2 disease treatment slowed decline in motor and language function and demonstrated an acceptable safety profile.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev15",
+   "pmid": "30119717",
+   "cite": "Nickel 2018 Lancet Child Adolesc Health",
+   "year": "2018",
+   "design": "patient_observation",
+   "perturbation": "none (two independent international cohorts of untreated, genotypically confirmed CLN2 patients followed longitudinally)",
+   "system": {
+    "species": "human",
+    "model": "DEM-CHILD (n=74) and Weill Cornell (n=66) untreated CLN2 cohorts",
+    "cell_type": "whole patient",
+    "cell_type_ids": []
+   },
+   "readout": "age at first symptom, seizure and diagnosis, rate of motor-language decline, time to death",
+   "agrees": true,
+   "summary": "Untreated CLN2 disease runs a predictable course from seizures and language loss to no function within about 30 months.",
+   "source_text": "abstract",
+   "quote": "CLN2 disease has a largely predictable time course with regard to the loss of language and motor function, and these data might serve as historical controls for the assessment of current and future therapies.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev15b",
+   "pmid": "30119717",
+   "cite": "Nickel 2018 Lancet Child Adolesc Health",
+   "year": "2018",
+   "design": "patient_observation",
+   "perturbation": "none (untreated CLN2 cohort, symptom inventory at onset)",
+   "system": {
+    "species": "human",
+    "model": "DEM-CHILD untreated CLN2 cohort (n=74)",
+    "cell_type": "whole patient",
+    "cell_type_ids": []
+   },
+   "readout": "first symptoms of disease",
+   "agrees": true,
+   "summary": "The disease presents as seizures, language and motor difficulty, behavioural change and dementia.",
+   "source_text": "abstract",
+   "quote": "Late-infantile neuronal ceroid lipofuscinosis type 2 (CLN2) disease, characterised by rapid psychomotor decline and epilepsy, is caused by deficiency of the lysosomal enzyme tripeptidyl peptidase 1.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev16",
+   "pmid": "39822020",
+   "cite": "Ludlaim 2025 J Inherit Metab Dis",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review of neurodegenerative lysosomal storage diseases)",
+   "system": {
+    "species": "human",
+    "model": "review of 30 neurodegenerative lysosomal storage diseases including the lipofuscinoses",
+    "cell_type": "neuron (neuronal lysosomes)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "consensus mechanism from substrate accumulation to neurodegeneration",
+   "agrees": true,
+   "summary": "Review: substrate accumulation with dysfunctional neuronal lysosomes is the shared route to neurodegeneration in these diseases.",
+   "source_text": "abstract",
+   "quote": "Substrate accumulation and dysfunctional neuronal lysosomes are common denominator, but how variants in 30 different genes converge on this central cellular phenotype is unclear.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev17",
+   "pmid": "40908342",
+   "cite": "Ziolkowska 2025 Nat Rev Neurol",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review of neuronal ceroid lipofuscinosis mechanisms)",
+   "system": {
+    "species": "human",
+    "model": "review of the neuronal ceroid lipofuscinoses",
+    "cell_type": "neuron, glial cells",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "relation of autofluorescent storage material to cellular pathology",
+   "agrees": false,
+   "summary": "Review: the cellular damage is not confined to neurons and appears unrelated to the autofluorescent storage material, which contradicts storage being the proximate cause of neuron loss.",
+   "source_text": "abstract",
+   "quote": "The effects of disease are not confined to neurons and appear unrelated to autofluorescent storage material, with glial cells also affected.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev18",
+   "pmid": "39925015",
+   "cite": "Zhang 2025 CNS Neurosci Ther",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review of the neuronal ceroid lipofuscinoses)",
+   "system": {
+    "species": "human",
+    "model": "review of 13 NCL subtypes",
+    "cell_type": "neuron (lysosomal lipofuscin), microglial cell",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000129"
+    ]
+   },
+   "readout": "consensus: lysosomal lipofuscin accumulation in a neurodegenerative disorder",
+   "agrees": true,
+   "summary": "Review: these are neurodegenerative lysosomal storage disorders defined by excessive lysosomal lipofuscin.",
+   "source_text": "abstract",
+   "quote": "Neuronal ceroid lipofuscinosis (NCL) is a group of neurodegenerative lysosomal storage disorders characterized by excessive accumulation of lysosomal lipofuscin.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev18b",
+   "pmid": "39925015",
+   "cite": "Zhang 2025 CNS Neurosci Ther",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review of the neuronal ceroid lipofuscinoses)",
+   "system": {
+    "species": "human",
+    "model": "review of 13 NCL subtypes",
+    "cell_type": "whole patient",
+    "cell_type_ids": []
+   },
+   "readout": "clinical presentation of the lipofuscinoses",
+   "agrees": true,
+   "summary": "Review: the clinical disease is vision impairment, motor and cognitive decline, epilepsy and early death.",
+   "source_text": "abstract",
+   "quote": "Clinically, NCL manifests in infants through vision impairment, motor and cognitive dysfunctions, epilepsy, and premature death.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev19",
+   "pmid": "39078732",
+   "cite": "Huang 2024 Invest Ophthalmol Vis Sci",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "none (serial OCT in 16 patients with classic CLN2 disease on intracerebroventricular enzyme replacement)",
+   "system": {
+    "species": "human",
+    "model": "16 CLN2 patients receiving intraventricular enzyme replacement",
+    "cell_type": "retinal photoreceptor cell (outer segment, outer nuclear layer)",
+    "cell_type_ids": [
+     "CL:0000210"
+    ]
+   },
+   "readout": "retinal layer thickness, ellipsoid zone loss, ocular disease severity",
+   "agrees": true,
+   "summary": "Retinal thinning in CLN2 disease is photoreceptor loss, and it tracks ocular disease severity.",
+   "source_text": "abstract",
+   "quote": "Retinal degeneration in CLN2 disease is primarily associated with PR loss in a predictable pattern, with EZ disruption signaling early PR stress.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev20",
+   "pmid": "35772852",
+   "cite": "Dulz 2023 Br J Ophthalmol",
+   "year": "2023",
+   "design": "patient_observation",
+   "perturbation": "none (28 patients on intraventricular cerliponase alfa, serial OCT, preferential looking test and clinical scales)",
+   "system": {
+    "species": "human",
+    "model": "28 CLN2 patients on intraventricular enzyme replacement",
+    "cell_type": "retinal photoreceptor cell; central retinal thickness",
+    "cell_type_ids": [
+     "CL:0000210"
+    ]
+   },
+   "readout": "central retinal thickness, visual function by preferential looking, Weill Cornell Batten Scale",
+   "agrees": true,
+   "summary": "Retinal thinning keeps pace with loss of visual function, and intraventricular enzyme therapy does not stop it.",
+   "source_text": "abstract",
+   "quote": "Despite intraventricular ERT, retinal degeneration progressed in patients with CLN2 and was particularly pronounced between 56 and 80 months of age.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev20b",
+   "pmid": "35772852",
+   "cite": "Dulz 2023 Br J Ophthalmol",
+   "year": "2023",
+   "design": "patient_observation",
+   "perturbation": "none (natural course of retinal degeneration under enzyme replacement)",
+   "system": {
+    "species": "human",
+    "model": "28 CLN2 patients",
+    "cell_type": "retinal photoreceptor cell; whole patient vision",
+    "cell_type_ids": [
+     "CL:0000210"
+    ]
+   },
+   "readout": "correlation of visual function with central retinal thickness and clinical scales",
+   "agrees": true,
+   "summary": "Visual function falls as central retinal thickness falls, linking photoreceptor loss to blindness.",
+   "source_text": "abstract",
+   "quote": "Late-infantile neuronal ceroid lipofuscinosis type 2 (CLN2) is a neurodegenerative, blinding lysosomal storage disorder.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev21",
+   "pmid": "33882967",
+   "cite": "Mole 2021 Orphanet J Rare Dis",
+   "year": "2021",
+   "design": "review",
+   "perturbation": "none (international Delphi consensus guideline on CLN2 disease)",
+   "system": {
+    "species": "human",
+    "model": "21 international experts, systematic literature review and Delphi consensus",
+    "cell_type": "whole patient",
+    "cell_type_ids": []
+   },
+   "readout": "consensus definition and management of CLN2 disease",
+   "agrees": true,
+   "summary": "Guideline: CLN2 disease is a neurodegenerative lysosomal storage disease caused by TPP1 deficiency.",
+   "source_text": "abstract",
+   "quote": "CLN2 disease (Neuronal Ceroid Lipofuscinosis Type 2) is an ultra-rare, neurodegenerative lysosomal storage disease, caused by an enzyme deficiency of tripeptidyl peptidase 1 (TPP1).",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev22",
+   "pmid": "24938720",
+   "cite": "Katz 2014 J Neurosci Res",
+   "year": "2014",
+   "design": "rescue",
+   "perturbation": "recombinant human TPP1 infused into the CSF every other week from about 2.5 months of age, dose-ranging, vs untreated TPP1-null dogs",
+   "system": {
+    "species": "dog",
+    "model": "TPP1-null Dachshund model of CLN2 disease",
+    "cell_type": "brain neurons; whole animal",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "onset of neurologic deficits, cognitive function test, brain atrophy, lifespan",
+   "agrees": true,
+   "summary": "Delivering the enzyme into the CSF of TPP1-null dogs delays neurological decline and reduces brain atrophy, but only delays the disease.",
+   "source_text": "abstract",
+   "quote": "Administration of rhTPP1 via infusion into the CSF every other week, starting at approximately 2.5 months of age, resulted in dose-dependent significant delays in disease progression, as measured by delayed onset of neurologic deficits, improved performance on a cognitive function test, reduced brain atrophy, and increased life span.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev22b",
+   "pmid": "24938720",
+   "cite": "Katz 2014 J Neurosci Res",
+   "year": "2014",
+   "design": "patient_observation",
+   "perturbation": "none for this statement (description of the human disease course)",
+   "system": {
+    "species": "human",
+    "model": "children with mutations in both CLN2 alleles",
+    "cell_type": "whole patient; brain",
+    "cell_type_ids": []
+   },
+   "readout": "neurological decline and brain atrophy",
+   "agrees": true,
+   "summary": "In children, progressive neurological decline comes with pronounced brain atrophy.",
+   "source_text": "abstract",
+   "quote": "Infants with mutations in both CLN2 alleles develop normally but in the late-infantile/early-childhood period undergo progressive neurological decline accompanied by pronounced brain atrophy.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev23",
+   "pmid": "32622066",
+   "cite": "Whiting 2020 Exp Eye Res",
+   "year": "2020",
+   "design": "rescue",
+   "perturbation": "periodic intravitreal injection of recombinant human TPP1 in one eye with vehicle in the contralateral eye, from about 12 weeks of age",
+   "system": {
+    "species": "dog",
+    "model": "TPP1-null Dachshund model of CLN2 disease",
+    "cell_type": "retinal photoreceptor cell, inner retinal neuron",
+    "cell_type_ids": [
+     "CL:0000210",
+     "CL:0000540"
+    ]
+   },
+   "readout": "retinal histology, ocular imaging, focal retinal detachment",
+   "agrees": true,
+   "summary": "Enzyme given into the eye keeps retinal morphology normal while the untreated eye loses inner retinal neurons and disorganises photoreceptors.",
+   "source_text": "abstract",
+   "quote": "At end-stage neurologic disease, TPP1-treated eyes retained normal morphology while the contralateral vehicle-treated eyes exhibited loss of inner retinal neurons and photoreceptor disorganization typical of CLN2 disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev23b",
+   "pmid": "32622066",
+   "cite": "Whiting 2020 Exp Eye Res",
+   "year": "2020",
+   "design": "rescue",
+   "perturbation": "periodic intravitreal recombinant human TPP1 vs vehicle in the contralateral eye",
+   "system": {
+    "species": "dog",
+    "model": "TPP1-null Dachshund model of CLN2 disease",
+    "cell_type": "retinal photoreceptor cell",
+    "cell_type_ids": [
+     "CL:0000210"
+    ]
+   },
+   "readout": "electroretinogram amplitudes",
+   "agrees": true,
+   "summary": "Restoring the enzyme in the eye prevents the loss of retinal function.",
+   "source_text": "abstract",
+   "quote": "Intravitreal rhTPP1 dosing prevented disease-related declines in ERG amplitudes in the TPP1-treated eyes.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1",
+   "effect": "corrects"
+  }
+ ]
+}

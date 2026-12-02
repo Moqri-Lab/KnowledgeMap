@@ -1,0 +1,799 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0010604",
+  "label": "Haemophilia B",
+  "inheritance": "XLR",
+  "chain_id": "HEMB-1",
+  "note": "Factor IX deficiency. Inhibitor development is a modifier branch, not a step."
+ },
+ "build": {
+  "started": "2026-12-01T18:47:31Z",
+  "finished": "2026-12-01T19:06:09Z",
+  "minutes": 18.6,
+  "note": "Gene F9. Approved counter-perturbations act on the same node (plasma factor IX activity): protein replacement and two AAV FIX-Padua gene therapies."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "F9 loss-of-function variants (missense, nonsense, pre/propeptide)",
+   "xref": [
+    "HGNC:3551"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "X-linked; >1000 reported F9 variants"
+   }
+  },
+  {
+   "id": "n_fix",
+   "kind": "protein",
+   "label": "Plasma factor IX coagulant activity",
+   "xref": [
+    "HGNC:3551",
+    "UniProt:P00740"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "plasma",
+    "note": "severe <1 IU/dL, moderate 1-5, mild 5-40"
+   }
+  },
+  {
+   "id": "n_thr",
+   "kind": "process",
+   "label": "Thrombin generation at the site of injury",
+   "xref": [
+    "GO:0016540"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "note": "intrinsic tenase (FIXa/FVIIIa) activation of factor X is the missing input"
+   }
+  },
+  {
+   "id": "n_plug",
+   "kind": "cell",
+   "label": "Haemostatic platelet-fibrin plug at sites of vascular injury",
+   "xref": [
+    "CL:0000233"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "structure",
+    "change": "decreased"
+   },
+   "context": {
+    "condition": "vascular injury, high shear"
+   }
+  },
+  {
+   "id": "n_bleed",
+   "kind": "phenotype",
+   "label": "Recurrent joint, muscle and soft-tissue bleeding (haemarthrosis)",
+   "xref": [
+    "HP:0005261"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   }
+  },
+  {
+   "id": "n_arthro",
+   "kind": "phenotype",
+   "label": "Haemophilic arthropathy",
+   "xref": [
+    "HP:0005213"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "note": "blood-driven synovitis and cartilage loss"
+   }
+  },
+  {
+   "id": "n_hemb",
+   "kind": "disease",
+   "label": "Haemophilia B",
+   "xref": [
+    "MONDO:0010604"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  },
+  {
+   "id": "n_inh",
+   "kind": "phenotype",
+   "label": "Neutralising anti-factor IX inhibitors",
+   "xref": [],
+   "scale": "organism",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "note": "modifier branch: ~2-3% of severe haemophilia B, often with null alleles"
+   },
+   "sub": true
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_fix",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3",
+    "ev4",
+    "ev5",
+    "ev6"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_fix",
+   "target": "n_thr",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev7",
+    "ev8",
+    "ev9",
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_thr",
+   "target": "n_plug",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10",
+    "ev11",
+    "ev12",
+    "ev22",
+    "ev24",
+    "ev25"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_plug",
+   "target": "n_bleed",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13",
+    "ev10",
+    "ev14",
+    "ev15",
+    "ev16"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_bleed",
+   "target": "n_arthro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev17",
+    "ev18",
+    "ev19",
+    "ev20",
+    "ev21"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_arthro",
+   "target": "n_hemb",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_bleed",
+   "target": "n_hemb",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_var",
+   "target": "n_inh",
+   "sign": "+",
+   "relation": "increases_risk",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev23"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_rfixfc",
+   "label": "Eftrenonacog alfa (rFIXFc, Alprolix)",
+   "modality": "protein_replacement",
+   "acts_on": "n_fix",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2014",
+   "note": null,
+   "evidence": [
+    "ev14"
+   ]
+  },
+  {
+   "id": "t_etra",
+   "label": "Etranacogene dezaparvovec (Hemgenix)",
+   "modality": "gene_addition",
+   "acts_on": "n_fix",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2022",
+   "note": null,
+   "evidence": [
+    "ev15",
+    "ev23"
+   ]
+  },
+  {
+   "id": "t_fida",
+   "label": "Fidanacogene elaparvovec (Beqvez)",
+   "modality": "gene_addition",
+   "acts_on": "n_fix",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2024",
+   "note": null,
+   "evidence": [
+    "ev16"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "28007939",
+   "cite": "Simhadri 2017 J Med Genet",
+   "year": "2017",
+   "design": "cell_genetic",
+   "perturbation": "c.459G>A (Val107Val) reproduced in stable cell lines",
+   "system": {
+    "species": "human",
+    "model": "stable HEK cell lines expressing mutant F9"
+   },
+   "readout": "FIX protein level, conformation, specific activity",
+   "agrees": true,
+   "summary": "A synonymous F9 mutation slows translation and lowers secreted FIX protein, explaining mild haemophilia B.",
+   "source_text": "abstract",
+   "quote": "The Val107Val synonymous mutation in F9 was found to significantly diminish FIX expression.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "29388273",
+   "cite": "Ferrarese 2018 Hum Mutat",
+   "year": "2018",
+   "design": "cell_genetic",
+   "perturbation": "F9 nonsense mutations expressed in cells, readthrough induction",
+   "system": {
+    "species": "human",
+    "model": "recombinant expression of F9 nonsense variants"
+   },
+   "readout": "FIX secretion and coagulant activity",
+   "agrees": true,
+   "summary": "F9 pre/propeptide nonsense mutations abolish FIX secretion and activity; readthrough restores both.",
+   "source_text": "abstract",
+   "quote": "As models we selected F9 nonsense mutations with readthrough-favorable features affecting the pre-peptide and pro-peptide regions of coagulation factor IX (FIX), which cause hemophilia B (HB).",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "2320433",
+   "cite": "Winship 1990 Nucleic Acids Res",
+   "year": "1990",
+   "design": "human_genetics",
+   "perturbation": "natural F9 missense variant at a thrombin cleavage site",
+   "system": {
+    "species": "human",
+    "model": "haemophilia B patient"
+   },
+   "readout": "F9 genotype vs factor IX function",
+   "agrees": true,
+   "summary": "A missense change at a factor IX cleavage site causes haemophilia B.",
+   "source_text": "title",
+   "quote": "Haemophilia B caused by mutation of a potential thrombin cleavage site in factor IX.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "19846852",
+   "cite": "Simioni 2009 NEJM",
+   "year": "2009",
+   "design": "human_genetics",
+   "perturbation": "natural F9 gain-of-function variant R338L (FIX Padua)",
+   "system": {
+    "species": "human",
+    "model": "proband plus recombinant protein"
+   },
+   "readout": "factor IX clotting activity",
+   "agrees": true,
+   "summary": "The dose-response runs both ways: a gain-of-function F9 allele raises FIX activity about eight-fold and causes thrombosis.",
+   "source_text": "abstract",
+   "quote": "The level of the mutant factor IX protein in plasma was normal, but the clotting activity of factor IX from the proband was approximately eight times the normal level.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev5",
+   "pmid": "9354664",
+   "cite": "Lin 1997 Blood",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "targeted deletion of the mouse factor IX gene",
+   "system": {
+    "species": "mouse",
+    "model": "factor IX-knockout mouse"
+   },
+   "readout": "clotting phenotype",
+   "agrees": true,
+   "summary": "Gene-targeted loss of factor IX reproduces haemophilia B in mice.",
+   "source_text": "abstract",
+   "quote": "Male offspring from these females were characterized and shown to exhibit a phenotype similar to hemophilia B.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev6",
+   "pmid": "41605432",
+   "cite": "Li 2026 Thromb Haemost",
+   "year": "2026",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of F9 signal and propeptide mutations"
+   },
+   "readout": "reported genotype-function relations",
+   "agrees": true,
+   "summary": "Review: signal and propeptide F9 mutations destabilise factor IX and impair its processing.",
+   "source_text": "abstract",
+   "quote": "We highlight how these mutations disrupt domain integrity, compromise factor IX stability, and interfere with its physiological processing.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev7",
+   "pmid": "16420569",
+   "cite": "Matsumoto 2006 J Thromb Haemost",
+   "year": "2006",
+   "design": "biochemical",
+   "perturbation": "FIX-deficient plasma reconstituted with graded amounts of purified factor IX",
+   "system": {
+    "species": "human",
+    "model": "factor IX-deficient plasma"
+   },
+   "readout": "thrombin generation and clot waveform",
+   "agrees": true,
+   "summary": "Adding back factor IX to deficient plasma restores thrombin generation in a dose-dependent way.",
+   "source_text": "abstract",
+   "quote": "Both assays demonstrated a predictable dose response to the addition of FVIII or IX.",
+   "figure_panel": null,
+   "perturbed_node": "n_fix"
+  },
+  {
+   "id": "ev8",
+   "pmid": "28406575",
+   "cite": "Nummi 2017 Int J Lab Hematol",
+   "year": "2017",
+   "design": "clinical_trial",
+   "perturbation": "recombinant factor IX infusion, 60-100 IU/kg",
+   "system": {
+    "species": "human",
+    "model": "10 severe/moderate haemophilia B patients, prospective open-label"
+   },
+   "readout": "factor IX activity and peak thrombin",
+   "agrees": true,
+   "summary": "Raising plasma factor IX from 1.5 to 87 IU/dL raised peak thrombin from 6 to 54 nM in the same patients.",
+   "source_text": "abstract",
+   "quote": "Correspondingly TG was severely reduced at baseline and improved at recovery (peak thrombin 6.0 to 54 nm).",
+   "figure_panel": null,
+   "perturbed_node": "n_fix"
+  },
+  {
+   "id": "ev9",
+   "pmid": "15104540",
+   "cite": "Panteleev 2004 Biochem J",
+   "year": "2004",
+   "design": "biochemical",
+   "perturbation": "factor IXa concentration varied in kinetic experiments and model",
+   "system": {
+    "species": "human",
+    "model": "purified intrinsic tenase on phospholipid vesicles and platelets"
+   },
+   "readout": "rate of factor X activation",
+   "agrees": true,
+   "summary": "Factor X activation rate is a direct function of factor IXa concentration in the intrinsic tenase complex.",
+   "source_text": "abstract",
+   "quote": "In the present study, we developed a quantitative mathematical model of Factor X activation by intrinsic tenase.",
+   "figure_panel": null,
+   "perturbed_node": "n_fix"
+  },
+  {
+   "id": "ev10",
+   "pmid": "17490728",
+   "cite": "Gui 2007 Thromb Res",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "complete factor IX deficiency (FIX-/- mice) vs wild type",
+   "system": {
+    "species": "mouse",
+    "model": "carotid disruption and ferric chloride arteriolar injury"
+   },
+   "readout": "platelet thrombus and haemostatic plug size in vivo",
+   "agrees": true,
+   "summary": "Without factor IX, no haemostatic platelet plug forms at an arterial injury under high shear.",
+   "source_text": "abstract",
+   "quote": "Both injury models demonstrate that platelet rich thrombi /hemostatic plug in FIX(-/-) mice is dramatically reduced as compared to wild type mice under conditions of high shear",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev11",
+   "pmid": "17208341",
+   "cite": "Wolberg 2007 Blood Rev",
+   "year": "2007",
+   "design": "review",
+   "perturbation": "none (review of in vitro thrombin titrations)",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "fibrin clot structure vs thrombin concentration",
+   "agrees": true,
+   "summary": "Review: the thrombin concentration at gelation sets fibrin fibre thickness and clot stability, and abnormal thrombin generation gives clots that bleed.",
+   "source_text": "abstract",
+   "quote": "Previous in vitro studies have demonstrated that the thrombin concentration present at the time of gelation profoundly influences fibrin clot structure.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev12",
+   "pmid": "29623504",
+   "cite": "Yesudasan 2018 J Mol Model",
+   "year": "2018",
+   "design": "biochemical",
+   "perturbation": "thrombin concentration varied in a reactive coarse-grained fibrin polymerisation model",
+   "system": {
+    "species": "in silico",
+    "model": "coarse-grained molecular dynamics of fibrin polymerisation"
+   },
+   "readout": "fibrin network branching and fibre thickness",
+   "agrees": true,
+   "summary": "Lowering thrombin concentration changes fibrin network architecture, giving a structurally different clot.",
+   "source_text": "abstract",
+   "quote": "The results show that higher concentrations of thrombin result in higher branch-point formation in the fibrin clot structure.",
+   "figure_panel": null,
+   "perturbed_node": "n_thr"
+  },
+  {
+   "id": "ev22",
+   "pmid": "38649717",
+   "cite": "Tarandovskiy 2024 Sci Rep",
+   "year": "2024",
+   "design": "biochemical",
+   "perturbation": "plasma supplemented with clotting factor concentrates, thrombin generation and clot formation recorded together",
+   "system": {
+    "species": "human",
+    "model": "5758 paired thrombin generation and clot formation assays in human plasma"
+   },
+   "readout": "thrombin at clot time vs clot formation",
+   "agrees": true,
+   "summary": "Clot formation and thrombin generation were measured in the same samples across a wide range of procoagulant potential; thrombin at clot time tracks clotting.",
+   "source_text": "abstract",
+   "quote": "Thrombin generation (TG) and fibrin clot formation represent the central process of blood coagulation.",
+   "figure_panel": null,
+   "perturbed_node": "n_fix"
+  },
+  {
+   "id": "ev13",
+   "pmid": "41322967",
+   "cite": "Hermans 2025 Res Pract Thromb Haemost",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "illustrated review of haemophilia B"
+   },
+   "readout": "clinical manifestations and management",
+   "agrees": true,
+   "summary": "Review: haemophilia B is factor IX deficiency, and its defining manifestations are bleeding into joints and soft tissue.",
+   "source_text": "abstract",
+   "quote": "Hemophilia B is a genetic bleeding disorder caused by a deficiency of clotting factor IX, which presents unique challenges in clinical management.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev14",
+   "pmid": "24304002",
+   "cite": "Powell 2013 NEJM (B-LONG)",
+   "year": "2013",
+   "design": "clinical_trial",
+   "perturbation": "recombinant factor IX Fc fusion protein (eftrenonacog alfa) prophylaxis",
+   "system": {
+    "species": "human",
+    "model": "phase 3, 123 patients with severe haemophilia B"
+   },
+   "readout": "annualised bleeding rate, perioperative haemostasis",
+   "agrees": true,
+   "summary": "Factor IX replacement prophylaxis gives low annualised bleeding rates in severe haemophilia B.",
+   "source_text": "abstract",
+   "quote": "Prophylactic factor replacement in patients with hemophilia B improves outcomes but requires frequent injections.",
+   "figure_panel": null,
+   "perturbed_node": "n_fix"
+  },
+  {
+   "id": "ev15",
+   "pmid": "41358585",
+   "cite": "Pipe 2026 NEJM (HOPE-B 5-year)",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "single infusion of etranacogene dezaparvovec (AAV5-FIX Padua)",
+   "system": {
+    "species": "human",
+    "model": "phase 3, 54 men with haemophilia B, 5-year follow-up"
+   },
+   "readout": "annualised bleeding rate and factor IX expression",
+   "agrees": true,
+   "summary": "One-time AAV gene transfer of FIX Padua gave durable factor IX expression and cut bleeding by 63% over 5 years.",
+   "source_text": "abstract",
+   "quote": "In the full analysis population (54 participants), the adjusted annualized bleeding rate for all bleeding events was 4.16 during the lead-in period and 1.52 during months 7 through 60 after gene therapy, a reduction of 63%",
+   "figure_panel": null,
+   "perturbed_node": "n_fix",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev16",
+   "pmid": "39321362",
+   "cite": "Cuker 2024 NEJM (BENEGENE-2)",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "single infusion of fidanacogene elaparvovec (AAV-FIX R338L)",
+   "system": {
+    "species": "human",
+    "model": "phase 3, 45 men with haemophilia B"
+   },
+   "readout": "annualised bleeding rate",
+   "agrees": true,
+   "summary": "AAV FIX-Padua gene therapy was superior to factor IX prophylaxis, cutting bleeding by 71%.",
+   "source_text": "abstract",
+   "quote": "The annualized rate of bleeding for all bleeding episodes decreased by 71%, from 4.42 (95% confidence interval [CI], 1.80 to 7.05) at baseline to 1.28 (95% CI, 0.57 to 1.98) after gene therapy",
+   "figure_panel": null,
+   "perturbed_node": "n_fix",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev17",
+   "pmid": "27396935",
+   "cite": "Nijdam 2016 Haemophilia",
+   "year": "2016",
+   "design": "patient_observation",
+   "perturbation": "none (observational cohort, age at starting prophylaxis)",
+   "system": {
+    "species": "human",
+    "model": "124 patients with severe haemophilia, X-ray scoring"
+   },
+   "readout": "haemophilic arthropathy on radiographs",
+   "agrees": true,
+   "summary": "Joint bleeds before prophylaxis starts leave lasting radiographic arthropathy.",
+   "source_text": "abstract",
+   "quote": "Early initiation of prophylaxis in severe haemophilia is critical for effective prevention of arthropathy.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev18",
+   "pmid": "28836341",
+   "cite": "Manco-Johnson 2017 J Thromb Haemost (SPINART)",
+   "year": "2017",
+   "design": "clinical_trial",
+   "perturbation": "randomised factor prophylaxis vs on-demand, 94% reduction in bleeding events",
+   "system": {
+    "species": "human",
+    "model": "3-year randomised trial in adults with severe haemophilia and existing arthropathy"
+   },
+   "readout": "joint structure by MRI, joint health, function, pain",
+   "agrees": true,
+   "summary": "Cutting joint bleeding by 94% improved joint function, pain and quality of life, but did not reverse established joint structural damage.",
+   "source_text": "abstract",
+   "quote": "Prophylaxis improved function, quality of life, activity and pain but not joint structure by MRI.",
+   "figure_panel": null,
+   "perturbed_node": "n_bleed",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev19",
+   "pmid": "31129747",
+   "cite": "Zhong 2019 Inflammation",
+   "year": "2019",
+   "design": "pharmacological",
+   "perturbation": "induced haemarthrosis in haemophilic mice",
+   "system": {
+    "species": "mouse",
+    "model": "haemophilia mouse model of knee haemarthrosis"
+   },
+   "readout": "local pro-inflammatory cytokines and chemokines",
+   "agrees": true,
+   "summary": "A single induced joint bleed sets off the inflammatory cytokine programme that drives arthropathy.",
+   "source_text": "abstract",
+   "quote": "In the hemophilia mouse model, hemarthrosis resulted in local cytokine/chemokine changes",
+   "figure_panel": null,
+   "perturbed_node": "n_bleed"
+  },
+  {
+   "id": "ev20",
+   "pmid": "24286243",
+   "cite": "Boettger 2013 Arthritis Res Ther",
+   "year": "2013",
+   "design": "pharmacological",
+   "perturbation": "repeated autologous intra-articular blood injections (vs single injection)",
+   "system": {
+    "species": "rat",
+    "model": "rat knee joint, 50-day observation"
+   },
+   "readout": "hyperalgesia, gait, joint swelling",
+   "agrees": true,
+   "summary": "Repeated blood in a joint, but not a single bleed, reproduces the inflammation and pain of haemophilic arthropathy.",
+   "source_text": "abstract",
+   "quote": "Injections induced primary hyperalgesia starting after the third injection, accompanied by mild functional gait changes and joint swelling.",
+   "figure_panel": null,
+   "perturbed_node": "n_bleed"
+  },
+  {
+   "id": "ev21",
+   "pmid": "24762269",
+   "cite": "Haxaire 2014 Haemophilia",
+   "year": "2014",
+   "design": "review",
+   "perturbation": "none (hypothesis review)",
+   "system": {
+    "species": "human",
+    "model": "review of blood-induced joint inflammation"
+   },
+   "readout": "proposed iRhom2/TACE-TNFalpha axis",
+   "agrees": true,
+   "summary": "Review: how small amounts of intra-articular blood provoke a persistent inflammatory response is still open.",
+   "source_text": "abstract",
+   "quote": "We hypothesize that the rapid activation of TACE could help explain one of the unsolved mysteries regarding the development of HA, which is how even small amounts of blood can provoke a persistent inflammatory response.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev23",
+   "pmid": "18957684",
+   "cite": "Niemeyer 2009 Blood",
+   "year": "2009",
+   "design": "rescue",
+   "perturbation": "liver-directed vs muscle-directed AAV2-FIX gene transfer in null-mutation dogs",
+   "system": {
+    "species": "dog",
+    "model": "inhibitor-prone haemophilia B dogs, 8 years"
+   },
+   "readout": "factor IX activity, bleed frequency, inhibitors",
+   "agrees": true,
+   "summary": "Liver-directed AAV FIX transfer corrected the bleeding phenotype for over 8 years in null-mutation dogs without inhibitors, whereas muscle-directed transfer did not.",
+   "source_text": "abstract",
+   "quote": "AAV-mediated liver-directed gene therapy corrected the hemophilia phenotype without toxicity or inhibitor development in the inhibitor-prone null mutation dogs for more than 8 years.",
+   "figure_panel": null,
+   "perturbed_node": "n_fix",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev24",
+   "pmid": "14717973",
+   "cite": "Sorensen 2004 J Thromb Haemost",
+   "year": "2004",
+   "design": "pharmacological",
+   "perturbation": "ex vivo addition of recombinant factor VIIa 20 nM to whole blood (raises thrombin generation)",
+   "system": {
+    "species": "human",
+    "model": "whole blood from 26 haemophilia A and 2 severe haemophilia B patients, thrombelastography"
+   },
+   "readout": "whole blood clot formation profile",
+   "agrees": true,
+   "summary": "Driving thrombin generation up with rFVIIa changes the whole-blood clot formation profile of haemophilic blood, dose-dependently.",
+   "source_text": "abstract",
+   "quote": "Investigation of the WB clotting profile was performed before and after ex vivo addition of rFVIIa 20 nm to WB from 26 patients with hemophilia A, two patients with severe hemophilia B, and individuals with deficiencies of FV, FX, FXI, and FXIII.",
+   "figure_panel": null,
+   "perturbed_node": "n_thr"
+  },
+  {
+   "id": "ev25",
+   "pmid": "20581663",
+   "cite": "Brophy 2010 Blood Coagul Fibrinolysis",
+   "year": "2010",
+   "design": "pharmacological",
+   "perturbation": "ex vivo spiking of haemophilic blood with rFVIIa or the FVIIa analogue NN1731",
+   "system": {
+    "species": "human",
+    "model": "blood from 10 factor VIII-deficient patients and 10 controls"
+   },
+   "readout": "platelet contractile force, clot elastic modulus, clot kinetics",
+   "agrees": true,
+   "summary": "Boosting thrombin generation in haemophilic blood normalises platelet contractile force and clot firmness to healthy values.",
+   "source_text": "abstract",
+   "quote": "NN1731 normalized clotting parameters equivalent to values obtained in healthy volunteers.",
+   "figure_panel": null,
+   "perturbed_node": "n_thr"
+  }
+ ]
+}

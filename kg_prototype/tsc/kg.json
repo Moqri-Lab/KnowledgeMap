@@ -1,0 +1,598 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0001734",
+  "label": "Tuberous sclerosis complex",
+  "inheritance": "AD (two-hit, tumour suppressor)",
+  "note": "Two-hit structure is modelled as a second variant node, n_hit2, reached from the germline variant by a contributes_to edge; the schema has no AND semantics, so the edge cannot say that the germline allele merely makes one further hit sufficient rather than causing it. All three everolimus trials are curated as attenuating (half-volume response in a minority, regrowth on withdrawal, 19% seizure-free). The only corrective rescue is early rapamycin in the glial Tsc1 knockout mouse, which prevents epilepsy outright."
+ },
+ "build": {
+  "started": "2026-12-01T19:04:29Z",
+  "finished": "2026-12-01T19:08:54Z",
+  "minutes": 4.4
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "Germline heterozygous inactivating TSC1 or TSC2 variant",
+   "xref": [
+    "HGNC:12362",
+    "HGNC:12363"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal dominant at the organism level, recessive in the cell"
+   }
+  },
+  {
+   "id": "n_hit2",
+   "kind": "variant",
+   "label": "Somatic second hit (usually LOH) inactivating the remaining allele in a lesion clone",
+   "xref": [],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "lost"
+   },
+   "context": {
+    "tissue": "individual hamartomas"
+   },
+   "sub": "two-hit step: stochastic, per lesion, not caused by the germline allele"
+  },
+  {
+   "id": "n_tsc",
+   "kind": "complex",
+   "label": "TSC complex (hamartin-tuberin-TBC1D7) function lost in the lesion clone",
+   "xref": [
+    "GO:0033596"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "function",
+    "change": "lost"
+   }
+  },
+  {
+   "id": "n_mtor",
+   "kind": "process",
+   "label": "mTORC1 constitutively active: Rheb-GTP raised, S6K and 4EBP1 phosphorylated",
+   "xref": [
+    "GO:0031929"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   }
+  },
+  {
+   "id": "n_growth",
+   "kind": "cell",
+   "label": "Lesion cells grow and proliferate without restraint",
+   "xref": [],
+   "scale": "cell",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "note": "astrocytes, perivascular epithelioid cells, others by lesion"
+   }
+  },
+  {
+   "id": "n_ham",
+   "kind": "tissue",
+   "label": "Hamartomas: cortical tubers, SEGA, renal angiomyolipoma, facial angiofibroma",
+   "xref": [
+    "HP:0010566"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "increased"
+   }
+  },
+  {
+   "id": "n_epi",
+   "kind": "phenotype",
+   "label": "Refractory epilepsy and neurodevelopmental disorder",
+   "xref": [
+    "HP:0002197"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  },
+  {
+   "id": "n_renal",
+   "kind": "phenotype",
+   "label": "Retroperitoneal haemorrhage and declining renal function",
+   "xref": [
+    "HP:0000083"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "sub": "side branch"
+  },
+  {
+   "id": "n_dis",
+   "kind": "disease",
+   "label": "Tuberous sclerosis complex",
+   "xref": [
+    "MONDO:0001734"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_hit2",
+   "sign": "+",
+   "relation": "contributes_to",
+   "necessary": false,
+   "sufficient": false,
+   "status": "established",
+   "evidence": [
+    "ev_sepp",
+    "ev_green",
+    "ev_tsc1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_hit2",
+   "target": "n_tsc",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev_nellist",
+    "ev_nellist2",
+    "ev_tsc1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_tsc",
+   "target": "n_mtor",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_inoki",
+    "ev_tee",
+    "ev_nellist2"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_mtor",
+   "target": "n_growth",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_zeng",
+    "ev_rapa",
+    "ev_uhlmann"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_growth",
+   "target": "n_ham",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_exist1",
+    "ev_exist2",
+    "ev_rapa",
+    "ev_sepp"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_growth",
+   "target": "n_epi",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_uhlmann",
+    "ev_zeng",
+    "ev_exist3"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_ham",
+   "target": "n_epi",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_uhlmann",
+    "ev_exist3",
+    "ev_sepp"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_ham",
+   "target": "n_renal",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_exist2",
+    "ev_rapa"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_epi",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_exist3"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_ham",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_exist1"
+   ],
+   "support": null
+  },
+  {
+   "id": "e11",
+   "source": "n_renal",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_exist2"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_evero",
+   "label": "Everolimus (Afinitor / Votubia)",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_mtor",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2010 (SEGA), 2012 (angiomyolipoma), 2018 (TSC-associated seizures)",
+   "note": "tumour volume falls by half in a minority and lesions regrow on withdrawal, so curated as attenuating",
+   "evidence": [
+    "ev_exist1",
+    "ev_exist2",
+    "ev_exist3"
+   ]
+  },
+  {
+   "id": "t_siro",
+   "label": "Sirolimus (systemic and topical)",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_mtor",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "topical sirolimus approved in Japan 2018 for facial angiofibroma; systemic use off-label",
+   "note": "the parent mTOR inhibitor; prevents epilepsy outright in the glial Tsc1 knockout mouse",
+   "evidence": [
+    "ev_zeng",
+    "ev_rapa"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_sepp",
+   "pmid": "8950679",
+   "cite": "Sepp 1996 J Med Genet",
+   "year": "1996",
+   "design": "human_genetics",
+   "perturbation": "germline TSC genotype compared with hamartoma genotype in 51 hamartomas from 34 patients",
+   "system": {
+    "species": "human",
+    "model": "patient leucocytes and matched hamartoma tissue"
+   },
+   "readout": "loss of heterozygosity at the TSC1 and TSC2 loci",
+   "agrees": true,
+   "summary": "Forty-one percent of hamartomas carry a somatic second hit at one TSC locus, and never at both, as Knudson predicts.",
+   "source_text": "abstract",
+   "quote": "These data support the hypothesis that both the TSC genes act as tumour suppressors and that the manifestations of TSC in patients with germline TSC mutations rise from \"second hit\" somatic mutations inactivating the remaining normal copy of the TSC gene.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_green",
+   "pmid": "8162074",
+   "cite": "Green 1994 Nat Genet",
+   "year": "1994",
+   "design": "human_genetics",
+   "perturbation": "DNA markers compared between patient germline and eight hamartomas plus one tumour",
+   "system": {
+    "species": "human",
+    "model": "TSC patient hamartomas"
+   },
+   "readout": "allele loss at 16p13.3",
+   "agrees": true,
+   "summary": "Allele loss at the TSC2 locus was found in angiomyolipomas, a cardiac rhabdomyoma, a cortical tuber and a giant cell astrocytoma.",
+   "source_text": "abstract",
+   "quote": "We have analysed DNA markers in eight hamartomas and one tumour from TSC patients and found allele loss on 16p13.3 in three angiomyolipomas, one cardiac rhabdomyoma, one cortical tuber and one giant cell astrocytoma.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_tsc1",
+   "pmid": "9242607",
+   "cite": "van Slegtenhorst 1997 Science",
+   "year": "1997",
+   "design": "human_genetics",
+   "perturbation": "32 distinct germline TSC1 mutations identified in patients, plus a somatic mutation of the wild-type allele in a TSC renal carcinoma",
+   "system": {
+    "species": "human",
+    "model": "TSC families and a TSC-associated tumour"
+   },
+   "readout": "TSC1 mutation spectrum, hamartin protein, somatic allele status in tumour",
+   "agrees": true,
+   "summary": "TSC1 encodes hamartin; 30 of 32 patient mutations truncate it, and a tumour carried a somatic hit in the remaining wild-type allele.",
+   "source_text": "abstract",
+   "quote": "In one of these six, a somatic mutation in the wild-type allele was found in a TSC-associated renal carcinoma, which suggests that hamartin acts as a tumor suppressor.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_nellist",
+   "pmid": "11741832",
+   "cite": "Nellist 2001 Hum Mol Genet",
+   "year": "2001",
+   "design": "cell_genetic",
+   "perturbation": "pathogenic TSC2 missense substitutions introduced into tuberin and tested for hamartin binding",
+   "system": {
+    "species": "human",
+    "model": "transfected cells"
+   },
+   "readout": "tuberin-hamartin complex formation, tuberin phosphorylation",
+   "agrees": true,
+   "summary": "Patient TSC2 missense mutations stop the tuberin-hamartin complex from forming at all.",
+   "source_text": "title",
+   "quote": "TSC2 missense mutations inhibit tuberin phosphorylation and prevent formation of the tuberin-hamartin complex.",
+   "figure_panel": null,
+   "perturbed_node": "n_hit2"
+  },
+  {
+   "id": "ev_nellist2",
+   "pmid": "15483652",
+   "cite": "Nellist 2005 Eur J Hum Genet",
+   "year": "2005",
+   "design": "cell_genetic",
+   "perturbation": "single pathogenic amino-acid substitutions in tuberin tested for complex function and mTOR signalling",
+   "system": {
+    "species": "human",
+    "model": "cell-based signalling assays"
+   },
+   "readout": "tuberin-hamartin complex integrity and signal transduction through mTOR",
+   "agrees": true,
+   "summary": "Pathogenic tuberin substitutions disrupt the complex and, through Rheb, release signalling to mTOR.",
+   "source_text": "abstract",
+   "quote": "Hamartin and tuberin, the TSC1 and TSC2 gene products, interact and the tuberin-hamartin complex inhibits cell growth by antagonising signal transduction to downstream effectors of the mammalian target of rapamycin (mTOR) through the small GTPase rheb.",
+   "figure_panel": null,
+   "perturbed_node": "n_hit2"
+  },
+  {
+   "id": "ev_inoki",
+   "pmid": "12869586",
+   "cite": "Inoki 2003 Genes Dev",
+   "year": "2003",
+   "design": "biochemical",
+   "perturbation": "TSC2 GAP activity assayed against Rheb, and Rheb manipulated in cells",
+   "system": {
+    "species": "human",
+    "model": "cell-free GAP assay and cultured cells"
+   },
+   "readout": "Rheb GTP loading, S6K and 4EBP1 phosphorylation",
+   "agrees": true,
+   "summary": "TSC2 is the GAP that switches Rheb off; without it Rheb drives mTOR-dependent S6K and 4EBP1 phosphorylation.",
+   "source_text": "abstract",
+   "quote": "Here we report that TSC2 is a GTPase-activating protein (GAP) toward Rheb, a Ras family GTPase.",
+   "figure_panel": null,
+   "perturbed_node": "n_tsc"
+  },
+  {
+   "id": "ev_tee",
+   "pmid": "35134350",
+   "cite": "Tee 2022 Curr Biol",
+   "year": "2022",
+   "design": "biochemical",
+   "perturbation": "tuberin-hamartin complex assayed as a GAP toward Rheb",
+   "system": {
+    "species": "human",
+    "model": "biochemical reconstitution"
+   },
+   "readout": "Rheb GTPase activity and mTOR signalling",
+   "agrees": true,
+   "summary": "The TSC gene products act together as a GTPase-activating protein complex toward Rheb, which is how they hold mTOR down.",
+   "source_text": "title",
+   "quote": "Tuberous Sclerosis Complex Gene Products, Tuberin and Hamartin, Control mTOR Signaling by Acting as a GTPase-Activating Protein Complex toward Rheb.",
+   "figure_panel": null,
+   "perturbed_node": "n_tsc"
+  },
+  {
+   "id": "ev_zeng",
+   "pmid": "18389497",
+   "cite": "Zeng 2008 Ann Neurol",
+   "year": "2008",
+   "design": "rescue",
+   "perturbation": "rapamycin given to Tsc1(GFAP)CKO mice before or after onset of neurological abnormalities",
+   "system": {
+    "species": "mouse",
+    "model": "glial Tsc1 conditional knockout mice"
+   },
+   "readout": "video-EEG seizures, survival, astrogliosis, neuronal organisation, phospho-S6",
+   "agrees": true,
+   "summary": "Shutting mTORC1 down before onset prevents the epilepsy and premature death outright, and later treatment suppresses established seizures.",
+   "source_text": "abstract",
+   "quote": "Early treatment with rapamycin prevented the development of epilepsy and premature death observed in vehicle-treated Tsc1(GFAP)CKO mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_mtor",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_rapa",
+   "pmid": "20146790",
+   "cite": "Woodrum 2010 J Transl Med",
+   "year": "2010",
+   "design": "pharmacological",
+   "perturbation": "three rapamycin dosing schedules in A/J Tsc2+/- mice bearing kidney cystadenomas",
+   "system": {
+    "species": "mouse",
+    "model": "A/J Tsc2+/- mice and Tsc2-/- subcutaneous tumours"
+   },
+   "readout": "kidney tumour burden, tumour regression and regrowth",
+   "agrees": true,
+   "summary": "Inhibiting mTORC1 cuts kidney tumour burden by 66-82%, but regression is incomplete and tumours regrow once treatment stops.",
+   "source_text": "abstract",
+   "quote": "Rapamycin has been shown to reduce the size of kidney angiomyolipomas associated with TSC; however, tumor regression is incomplete and kidney angiomyolipomas regrow after cessation of treatment.",
+   "figure_panel": null,
+   "perturbed_node": "n_mtor",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_uhlmann",
+   "pmid": "12205640",
+   "cite": "Uhlmann 2002 Ann Neurol",
+   "year": "2002",
+   "design": "model_genetic",
+   "perturbation": "astrocyte-specific Cre-LoxP inactivation of Tsc1 in mice",
+   "system": {
+    "species": "mouse",
+    "model": "astrocyte-specific Tsc1 conditional knockout mice"
+   },
+   "readout": "astrocyte number and saturation density, neuronal organisation, EEG seizures, survival",
+   "agrees": true,
+   "summary": "Losing the TSC complex in astrocytes alone gives them a growth advantage and produces disorganised cortex and epilepsy.",
+   "source_text": "abstract",
+   "quote": "Collectively, our results demonstrate that astrocyte-specific disruption of Tsc1 in mice provides a context-dependent growth advantage for astrocytes that results in abnormalities in neuronal organization and epilepsy.",
+   "figure_panel": null,
+   "perturbed_node": "n_hit2"
+  },
+  {
+   "id": "ev_exist1",
+   "pmid": "23158522",
+   "cite": "Franz 2013 Lancet (EXIST-1)",
+   "year": "2013",
+   "design": "clinical_trial",
+   "perturbation": "everolimus versus placebo in TSC patients with growing subependymal giant cell astrocytoma",
+   "system": {
+    "species": "human",
+    "model": "randomised double-blind phase 3 trial"
+   },
+   "readout": "proportion with 50% or greater reduction in SEGA volume",
+   "agrees": true,
+   "summary": "Blocking mTORC1 shrinks SEGA volume by at least half in a substantial minority of patients.",
+   "source_text": "abstract",
+   "quote": "The primary endpoint was the proportion of patients with confirmed response--ie, reduction in target volume of 50% or greater relative to baseline in subependymal giant cell astrocytomas.",
+   "figure_panel": null,
+   "perturbed_node": "n_mtor",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_exist2",
+   "pmid": "23312829",
+   "cite": "Bissler 2013 Lancet (EXIST-2)",
+   "year": "2013",
+   "design": "clinical_trial",
+   "perturbation": "everolimus versus placebo in TSC or sporadic LAM patients with angiomyolipoma 3 cm or larger",
+   "system": {
+    "species": "human",
+    "model": "randomised double-blind phase 3 trial, 118 patients"
+   },
+   "readout": "proportion with 50% or greater reduction in total angiomyolipoma volume",
+   "agrees": true,
+   "summary": "Blocking mTORC1 halves angiomyolipoma volume in a substantial minority, addressing the haemorrhage and renal-function risk the tumours carry.",
+   "source_text": "abstract",
+   "quote": "The insidious growth of these tumours predisposes patients to serious complications including retroperitoneal haemorrhage and impaired renal function.",
+   "figure_panel": null,
+   "perturbed_node": "n_mtor",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_exist3",
+   "pmid": "34693520",
+   "cite": "Franz 2021 Epilepsia (EXIST-3)",
+   "year": "2021",
+   "design": "clinical_trial",
+   "perturbation": "adjunctive everolimus in 361 patients with TSC-associated refractory seizures, long-term phase",
+   "system": {
+    "species": "human",
+    "model": "phase 3 trial post-extension phase"
+   },
+   "readout": "seizure response rate, seizure freedom, durability",
+   "agrees": true,
+   "summary": "About a fifth of patients become seizure-free on everolimus and two-thirds are stable or improved; most are not seizure-free.",
+   "source_text": "abstract",
+   "quote": "18.9% (46/244) of patients were seizure-free since the last visit of the extension phase and 64.8% (158/244) had a stable/improved seizure status.",
+   "figure_panel": null,
+   "perturbed_node": "n_mtor",
+   "effect": "attenuates"
+  }
+ ]
+}

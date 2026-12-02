@@ -1,0 +1,982 @@
+{
+ "arm": "apoe",
+ "label": "APOE isoforms: Abeta clearance/seeding, microglial response, tau, protective variants",
+ "summary": "APOE is the strongest genetic risk locus for late-onset AD. The e4 allele shifts the amyloid axis mainly by slowing Abeta clearance and accelerating seeding/aggregation, so e4 carriers reach amyloid positivity ~1-2 decades earlier in a gene-dose manner; e4 homozygosity behaves as a near-penetrant genetic form of AD. Beyond amyloid, apoE4 drives a TREM2-APOE neurodegenerative microglial phenotype and worsens tau-mediated neurodegeneration largely through microglia, plus distinct endosomal/exosomal (ELN) deficits. The strongest human evidence is genetic (gene-dose amyloid-PET, e2 protection, APOE3-Christchurch and APOE3-Jacksonville resistance variants). Main open gap: whether lowering/neutralizing apoE (ASO, HAE-4 antibody) is safe and disease-modifying in humans - all current intervention evidence is preclinical.",
+ "nodes": [
+  {
+   "id": "ap_e4",
+   "kind": "variant",
+   "label": "APOE e4 allele",
+   "scale": "dna",
+   "state": {
+    "property": "APOE e4 dose",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": [],
+    "frequency_note": "gnomAD/literature ~14% allele frequency in Europeans; not independently looked up"
+   },
+   "causal_class": "risk_allele",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_e4hom",
+   "kind": "variant",
+   "label": "APOE e4/e4 homozygosity",
+   "scale": "dna",
+   "state": {
+    "property": "APOE e4 homozygous dose",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": [],
+    "frequency_note": "~2% of population; not independently looked up"
+   },
+   "causal_class": "risk_allele",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_e2",
+   "kind": "variant",
+   "label": "APOE e2 allele (protective)",
+   "scale": "dna",
+   "state": {
+    "property": "APOE e2 dose",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": [],
+    "frequency_note": "~8% allele frequency; not independently looked up"
+   },
+   "causal_class": "modifier",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_e3ch",
+   "kind": "variant",
+   "label": "APOE3 Christchurch R136S (protective)",
+   "scale": "dna",
+   "state": {
+    "property": "APOE R136S heparan-binding",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": [],
+    "frequency_note": "very rare; identified in Colombian PSEN1 kindred; not looked up"
+   },
+   "causal_class": "modifier",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "ap_e3jac",
+   "kind": "variant",
+   "label": "APOE3 Jacksonville V236E (protective)",
+   "scale": "dna",
+   "state": {
+    "property": "APOE self-aggregation",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": [],
+    "frequency_note": "rare variant; not looked up"
+   },
+   "causal_class": "modifier",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "ap_clr",
+   "kind": "process",
+   "label": "Abeta clearance from brain ISF, decreased",
+   "scale": "molecular",
+   "state": {
+    "property": "Abeta clearance rate",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_seed",
+   "kind": "process",
+   "label": "Abeta seeding and aggregation, increased",
+   "scale": "molecular",
+   "state": {
+    "property": "Abeta nucleation/aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_mgnd",
+   "kind": "cell",
+   "label": "APOE-dependent neurodegenerative microglia phenotype",
+   "scale": "cell",
+   "state": {
+    "property": "homeostatic-to-neurodegenerative microglial switch",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_eln",
+   "kind": "organelle",
+   "label": "Neuronal endosomal-exosomal dysfunction (ELN)",
+   "scale": "organelle",
+   "state": {
+    "property": "early-endosome enlargement / exosome release",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "Mechanisms / pathophysiology"
+  }
+ ],
+ "edges": [
+  {
+   "id": "ap_edg1",
+   "source": "ap_e4",
+   "target": "ap_clr",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev3",
+    "ap_ev2"
+   ],
+   "note": "apoE4 slows soluble Abeta clearance from brain ISF (E4>E3>E2)",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg2",
+   "source": "ap_e4",
+   "target": "ap_seed",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev4",
+    "ap_ev2"
+   ],
+   "note": "apoE4 acts at amyloid seeding stage, enhancing aggregation",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg3",
+   "source": "ap_clr",
+   "target": "h_ab",
+   "sign": "-",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev3",
+    "ap_ev5"
+   ],
+   "note": "reduced clearance raises amyloid deposition",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg4",
+   "source": "ap_seed",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev4"
+   ],
+   "note": "enhanced seeding accelerates plaque deposition",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg5",
+   "source": "ap_e4",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev5",
+    "ap_ev6",
+    "ap_ev7"
+   ],
+   "note": "gene-dose increase in amyloid-PET; e4 carriers amyloid-positive ~15-20 yr earlier",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg6",
+   "source": "ap_e4hom",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev17",
+    "ap_ev1"
+   ],
+   "note": "e4/e4 is a near-penetrant genetic form with earliest amyloid biomarkers",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_edg7",
+   "source": "ap_e4",
+   "target": "ap_mgnd",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev8",
+    "ap_ev9"
+   ],
+   "note": "TREM2-APOE drives neurodegenerative microglial phenotype; apoE needed for plaque microgliosis",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg8",
+   "source": "ap_mgnd",
+   "target": "h_infl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev8",
+    "ap_ev10"
+   ],
+   "note": "APOE-dependent microglia sustain chronic neuroinflammation",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg9",
+   "source": "ap_e4",
+   "target": "h_infl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev10"
+   ],
+   "note": "APOEe4 drives microglial activation independent of Abeta/tau (human TSPO-PET)",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg10",
+   "source": "h_infl",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev10",
+    "ap_ev12"
+   ],
+   "note": "microglial activation mediates Abeta-independent apoE4 effect on tau accumulation",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg11",
+   "source": "ap_e4",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev11",
+    "ap_ev12"
+   ],
+   "note": "apoE4 exacerbates tau pathology/neurodegeneration independent of Abeta",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg12",
+   "source": "h_tau",
+   "target": "h_neur",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev11",
+    "ap_ev13"
+   ],
+   "note": "apoE4-driven tau leads to brain atrophy; astrocytic apoE4 removal rescues",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg13",
+   "source": "ap_e4",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev13"
+   ],
+   "note": "astrocytic apoE4 promotes microglial synaptic phagocytosis and synapse loss",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg14",
+   "source": "ap_e4",
+   "target": "ap_eln",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev14",
+    "ap_ev15"
+   ],
+   "note": "apoE4 accentuates early-endosome enlargement and lowers exosome release",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg15",
+   "source": "ap_eln",
+   "target": "h_lys",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "ap_ev15",
+    "ap_ev14"
+   ],
+   "note": "ELN/exosome failure compounds endolysosomal dysfunction",
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_edg16",
+   "source": "ap_e2",
+   "target": "h_ab",
+   "sign": "-",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "ap_ev16",
+    "ap_ev6"
+   ],
+   "note": "APOE2 lowers amyloid and AD risk in a dose-dependent manner",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_edg17",
+   "source": "ap_e3ch",
+   "target": "ap_seed",
+   "sign": "-",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev18",
+    "ap_ev20"
+   ],
+   "note": "R136S weakens apoE-HSPG binding; limits tau despite high amyloid",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "ap_edg18",
+   "source": "ap_e3ch",
+   "target": "h_tau",
+   "sign": "-",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev19",
+    "ap_ev20"
+   ],
+   "note": "Christchurch delays onset and restrains tau spread via microglial response",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "ap_edg19",
+   "source": "ap_e3jac",
+   "target": "ap_seed",
+   "sign": "-",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "ap_ev21"
+   ],
+   "note": "V236E reduces apoE self-aggregation and amyloid pathology",
+   "review_section": "beyond_review"
+  }
+ ],
+ "interventions": [
+  {
+   "id": "ap_t1",
+   "label": "HAE-4 anti-apoE antibody",
+   "modality": "antibody",
+   "acts_on": "ap_seed",
+   "sign": "-",
+   "status": "experimental",
+   "note": "preclinical: targets aggregated/co-deposited apoE, lowers plaques and CAA without microhemorrhage in APOE4 mice",
+   "evidence": [
+    "ap_ev22",
+    "ap_ev23"
+   ],
+   "review_section": "Pharmacological"
+  },
+  {
+   "id": "ap_t2",
+   "label": "apoE-lowering antisense oligonucleotide (ASO)",
+   "modality": "antisense",
+   "acts_on": "ap_seed",
+   "sign": "-",
+   "status": "experimental",
+   "note": "preclinical: ASO before plaque seeding reduces Abeta pathology; after seeding alters plaque size/toxicity",
+   "evidence": [
+    "ap_ev24"
+   ],
+   "review_section": "Pharmacological"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ap_ev1",
+   "pmid": "29555425",
+   "cite": "Rasmussen 2018, Lancet Neurol",
+   "year": "2018",
+   "design": "human_genetics",
+   "perturbation": "APOE genotype stratification",
+   "system": {
+    "species": "human",
+    "model": "Rotterdam community cohort",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "AD risk/age at onset",
+   "agrees": true,
+   "summary": "APOE4 homozygotes have highest AD risk, modified by polygenic score",
+   "source_text": "abstract",
+   "quote": "the risk for carriers homozygous for APOE \u03b54 was modified most by the GRS",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_ev2",
+   "pmid": "28246336",
+   "cite": "Yamazaki 2017, J Lipid Res",
+   "year": "2017",
+   "design": "biochemical",
+   "perturbation": "review of apoE on Abeta",
+   "system": {
+    "species": "human",
+    "model": "review",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "Abeta metabolism/clearance",
+   "agrees": true,
+   "summary": "ApoE modulates Abeta clearance, seeding, BBB, innate immunity",
+   "source_text": "abstract",
+   "quote": "its effects on the blood-brain barrier, the innate immune system, and synaptic function to the accumulation of amyloid-\u03b2",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev3",
+   "pmid": "21715678",
+   "cite": "Castellano 2011, Sci Transl Med",
+   "year": "2011",
+   "design": "model_genetic",
+   "perturbation": "human apoE isoform knock-in microdialysis",
+   "system": {
+    "species": "mouse",
+    "model": "PDAPP/TRE human apoE KI",
+    "cell_type": "astrocyte",
+    "cell_type_ids": "CL:0000127"
+   },
+   "readout": "Abeta interstitial-fluid clearance",
+   "agrees": true,
+   "summary": "ApoE isoforms differentially slow soluble Abeta clearance (E4>E3>E2)",
+   "source_text": "abstract",
+   "quote": "APOE alleles contribute to AD risk by differentially regulating clearance of A\u03b2 from the brain",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev4",
+   "pmid": "29216449",
+   "cite": "Liu 2017, Neuron",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "inducible astrocytic apoE4 vs apoE3 at seeding stage",
+   "system": {
+    "species": "mouse",
+    "model": "inducible apoE amyloid mouse",
+    "cell_type": "astrocyte",
+    "cell_type_ids": "CL:0000127"
+   },
+   "readout": "amyloid deposition, Abeta half-life",
+   "agrees": true,
+   "summary": "ApoE4 acts at the amyloid seeding stage, slowing clearance and enhancing aggregation",
+   "source_text": "abstract",
+   "quote": "apoE4 has the greatest impact on amyloid during the seeding stage, likely by perturbing A\u03b2 clearance and enhancing A\u03b2 aggregation",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev5",
+   "pmid": "19346482",
+   "cite": "Reiman 2009, PNAS",
+   "year": "2009",
+   "design": "human_biomarker",
+   "perturbation": "APOE e4 gene dose",
+   "system": {
+    "species": "human",
+    "model": "cognitively normal older adults",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "fibrillar Abeta PiB-PET",
+   "agrees": true,
+   "summary": "Fibrillar Abeta burden rises with APOE e4 gene dose in cognitively normal people",
+   "source_text": "abstract",
+   "quote": "Fibrillar Abeta was significantly associated with APOE epsilon4 carrier status and epsilon4 gene dose",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev6",
+   "pmid": "25988462",
+   "cite": "Jansen 2015, JAMA",
+   "year": "2015",
+   "design": "human_biomarker",
+   "perturbation": "APOE genotype",
+   "system": {
+    "species": "human",
+    "model": "meta-analysis non-demented",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "amyloid PET/CSF positivity age",
+   "agrees": true,
+   "summary": "Age of amyloid positivity is ~25 yr earlier in e4e4 than e3e3",
+   "source_text": "abstract",
+   "quote": "approximately 40 years for APOE \u03b54\u03b54 carriers, 50 years for \u03b52\u03b54 carriers, 55 years for \u03b53\u03b54 carriers, 65 years for \u03b53\u03b53 carriers",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev7",
+   "pmid": "25775353",
+   "cite": "Jack 2015, JAMA Neurol",
+   "year": "2015",
+   "design": "human_biomarker",
+   "perturbation": "APOE e4 carriage",
+   "system": {
+    "species": "human",
+    "model": "cognitively normal 30-95 yr",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "amyloid PET",
+   "agrees": true,
+   "summary": "APOE e4 associated with greater amyloid PET from age 70",
+   "source_text": "abstract",
+   "quote": "APOE \u03b54 is associated with greater amyloid PET (from age 70 years onward)",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev8",
+   "pmid": "28930663",
+   "cite": "Krasemann 2017, Immunity",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2/Apoe manipulation",
+   "system": {
+    "species": "mouse",
+    "model": "ALS/MS/AD models + human AD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": "CL:0000129"
+   },
+   "readout": "microglial transcriptional phenotype",
+   "agrees": true,
+   "summary": "TREM2-APOE drives switch to a neurodegenerative microglia phenotype",
+   "source_text": "abstract",
+   "quote": "The APOE pathway mediated a switch from a homeostatic to a neurodegenerative microglia phenotype after phagocytosis of apoptotic neurons",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev9",
+   "pmid": "29483128",
+   "cite": "Ulrich 2018, J Exp Med",
+   "year": "2018",
+   "design": "model_genetic",
+   "perturbation": "Apoe deletion",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1 Apoe-deficient",
+    "cell_type": "microglial cell",
+    "cell_type_ids": "CL:0000129"
+   },
+   "readout": "plaque-associated microgliosis, compaction",
+   "agrees": true,
+   "summary": "ApoE is required for microglial response and plaque compaction",
+   "source_text": "abstract",
+   "quote": "apoE is critical in stimulating the innate immune response to amyloid pathology",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev10",
+   "pmid": "37018391",
+   "cite": "Lussier 2023, Sci Adv",
+   "year": "2023",
+   "design": "human_biomarker",
+   "perturbation": "APOEe4 status, PBR28 TSPO PET",
+   "system": {
+    "species": "human",
+    "model": "aging/AD spectrum",
+    "cell_type": "microglial cell",
+    "cell_type_ids": "CL:0000129"
+   },
+   "readout": "microglial activation PET, tau PET",
+   "agrees": true,
+   "summary": "APOEe4 drives microglial activation independent of Abeta/tau; mediates e4 effect on tau",
+   "source_text": "abstract",
+   "quote": "microglial activation mediated the A\u03b2-independent effects of APOE\u03b54 on tau accumulation",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev11",
+   "pmid": "28959956",
+   "cite": "Shi 2017, Nature",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "human ApoE KI/KO on P301S tau",
+   "system": {
+    "species": "mouse",
+    "model": "P301S tau x apoE KI/KO",
+    "cell_type": "microglial cell",
+    "cell_type_ids": "CL:0000129"
+   },
+   "readout": "brain atrophy, neuroinflammation, tau",
+   "agrees": true,
+   "summary": "ApoE4 exacerbates tau-mediated neurodegeneration independently of Abeta",
+   "source_text": "abstract",
+   "quote": "ApoE affects tau pathogenesis, neuroinflammation, and tau-mediated neurodegeneration independently of amyloid-\u03b2 pathology",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev12",
+   "pmid": "31601677",
+   "cite": "Shi 2019, J Exp Med",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "microglia depletion / apoE in tauopathy",
+   "system": {
+    "species": "mouse",
+    "model": "P301S tauopathy",
+    "cell_type": "microglial cell",
+    "cell_type_ids": "CL:0000129"
+   },
+   "readout": "neurodegeneration, ptau",
+   "agrees": true,
+   "summary": "APOE drives tau neurodegeneration mainly by modulating microglial activation",
+   "source_text": "abstract",
+   "quote": "regulates neurodegeneration predominantly by modulating microglial activation",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev13",
+   "pmid": "33831349",
+   "cite": "Wang 2021, Neuron",
+   "year": "2021",
+   "design": "model_genetic",
+   "perturbation": "astrocyte-specific apoE4 removal",
+   "system": {
+    "species": "mouse",
+    "model": "P301S Aldh1l1-CreERT2 apoE4-flox",
+    "cell_type": "astrocyte",
+    "cell_type_ids": "CL:0000127"
+   },
+   "readout": "neurodegeneration, synaptic phagocytosis",
+   "agrees": true,
+   "summary": "Removing astrocytic apoE4 reduces tau neurodegeneration and microglial synapse engulfment",
+   "source_text": "abstract",
+   "quote": "Removing astrocytic APOE4 markedly reduced tau-mediated neurodegeneration",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev14",
+   "pmid": "10880397",
+   "cite": "Cataldo 2000, Am J Pathol",
+   "year": "2000",
+   "design": "human_postmortem",
+   "perturbation": "APOE genotype, post-mortem neurons",
+   "system": {
+    "species": "human",
+    "model": "AD/DS post-mortem brain",
+    "cell_type": "neuron",
+    "cell_type_ids": "CL:0000540"
+   },
+   "readout": "endosome size (rab5)",
+   "agrees": true,
+   "summary": "APOE e4 accentuates early endosome enlargement preclinically",
+   "source_text": "abstract",
+   "quote": "Inheritance of the epsilon4 allele of APOE, however, accentuated early endosome enlargement at preclinical stages of AD",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev15",
+   "pmid": "30496349",
+   "cite": "Peng 2019, Brain",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "humanized apoE4 vs apoE3",
+   "system": {
+    "species": "mouse",
+    "model": "apoE KI mice + human post-mortem",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "brain exosome levels",
+   "agrees": true,
+   "summary": "ApoE4 lowers brain exosome production, impairing endolysosomal clearance",
+   "source_text": "abstract",
+   "quote": "the \u025b4 allele, whether homozygous or heterozygous with an \u025b3 allele, drives lower exosome levels in the brain extracellular space",
+   "quote_verified": true,
+   "cited_by_review": true,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev16",
+   "pmid": "32015339",
+   "cite": "Reiman 2020, Nat Commun",
+   "year": "2020",
+   "design": "human_genetics",
+   "perturbation": "APOE2/2 genotype",
+   "system": {
+    "species": "human",
+    "model": "5000 neuropathology cohort",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "AD dementia odds ratio",
+   "agrees": true,
+   "summary": "APOE2/2 confers exceptionally low AD odds vs e4/4",
+   "source_text": "abstract",
+   "quote": "APOE2/2 was associated with a low Alzheimer's dementia odds ratios compared to APOE2/3 and 3/3, and an exceptionally low odds ratio compared to APOE4/4",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_ev17",
+   "pmid": "38710950",
+   "cite": "Fortea 2024, Nat Med",
+   "year": "2024",
+   "design": "human_biomarker",
+   "perturbation": "APOE4 homozygosity",
+   "system": {
+    "species": "human",
+    "model": "NACC + 5 biomarker cohorts",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "AD pathology, biomarkers, onset",
+   "agrees": true,
+   "summary": "APOE4 homozygotes are a near-fully-penetrant genetic form of AD",
+   "source_text": "abstract",
+   "quote": "APOE4 homozygotes represent a genetic form of AD",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "ap_ev18",
+   "pmid": "31686034",
+   "cite": "Arboleda-Velasquez 2019, Nat Med",
+   "year": "2019",
+   "design": "human_genetics",
+   "perturbation": "APOE3 Christchurch R136S homozygosity",
+   "system": {
+    "species": "human",
+    "model": "PSEN1 E280A kindred case",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "age at cognitive onset, amyloid/tau",
+   "agrees": true,
+   "summary": "APOE3ch homozygote resisted ADAD 3 decades despite high amyloid, low tau",
+   "source_text": "abstract",
+   "quote": "two copies of the APOE3 Christchurch (R136S) mutation, unusually high brain amyloid levels and limited tau",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev19",
+   "pmid": "38899694",
+   "cite": "Quiroz 2024, N Engl J Med",
+   "year": "2024",
+   "design": "human_genetics",
+   "perturbation": "APOE3 Christchurch heterozygosity",
+   "system": {
+    "species": "human",
+    "model": "PSEN1 E280A kindred, 27 carriers",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "age at onset, FDG/tau PET",
+   "agrees": true,
+   "summary": "Heterozygous APOE3ch delays onset of cognitive impairment in ADAD",
+   "source_text": "abstract",
+   "quote": "a delayed onset of cognitive impairment in persons who were heterozygous for the APOE3 Ch variant",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev20",
+   "pmid": "38086389",
+   "cite": "Chen 2024, Cell",
+   "year": "2024",
+   "design": "model_genetic",
+   "perturbation": "APOE3ch knock-in + AD-tau seeding",
+   "system": {
+    "species": "mouse",
+    "model": "APOE3ch KI x amyloid model",
+    "cell_type": "microglial cell",
+    "cell_type_ids": "CL:0000129"
+   },
+   "readout": "tau seeding/spread, microglial response",
+   "agrees": true,
+   "summary": "APOE3ch shifts microglial response to plaques, suppressing Abeta-induced tau spread",
+   "source_text": "abstract",
+   "quote": "APOE3ch influences the microglial response to A\u03b2 plaques, which suppresses A\u03b2-induced tau seeding and spreading",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev21",
+   "pmid": "34586832",
+   "cite": "Liu 2021, Sci Transl Med",
+   "year": "2021",
+   "design": "model_genetic",
+   "perturbation": "APOE3-Jacksonville V236E",
+   "system": {
+    "species": "mouse",
+    "model": "APOE3-Jac astrocyte expression",
+    "cell_type": "astrocyte",
+    "cell_type_ids": "CL:0000127"
+   },
+   "readout": "apoE aggregation, amyloid pathology",
+   "agrees": true,
+   "summary": "APOE3-Jacksonville reduces apoE self-aggregation and amyloid",
+   "source_text": "abstract",
+   "quote": "APOE3-Jac reduces APOE aggregation and enhances its lipidation in human brains",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Mechanisms / pathophysiology"
+  },
+  {
+   "id": "ap_ev22",
+   "pmid": "29600961",
+   "cite": "Liao 2018, J Clin Invest",
+   "year": "2018",
+   "design": "pharmacological",
+   "perturbation": "anti-apoE antibody HAE-4",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1-21/APOE4",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "Abeta deposition",
+   "agrees": true,
+   "summary": "HAE-4 targets aggregated apoE and reduces Abeta pathology",
+   "source_text": "abstract",
+   "quote": "preferentially targeting apoE aggregates with therapeutic antibodies reduces A\u03b2 pathology",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Pharmacological"
+  },
+  {
+   "id": "ap_ev23",
+   "pmid": "33597265",
+   "cite": "Xiong 2021, Sci Transl Med",
+   "year": "2021",
+   "design": "pharmacological",
+   "perturbation": "anti-apoE antibody HAE-4",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD/APOE4",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "CAA, plaques, cerebrovascular fn",
+   "agrees": true,
+   "summary": "HAE-4 lowers CAA and plaques without microhemorrhage",
+   "source_text": "abstract",
+   "quote": "HAE-4 reduced A\u03b2 deposition including CAA compared to a control antibody",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Pharmacological"
+  },
+  {
+   "id": "ap_ev24",
+   "pmid": "29216448",
+   "cite": "Huynh 2017, Neuron",
+   "year": "2017",
+   "design": "pharmacological",
+   "perturbation": "apoE antisense oligonucleotide",
+   "system": {
+    "species": "mouse",
+    "model": "APP/PS1-21 x APOE4 or APOE3",
+    "cell_type": "",
+    "cell_type_ids": ""
+   },
+   "readout": "amyloid deposition",
+   "agrees": true,
+   "summary": "apoE-lowering ASO before seeding reduces Abeta pathology",
+   "source_text": "abstract",
+   "quote": "lowering apoE levels prior to plaque deposition can strongly affect the initiation of A\u03b2 pathology",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "review_section": "Pharmacological"
+  }
+ ]
+}

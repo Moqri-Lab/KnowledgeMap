@@ -1,0 +1,457 @@
+{
+ "note": "Overlay added in the 2026-12-01 calibration pass. score.py and build_viewer_v2.py merge it into kg.json at load time; kg.json itself is untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "8182121",
+   "cite": "Ishibashi 1994, J Clin Invest",
+   "year": "1994",
+   "design": "model_genetic",
+   "perturbation": "LDLR knockout, with and without a high-cholesterol diet",
+   "system": {
+    "species": "mouse",
+    "model": "LDLR-/- mice"
+   },
+   "readout": "aortic atheromata, xanthomas, plasma cholesterol",
+   "agrees": true,
+   "summary": "LDLR-/- mice fed cholesterol reach plasma cholesterol above 1,500 mg/dl and develop gross aortic and coronary atheromata and xanthomas; chow-fed LDLR-/- and wild-type mice do not.",
+   "source_text": "abstract",
+   "quote": "The aorta and coronary ostia exhibited gross atheromata, and the aortic valve leaflets were thickened by cholesterol-laden macrophages.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA2",
+   "pmid": "23083789",
+   "cite": "Ference 2012, J Am Coll Cardiol",
+   "year": "2012",
+   "design": "human_genetics",
+   "perturbation": "natural LDL-lowering alleles (9 polymorphisms in 6 genes), Mendelian randomization",
+   "system": {
+    "species": "human",
+    "model": "312,321 participants, meta-analysis"
+   },
+   "readout": "coronary heart disease risk per mmol/l LDL-C",
+   "agrees": true,
+   "summary": "Lifelong genetically lower LDL-C lowers CHD risk by about 55% per mmol/l, consistently across 9 variants.",
+   "source_text": "abstract",
+   "quote": "All 9 polymorphisms were associated with a highly consistent reduction in the risk of CHD per unit lower LDL-C, with no evidence of heterogeneity of effect (I(2) = 0.0%).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA3",
+   "pmid": "6264482",
+   "cite": "Thompson 1981, PNAS",
+   "year": "1981",
+   "design": "biochemical",
+   "perturbation": "FH homozygotes vs controls, labelled and cyclohexanedione-blocked LDL turnover",
+   "system": {
+    "species": "human",
+    "model": "FH homozygotes in vivo"
+   },
+   "readout": "receptor-mediated vs receptor-independent LDL catabolism",
+   "agrees": true,
+   "summary": "Receptor-mediated LDL clearance is virtually absent in FH homozygotes in vivo.",
+   "source_text": "abstract",
+   "quote": "Receptor-mediated catabolism of LDL, determined as the difference between the turnover of 125I and 131I, was found to be virtually absent in two homozygotes with familial hypercholesterolemia and markedly reduced in a hypothyroid patient.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "6285345",
+   "cite": "Bilheimer 1982, PNAS",
+   "year": "1982",
+   "design": "model_genetic",
+   "perturbation": "WHHL (LDL-receptor-deficient) vs normal rabbits, native and methyl-LDL turnover",
+   "system": {
+    "species": "rabbit",
+    "model": "WHHL rabbit"
+   },
+   "readout": "LDL fractional catabolic rate",
+   "agrees": true,
+   "summary": "Losing the LDL receptor cuts total LDL clearance 3.5-fold and leaves only receptor-independent clearance.",
+   "source_text": "abstract",
+   "quote": "The total fractional catabolic rate (FCR) for LDL in the normal rabbit was 3.5-fold greater than in the WHHL rabbit.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA5",
+   "pmid": "7860759",
+   "cite": "Li 1995, J Clin Invest",
+   "year": "1995",
+   "design": "rescue",
+   "perturbation": "hepatic adenoviral rabbit LDL receptor gene transfer",
+   "system": {
+    "species": "rabbit",
+    "model": "WHHL rabbit"
+   },
+   "readout": "plasma total cholesterol",
+   "agrees": true,
+   "summary": "Putting the LDL receptor back in the liver dropped plasma cholesterol from 825 to 247 mg/dl.",
+   "source_text": "abstract",
+   "quote": "Plasma total cholesterol levels in the treated animals were reduced from 825.5 +/- 69.8 (mean +/- SD) to 247.3 +/- 61.5 mg/dl 6 d after infusion.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA6",
+   "pmid": "7667279",
+   "cite": "Smith 1995, PNAS",
+   "year": "1995",
+   "design": "model_genetic",
+   "perturbation": "osteopetrotic (op) M-CSF mutation crossed onto apoE-deficient mice",
+   "system": {
+    "species": "mouse",
+    "model": "op/apoE-deficient mice"
+   },
+   "readout": "aortic lesion area and stage",
+   "agrees": true,
+   "summary": "Fewer monocyte-derived macrophages give smaller, earlier-stage aortic lesions despite higher cholesterol.",
+   "source_text": "abstract",
+   "quote": "The doubly mutant (op/apoE-deficient) mice fed a low-fat chow diet had significantly smaller proximal aortic lesions at an earlier stage of progression than their apoE-deficient control littermates.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evFH_LT",
+   "design": "rescue",
+   "pmid": "39294020",
+   "cite": "Lin et al. 2024, J Clin Lipidol",
+   "system": {
+    "species": "human",
+    "model": "children with homozygous FH, prospective cohort, n=14"
+   },
+   "perturbation": "liver transplantation: the graft supplies hepatocytes with normal LDL receptors",
+   "readout": "plasma LDL-C, xanthomas, cardiovascular complications, need for lipid-lowering drugs",
+   "perturbed_node": "n_ldlr",
+   "effect": "corrects",
+   "directness": "direct",
+   "summary": "Liver transplantation in homozygous FH brought LDL-C from 11.8 to 2.3 mmol/L, xanthomas regressed and 13 of 14 children stopped lipid-lowering drugs.",
+   "source_text": "abstract",
+   "quote": "Median LDL-C levels dropped from 11.83 (7.99-26.14) mmol/L preoperatively to 2.3 (1.49-3.39) mmol/L postoperative at the last measurement."
+  }
+ ],
+ "attach": {
+  "e6": [
+   "evA1",
+   "evA2"
+  ],
+  "e4": [
+   "evA1"
+  ],
+  "e8": [
+   "evA1"
+  ],
+  "e2": [
+   "evA3",
+   "evA4"
+  ],
+  "e3": [
+   "evA3",
+   "evA4",
+   "evA5"
+  ],
+  "e5": [
+   "evA6"
+  ],
+  "e1": [
+   "evFH_LT"
+  ]
+ },
+ "perturbed": {
+  "ev1": "n_var",
+  "ev2": "n_var",
+  "ev3": "n_var",
+  "ev4": "none",
+  "ev5": "n_var",
+  "ev6": "n_var",
+  "ev7": "n_ldlr",
+  "ev8": "n_apob_var",
+  "ev9": "n_pcsk9_var",
+  "ev10": "n_pcsk9_var",
+  "ev11": "n_ldl",
+  "ev12": "none",
+  "ev13": "n_ldlr",
+  "ev14": "n_ldlr",
+  "ev15": "n_ldl",
+  "ev16": "n_ldl",
+  "ev17": "n_pcsk9",
+  "ev18": "n_pcsk9",
+  "ev19": "n_angptl3",
+  "ev20": "n_pcsk9",
+  "evA1": "n_ldl",
+  "evA2": "n_ldl",
+  "evA3": "n_ldlr",
+  "evA4": "n_ldlr",
+  "evA5": "n_ldlr",
+  "evA6": "n_foam"
+ },
+ "label2": {
+  "n_var": [
+   "LDLR variants",
+   "loss of function"
+  ],
+  "n_ldlr": [
+   "LDL receptors",
+   "on liver cells"
+  ],
+  "n_apob_var": [
+   "APOB variants",
+   "e.g. p.R3527Q"
+  ],
+  "n_pcsk9_var": [
+   "PCSK9 variants",
+   "gain or loss of function"
+  ],
+  "n_pcsk9": [
+   "PCSK9 activity",
+   ""
+  ],
+  "n_dis": [
+   null,
+   "ICD10 E78.01 \u00b7 OMIM 143890"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0005439",
+  "ICD10": "E78.01",
+  "OMIM": "143890",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "OMIM 143890 is a phenotypic series; MONDO has no Orphanet xref for this term"
+ },
+ "same_entity": [
+  [
+   "n_ldlr",
+   "n_clear"
+  ]
+ ],
+ "drop_nodes": [
+  "n_angptl3"
+ ],
+ "drop_reason": "ANGPTL3 activity: not downstream of the LDLR variant, present only to dock evinacumab",
+ "effect": {
+  "ev13": "attenuates",
+  "ev14": "attenuates",
+  "ev16": "attenuates",
+  "ev17": "corrects",
+  "ev18": "attenuates",
+  "ev20": "attenuates"
+ },
+ "interventions": [
+  {
+   "id": "t_lt",
+   "label": "Liver transplantation (homozygous FH)",
+   "sub": "graft supplies normal LDL receptors",
+   "modality": "organ_replacement",
+   "acts_on": "n_ldlr",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "standard of care in HoFH refractory to drugs",
+   "evidence": [
+    "evFH_LT"
+   ]
+  }
+ ],
+ "node_context": {
+  "n_ldlr": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_clear": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_ldl": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_foam": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_ath": {
+   "cell_type": "macrophage",
+   "cell_type_ids": [
+    "CL:0000235"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_apob": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_pcsk9": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "No single variant: over 2,000 pathogenic LDLR variants. Heterozygous FH affects about 1 in 250 adults; homozygous FH about 1 in 300,000.",
+   "frequency_note_by_hand": true
+  },
+  "n_apob_var": {
+   "rsid": "rs5742904",
+   "allele_freq": "0.0282% of chromosomes in the general population (T allele, 42 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic,pathogenic-likely-pathogenic,likely-pathogenic",
+   "gene": "APOB",
+   "frequency_note": "APOB p.R3527Q explains roughly 5 to 10% of clinically defined FH in Europe.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.02817,
+   "allele_freq_short": "0.0282% in the population"
+  },
+  "n_pcsk9_var": {
+   "rsid": "rs28362286",
+   "allele_freq": "0.24% of chromosomes in the general population (A allele, 358 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "association,conflicting-interpretations-of-pathogenicity,likely-benign,benign,pathogenic",
+   "gene": "PCSK9",
+   "frequency_note": "Gain-of-function PCSK9 variants cause under 1% of FH. The loss-of-function alleles are the protective side: p.C679X is carried by about 2% of people of African ancestry.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.2397,
+   "allele_freq_short": "0.24% in the population"
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev2": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev3": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ]
+  },
+  "ev15": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev17": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev18": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev19": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev20": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evFH_LT": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian",
+  "n_apob_var": "mendelian",
+  "n_pcsk9_var": "mendelian"
+ }
+}

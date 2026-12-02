@@ -1,0 +1,117 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0009823",
+  "ICD10": "E72.53",
+  "OMIM": "259900",
+  "Orphanet": "93598",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "ICD-10-CM E72.53 (hyperoxaluria) not in MONDO xrefs; no PH1-specific ICD-10 code exists"
+ },
+ "node_context": {
+  "n_agt": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_glyox": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_caox": {
+   "cell_type": "nephron tubule epithelial cell",
+   "cell_type_ids": [
+    "CL:1000494"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_ckd": {
+   "cell_type": "nephron tubule epithelial cell",
+   "cell_type_ids": [
+    "CL:1000494"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "rsid": "rs121908529",
+   "allele_freq": "0.063% of chromosomes in the general population (A allele, 94 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic-likely-pathogenic,pathogenic",
+   "gene": "AGXT",
+   "frequency_note": "G170R on the minor haplotype is the commonest PH1 allele in Europe, about a third of alleles. PH1 affects about 1 to 3 per million.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.063,
+   "allele_freq_short": "0.063% in the population"
+  }
+ },
+ "ev_system": {
+  "ev_purdue": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_hepg2": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_oppici": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_lhotta": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_mrna": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_repop": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_dutta": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_lnp": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_luma": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_nedo": {
+   "cell_type": "nephron tubule epithelial cell",
+   "cell_type_ids": [
+    "CL:1000494"
+   ]
+  },
+  "ev_ldha": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_plt": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

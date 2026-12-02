@@ -1,0 +1,238 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0008769",
+  "ICD10": "E75.4",
+  "OMIM": "204500",
+  "Orphanet": "228349",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "MONDO:0008769 carries no ICD-10 xref (its obo_xref list is DOID, GARD, MEDGEN, NANDO, NCIT, OMIM, Orphanet, UMLS). There is no CLN2-specific ICD-10 code: E75.4 (neuronal ceroid lipofuscinosis) covers all NCL forms and was filled in by hand."
+ },
+ "drop_nodes": [],
+ "drop_reason": "nothing dropped: every node lies on a variant-to-disease path. Candidates considered and left out of kg.json altogether rather than curated and dropped: CSF neurofilament light chain (a dead-end biomarker of axonal loss), intraventricular device infections and hypersensitivity reactions (treatment complications), and the gut/enteric-neuron arm (real but a separate organ branch with one paper).",
+ "node_context": {
+  "n_var": {
+   "frequency": "c.509-1G>C (38/115 alleles) and c.622C>T / p.Arg208Ter (32/115 alleles) together carry 70 of 115 CLN2 alleles, 61%, in the 60-family survey that defined them; CLN2 birth incidence is 0.99 per 100,000 live births in France, and the ethnicity-adjusted US TPP1 carrier frequency is about 1 in 500.",
+   "frequency_pmid": "10330339",
+   "frequency_quote": "Two mutations were particularly common: an intronic G-->C transversion in the invariant AG of a 3' splice junction, found in 38 of 115 alleles, and a C-->T transition in 32 of 115 alleles, which prematurely terminates translation at amino acid 208 of 563.",
+   "frequency_source": "2026-12-01, Europe PMC abstracts: PMID 10330339 (allele shares among 115 LINCL alleles), PMID 41354011 (French nationwide birth incidence), PMID 27553520 (ExAC-derived carrier frequency). rsIDs and the p.Arg208Ter population frequency from NCBI dbSNP esummary and ClinVar esummary, same date.",
+   "frequency_items": [
+    {
+     "what": "share of CLN2 alleles carried by the two commonest TPP1 variants",
+     "pmid": "10330339",
+     "cite": "Sleat 1999 Am J Hum Genet",
+     "quote": "Two mutations were particularly common: an intronic G-->C transversion in the invariant AG of a 3' splice junction, found in 38 of 115 alleles, and a C-->T transition in 32 of 115 alleles, which prematurely terminates translation at amino acid 208 of 563."
+    },
+    {
+     "what": "birth incidence of CLN2 disease",
+     "pmid": "41354011",
+     "cite": "Auvin 2026 Eur J Paediatr Neurol",
+     "quote": "Based on national birth statistics, this corresponds to an incidence of 0.99 cases of CLN2 disease per 100,000 live births."
+    },
+    {
+     "what": "TPP1 carrier frequency from exome data",
+     "pmid": "27553520",
+     "cite": "Sleat 2016 Gene",
+     "quote": "When data are adjusted for ethnic diversity within the USA, PPT1, TPP1 and CLN3 carrier frequencies were found to be the highest of the NCLs, each at ~1/500."
+    }
+   ],
+   "frequency_note": "c.509-1G>C (38/115 alleles) and c.622C>T / p.Arg208Ter (32/115 alleles) together carry 70 of 115 CLN2 alleles, 61%, in the 60-family survey that defined them; CLN2 birth incidence is 0.99 per 100,000 live births in France, and the ethnicity-adjusted US TPP1 carrier frequency is about 1 in 500.",
+   "rsid": "rs119455955 (c.622C>T, p.Arg208Ter); rs56144125 (the c.509-1 splice-acceptor site)",
+   "allele_freq": "0.000248 for c.622C>T / p.Arg208Ter (rs119455955, A allele)",
+   "allele_freq_pct": 0.0248,
+   "allele_freq_source": "NCBI dbSNP esummary for rs119455955, GnomAD_genomes A=0.000248/37; ClinVar esummary confirms rs119455955 as NM_000391.4(TPP1):c.622C>T and rs56144125 as the c.509-1G>C site (VCV 2644, Pathogenic). No population frequency is reported for c.509-1G>C: rs56144125 is multi-allelic at that position (C>A/C>G/C>T), so dbSNP frequencies there cannot be attributed to the pathogenic C>G allele.",
+   "note": "autosomal recessive; classic late-infantile alleles are null, residual-activity alleles give later-onset disease. Allele shares are of CLN2 (LINCL) alleles, not of the general population; the population figure is the p.Arg208Ter allele frequency."
+  }
+ },
+ "evidence": [
+  {
+   "id": "ev30",
+   "pmid": "11415435",
+   "cite": "Lin & Lobel 2001 Biochem J",
+   "year": "2001",
+   "design": "rescue",
+   "perturbation": "recombinant human CLN2/TPP1 proenzyme, secreted from engineered CHO cells, added to cultured fibroblasts from LINCL (CLN2) patients",
+   "system": {
+    "species": "human",
+    "model": "LINCL (CLN2) patient skin fibroblasts in culture",
+    "cell_type": "fibroblast",
+    "cell_type_ids": [
+     "CL:0000057"
+    ]
+   },
+   "readout": "lysosomal TPP1 (tripeptidyl peptidase I) enzyme activity in the treated patient fibroblasts",
+   "agrees": true,
+   "effect": "corrects",
+   "summary": "Recombinant TPP1 taken up by mannose 6-phosphate receptors restores normal enzyme activity in CLN2 patient fibroblasts: a human corrective rescue of the enzyme-deficiency step itself.",
+   "source_text": "abstract",
+   "quote": "Treatment of LINCL fibroblasts with recombinant CLN2 protein restores normal enzyme activity and ameliorates accumulation of the major storage protein, mitochondrial ATP synthase subunit c.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev30b",
+   "pmid": "11415435",
+   "cite": "Lin & Lobel 2001 Biochem J",
+   "year": "2001",
+   "design": "rescue",
+   "perturbation": "recombinant human CLN2/TPP1 added to cultured LINCL (CLN2) patient fibroblasts (second readout of the same experiment)",
+   "system": {
+    "species": "human",
+    "model": "LINCL (CLN2) patient skin fibroblasts in culture",
+    "cell_type": "fibroblast",
+    "cell_type_ids": [
+     "CL:0000057"
+    ]
+   },
+   "readout": "accumulation of subunit c of mitochondrial ATP synthase (SCMAS), the major storage protein",
+   "agrees": true,
+   "effect": "attenuates",
+   "summary": "The same enzyme addition only ameliorates, not clears, stored subunit c, so the storage readout is curated as attenuating while the enzyme readout is corrective.",
+   "source_text": "abstract",
+   "quote": "Treatment of LINCL fibroblasts with recombinant CLN2 protein restores normal enzyme activity and ameliorates accumulation of the major storage protein, mitochondrial ATP synthase subunit c.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev31",
+   "pmid": "23539563",
+   "cite": "Miller 2013 Hum Mol Genet",
+   "year": "2013",
+   "design": "rescue",
+   "perturbation": "nonsense-mediated decay inhibition and read-through drugs applied to NCL patient-derived lymphoblast lines, including CLN2 lines carrying premature stop codons",
+   "system": {
+    "species": "human",
+    "model": "NCL (CLN1/CLN2/CLN3) patient-derived lymphoblast cell lines",
+    "cell_type": "lymphoblast",
+    "cell_type_ids": [
+     "CL:0017005"
+    ]
+   },
+   "readout": "TPP1 transcript level and lysosomal enzyme activity",
+   "agrees": true,
+   "effect": "attenuates",
+   "summary": "Premature-stop TPP1 alleles lose transcript to nonsense-mediated decay; blocking NMD raises transcript and enzyme activity in patient cells, but the abstract claims increase, not normalisation.",
+   "source_text": "abstract",
+   "quote": "Inhibiting NMD leads to an increased transcript level, and where protein function is known, increased activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev32",
+   "pmid": "33764477",
+   "cite": "Baradaran-Heravi 2021 Nucleic Acids Res",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "eRF3 degrader CC-90009 combined with aminoglycosides in patient-derived cells carrying a TPP1 nonsense mutation",
+   "system": {
+    "species": "human",
+    "model": "late infantile neuronal ceroid lipofuscinosis patient-derived cells with a TPP1 nonsense mutation",
+    "cell_type": "patient-derived cultured cells; the abstract does not state the cell type",
+    "cell_type_ids": []
+   },
+   "readout": "premature termination codon readthrough of the mutant TPP1 transcript",
+   "agrees": true,
+   "effect": "attenuates",
+   "summary": "Pharmacological readthrough restores some full-length TPP1 in CLN2 patient cells; the abstract claims enhanced readthrough, not restored normal activity.",
+   "source_text": "abstract",
+   "quote": "CC-90009 is considerably less toxic than CC-885 and it enhances PTC readthrough in combination with aminoglycosides in mucopolysaccharidosis type I-Hurler, late infantile neuronal ceroid lipofuscinosis, Duchenne muscular dystrophy and junctional epidermolysis bullosa patient-derived cells with nonsense mutations in the IDUA, TPP1, DMD and COL17A1 genes, respectively.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev33",
+   "pmid": "33990214",
+   "cite": "Schaefers 2021 Orphanet J Rare Dis",
+   "year": "2021",
+   "design": "patient_observation",
+   "perturbation": "intracerebroventricular cerliponase alfa started at 23 months, before symptom onset, in the presymptomatic sibling of an affected child (2 years of treatment)",
+   "system": {
+    "species": "human",
+    "model": "two CLN2 siblings, one symptomatic and one presymptomatic at treatment start",
+    "cell_type": "cerebral and cerebellar grey matter on MRI; not cell-type resolved",
+    "cell_type_ids": []
+   },
+   "readout": "cerebral and cerebellar atrophy on brain MRI",
+   "agrees": true,
+   "effect": "corrects",
+   "summary": "With enzyme supplied before symptom onset the presymptomatic sibling had no cerebral or cerebellar atrophy at 48 months, the age at which his untreated sibling already did; the authors frame the overall effect as delaying onset.",
+   "source_text": "abstract",
+   "quote": "Cerebral and cerebellar atrophy observed on MRI in patient 1 at age 42\u00a0months (before treatment) was not observed in patient 2 at age 48\u00a0months (after 2\u00a0years of treatment).",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev34",
+   "pmid": "33990214",
+   "cite": "Schaefers 2021 Orphanet J Rare Dis",
+   "year": "2021",
+   "design": "patient_observation",
+   "perturbation": "intracerebroventricular cerliponase alfa from 23 months of age, before symptom onset (clinical readout of the same two siblings)",
+   "system": {
+    "species": "human",
+    "model": "presymptomatically treated CLN2 patient followed for 2 years",
+    "cell_type": "whole patient (CLN2 Clinical Rating Scale motor, language, seizure and feeding subdomains)",
+    "cell_type_ids": []
+   },
+   "readout": "CLN2 Clinical Rating Scale subdomain scores",
+   "agrees": true,
+   "effect": "corrects",
+   "summary": "The presymptomatically treated child kept full marks in every CLN2 rating-scale subdomain over two years, while his symptomatic sibling regressed; the authors state the therapy delays symptom onset rather than claiming cure.",
+   "source_text": "abstract",
+   "quote": "Patient 2 retained the maximum score of 3 in all 4 subdomains (CLN2 CRS total score after 2\u00a0years of treatment: 12).",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  },
+  {
+   "id": "ev35",
+   "pmid": "38693756",
+   "cite": "Breuillard 2024 Eur J Neurol",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "intraventricular cerliponase alfa started at 12 months of age in a presymptomatically diagnosed sister, her untreated sister having died at 11 years",
+   "system": {
+    "species": "human",
+    "model": "familial CLN2 pair: one untreated sister, one treated from 12 months",
+    "cell_type": "whole patient (motor, cognitive and language development)",
+    "cell_type_ids": []
+   },
+   "readout": "presence of CLN2 symptoms and standardised cognitive and language indices at 6 years 8 months",
+   "agrees": true,
+   "effect": "attenuates",
+   "summary": "Treated from 12 months, the sister was free of CLN2 symptoms apart from one seizure at an age when her untreated sister had severe encephalopathy, but her cognitive indices were low, so the phenotype is blunted rather than normal.",
+   "source_text": "abstract",
+   "quote": "She is now 6\u2009years 8\u2009months and has no CLN2 symptom except one generalized seizure 1\u2009year ago.",
+   "figure_panel": null,
+   "perturbed_node": "n_tpp1"
+  }
+ ],
+ "attach": {
+  "e1": [
+   "ev31",
+   "ev32"
+  ],
+  "e2": [
+   "ev30",
+   "ev30b"
+  ],
+  "e5": [
+   "ev33"
+  ],
+  "e6": [
+   "ev34",
+   "ev35"
+  ]
+ },
+ "tx_evidence": {
+  "t_cerli": [
+   "ev33",
+   "ev34",
+   "ev35"
+  ]
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

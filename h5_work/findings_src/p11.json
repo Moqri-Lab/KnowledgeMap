@@ -1,0 +1,55 @@
+{
+ "doi": "10.1126/scitranslmed.aaz4564",
+ "pmid": "33658354",
+ "source_type": "PubMed published",
+ "findings": [
+  {
+   "description": "APOE4 astrocytes accumulate more lipid droplets than APOE3 astrocytes, with more of the droplet protein perilipin-2.",
+   "quote": "After 2 weeks in culture, we observed that APOE4 astrocytes accumulated a greater number of lipid droplets than did their APOE3 counterparts (Fig. 1E), which was accompanied by accumulation of a lipid droplet-resident protein, Perilipin-2 (Fig. 1F) (32)",
+   "summary": "(APOE3 -> APOE4) -> (more lipid droplets)",
+   "relevance": 0.6,
+   "system": "Human iPSC-derived astrocytes from APOE4 and APOE3 carriers (fibroblast-derived, population lines), plus yeast expressing human APOE isoforms. BODIPY lipid droplet staining and perilipin-2 western blot, 2 weeks in culture.",
+   "location": "Fig 1E",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "N/A",
+   "sample_size_prov": "not_found_in_source",
+   "directness": 5,
+   "strength": "3 moderate"
+  },
+  {
+   "description": "The triacylglycerols stored in APOE4 astrocytes are far more unsaturated than in APOE3, the lipid-composition change that makes them prone to peroxidation.",
+   "quote": "We also observed that the degree of unsaturation of the fatty acids attached to triacylglycerides in APOE4 astrocytes was far higher than that in APOE3 astrocytes (Fig. 1D)",
+   "summary": "(APOE3 -> APOE4) -> (more unsaturated stored triacylglycerol)",
+   "relevance": 0.55,
+   "system": "Human iPSC-derived astrocytes from APOE4 and APOE3 carriers (fibroblast-derived, population lines), plus yeast expressing human APOE isoforms. LC-MS whole-cell lipidomics.",
+   "location": "Fig 1D",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "N/A",
+   "sample_size_prov": "not_found_in_source",
+   "directness": 5,
+   "strength": "4 weak"
+  },
+  {
+   "description": "The lipid disruption is reversible by a phospholipid precursor: choline supplementation restores the APOE4 astrocyte lipidome, showing the defect is metabolic rather than fixed.",
+   "quote": "APOE4-expressing astrocytes treated with CDP-choline showed a decrease in lipid droplet number to that found in APOE3-expressing astrocytes (Fig. 4D)",
+   "summary": "(APOE4 + CDP-choline) -> (lipid droplets back to APOE3 level)",
+   "relevance": 0.5,
+   "system": "Human iPSC-derived astrocytes from APOE4 and APOE3 carriers (fibroblast-derived, population lines), plus yeast expressing human APOE isoforms. CDP-choline supplementation then lipid droplet imaging and lipidomics.",
+   "location": "Fig 4D",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "N/A",
+   "sample_size_prov": "not_found_in_source",
+   "directness": 5,
+   "strength": "4 weak"
+  }
+ ]
+}

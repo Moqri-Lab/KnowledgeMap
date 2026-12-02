@@ -1,0 +1,246 @@
+<title>Solved disease graphs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a lab's mechanism poster for colleagues
+   IDEA a printed causal pathway figure, gene on the left, disease on the right, drugs docked under the step they hit
+   PICTURE the interactive chain graph, edges shaded by how solved each step is
+   COLOUR oxford blue band, white panels, magenta for the selected item; sequential blues for "solved"
+   TYPE Red Hat Display 700 + Red Hat Text
+   LAYOUT title band with tabs and key figures; graph full width; evidence panel beside the step table */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#0f1730,#e8ecf7);--mut:light-dark(#5a6378,#9aa4bd);--band:light-dark(#0b1f4b,#0b1f4b);--panel:light-dark(#f3f5fa,#0e1a3a);--line:light-dark(#d5dae6,#24315a);--acc:#e0115f;--node:light-dark(#ffffff,#101d40);
+--s0:light-dark(#c9ced9,#3a4566);--s1:light-dark(#9fb8de,#46679f);--s2:light-dark(#5f8acb,#5f8acb);--s3:light-dark(#2d5fae,#86aee8);--s4:light-dark(#0b1f4b,#cfe0ff);
+--ok:#1a8a5a;--bad:#c62828;--warn:#c98a00;--inv:#7a4bb5}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--band);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(30px,4vw,44px)/1.05 "Red Hat Display",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.lede{color:#c8d3ee;margin:0 0 18px;max-width:70ch}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:600 15px "Red Hat Text",sans-serif;padding:10px 16px;border-radius:999px;border:1px solid #3d5590;background:transparent;color:#fff;cursor:pointer;min-height:44px}
+.tabs button:hover{background:#18306a}
+.tabs button[aria-pressed=true]{background:#fff;color:#0b1f4b;border-color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px 24px}
+.kpi b{display:block;font:700 clamp(26px,3vw,34px)/1.1 "Red Hat Display",sans-serif;white-space:nowrap}
+.kpi span{color:#c8d3ee;font-size:14px}
+.chainname{font:600 18px "Red Hat Display",sans-serif;margin:0 0 4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mut);margin:0 0 10px;align-items:center}
+.sw{display:inline-block;width:22px;height:6px;border-radius:3px;vertical-align:middle;margin-right:6px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-right:6px;border:2px solid}
+.gscroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+#g{display:block;width:100%;min-width:780px;height:auto}
+#g text{font-family:"Red Hat Text",sans-serif}
+.n{cursor:pointer}
+.n rect{fill:var(--node);stroke:var(--line);stroke-width:1.5}
+.n.mod rect{stroke-dasharray:4 3}
+.n.drug rect{stroke-width:2.5}
+.n:hover rect{stroke:var(--acc)}
+.n.sel rect{stroke:var(--acc);stroke-width:3}
+.n .lb{font-size:12.5px;font-weight:600;fill:var(--ink)}
+.n .sb{font-size:10.5px;fill:var(--mut)}
+.n .ty{font-size:9.5px;fill:var(--mut)}
+.e{cursor:pointer;fill:none}
+.e.sel{stroke:var(--acc)!important}
+.ehit{stroke:transparent;stroke-width:14;fill:none;cursor:pointer}
+.elb{font-size:11px;fill:var(--mut);paint-order:stroke;stroke:var(--panel);stroke-width:4px;pointer-events:none}
+.grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;margin-top:22px;align-items:start}
+@media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
+h2{font:700 22px/1.2 "Red Hat Display",sans-serif;margin:0 0 10px;letter-spacing:-.01em}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-weight:600;text-align:left;color:var(--mut);border-bottom:1px solid var(--line);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
+tr.row{cursor:pointer}
+tr.row:hover td{background:var(--panel)}
+tr.row.sel td{box-shadow:inset 3px 0 0 var(--acc)}
+.bar{height:8px;border-radius:4px;background:var(--line);width:90px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:4px}
+.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;position:sticky;top:12px}
+.panel h3{font:700 18px/1.25 "Red Hat Display",sans-serif;margin:0 0 4px}
+.panel .meta{font-size:14px;color:var(--mut);margin:0 0 10px}
+.ev{border-top:1px solid var(--line);padding:10px 0 4px}
+.ev .c{font-weight:600}
+.ev .s{font-size:13px;color:var(--mut)}
+.ev p{margin:4px 0 0;font-size:15px}
+a{color:light-dark(#2d5fae,#86aee8)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-left:6px}
+.timing td,.timing th{font-size:14px}
+.note{font-size:14px;color:var(--mut);max-width:80ch}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.bar{width:56px}}
+</style>
+
+<header class="band top"><div class="wrap">
+  <h1>Solved disease mechanism graphs</h1>
+  <p class="lede">Each chain runs from gene variant to disease, with every approved or tested therapy docked under the step it acts on. Edge shade shows how solved that step is; click any node, edge or row for its evidence.</p>
+  <nav class="tabs" id="tabs" aria-label="Disease"></nav>
+  <div class="kpis" id="kpis"></div>
+</div></header>
+
+<main class="band"><div class="wrap">
+  <p class="chainname" id="chainname"></p>
+  <div class="legend">
+    <span><i class="sw" style="background:var(--s0)"></i>solved 0</span>
+    <span><i class="sw" style="background:var(--s2)"></i>0.5</span>
+    <span><i class="sw" style="background:var(--s4)"></i>1.0</span>
+    <span>dashed edge: contested or hypothesized</span>
+    <span><i class="dot" style="border-color:var(--ok)"></i>approved</span>
+    <span><i class="dot" style="border-color:var(--inv)"></i>investigational</span>
+    <span><i class="dot" style="border-color:var(--warn)"></i>contested</span>
+    <span><i class="dot" style="border-color:var(--bad)"></i>withdrawn</span>
+  </div>
+  <div class="gscroll"><svg id="g" viewBox="0 0 1080 560" role="img" aria-label="Mechanism graph"></svg></div>
+
+  <div class="grid2">
+    <section>
+      <h2>Steps and how solved each is</h2>
+      <div class="scroll"><table><thead><tr><th>From</th><th></th><th>To</th><th>Solved</th><th>Status</th></tr></thead><tbody id="steps"></tbody></table></div>
+    </section>
+    <aside class="panel" id="panel"></aside>
+  </div>
+
+  <section style="margin-top:34px">
+    <h2>Build time per disease</h2>
+    <p class="note">Wall-clock time for one research agent to build and verify each graph (PMIDs checked against PubMed), used to estimate effort for the full solved-disease list.</p>
+    <div class="scroll"><table class="timing"><thead><tr><th>Disease</th><th>Entities</th><th>Links</th><th>Evidence</th><th>Mean solved</th><th>Minutes</th></tr></thead><tbody id="timing"></tbody></table></div>
+  </section>
+</div></main>
+
+<script>
+{
+const DATA = /*DATA*/{};
+const keys = Object.keys(DATA);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sCol = v => v == null ? 'var(--s0)' : v >= .95 ? 'var(--s4)' : v >= .7 ? 'var(--s3)' : v >= .45 ? 'var(--s2)' : v >= .2 ? 'var(--s1)' : 'var(--s0)';
+const dCol = d => ({approved:'var(--ok)',withdrawn:'var(--bad)',contested:'var(--warn)',investigational:'var(--inv)'}[d] || 'var(--line)');
+const arrow = d => ({up:'↑',down:'↓',altered:'≠'}[d] || '');
+const NW = 152, NH = 52;
+let cur = keys[0], sel = null;
+
+const tabs = document.getElementById('tabs');
+tabs.innerHTML = keys.map(k => `<button type="button" data-k="${esc(k)}">${esc(DATA[k].short)}</button>`).join('');
+tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { cur = b.dataset.k; sel = null; render(); try { history.replaceState(null, '', '#' + cur); } catch (_) {} } });
+
+function meanSolved(kg) {
+  if (kg.solved_summary && kg.solved_summary.score != null) return kg.solved_summary.score;
+  const v = kg.links.map(l => l.solved).filter(x => typeof x === 'number');
+  return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
+}
+
+function render() {
+  const d = DATA[cur], kg = d.kg;
+  tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === cur));
+  const ms = meanSolved(kg);
+  const drugs = kg.entities.filter(e => e.type === 'Intervention');
+  document.getElementById('kpis').innerHTML = [
+    [ms == null ? 'n/a' : ms.toFixed(2), 'mean solved score'],
+    [kg.links.length, 'causal links'],
+    [kg.evidence.length, 'PubMed-verified sources'],
+    [drugs.filter(x => x.drug === 'approved').length + ' / ' + drugs.length, 'approved / all therapies'],
+    [kg.build && kg.build.minutes != null ? kg.build.minutes + ' min' : 'n/a', 'build time']
+  ].map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  document.getElementById('chainname').textContent = kg.chain.name + (kg.solved_summary && kg.solved_summary.note ? '. ' + kg.solved_summary.note : '');
+  drawGraph(kg); drawSteps(kg); drawPanel(kg);
+}
+
+function edgePts(a, b) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const clip = (p, ux, uy) => { const tx = ux ? (NW / 2 + 4) / Math.abs(ux) : 1e9, ty = uy ? (NH / 2 + 4) / Math.abs(uy) : 1e9, t = Math.min(tx, ty); return [p.x + ux * t, p.y + uy * t]; };
+  const L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+  return [clip(a, ux, uy), clip(b, -ux, -uy)];
+}
+
+function drawGraph(kg0) {
+  let kg = kg0;
+  const g = document.getElementById('g');
+  const E = Object.fromEntries(kg.entities.map(e => [e.id, {...e}]));
+  const tgt = id => { const l = kg.links.find(l => l.s === id); return l && E[l.o] ? E[l.o].x : E[id].x; };
+  const drugs = Object.values(E).filter(e => e.type === 'Intervention').sort((a, b) => tgt(a.id) - tgt(b.id));
+  const perRow = 6, rows = Math.ceil(drugs.length / perRow);
+  drugs.forEach((d, i) => { const r = Math.floor(i / perRow), n = Math.min(perRow, drugs.length - r * perRow), c = i % perRow; d.x = 90 + (n === 1 ? 0 : c * (895 / Math.max(n - 1, 1))); if (n < perRow) d.x = 90 + c * 179 + (perRow - n) * 89.5; d.y = 505 + r * 70; });
+  kg = {...kg, entities: Object.values(E)};
+  const maxY = Math.max(560, ...kg.entities.map(e => e.y + 40));
+  g.setAttribute('viewBox', `0 0 1080 ${maxY}`);
+  let s = `<defs>${['s0','s1','s2','s3','s4','acc'].map(k => `<marker id="m-${k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="var(--${k})"/></marker>`).join('')}</defs>`;
+  const lvls = ['Variant','Molecular','Molecular','Cellular','Tissue / organ','Disease'];
+  [90,265,440,615,795,985].forEach((x, i) => { if (i !== 2) s += `<text x="${x}" y="26" text-anchor="middle" class="ty" style="font-size:12px;fill:var(--mut)">${i === 1 ? 'Molecular' : lvls[i]}</text>`; });
+  s += `<text x="352" y="26" text-anchor="middle" style="font-size:12px;fill:var(--mut)"></text>`;
+  s += `<line x1="20" x2="1060" y1="${Math.max(...kg.entities.filter(e=>e.type!=='Intervention').map(e=>e.y)) + 50}" y2="${Math.max(...kg.entities.filter(e=>e.type!=='Intervention').map(e=>e.y)) + 50}" stroke="var(--line)" stroke-dasharray="2 4"/>`;
+  for (const l of kg.links) {
+    const a = E[l.s], b = E[l.o]; if (!a || !b) continue;
+    const [[x1, y1], [x2, y2]] = edgePts(a, b);
+    const isSel = sel && sel.k === 'l' && sel.id === l.id;
+    const col = isSel ? 'var(--acc)' : sCol(l.solved);
+    const mk = isSel ? 'acc' : (col.match(/--(s\d)/) || [,'s0'])[1];
+    const dash = (l.status === 'contested' || l.status === 'hypothesized') ? 'stroke-dasharray="6 4"' : '';
+    const w = l.cls === 1 ? 3 : l.cls === 2 ? 2.2 : 1.5;
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    s += `<g data-l="${esc(l.id)}"><path class="ehit" d="M${x1},${y1}L${x2},${y2}"/><path class="e" d="M${x1},${y1}L${x2},${y2}" stroke="${col}" stroke-width="${w}" ${dash} marker-end="url(#m-${mk})"/>`;
+    const ar = arrow(l.dir); if (ar) s += `<text class="elb" x="${mx + 6}" y="${my - 4}">${ar}</text>`;
+    s += `</g>`;
+  }
+  for (const e of kg.entities) {
+    const isSel = sel && sel.k === 'n' && sel.id === e.id;
+    const cls = ['n', e.mod ? 'mod' : '', e.drug ? 'drug' : '', isSel ? 'sel' : ''].join(' ');
+    const st = e.drug && !isSel ? `style="stroke:${dCol(e.drug)}"` : '';
+    const lab = e.label.length > 24 ? e.label.slice(0, 23) + '…' : e.label;
+    const sub = (e.sub || '').length > 28 ? e.sub.slice(0, 27) + '…' : (e.sub || '');
+    s += `<g class="${cls}" data-n="${esc(e.id)}" transform="translate(${e.x - NW / 2},${e.y - NH / 2})"><title>${esc(e.label)}: ${esc(e.sub)}</title><rect width="${NW}" height="${NH}" rx="8" ${st}/><text class="lb" x="${NW / 2}" y="22" text-anchor="middle">${esc(lab)}</text><text class="sb" x="${NW / 2}" y="39" text-anchor="middle">${esc(sub)}</text></g>`;
+  }
+  g.innerHTML = s;
+}
+
+function drawSteps(kg) {
+  const E = Object.fromEntries(kg.entities.map(e => [e.id, e]));
+  const rows = [...kg.links].sort((a, b) => (E[a.s]?.type === 'Intervention') - (E[b.s]?.type === 'Intervention'));
+  document.getElementById('steps').innerHTML = rows.map(l => {
+    const v = l.solved;
+    return `<tr class="row ${sel && sel.k === 'l' && sel.id === l.id ? 'sel' : ''}" data-l="${esc(l.id)}"><td>${esc(E[l.s]?.label)}</td><td class="num">${esc(l.pred)} ${arrow(l.dir)}</td><td>${esc(E[l.o]?.label)}</td><td class="num"><div style="display:flex;gap:8px;align-items:center"><div class="bar"><i style="width:${(v ?? 0) * 100}%;background:${sCol(v)}"></i></div>${v == null ? 'n/a' : v.toFixed(2)}</div></td><td>${esc(l.status)}</td></tr>`;
+  }).join('');
+}
+
+function evHtml(kg, ids) {
+  const EV = Object.fromEntries(kg.evidence.map(e => [e.id, e]));
+  return ids.map(i => EV[i]).filter(Boolean).map(e => `<div class="ev"><span class="c">${esc(e.cite)}</span> · <a href="https://pubmed.ncbi.nlm.nih.gov/${encodeURIComponent(e.pmid)}/">PMID ${esc(e.pmid)}</a><div class="s">${esc(e.sys)}</div><p>${esc(e.finding)}</p></div>`).join('');
+}
+
+function drawPanel(kg) {
+  const p = document.getElementById('panel');
+  const E = Object.fromEntries(kg.entities.map(e => [e.id, e]));
+  if (!sel) {
+    const s = kg.solved_summary || {};
+    p.innerHTML = `<h3>${esc(kg.chain.name)}</h3><p class="meta">${esc(kg.chain.id)} · ${esc(kg.chain.disease)} · status ${esc(kg.chain.status)}</p><p>${esc(s.note || 'Select a node, edge or step to see its evidence.')}</p><p class="meta">Select a node, edge or step to see its evidence.</p>`;
+    return;
+  }
+  if (sel.k === 'l') {
+    const l = kg.links.find(x => x.id === sel.id); if (!l) return;
+    p.innerHTML = `<h3>${esc(E[l.s]?.label)} ${esc(l.pred)} ${esc(E[l.o]?.label)}</h3><p class="meta">direction ${esc(l.dir || 'none')} ${arrow(l.dir)} · ${esc(l.status)} · evidence class ${esc(l.cls)} · solved <b>${l.solved == null ? 'n/a' : l.solved.toFixed(2)}</b></p>${evHtml(kg, l.ev || [])}`;
+  } else {
+    const e = E[sel.id]; if (!e) return;
+    const ls = kg.links.filter(l => l.s === e.id || l.o === e.id);
+    const ev = [...new Set(ls.flatMap(l => l.ev || []))];
+    p.innerHTML = `<h3>${esc(e.label)}${e.drug ? `<span class="tag" style="color:${dCol(e.drug)}">${esc(e.drug)}</span>` : ''}</h3><p class="meta">${esc(e.type)} · ${esc(e.sub)}${e.ids && e.ids.length ? ' · ' + e.ids.map(esc).join(', ') : ''}</p>${ls.map(l => `<div class="s" style="font-size:14px">${esc(E[l.s]?.label)} → ${esc(E[l.o]?.label)}: ${esc(l.pred)}, solved ${l.solved == null ? 'n/a' : l.solved.toFixed(2)}</div>`).join('')}${evHtml(kg, ev)}`;
+  }
+}
+
+document.getElementById('g').addEventListener('click', e => {
+  const n = e.target.closest('[data-n]'), l = e.target.closest('[data-l]');
+  sel = n ? {k:'n', id:n.dataset.n} : l ? {k:'l', id:l.dataset.l} : null; render();
+});
+document.getElementById('steps').addEventListener('click', e => { const r = e.target.closest('[data-l]'); if (r) { sel = {k:'l', id:r.dataset.l}; render(); } });
+
+document.getElementById('timing').innerHTML = keys.map(k => {
+  const kg = DATA[k].kg, m = meanSolved(kg);
+  return `<tr><td>${esc(DATA[k].short)}</td><td class="num">${kg.entities.length}</td><td class="num">${kg.links.length}</td><td class="num">${kg.evidence.length}</td><td class="num">${m == null ? 'n/a' : m.toFixed(2)}</td><td class="num">${kg.build && kg.build.minutes != null ? esc(kg.build.minutes) : 'n/a'}</td></tr>`;
+}).join('');
+
+const h = location.hash.slice(1); if (keys.includes(h)) cur = h;
+window.addEventListener('hashchange', () => { const k = location.hash.slice(1); if (keys.includes(k)) { cur = k; sel = null; render(); } });
+render();
+}
+</script>

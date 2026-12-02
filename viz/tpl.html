@@ -1,0 +1,200 @@
+<title>APOE4 Lysosome Evidence</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a lab evidence map for colleagues
+   IDEA a fluorescence micrograph read as a mechanism: filipin-blue lipid upstream, LysoTracker-red lysosome at the centre
+   PICTURE one large lysosome field holding every lysosomal finding as a chip, fed by a lipid column and a causal-test bridge
+   COLOUR white ground, ink #121212, support slate #2e6f8e, contradict red #e3120b, lysosome rose field, lipid pale blue field
+   TYPE Source Serif 4 600 display + Inter
+   LAYOUT laptop: title and tallies across top, map 3 columns (lipid | bridge | lysosome 2x2) with sticky detail at right; phone: stacked, lysosome first after title */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#5b6670,#9aa8b2);--rule:light-dark(#d9e0e4,#2b3a42);--sup:light-dark(#2e6f8e,#6fb3d4);--con:light-dark(#e3120b,#ff5a4f);--lyso:light-dark(#fbe6ea,#341a20);--lysoE:light-dark(#e9a9b5,#6e3340);--lip:light-dark(#e3ecf0,#18272f);--lipE:light-dark(#b9ccd6,#34505e);--br:light-dark(#f1f0f6,#1d1f2b);--brE:light-dark(#cfcce0,#3e3d57);--panel:light-dark(#f6f8f9,#152027);--chipT:light-dark(#fff,#0c1317)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1320px;margin:0 auto}
+h1{font:600 clamp(30px,4vw,46px)/1.06 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;max-width:30ch}
+h2{font:600 22px/1.2 "Source Serif 4",Georgia,serif;margin:0 0 10px}
+.tab{display:inline-block;width:42px;height:7px;background:var(--con);margin-bottom:14px}
+.top{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:end}
+.lede{color:var(--mute);max-width:62ch;margin:0}
+.lede b{color:var(--ink);font-weight:600}
+.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.tally div{padding:10px 10px 4px 0;border-right:1px solid var(--rule)}
+.tally div:last-child{border:0}
+.tally strong{display:block;font:600 30px/1 "Source Serif 4",serif}
+.tally span{font-size:13px;color:var(--mute)}
+.tally i{font-style:normal;color:var(--con)}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:12px 0;border-block:1px solid var(--rule);margin-top:22px}
+.grp{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.grp>span{font-size:13px;color:var(--mute);margin-right:4px}
+.tg{font:500 13px Inter,sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 11px;cursor:pointer;min-height:32px}
+.tg:hover{border-color:var(--ink)}
+.tg[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select,input[type=search]{font:16px Inter,sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:5px 8px;min-height:34px}
+input[type=search]{width:12em}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);padding-top:10px}
+.key .c{display:inline-block;vertical-align:-3px;margin-right:5px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;margin-top:18px;align-items:start}
+.map{display:grid;grid-template-columns:minmax(0,.9fr) 34px minmax(0,.8fr) 34px minmax(0,2.2fr);align-items:stretch}
+.zone{border-radius:14px;padding:14px;border:1px solid}
+.zone>h3{font:600 17px/1.2 "Source Serif 4",serif;margin:0}
+.zone>p{font-size:13px;color:var(--mute);margin:2px 0 10px}
+.lip{background:var(--lip);border-color:var(--lipE)}
+.brg{background:var(--br);border-color:var(--brE)}
+.lys{background:var(--lyso);border-color:var(--lysoE);border-radius:48px;padding:20px 22px;box-shadow:inset 0 0 0 6px color-mix(in srgb,var(--lysoE) 35%,transparent)}
+.lys>h3{font-size:24px}
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.node{background:color-mix(in srgb,var(--bg) 62%,transparent);border-radius:10px;padding:10px;margin-bottom:10px}
+.lys .node{margin:0}
+.node h4{margin:0 0 2px;font:600 14px/1.3 Inter,sans-serif;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px}
+.node h4 small{font-weight:500;color:var(--mute);white-space:nowrap}
+.node h4 small i{font-style:normal;color:var(--con)}
+.node p{margin:0 0 8px;font-size:13px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.c{font:600 12px/1 Inter,sans-serif;border-radius:5px;padding:6px 6px;cursor:pointer;border:2px solid var(--k);background:var(--k);color:var(--chipT);white-space:nowrap;transition:opacity .15s}
+.c.k2{background:color-mix(in srgb,var(--k) 62%,var(--bg))}
+.c.k3{background:var(--bg);color:var(--k)}
+.c.k4{background:var(--bg);color:var(--k);border-style:dashed}
+.c.sel{outline:3px solid var(--ink);outline-offset:2px}
+.c.off{opacity:.13}
+.c:focus-visible{outline:3px solid var(--ink)}
+.arrow{display:flex;align-items:center;justify-content:center}
+.arrow svg{width:30px;height:30px;color:var(--mute)}
+.det{position:sticky;top:12px;background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:16px;max-height:calc(100vh - 24px);overflow:auto}
+.det .id{font:600 13px Inter;display:inline-block;color:var(--chipT);background:var(--k);padding:3px 7px;border-radius:4px}
+.det h2{margin:8px 0 6px;font-size:19px}
+.det blockquote{margin:10px 0;padding:8px 0 8px 12px;border-left:3px solid var(--k);font-family:"Source Serif 4",serif;font-size:15px}
+.det dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;margin:10px 0 0;font-size:13px}
+.det dt{color:var(--mute)}
+.det dd{margin:0;overflow-wrap:anywhere}
+.det .sm{font-size:12.5px;color:var(--mute)}
+.det a{color:var(--sup)}
+.lst{margin-top:28px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:6px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:7px 8px;vertical-align:top}
+tr.r{cursor:pointer}tr.r:hover td{background:var(--panel)}
+td.v{white-space:nowrap;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+footer{font-size:13px;color:var(--mute);border-top:1px solid var(--rule);margin-top:28px;padding-top:12px}
+@media(max-width:1100px){.main{grid-template-columns:minmax(0,1fr)}.det{position:static;max-height:none}}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:minmax(0,1fr)}.lys{order:-1;border-radius:28px}.arrow{display:none}.map{gap:12px}}
+@media(max-width:520px){.quad{grid-template-columns:minmax(0,1fr)}.lys{padding:16px 12px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mute);flex:none}}
+@media(prefers-reduced-motion:reduce){.c{transition:none}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <div class="tab"></div>
+      <h1 id="hl">Most lysosome readouts worsen with APOE4, but a quarter find no change or the opposite</h1>
+      <p class="lede">H5 says APOE4, by disrupting lipid metabolism, impairs late endosome and lysosome function in non-aged, non-Alzheimer's human brain cells. Each chip below is one finding from the MecCog submission. Click one for its quote, figure, statistics and directness.</p>
+    </div>
+    <div class="tally" id="tally"></div>
+  </div>
+
+  <div class="bar" role="group" aria-label="Filters">
+    <div class="grp" id="fV"><span>Verdict</span></div>
+    <div class="grp" id="fK"><span>Directness</span></div>
+    <div class="grp" id="fC"><span>Cells</span></div>
+    <div class="grp"><label for="fP" class="sm" style="font-size:13px;color:var(--mute)">Paper</label> <select id="fP"><option value="">All 13 papers</option></select></div>
+    <div class="grp"><input type="search" id="fQ" placeholder="Search text" aria-label="Search findings"></div>
+    <button class="tg" id="rst">Reset</button>
+  </div>
+  <div class="key">
+    <span><b class="c" style="--k:var(--sup)">&nbsp;&nbsp;</b>Supports H5</span>
+    <span><b class="c" style="--k:var(--con)">&nbsp;&nbsp;</b>Contradicts or no difference</span>
+    <span><b class="c" style="--k:var(--mute)">1</b>Class 1: genotype changed, lysosome function measured</span>
+    <span><b class="c k2" style="--k:var(--mute)">2</b>Class 2: lipid changed, lysosome measured</span>
+    <span><b class="c k3" style="--k:var(--mute)">3</b>Class 3: surrogate readout</span>
+    <span><b class="c k4" style="--k:var(--mute)">4</b>Class 4: indirect</span>
+  </div>
+
+  <div class="main">
+    <div class="map" id="map"></div>
+    <aside class="det" id="det" aria-live="polite"></aside>
+  </div>
+
+  <section class="lst">
+    <h2 id="lh">Findings</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Paper</th><th>Where in the mechanism</th><th>Finding</th><th>Class</th><th>P</th><th>n</th></tr></thead><tbody id="tb"></tbody></table></div>
+  </section>
+  <footer>Built from h5_submission.xlsx at method commit __SHA__ (sheet saved __TIME__): __NF__ findings from 13 papers. Placement in the mechanism (upstream lipid, causal test, lysosome compartment) is a grouping made for this view, not a column of the sheet. Directness class and strength are as submitted.</footer>
+</div></div>
+
+<script>
+{
+const D=__DATA__;
+const NODES={
+ chol:{z:'lip',t:'Cellular cholesterol',d:'Free or total cholesterol in the cell'},
+ lysochol:{z:'lip',t:'Cholesterol in lysosomes',d:'Cholesterol trapped in late endosomes and lysosomes'},
+ ld:{z:'lip',t:'Lipid droplets and TAG',d:'Neutral lipid storage'},
+ efflux:{z:'lip',t:'Efflux and lipoprotein',d:'Cholesterol export, lipidated ApoE'},
+ rescue:{z:'brg',t:'Remove lipid, lysosome recovers',d:'Cyclodextrin, statin or pathway knockdown in APOE4 cells'},
+ load:{z:'brg',t:'Add lipid, lysosome fails',d:'Cholesterol load or lipid cargo'},
+ degr:{z:'lys',t:'Degradation and proteolysis',d:'DQ-BSA, cathepsins, cargo clearance'},
+ acid:{z:'lys',t:'Acidity, size and mass',d:'pH, LysoTracker, LAMP1/2, lysosome area'},
+ auto:{z:'lys',t:'Autophagy, lipophagy, mitophagy',d:'p62, LC3, flux, autolysosomes'},
+ prot:{z:'lys',t:'Membrane, proteome and genes',d:'Permeabilization, lysosomal proteome, expression'}};
+const ZONES={lip:['Upstream: lipid disruption','APOE4 vs APOE3, lipid readout only',['chol','lysochol','ld','efflux']],brg:['Causal test','Change the lipid, read the lysosome',['rescue','load']],lys:['The late endosome and lysosome','APOE4 vs APOE3, lysosomal readout',['degr','acid','auto','prot']]};
+const CELLS={astro:'Astrocytes',microglia:'Microglia',neurons:'Neurons',mixed:'Neuron-glia cultures',lines:'Cell lines'};
+const P=Object.fromEntries(D.papers.map(p=>[p.id,p]));
+const F=D.findings;F.forEach(f=>f.k=f.con?'var(--con)':'var(--sup)');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st={v:'all',k:new Set(),c:new Set(),p:'',q:'',sel:null};
+const $=id=>document.getElementById(id);
+const lysF=F.filter(f=>NODES[f.node].z==='lys'),lysC=lysF.filter(f=>f.con).length;
+$('hl').textContent=`${lysF.length-lysC} of ${lysF.length} lysosome readouts worsen with APOE4; ${lysC} find no change or the opposite`;
+const tl=(n,c,l)=>`<div><strong>${n}${c?` <i>/ ${c}</i>`:''}</strong><span>${l}</span></div>`;
+const cnt=z=>{const a=F.filter(f=>NODES[f.node].z===z);return[a.length,a.filter(f=>f.con).length]};
+const [b1,b2]=cnt('brg'),[l1,l2]=cnt('lip');
+$('tally').innerHTML=tl(lysF.length,lysC,'lysosome findings / contradicting')+tl(b1,b2,'causal lipid tests / contradicting')+tl(l1,l2,'upstream lipid findings / contradicting');
+const tog=(host,items,key,multi)=>{$(host).insertAdjacentHTML('beforeend',items.map(([v,l])=>`<button class="tg" data-g="${key}" data-v="${v}" aria-pressed="${!multi&&v==='all'}">${esc(l)}</button>`).join(''))};
+tog('fV',[['all','All'],['sup','Supports'],['con','Contradicts']],'v',false);
+tog('fK',[1,2,3,4].map(k=>[k,'Class '+k]),'k',true);
+tog('fC',Object.entries(CELLS),'c',true);
+$('fP').insertAdjacentHTML('beforeend',D.papers.map(p=>`<option value="${p.id}">${p.id} ${esc(p.short)}</option>`).join(''));
+const pass=f=>(st.v==='all'||(st.v==='con')===f.con)&&(!st.k.size||st.k.has(String(f.cls)))&&(!st.c.size||st.c.has(f.cell))&&(!st.p||f.p===st.p)&&(!st.q||[f.id,f.desc,f.quote,f.sum,f.sys,P[f.p].short].join(' ').toLowerCase().includes(st.q));
+const chip=f=>`<button class="c k${f.cls}" style="--k:${f.k}" data-id="${f.id}" title="${esc(f.id+': '+f.sum)}">${f.id}</button>`;
+const arrow=`<div class="arrow" aria-hidden="true"><svg viewBox="0 0 30 30"><path d="M3 15h20M17 8l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+const nodeH=n=>{const a=F.filter(f=>f.node===n),c=a.filter(f=>f.con).length;return`<div class="node"><h4>${NODES[n].t}<small>${a.length}${c?` · <i>${c} against</i>`:''}</small></h4><p>${NODES[n].d}</p><div class="chips">${a.map(chip).join('')}</div></div>`};
+const zoneH=z=>`<section class="zone ${z}"><h3>${ZONES[z][0]}</h3><p>${ZONES[z][1]}</p>${z==='lys'?`<div class="quad">${ZONES[z][2].map(nodeH).join('')}</div>`:ZONES[z][2].map(nodeH).join('')}</section>`;
+$('map').innerHTML=zoneH('lip')+arrow+zoneH('brg')+arrow+zoneH('lys');
+const row=(l,v,p)=>v==null||v===''?'':`<dt>${l}</dt><dd>${esc(v)}${p?` <span class="sm">(${esc(String(p).replace(/_/g,' '))})</span>`:''}</dd>`;
+const show=id=>{
+  const f=F.find(x=>x.id===id);st.sel=id;const p=P[f.p];
+  document.querySelectorAll('.c.sel').forEach(e=>e.classList.remove('sel'));
+  document.querySelectorAll(`.c[data-id="${id}"]`).forEach(e=>e.classList.add('sel'));
+  $('det').style.setProperty('--k',f.k);
+  $('det').innerHTML=`<span class="id">${f.id} · ${f.con?'Contradicts':'Supports'}</span>
+  <h2>${esc(f.sum.replace(/^CONTRADICTS[^:]*:\s*/,''))}</h2>
+  <p style="margin:0">${esc(f.desc)}</p>
+  <blockquote>“${esc(f.quote)}”</blockquote>
+  <dl>${row('Paper',p.short+', '+p.journal)}${row('Mechanism',ZONES[NODES[f.node].z][0]+' › '+NODES[f.node].t)}${row('System',f.sys)}${row('Cells',CELLS[f.cell])}${row('Data',f.loc)}${row('Effect',f.es,f.esp)}${row('P',f.pv,f.pvp)}${row('n',f.n,f.np)}${row('Directness','class '+f.cls+', strength '+f.str)}${row('Relevance',f.rel)}</dl>
+  <p class="sm" style="margin-top:10px">${esc(p.title)} <a href="https://doi.org/${esc(p.doi)}">doi ${esc(p.doi)}</a> · PMID ${esc(p.pmid)}</p>`;
+};
+const render=()=>{
+  document.querySelectorAll('.c[data-id]').forEach(e=>e.classList.toggle('off',!pass(F.find(f=>f.id===e.dataset.id))));
+  const a=F.filter(pass);
+  $('lh').textContent=`Findings shown: ${a.length} of ${F.length}`;
+  $('tb').innerHTML=a.map(f=>`<tr class="r" data-id="${f.id}"><td data-l="ID"><span class="dot" style="background:${f.k}"></span>${f.id}</td><td data-l="Paper">${esc(P[f.p].short)}</td><td data-l="Where">${NODES[f.node].t}</td><td data-l="Finding">${esc(f.sum)}</td><td data-l="Class" class="v">${f.cls}</td><td data-l="P" class="v">${esc(f.pv)}</td><td data-l="n" class="v">${esc(f.n)}</td></tr>`).join('')||'<tr><td colspan="7">No finding matches these filters.</td></tr>';
+};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-g],[data-id]');if(!t)return;
+  if(t.dataset.g){const g=t.dataset.g,v=t.dataset.v;
+    if(g==='v'){st.v=v;document.querySelectorAll('[data-g=v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v))}
+    else{const s=st[g];s.has(v)?s.delete(v):s.add(v);t.setAttribute('aria-pressed',s.has(v))}
+    render();return}
+  show(t.dataset.id);if(innerWidth<=1100)$('det').scrollIntoView({behavior:'smooth',block:'start'});
+});
+$('fP').onchange=e=>{st.p=e.target.value;render()};
+$('fQ').oninput=e=>{st.q=e.target.value.trim().toLowerCase();render()};
+$('rst').onclick=()=>{st.v='all';st.k.clear();st.c.clear();st.p='';st.q='';$('fP').value='';$('fQ').value='';document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==='v'&&b.dataset.v==='all'));render()};
+render();show('P2.F1');
+}
+</script>

@@ -1,0 +1,476 @@
+{
+ "note": "Overlay added in the 2026-12-01 calibration pass. score.py and build_viewer_v2.py merge it into kg.json at load time; kg.json itself is untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "23197105",
+   "cite": "Fonnesbeck 2013, J Inherit Metab Dis",
+   "year": "2013",
+   "design": "patient_observation",
+   "perturbation": "none (blood Phe vs IQ across cohorts)",
+   "system": {
+    "species": "human",
+    "model": "hierarchical meta-analysis of PKU cohorts"
+   },
+   "readout": "IQ vs blood phenylalanine",
+   "agrees": true,
+   "summary": "Higher blood Phe, especially in the critical period, predicts a higher probability of low IQ.",
+   "source_text": "abstract",
+   "quote": "Probabilities corresponding to historical measures of blood Phe demonstrated an increasing chance of low IQ with increasing Phe, with a stronger association seen between blood Phe measured during the critical period than later.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA2",
+   "pmid": "34017006",
+   "cite": "van Spronsen 2021, Nat Rev Dis Primers",
+   "year": "2021",
+   "design": "review",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "consensus statement",
+   "agrees": true,
+   "summary": "Review: high phenylalanine causes brain dysfunction; untreated this gives intellectual disability and epilepsy; how Phe harms the brain is still not well understood.",
+   "source_text": "abstract",
+   "quote": "If untreated, this brain dysfunction results in severe intellectual disability, epilepsy and behavioural problems.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA3",
+   "pmid": "16319949",
+   "cite": "Harding 2006, Gene Ther",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "liver-directed AAV2/8 Pah gene transfer",
+   "system": {
+    "species": "mouse",
+    "model": "Pah-enu2 PKU mice"
+   },
+   "readout": "serum phenylalanine, liver PAH activity",
+   "agrees": true,
+   "summary": "Restoring liver PAH activity to about 12% of normal fully corrected blood phenylalanine.",
+   "source_text": "abstract",
+   "quote": "Portal vein injection of recombinant AAV2/8 vector into five adult Pah(enu2) mice yielded complete and stable (up to 17 weeks) correction of serum phenylalanine levels.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "33896013",
+   "cite": "Kaiser 2021, J Inherit Metab Dis",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "systemic AAV-Anc80 human PAH gene transfer",
+   "system": {
+    "species": "mouse",
+    "model": "Pah-enu2 PKU mice"
+   },
+   "readout": "circulating phenylalanine, coat colour",
+   "agrees": true,
+   "summary": "Liver PAH gene transfer durably brought blood phenylalanine near control levels.",
+   "source_text": "abstract",
+   "quote": "Dose-dependent transduction of the liver and expression of PAH mRNA were present with both vectors, resulting in significant and durable reduction of circulating phenylalanine, reaching near control levels in males.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA5",
+   "pmid": "15181195",
+   "cite": "Oh 2004, Pediatr Res",
+   "year": "2004",
+   "design": "rescue",
+   "perturbation": "portal-vein rAAV-hPAH gene transfer",
+   "system": {
+    "species": "mouse",
+    "model": "Pah-enu2 PKU mice"
+   },
+   "readout": "plasma phenylalanine, PAH activity, coat colour",
+   "agrees": true,
+   "summary": "Restoring 10-17% of normal liver PAH activity cut plasma phenylalanine from 1800 to 360 microM.",
+   "source_text": "abstract",
+   "quote": "Two weeks after injection, the plasma phenylalanine level dramatically decreased to 360 microM in male PKU mice, accompanied by the coat color changing to black.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA6",
+   "pmid": "26944052",
+   "cite": "Shnitko 2016, Psychopharmacology",
+   "year": "2016",
+   "design": "pharmacological",
+   "perturbation": "amino acid mixture omitting phenylalanine and tyrosine",
+   "system": {
+    "species": "rat",
+    "model": "rat prefrontal cortex and nucleus accumbens"
+   },
+   "readout": "tissue tyrosine, phasic dopamine release",
+   "agrees": true,
+   "summary": "Removing the precursors phenylalanine and tyrosine lowers brain tyrosine and phasic dopamine release.",
+   "source_text": "abstract",
+   "quote": "Dopamine plays a critical role in striatal and cortical function, and depletion of the dopamine precursors phenylalanine and tyrosine is used in humans to temporarily reduce dopamine and probe the role of dopamine in behavior.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA7",
+   "pmid": "13787564",
+   "cite": "Yuwiler 1961, Science",
+   "year": "1961",
+   "design": "model_genetic",
+   "perturbation": "high-phenylalanine diet",
+   "system": {
+    "species": "rat",
+    "model": "hooded rats"
+   },
+   "readout": "brain serotonin, maze performance",
+   "agrees": true,
+   "summary": "A high-phenylalanine diet lowers brain serotonin and worsens maze performance.",
+   "source_text": "abstract",
+   "quote": "Hooded rats fed diets rich in phenylalanine showed poorer performance on the Hebb-Williams maze than controls, as well as decreased brain serotonin levels.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA8",
+   "pmid": "17185670",
+   "cite": "Sirrs 2007, Radiology",
+   "year": "2007",
+   "design": "patient_observation",
+   "perturbation": "PKU patients vs age- and sex-matched controls, myelin water imaging",
+   "system": {
+    "species": "human",
+    "model": "16 adults with PKU, 16 controls"
+   },
+   "readout": "myelin water fraction, water content, metabolites",
+   "agrees": true,
+   "summary": "Even normal-appearing white matter in adults with PKU differs from controls on myelin water imaging.",
+   "source_text": "abstract",
+   "quote": "WM in control subjects (defined as normal WM) was compared with normal-appearing WM (NAWM) and diffuse WM lesions in patients with PKU by using a Student t test.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA9",
+   "pmid": "24487571",
+   "cite": "Harding 2014, J Inherit Metab Dis",
+   "year": "2014",
+   "design": "rescue",
+   "perturbation": "pharmacologic inhibition of tyrosine degradation (NTBC) in PKU mice",
+   "system": {
+    "species": "mouse",
+    "model": "Pah-enu2 PKU mice"
+   },
+   "readout": "brain dopamine, blood and brain tyrosine",
+   "agrees": true,
+   "summary": "Raising tyrosine availability pharmacologically relieves the brain dopamine deficit in PKU mice.",
+   "source_text": "title",
+   "quote": "Pharmacologic inhibition of L-tyrosine degradation ameliorates cerebral dopamine deficiency in murine phenylketonuria (PKU).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA10",
+   "pmid": "27300702",
+   "cite": "Blasco 2017, JIMD Rep",
+   "year": "2017",
+   "design": "patient_observation",
+   "perturbation": "PKU adults vs matched controls, multiplatform metabolomics",
+   "system": {
+    "species": "human",
+    "model": "10 PKU adults and matched controls"
+   },
+   "readout": "plasma phenylalanine and tyrosine, metabolome",
+   "agrees": true,
+   "summary": "In PKU patients, the metabolic signature is driven by high phenylalanine together with low tyrosine.",
+   "source_text": "abstract",
+   "quote": "Different pathophysiological mechanisms have been described in phenylketonuria (PKU) but the indirect metabolic consequences of metabolic disorders caused by elevated Phe or low Tyr concentrations remain partially unknown.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  }
+ ],
+ "attach": {
+  "e3": [
+   "evA3",
+   "evA4",
+   "evA5"
+  ],
+  "e9": [
+   "evA1",
+   "evA2"
+  ],
+  "e12": [
+   "evA2"
+  ],
+  "e7": [
+   "evA6",
+   "evA7",
+   "evA9"
+  ],
+  "e8": [
+   "evA8"
+  ],
+  "e11": [
+   "evA8"
+  ],
+  "e4": [
+   "evA10",
+   "evA9"
+  ],
+  "e10": [
+   "evA9"
+  ]
+ },
+ "perturbed": {
+  "ev1": "none",
+  "ev2": "n_var",
+  "ev3": "n_var",
+  "ev4": "n_var",
+  "ev5": "n_var",
+  "ev6": "n_var",
+  "ev7": "n_phe",
+  "ev8": "n_var",
+  "ev9": "n_bphe",
+  "ev10": "none",
+  "ev11": "n_phe",
+  "ev12": "none",
+  "ev13": "n_pah",
+  "ev14": "n_pah",
+  "ev15": "n_pah",
+  "ev16": "n_phe",
+  "ev17": "n_phe",
+  "ev18": "n_bphe",
+  "ev19": "n_phe",
+  "evA1": "none",
+  "evA2": "none",
+  "evA3": "n_hyd",
+  "evA4": "n_hyd",
+  "evA5": "n_hyd",
+  "evA6": "n_tyr",
+  "evA7": "n_phe",
+  "evA8": "n_bphe",
+  "evA9": "n_tyr",
+  "evA10": "n_phe"
+ },
+ "label2": {
+  "n_var": [
+   "PAH variants",
+   "e.g. p.R408W, loss of function"
+  ],
+  "n_pah": [
+   "PAH misfolded",
+   "unstable enzyme"
+  ],
+  "n_dis": [
+   null,
+   "ICD10 E70.0 \u00b7 OMIM 261600"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0009861",
+  "ICD10": "E70.0",
+  "OMIM": "261600",
+  "Orphanet": "716",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "ICD-10 E70.0 (classical phenylketonuria) not in MONDO xrefs"
+ },
+ "effect": {
+  "ev11": "corrects",
+  "ev13": "attenuates",
+  "ev15": "attenuates",
+  "ev16": "attenuates",
+  "ev17": "corrects",
+  "ev7": "attenuates",
+  "ev18": "attenuates"
+ },
+ "node_context": {
+  "n_pah": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_hyd": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_myel": {
+   "cell_type": "oligodendrocyte",
+   "cell_type_ids": [
+    "CL:0000128"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_amine": {
+   "cell_type": "dopaminergic and serotonergic neuron",
+   "cell_type_ids": [
+    "CL:0000700",
+    "CL:0000850"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_bphe": {
+   "cell_type": null,
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_var": {
+   "rsid": "rs5030858",
+   "allele_freq": "0.0865% of chromosomes in the general population (A allele, 129 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "pathogenic",
+   "gene": "PAH",
+   "frequency_note": "p.R408W is the commonest severe PAH allele in eastern Europe (up to a third of alleles there); PKU affects about 1 in 10,000 newborns in Europe, carrier frequency about 1 in 50.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.08646,
+   "allele_freq_short": "0.0865% in the population"
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev5": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev8": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev9": {
+   "cell_type": "oligodendrocyte",
+   "cell_type_ids": [
+    "CL:0000128"
+   ]
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev15": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev17": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev18": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev19": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "evA1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA3": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "evA4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA7": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA8": {
+   "cell_type": "oligodendrocyte",
+   "cell_type_ids": [
+    "CL:0000128"
+   ]
+  },
+  "evA9": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

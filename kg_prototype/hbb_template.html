@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sickle Cell Graph</title>
+<style>
+:root{
+ --bg:#f7f6f2;--panel:#ffffff;--ink:#1d1d1b;--mute:#6b6a64;--line:#dcdad2;
+ --variant:#7a4cc2;--protein:#2f6fd6;--molecular:#0f8a8a;--cell:#c9771a;--pheno:#c2453b;--disease:#8a1f1f;--drug:#2f8a3e;
+ --mech:#4a4944;--mod:#2f6fd6;--drugedge:#2f8a3e;--sel:#e0a100;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#151513;--panel:#1f1f1c;--ink:#ecebe6;--mute:#a09f98;--line:#3a3934;
+ --variant:#a985e6;--protein:#6ea0f0;--molecular:#3fc2c2;--cell:#e6a050;--pheno:#ec7a70;--disease:#e05a5a;--drug:#5cc46c;
+ --mech:#bdbcb5;--mod:#6ea0f0;--drugedge:#5cc46c;--sel:#ffc83a;}}
+:root[data-theme="dark"]{
+ --bg:#151513;--panel:#1f1f1c;--ink:#ecebe6;--mute:#a09f98;--line:#3a3934;
+ --variant:#a985e6;--protein:#6ea0f0;--molecular:#3fc2c2;--cell:#e6a050;--pheno:#ec7a70;--disease:#e05a5a;--drug:#5cc46c;
+ --mech:#bdbcb5;--mod:#6ea0f0;--drugedge:#5cc46c;--sel:#ffc83a;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:20px 16px 8px;max-width:1400px;margin:0 auto}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-width:120px}
+.kpi b{display:block;font-size:20px}
+.kpi span{color:var(--mute);font-size:12px}
+.wrap{max-width:1400px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:14px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.graph{overflow-x:auto}
+svg{display:block;min-width:900px;width:100%;height:auto}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);font-size:13px}
+.controls label{display:flex;gap:4px;align-items:center;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:10px;padding:8px 12px;font-size:12px;color:var(--mute);border-top:1px solid var(--line)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.node rect{stroke-width:1.5;cursor:pointer}
+.node text{pointer-events:none;fill:var(--ink)}
+.node .t1{font-size:12.5px;font-weight:600}
+.node .t2{font-size:10.5px;fill:var(--mute)}
+.edge path.hit{stroke:transparent;stroke-width:14;fill:none;cursor:pointer}
+.edge path.vis{fill:none}
+.edge .pill rect{fill:var(--panel);stroke:var(--line)}
+.edge .pill text{font-size:10px;font-weight:600;fill:var(--ink)}
+.dim{opacity:.18}
+.selected rect,.selected path.vis{stroke:var(--sel)!important}
+.colhead{font-size:11px;fill:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+aside{padding:14px;max-height:none}
+aside h2{font-size:15px;margin:0 0 6px}
+aside .muted{color:var(--mute);font-size:12.5px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);margin:0 4px 4px 0}
+.ev{border-top:1px solid var(--line);padding:8px 0}
+.ev a{color:var(--protein)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:var(--drug)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:600;font-size:12px}
+tr.row{cursor:pointer}
+tr.row:hover{background:color-mix(in srgb,var(--sel) 10%,transparent)}
+.steps{grid-column:1/-1;overflow-x:auto}
+.steps h2{font-size:15px;margin:12px 12px 4px}
+.note{font-size:12px;color:var(--mute);padding:0 12px 12px}
+button.theme{margin-left:auto;background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:3px 8px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+ <h1>Sickle cell disease (HBB E6V): solved mechanism chain</h1>
+ <p class="sub">Prototype of the gene-to-function disease graph. Each arrow is one causal claim with its own evidence and a solved score. Private draft, not for sharing.</p>
+ <div class="kpis" id="kpis"></div>
+</header>
+<div class="wrap">
+ <div class="card">
+  <div class="controls">
+   <label><input type="checkbox" data-k="mechanism" checked> Mechanism</label>
+   <label><input type="checkbox" data-k="modifier" checked> HbF modifier</label>
+   <label><input type="checkbox" data-k="drug" checked> Drugs</label>
+   <label><input type="checkbox" id="mainonly"> Main path only</label>
+   <button class="theme" id="theme">Theme</button>
+  </div>
+  <div class="graph"><svg id="g" viewBox="0 0 1220 640" role="img" aria-label="Sickle cell causal graph"></svg></div>
+  <div class="legend" id="legend"></div>
+ </div>
+ <aside class="card" id="panel"></aside>
+ <div class="card steps">
+  <h2>Evidence <span class="muted" id="evfilter" style="font-weight:400;font-size:13px"></span></h2>
+  <table id="evtab"><thead><tr><th>Year</th><th>Paper</th><th>Step</th><th>System</th><th>Finding</th></tr></thead><tbody></tbody></table>
+ </div>
+ <div class="card steps">
+  <h2>Every step and how solved it is</h2>
+  <table id="steps"><thead><tr><th>Step</th><th>Relation</th><th>Status</th><th>Class</th><th>Rescue</th><th>Score</th><th>Evidence</th></tr></thead><tbody></tbody></table>
+  <p class="note" id="scoring"></p>
+ </div>
+</div>
+<script>
+const D = /*__DATA__*/null;
+const E = Object.fromEntries(D.entities.map(e=>[e.id,e]));
+const V = Object.fromEntries(D.evidence.map(e=>[e.id,e]));
+const L = Object.fromEntries(D.links.map(l=>[l.id,l]));
+const typeColor = {Variant:'--variant',GeneProductState:'--protein',MolecularProcess:'--molecular',MolecularEntity:'--molecular',CellularPhenotype:'--cell',Phenotype:'--pheno',Disease:'--disease',Intervention:'--drug'};
+const typeName = {Variant:'Variant',GeneProductState:'Gene product state',MolecularProcess:'Molecular process',MolecularEntity:'Molecular entity',CellularPhenotype:'Cellular phenotype',Phenotype:'Phenotype',Disease:'Disease',Intervention:'Intervention'};
+const kindColor = {mechanism:'--mech',modifier:'--mod',drug:'--drugedge'};
+const NW=158,NH=50, X=l=>24+l*198, Y=r=>60+(r+0.85)*98;
+const svg=document.getElementById('g'), NS='http://www.w3.org/2000/svg';
+const el=(t,a={},p=svg)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);p.appendChild(n);return n};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const inhib=p=>/inhibit|repress|lower/.test(p);
+const main=new Set(D.chain.main_path);
+let sel=null;
+
+function draw(){
+ svg.innerHTML='';
+ const defs=el('defs');
+ for(const k of ['mech','mod','drugedge','sel']){
+  const m=el('marker',{id:'a-'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);
+  el('path',{d:'M0,0L10,5L0,10z',fill:css('--'+k)},m);
+  const b=el('marker',{id:'b-'+k,viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:8,markerHeight:8,orient:'auto'},defs);
+  el('path',{d:'M8,0L8,10',stroke:css('--'+k),'stroke-width':3},b);
+ }
+ ['Variant','Protein','Molecular','Cellular','Phenotype','Disease'].forEach((h,i)=>{const t=el('text',{x:X(i)+NW/2,y:22,'text-anchor':'middle',class:'colhead'});t.textContent=h});
+ const show=Object.fromEntries([...document.querySelectorAll('[data-k]')].map(c=>[c.dataset.k,c.checked]));
+ const mo=document.getElementById('mainonly').checked;
+ const vis=l=>show[l.kind]&&(!mo||main.has(l.id));
+ const visNodes=new Set();D.links.filter(vis).forEach(l=>{visNodes.add(l.s);visNodes.add(l.o)});
+ const eg=el('g');
+ for(const l of D.links){ if(!vis(l))continue;
+  const a=E[l.s],b=E[l.o];
+  let x1=X(a.lvl)+NW/2,y1=Y(a.lane)+NH/2,x2=X(b.lvl)+NW/2,y2=Y(b.lane)+NH/2;
+  // anchor on box edges
+  const clip=(x,y,tx,ty)=>{const dx=tx-x,dy=ty-y;const s=Math.min(Math.abs((NW/2+4)/(dx||1e-9)),Math.abs((NH/2+4)/(dy||1e-9)));return [x+dx*s,y+dy*s]};
+  [x1,y1]=clip(x1,y1,x2,y2);[x2,y2]=clip(x2,y2,x1,y1);
+  const mx=(x1+x2)/2,my=(y1+y2)/2, bend=(a.lane!==b.lane&&a.lvl!==b.lvl)?0:(a.lvl===b.lvl?0:0);
+  const d=`M${x1},${y1}L${x2},${y2}`;
+  const g=el('g',{class:'edge'+(sel&&sel.id===l.id?' selected':''),'data-id':l.id},eg);
+  const k=kindColor[l.kind].slice(2), mk=(sel&&sel.id===l.id)?'sel':k;
+  el('path',{class:'vis',d,stroke:css(sel&&sel.id===l.id?'--sel':kindColor[l.kind]),'stroke-width':1+l.score*3.2,
+   'stroke-dasharray':l.status==='contested'?'6 5':(l.cls===3?'2 4':''),'marker-end':`url(#${inhib(l.pred)?'b':'a'}-${mk})`},g);
+  el('path',{class:'hit',d},g);
+  const p=el('g',{class:'pill'},g);
+  el('rect',{x:mx-17,y:my-9,width:34,height:18,rx:9},p);
+  const t=el('text',{x:mx,y:my+3.5,'text-anchor':'middle'},p);t.textContent=l.score.toFixed(2);
+  g.onclick=()=>select('link',l.id);
+ }
+ for(const e of D.entities){ if(!visNodes.has(e.id))continue;
+  const g=el('g',{class:'node'+(sel&&sel.id===e.id?' selected':''),transform:`translate(${X(e.lvl)},${Y(e.lane)})`});
+  const c=css(typeColor[e.type]);
+  el('rect',{width:NW,height:NH,rx:8,fill:`color-mix(in srgb, ${c} 14%, ${css('--panel')})`,stroke:c,'stroke-dasharray':e.drug==='withdrawn'||e.drug==='contested'?'5 4':''},g);
+  const t1=el('text',{x:10,y:20,class:'t1'},g);t1.textContent=e.label;
+  const t2=el('text',{x:10,y:37,class:'t2'},g);t2.textContent=(e.drug&&e.drug!=='approved'?e.drug+' · ':'')+e.sub;
+  g.onclick=()=>select('node',e.id);
+ }
+ if(sel){ // dim unrelated
+  const rel=new Set();
+  if(sel.t==='link'){rel.add(sel.id);rel.add(L[sel.id].s);rel.add(L[sel.id].o)}
+  else{rel.add(sel.id);D.links.forEach(l=>{if(l.s===sel.id||l.o===sel.id){rel.add(l.id);rel.add(l.s);rel.add(l.o)}})}
+  svg.querySelectorAll('.edge').forEach(n=>{if(!rel.has(n.dataset.id))n.classList.add('dim')});
+  svg.querySelectorAll('.node').forEach((n,i)=>{});
+  D.entities.filter(e=>visNodes.has(e.id)).forEach((e,i)=>{if(!rel.has(e.id))svg.querySelectorAll('.node')[i].classList.add('dim')});
+ }
+}
+
+const pm=id=>`<a href="https://pubmed.ncbi.nlm.nih.gov/${id}/" target="_blank" rel="noopener">PMID ${id}</a>`;
+function evHTML(ids){return ids.map(i=>{const v=V[i];return `<div class="ev"><b>${v.cite}</b> · ${pm(v.pmid)}<br><span class="muted">${v.sys} · panel: ${v.panel}</span><div>${v.finding}</div></div>`}).join('')}
+function linkHTML(l){
+ const a=E[l.s],b=E[l.o];
+ const base={1:0.7,2:0.45,3:0.2}[l.cls];
+ return `<h2>${a.label} → ${b.label}</h2>
+ <div><span class="tag">${l.pred}</span>${l.dir?`<span class="tag">object ${l.dir}</span>`:''}<span class="tag">${l.status}</span><span class="tag">class ${l.cls}</span><span class="tag">${l.kind}</span>${main.has(l.id)?'<span class="tag">main path</span>':''}</div>
+ <div class="muted" style="margin-top:6px">Solved score ${l.score.toFixed(2)}</div><div class="bar"><i style="width:${l.score*100}%"></i></div>
+ <div class="muted">class ${l.cls} base ${base} ${l.ev.length>=2?'+ 0.1 replication ':''}${l.rescue?'+ 0.2 human rescue ':''}${l.status==='contested'?'× 0.5 contested':''}</div>
+ ${l.note?`<p>${l.note}</p>`:''}
+ <h2 style="margin-top:12px">Evidence (${l.ev.length})</h2>${evHTML(l.ev)}`;
+}
+function nodeHTML(e){
+ const io=D.links.filter(l=>l.s===e.id||l.o===e.id);
+ return `<h2>${e.label}</h2><div class="muted">${typeName[e.type]}${e.drug?' · '+e.drug:''}</div><p>${e.sub}</p>
+ <div>${(e.ids||[]).map(i=>`<span class="tag">${i}</span>`).join('')||'<span class="muted">no ontology id yet</span>'}</div>
+ <h2 style="margin-top:12px">Links</h2><table>${io.map(l=>`<tr class="row" data-l="${l.id}"><td>${l.s===e.id?'→ '+E[l.o].label:'← '+E[l.s].label}</td><td>${l.pred}</td><td>${l.score.toFixed(2)}</td></tr>`).join('')}</table>`;
+}
+function intro(){
+ return `<h2>How to read this</h2><p class="muted">Click any box or arrow. Arrows point from cause to effect; a flat bar end means the source lowers or blocks the target. Line width and the number on each arrow are the solved score. Dashed lines are contested (long dash) or class 3 evidence (dots).</p>
+ <p>The main path, variant to disease, scores <b>${D.chain.solved_score.toFixed(2)}</b> at its weakest link. Every main-path step has class 1 evidence and a human rescue: gene therapies that remove the polymer stop the crises.</p>
+ <p class="muted">The weak spots are off the main path: red-cell adhesion (crizanlizumab, whose phase 3 failed), voxelotor (withdrawn 2024) and the L-glutamine redox step, where a trial shows benefit but the mechanism was not measured.</p>`;
+}
+const yearOf=v=>v.year||((String(v.cite||'').match(/\b(1[89]\d\d|20\d\d)\b/)||[])[1])||'';
+function evRows(){
+ let links=D.links, label=null;
+ if(sel&&sel.t==='link'){links=[L[sel.id]];label=E[L[sel.id].s].label+' → '+E[L[sel.id].o].label}
+ else if(sel){links=D.links.filter(l=>l.s===sel.id||l.o===sel.id);label=E[sel.id].label}
+ const rows=[];links.forEach(l=>l.ev.forEach(i=>rows.push({l,v:V[i]})));
+ rows.sort((a,b)=>yearOf(a.v)-yearOf(b.v));
+ document.querySelector('#evtab tbody').innerHTML=rows.map(({l,v})=>`<tr class="row" data-l="${l.id}"><td><b>${yearOf(v)}</b></td><td>${v.cite}<br>${pm(v.pmid)}</td><td>${E[l.s].label} → ${E[l.o].label}</td><td class="muted">${v.sys}</td><td>${v.finding}</td></tr>`).join('');
+ document.getElementById('evfilter').innerHTML=label?`· ${rows.length} rows for <b>${label}</b> · <a href="#" id="evall">show all</a>`:`· all ${rows.length} rows, oldest first`;
+ const a=document.getElementById('evall');if(a)a.onclick=e=>{e.preventDefault();sel=null;document.getElementById('panel').innerHTML=intro();draw();evRows()};
+ document.querySelectorAll('#evtab tr.row').forEach(r=>r.onclick=e=>{if(e.target.tagName!=='A')select('link',r.dataset.l)});
+}
+function select(t,id){
+ sel=(sel&&sel.id===id)?null:{t,id};
+ document.getElementById('panel').innerHTML=!sel?intro():(t==='link'?linkHTML(L[id]):nodeHTML(E[id]));
+ document.querySelectorAll('#panel tr.row').forEach(r=>r.onclick=()=>select('link',r.dataset.l));
+ draw();evRows();
+}
+function steps(){
+ const order=['mechanism','modifier','drug'];
+ const rows=[...D.links].sort((a,b)=>(order.indexOf(a.kind)-order.indexOf(b.kind))||(main.has(b.id)-main.has(a.id)));
+ document.querySelector('#steps tbody').innerHTML=rows.map(l=>`<tr class="row" data-l="${l.id}"><td><b>${E[l.s].label}</b> → ${E[l.o].label}</td><td>${l.pred}${l.dir?' ('+l.dir+')':''}</td><td>${l.status}</td><td>${l.cls}</td><td>${l.rescue?'yes':''}</td><td style="min-width:90px">${l.score.toFixed(2)}<div class="bar" style="margin:2px 0"><i style="width:${l.score*100}%"></i></div></td><td>${l.ev.map(i=>pm(V[i].pmid)).join(', ')}</td></tr>`).join('');
+ document.querySelectorAll('#steps tr.row').forEach(r=>r.onclick=e=>{if(e.target.tagName!=='A'){select('link',r.dataset.l);window.scrollTo({top:0,behavior:'smooth'})}});
+ document.getElementById('scoring').textContent='Scoring: '+D.scoring+' Draft rule, to be replaced by the computed support score in the design doc.';
+}
+function kpis(){
+ const k=[[D.chain.solved_score.toFixed(2),'chain solved score'],[D.entities.length,'entities'],[D.links.length,'causal links'],[D.evidence.length,'evidence papers'],[D.entities.filter(e=>e.drug==='approved').length,'approved therapies']];
+ document.getElementById('kpis').innerHTML=k.map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join('');
+ const lg=[['Variant','--variant'],['Gene product','--protein'],['Molecular','--molecular'],['Cellular','--cell'],['Phenotype','--pheno'],['Disease','--disease'],['Intervention','--drug']];
+ document.getElementById('legend').innerHTML=lg.map(([n,v])=>`<span><i class="sw" style="background:var(${v})"></i>${n}</span>`).join('')+'<span>→ causes / raises</span><span>⊣ lowers / blocks</span><span>- - contested</span><span>··· class 3</span>';
+}
+document.querySelectorAll('.controls input').forEach(c=>c.onchange=draw);
+document.getElementById('theme').onclick=()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';draw()};
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+kpis();steps();evRows();document.getElementById('panel').innerHTML=intro();draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,433 @@
+{
+ "note": "Overlay from the 2026-12-01 calibration pass; merged by score.load(); kg.json untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "36449413",
+   "cite": "van Dyck 2023, N Engl J Med (CLARITY-AD)",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "lecanemab vs placebo, 18 months",
+   "system": {
+    "species": "human",
+    "model": "1,795 participants with early Alzheimer disease",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "CDR-SB decline, amyloid PET",
+   "agrees": true,
+   "summary": "Clearing amyloid slowed decline moderately, by 0.45 CDR-SB points over 18 months.",
+   "source_text": "abstract",
+   "quote": "Lecanemab reduced markers of amyloid in early Alzheimer's disease and resulted in moderately less decline on measures of cognition and function than placebo at 18 months but was associated with adverse events.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass",
+   "directness": "direct"
+  },
+  {
+   "id": "evA2",
+   "pmid": "37459141",
+   "cite": "Sims 2023, JAMA (TRAILBLAZER-ALZ 2)",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "donanemab vs placebo, 76 weeks",
+   "system": {
+    "species": "human",
+    "model": "1,736 participants with early symptomatic Alzheimer disease",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "iADRS and CDR-SB change, amyloid PET",
+   "agrees": true,
+   "summary": "A second amyloid-clearing antibody also slowed clinical progression, by about a third on iADRS.",
+   "source_text": "abstract",
+   "quote": "Of the 24 gated outcomes, 23 were statistically significant.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass",
+   "directness": "direct"
+  },
+  {
+   "id": "evA3",
+   "pmid": "16369530",
+   "cite": "Rovelet-Lecrux 2006, Nat Genet",
+   "year": "2006",
+   "design": "human_genetics",
+   "perturbation": "APP locus duplication on chromosome 21",
+   "system": {
+    "species": "human",
+    "model": "five families with early-onset Alzheimer disease",
+    "cell_type": "patient families, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "amyloid deposits, dominant early-onset AD",
+   "agrees": true,
+   "summary": "An extra copy of APP alone, with no coding change, causes amyloid deposition and dominant early-onset Alzheimer disease.",
+   "source_text": "abstract",
+   "quote": "Duplication of the APP locus, resulting in accumulation of amyloid-beta peptides, causes ADEOAD with CAA.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "39496485",
+   "cite": "Shimohama 2024, J Neurosci",
+   "year": "2024",
+   "design": "model_genetic",
+   "perturbation": "A673T (Icelandic) protective variant knocked into App knock-in mice",
+   "system": {
+    "species": "mouse",
+    "model": "AppG-F-A673T knock-in mice",
+    "cell_type": "mouse brain, cell type not specified at abstract level",
+    "cell_type_ids": []
+   },
+   "readout": "amyloid plaque burden",
+   "agrees": true,
+   "summary": "The protective APP variant lowers amyloid pathology in vivo, the mirror image of the duplication result.",
+   "source_text": "title",
+   "quote": "The Icelandic Mutation (APP-A673T) Is Protective against Amyloid Pathology In Vivo.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  }
+ ],
+ "attach": {
+  "e5": [
+   "evA1",
+   "evA2"
+  ],
+  "e4": [
+   "evA3",
+   "evA4"
+  ],
+  "e3": [
+   "evA3"
+  ]
+ },
+ "perturbed": {
+  "ev1": "n_v",
+  "ev2": "n_v",
+  "ev3": "n_v",
+  "ev4": "n_v",
+  "ev5": "n_v",
+  "ev6": "n_lys",
+  "ev7": "n_lip",
+  "ev8": "n_lip",
+  "evA1": "n_ab",
+  "evA2": "n_ab",
+  "evA3": "n_ab",
+  "evA4": "n_ab"
+ },
+ "label2": {
+  "n_v": [
+   "APOE \u03b54 allele C112R (p.Cys130Arg; rs429358), homozygous \u03b54/\u03b54",
+   "\u03b54 = rs429358-C with rs7412-C \u00b7 cell models are \u03b54/\u03b54; human cohorts mix \u03b53/\u03b54 and \u03b54/\u03b54"
+  ],
+  "n_ad": [
+   null,
+   "ICD10 G30.1 \u00b7 OMIM 104310"
+  ],
+  "n_appdup": [
+   "APP locus duplication (three copies, gene dosage), heterozygous",
+   "0.7 Mb duplication containing APP and no other gene"
+  ],
+  "n_appmis": [
+   "APP Swedish KM670/671NL (p.Lys595Asn/Met596Leu in APP695) and London V717I, heterozygous",
+   "two numbering conventions: codons 670/671 of APP770 are 595/596 of APP695"
+  ],
+  "n_psen1": [
+   "PSEN1 missense variants (e.g. p.Thr147Ile, p.Ser390Ile), heterozygous",
+   "catalytic core of gamma-secretase; over 300 variants reported"
+  ],
+  "n_psen2": [
+   "PSEN2 N141I (p.Asn141Ile), heterozygous",
+   "the Volga German variant; PSEN2 was first reported as STM2"
+  ],
+  "n_a673t": [
+   "APP A673T (p.Ala673Thr; rs63750847), heterozygous, protective",
+   "adjacent to the beta-secretase site; about 40% less amyloidogenic peptide"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0004975",
+  "ICD10": "G30",
+  "OMIM": "104300",
+  "Orphanet": "238616",
+  "by_hand": [
+   "OMIM"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; MONDO:0004975 carries no OMIM xref, so OMIM 104300 (Alzheimer disease) was filled in by hand",
+  "note": "G30 covers both G30.0 early onset (the dominant forms) and G30.1 late onset (the APOE4 arms)"
+ },
+ "interventions": [
+  {
+   "id": "t_lec",
+   "label": "Lecanemab (anti-Abeta antibody)",
+   "modality": "antibody",
+   "acts_on": "n_ab",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2023",
+   "note": "clears amyloid; slows decline by about a quarter, does not stop it",
+   "evidence": [
+    "evA1"
+   ]
+  },
+  {
+   "id": "t_don",
+   "label": "Donanemab (anti-Abeta antibody)",
+   "modality": "antibody",
+   "acts_on": "n_ab",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2024",
+   "note": "clears plaque; slows progression, does not reverse it",
+   "evidence": [
+    "evA2"
+   ]
+  }
+ ],
+ "effect": {
+  "evA1": "attenuates",
+  "evA2": "attenuates"
+ },
+ "disease_label": "Genetic Alzheimer disease (APOE4, APP, PSEN1/2)",
+ "node_context": {
+  "n_v": {
+   "rsid": "rs429358",
+   "allele_freq": "15.8% of chromosomes in the general population (C allele, 23566 alleles seen)",
+   "allele_freq_pct": 15.8091,
+   "allele_freq_short": "15.8% in the population",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "association,drug-response,risk-factor,protective,uncertain-significance,pathogenic,not-provided,conflicting-interpretations-of-pathogenicity,pathogenic-established-risk-allele,other,likely-pathogenic",
+   "gene": "APOE",
+   "frequency_note_by_hand": false,
+   "frequency": "About 15.8% of chromosomes worldwide carry the e4 allele (rs429358 C); roughly 14% in Europeans, higher in West Africa, lower in East Asia. One e4 copy raises AD risk about 3.5-fold in White and 4.5-fold in East Asian people, but only about 2-fold in Black and Hispanic people.",
+   "frequency_source": "allele frequency: gnomAD genomes via NCBI dbSNP esummary, 2026-12-01; risk by ancestry: Belloy 2023, JAMA Neurol (PMID 37930705), abstract",
+   "frequency_evidence": [
+    {
+     "pmid": "37930705",
+     "cite": "Belloy 2023, JAMA Neurol",
+     "quote": "Odds ratios for APOE*34 and AD risk attenuated following East Asian (OR, 4.54; 95% CI, 3.99-5.17),White (OR, 3.46; 95% CI, 3.27-3.65), Black (OR, 2.18; 95% CI, 1.90-2.49) and Hispanic (OR, 1.90; 95% CI, 1.65-2.18) individuals."
+    }
+   ],
+   "frequency_unsourced": "The per-population allele frequencies (14% in Europeans, higher in Africa, lower in East Asia) are from knowledge; gnomAD and Ensembl are blocked from this container, so only the global figure is sourced.",
+   "variant_detail": {
+    "statement": "The e4 allele is the rs429358 C allele on an rs7412-C background; C112R in the mature protein and p.Cys130Arg with the signal peptide are the same change. Zygosity in this graph is mixed and the two are not equivalent: the iPSC and isogenic cell evidence (TCW 2022, Lee 2023, Blanchard 2022, Hellen 2025, Akay 2026) is e4/e4 homozygous, while the human cohort evidence (Corder 1993, Montagne 2020, Reas 2024, Steward 2023/2026, Operto 2018/2019) pools e3/e4 heterozygotes with e4/e4 homozygotes. Homozygotes are close to fully penetrant for AD biology with onset about 65, which is why they are now argued to be a genetic form of AD in their own right, whereas one copy raises risk about 2 to 4.5-fold depending on ancestry.",
+    "zygosity": "homozygous e4/e4 in the cell models; e3/e4 or e4/e4 in the human cohorts",
+    "homozygote_frequency": "about 2 to 2.5% of the population, the Hardy-Weinberg expectation from a 14 to 16% allele frequency (0.14^2 = 2.0%, 0.158^2 = 2.5%); derived here, not taken from a paper",
+    "homozygote_frequency_derived": true,
+    "evidence": [
+     {
+      "pmid": "42771289",
+      "cite": "Mol Biol Rep 2026, numbering discrepancy case report",
+      "quote": "Subsequent review demonstrated that p.Cys130Arg and Cys112Arg represent equivalent annotations of the same rs429358 allele."
+     },
+     {
+      "pmid": "42771289",
+      "cite": "Mol Biol Rep 2026",
+      "quote": "This annotation corresponds to the APOE \u03b54-defining rs429358 variant, commonly reported as Cys112Arg in the mature protein sequence."
+     },
+     {
+      "pmid": "21958003",
+      "cite": "Garatachea/Cervantes 2011, Rejuvenation Res",
+      "quote": "they result from three of the four haplotypes expected by the combinations of the alleles of the two single-nucleotide polymorphisms rs429358 and rs7412"
+     },
+     {
+      "pmid": "38710950",
+      "cite": "Fortea 2024, Nat Med",
+      "quote": "almost all APOE4 homozygotes exhibited AD pathology and had significantly higher levels of AD biomarkers from age 55 compared to APOE3 homozygotes"
+     },
+     {
+      "pmid": "38710950",
+      "cite": "Fortea 2024, Nat Med",
+      "quote": "The predictability of symptom onset and the sequence of biomarker changes in APOE4 homozygotes mirrored those in autosomal dominant AD and Down syndrome."
+     },
+     {
+      "pmid": "37930705",
+      "cite": "Belloy 2023, JAMA Neurol",
+      "quote": "Odds ratios for APOE*34 and AD risk attenuated following East Asian (OR, 4.54; 95% CI, 3.99-5.17),White (OR, 3.46; 95% CI, 3.27-3.65), Black (OR, 2.18; 95% CI, 1.90-2.49) and Hispanic (OR, 1.90; 95% CI, 1.65-2.18) individuals."
+     }
+    ]
+   }
+  },
+  "n_appdup": {
+   "frequency_note_by_hand": false,
+   "frequency": "Rare. Found in 1 of 10 Dutch multigenerational early-onset AD families and 1 of 65 familial cases, explaining under 2% of familial non-autosomal-dominant AD, and in 1 of 129 sporadic early-onset cases in the French series.",
+   "frequency_source": "Sleegers 2006, Brain (PMID 16921174) and Lanoiselee 2017, PLoS Med (PMID 28350801), abstracts",
+   "frequency_evidence": [
+    {
+     "pmid": "16921174",
+     "cite": "Sleegers 2006, Brain",
+     "quote": "This indicated that APP locus duplications explained <2% of familial, non-autosomal dominant Alzheimer's disease and are an infrequent cause of de novo mutation."
+    },
+    {
+     "pmid": "28350801",
+     "cite": "Lanoiselee 2017, PLoS Med",
+     "quote": "Of the 129 sporadic cases screened, 17 carried a PSEN1 mutation and 1 carried an APP duplication (13%)."
+    },
+    {
+     "pmid": "16369530",
+     "cite": "Rovelet-Lecrux 2006, Nat Genet",
+     "quote": "Duplication of the APP locus, resulting in accumulation of amyloid-beta peptides, causes ADEOAD with CAA."
+    }
+   ],
+   "variant_detail": {
+    "statement": "A heterozygous duplication of the APP locus, with no coding change; the duplicated region contains APP alone.",
+    "zygosity": "heterozygous (autosomal dominant)",
+    "evidence": [
+     {
+      "pmid": "16921174",
+      "cite": "Sleegers 2006, Brain",
+      "quote": "The duplicated genomic region included no other genes than APP and extended maximally over 0.7 Mb."
+     }
+    ]
+   }
+  },
+  "n_appmis": {
+   "frequency_note_by_hand": false,
+   "frequency": "APP mutations were found in 5 of 34 (15%) autosomal dominant early-onset AD families in the French population-based series; autosomal dominant early-onset AD itself has a prevalence of 5.3 per 100,000 persons at risk.",
+   "frequency_source": "Campion 1999, Am J Hum Genet (PMID 10441572), abstract",
+   "frequency_evidence": [
+    {
+     "pmid": "10441572",
+     "cite": "Campion 1999, Am J Hum Genet",
+     "quote": "APP mutations, including a novel mutation located at codon 715, were identified in 5 (15%) of the families."
+    },
+    {
+     "pmid": "10441572",
+     "cite": "Campion 1999, Am J Hum Genet",
+     "quote": "we calculated that the EOAD and ADEOAD prevalences per 100,000 persons at risk were 41.2 and 5.3, respectively"
+    }
+   ],
+   "variant_detail": {
+    "statement": "Both numbering conventions appear in the literature for the Swedish variant: codons 670 and 671 of the APP770 transcript are residues 595 and 596 of APP695. The London variant is the Val-to-Ile substitution at codon 717.",
+    "zygosity": "heterozygous (autosomal dominant)",
+    "evidence": [
+     {
+      "pmid": "1302033",
+      "cite": "Mullan 1992, Nat Genet",
+      "quote": "We have identified a double mutation at codons 670 and 671 (APP 770 transcript) in exon 16"
+     },
+     {
+      "pmid": "1465129",
+      "cite": "Citron 1992, Nature",
+      "quote": "a double mutation (Lys to Asn at residue 595 plus Met to Leu at position 596) found in a Swedish FAD family"
+     },
+     {
+      "pmid": "1671712",
+      "cite": "Goate 1991, Nature",
+      "quote": "This mutation causes an amino-acid substitution (Val----Ile) close to the carbo"
+     }
+    ]
+   }
+  },
+  "n_psen1": {
+   "frequency_note_by_hand": false,
+   "frequency": "The commonest dominant cause: 16 distinct PSEN1 variants in 19 of 34 (56%) autosomal dominant early-onset AD families, and PSEN1 plus APP together account for 71% of such families. PSEN1 variants were also found in 17 of 129 sporadic early-onset cases, de novo in every case testable.",
+   "frequency_source": "Campion 1999, Am J Hum Genet (PMID 10441572) and Lanoiselee 2017, PLoS Med (PMID 28350801), abstracts",
+   "frequency_evidence": [
+    {
+     "pmid": "10441572",
+     "cite": "Campion 1999, Am J Hum Genet",
+     "quote": "In 19 (56%) of these families, we identified 16 distinct PSEN1 missense mutations"
+    },
+    {
+     "pmid": "10441572",
+     "cite": "Campion 1999, Am J Hum Genet",
+     "quote": "we calculated that the EOAD and ADEOAD prevalences per 100,000 persons at risk were 41.2 and 5.3, respectively"
+    },
+    {
+     "pmid": "28350801",
+     "cite": "Lanoiselee 2017, PLoS Med",
+     "quote": "Of the 129 sporadic cases screened, 17 carried a PSEN1 mutation and 1 carried an APP duplication (13%)."
+    }
+   ],
+   "variant_detail": {
+    "statement": "Heterozygous missense variants in the gamma-secretase catalytic subunit; the examples are four of the variants reported in the French population-based series.",
+    "zygosity": "heterozygous (autosomal dominant)",
+    "evidence": [
+     {
+      "pmid": "10441572",
+      "cite": "Campion 1999, Am J Hum Genet",
+      "quote": "including 4 (Thr147Ile, Trp165Cys, Leu173Trp, and Ser390Ile) not reported elsewhere"
+     }
+    ]
+   }
+  },
+  "n_psen2": {
+   "frequency_note_by_hand": false,
+   "frequency": "The rarest of the three dominant genes: no PSEN2 variant was found in the 34-family French population-based series, and the 2012-2016 update of that series, now 170 families, added just one previously unreported PSEN2 variant.",
+   "frequency_source": "Campion 1999, Am J Hum Genet (PMID 10441572) and Lanoiselee 2017, PLoS Med (PMID 28350801), abstracts",
+   "frequency_evidence": [
+    {
+     "pmid": "10441572",
+     "cite": "Campion 1999, Am J Hum Genet",
+     "quote": "we calculated that the EOAD and ADEOAD prevalences per 100,000 persons at risk were 41.2 and 5.3, respectively"
+    },
+    {
+     "pmid": "28350801",
+     "cite": "Lanoiselee 2017, PLoS Med",
+     "quote": "Of the 129 sporadic cases screened, 17 carried a PSEN1 mutation and 1 carried an APP duplication (13%)."
+    }
+   ],
+   "frequency_unsourced": "Later onset and incomplete penetrance for PSEN2 are from knowledge, not from a cited abstract.",
+   "variant_detail": {
+    "statement": "The founder variant of the Volga German kindreds, an asparagine-to-isoleucine substitution at residue 141 of PSEN2, first reported under the gene name STM2.",
+    "zygosity": "heterozygous (autosomal dominant, incomplete penetrance)",
+    "evidence": [
+     {
+      "pmid": "7638622",
+      "cite": "Levy-Lahad 1995, Science",
+      "quote": "A point mutation in STM2, resulting in the substitution of an isoleucine for an asparagine (N141l), was identified in affected people from Volga German AD kindreds."
+     }
+    ]
+   }
+  },
+  "n_a673t": {
+   "rsid": "rs63750847",
+   "allele_freq": "0.0288% of chromosomes in the general population (T allele, 43 alleles seen)",
+   "allele_freq_pct": 0.02882,
+   "allele_freq_short": "0.0288% in the population",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "benign,protective,not-provided",
+   "gene": "APP",
+   "frequency_note_by_hand": false,
+   "frequency": "Rare and population-specific: about 0.0288% of chromosomes globally in dbSNP, discovered in whole-genome sequence from 1,795 Icelanders, where it is enriched relative to most populations.",
+   "frequency_source": "allele frequency: NCBI dbSNP esummary, 2026-12-01; discovery cohort: Jonsson 2012, Nature (PMID 22801501), abstract",
+   "frequency_evidence": [
+    {
+     "pmid": "22801501",
+     "cite": "Jonsson 2012, Nature",
+     "quote": "we studied coding variants in APP in a set of whole-genome sequence data from 1,795 Icelanders"
+    }
+   ],
+   "variant_detail": {
+    "statement": "A protective heterozygous substitution immediately adjacent to the beta-secretase cleavage site in APP.",
+    "zygosity": "heterozygous (carriers are protected, not phenotype-free)",
+    "evidence": [
+     {
+      "pmid": "22801501",
+      "cite": "Jonsson 2012, Nature",
+      "quote": "This substitution is adjacent to the aspartyl protease \u03b2-site in APP"
+     }
+    ]
+   }
+  }
+ },
+ "frequency_method": "2026-12-01: variant-node frequencies sourced from abstracts with verbatim quotes (frequency_evidence) plus dbSNP global allele frequencies. gnomAD and Ensembl are blocked from this container, so per-population allele frequencies could not be looked up; whatever remains from knowledge is named in frequency_unsourced.",
+ "causal_class": {
+  "n_v": "risk_allele",
+  "n_appdup": "mendelian",
+  "n_appmis": "mendelian",
+  "n_psen1": "mendelian",
+  "n_psen2": "mendelian",
+  "n_a673t": "modifier"
+ },
+ "relabel": {
+  "n_v": "APOE \u03b54 allele C112R (p.Cys130Arg; rs429358), homozygous \u03b54/\u03b54",
+  "n_appdup": "APP locus duplication (three copies, gene dosage), heterozygous",
+  "n_appmis": "APP Swedish KM670/671NL (p.Lys595Asn/Met596Leu in APP695) and London V717I, heterozygous",
+  "n_psen1": "PSEN1 missense variants (e.g. p.Thr147Ile, p.Ser390Ile), heterozygous",
+  "n_psen2": "PSEN2 N141I (p.Asn141Ile), heterozygous",
+  "n_a673t": "APP A673T (p.Ala673Thr; rs63750847), heterozygous, protective"
+ },
+ "variant_label_format": "2026-12-01: variant nodes follow the a1at format (gene, allele name, both protein numberings, rsID where one allele dominates, zygosity). Claims are sourced in node_context.<node>.variant_detail.evidence with verbatim abstract quotes; anything derived rather than cited is flagged."
+}

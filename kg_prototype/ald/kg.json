@@ -1,0 +1,2001 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0010247",
+  "label": "X-linked cerebral adrenoleukodystrophy",
+  "inheritance": "XL",
+  "chain_id": "CALD-1",
+  "note": "Main chain curated through the cerebral form: ABCD1 -> ALDP transport -> peroxisomal beta-oxidation -> VLCFA -> mitochondrial/redox failure -> microglial death -> inflammatory demyelination. Adrenal insufficiency and adrenomyeloneuropathy are different phenotypes of the same gene and are not curated here."
+ },
+ "build": {
+  "started": "2026-12-01T19:40:20Z",
+  "finished": "2026-12-01T20:28:00Z",
+  "minutes": 37.0,
+  "note": "Gene ABCD1. Both approved therapies act on the same node, the brain myeloid compartment (microglia and perivascular macrophages), by replacing it with ALDP-competent donor or gene-corrected cells. Two passes: 15.5 min for the first build (19:40-19:56) and 21.5 min for a follow-up (20:05-20:28), 37.0 min in all. The follow-up added 9 further papers (11 evidence items) to the two thin steps (n_mito -> n_mg and n_inflam -> n_cald) and two further human corrective items for the barrier state, so the microglial route no longer loses the best-path tiebreak when any single paper is dropped."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "ABCD1 loss-of-function variants (>900 reported)",
+   "xref": [
+    "HGNC:61",
+    "OMIM:300371"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "note": "X-linked; same variant can give cerebral ALD or adrenomyeloneuropathy in the same family"
+   }
+  },
+  {
+   "id": "n_aldp",
+   "kind": "protein",
+   "label": "ALDP peroxisomal VLCFA-CoA transport activity",
+   "xref": [
+    "UniProt:P33897",
+    "HGNC:61"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "organelle": "peroxisomal membrane",
+    "note": "ubiquitously expressed, so not cell-specific"
+   }
+  },
+  {
+   "id": "n_box",
+   "kind": "process",
+   "label": "Peroxisomal beta-oxidation of very-long-chain acyl-CoA",
+   "xref": [
+    "GO:0001561",
+    "GO:0005777"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "organelle": "peroxisome",
+    "note": "ubiquitous peroxisomal pathway"
+   }
+  },
+  {
+   "id": "n_vlcfa",
+   "kind": "metabolite",
+   "label": "Very-long-chain fatty acids (C26:0, C26:0-lysoPC) in tissue and plasma",
+   "xref": [
+    "CHEBI:31013",
+    "CHEBI:139048"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "oligodendrocyte, microglial cell, astrocyte, perivascular macrophage",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000129",
+     "CL:0000127",
+     "CL:0000881"
+    ],
+    "tissue": "cerebral white matter, plasma, adrenal cortex"
+   }
+  },
+  {
+   "id": "n_mito",
+   "kind": "organelle",
+   "label": "Mitochondrial oxidative phosphorylation and redox homeostasis in VLCFA-loaded glia",
+   "xref": [
+    "GO:0005739",
+    "GO:0006119"
+   ],
+   "scale": "organelle",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "oligodendrocyte, astrocyte, microglial cell, skin fibroblast",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000127",
+     "CL:0000129",
+     "CL:0002620"
+    ],
+    "note": "oxidative damage to proteins and mtDNA precedes overt pathology"
+   }
+  },
+  {
+   "id": "n_mg",
+   "kind": "cell",
+   "label": "Microglial death and perilesional microglial loss, with activation at the lesion rim",
+   "xref": [
+    "CL:0000129",
+    "CL:0000881"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "microglial cell, perivascular macrophage",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000881"
+    ],
+    "tissue": "perilesional cerebral white matter"
+   }
+  },
+  {
+   "id": "n_od",
+   "kind": "cell",
+   "label": "Oligodendrocyte injury, apoptosis and loss",
+   "xref": [
+    "CL:0000128"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ],
+    "tissue": "cerebral white matter"
+   }
+  },
+  {
+   "id": "n_bbb",
+   "kind": "tissue",
+   "label": "Blood-brain barrier integrity in the advancing lesion",
+   "xref": [
+    "UBERON:0000120"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "cerebral cortex endothelial cell, brain pericyte",
+    "cell_type_ids": [
+     "CL:1001602",
+     "CL:2000043"
+    ],
+    "note": "seen as the gadolinium-enhancing garland ring on MRI"
+   }
+  },
+  {
+   "id": "n_inflam",
+   "kind": "process",
+   "label": "Inflammatory demyelination with perivascular lymphocyte and macrophage infiltration",
+   "xref": [
+    "GO:0006954",
+    "HP:0007305"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "lymphocyte, macrophage, microglial cell",
+    "cell_type_ids": [
+     "CL:0000542",
+     "CL:0000235",
+     "CL:0000129"
+    ],
+    "tissue": "cerebral white matter"
+   }
+  },
+  {
+   "id": "n_cald",
+   "kind": "phenotype",
+   "label": "Progressive cerebral white-matter lesion with loss of neurologic function",
+   "xref": [
+    "HP:0002352",
+    "HP:0002353"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": [],
+    "note": "lesion-level phenotype, scored by the Loes MRI severity score"
+   }
+  },
+  {
+   "id": "n_ald",
+   "kind": "disease",
+   "label": "X-linked cerebral adrenoleukodystrophy",
+   "xref": [
+    "MONDO:0010247"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_aldp",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev_mosser",
+    "ev_watkins",
+    "ev_kemp96",
+    "ev_chen"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_aldp",
+   "target": "n_box",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": true,
+   "status": "established",
+   "evidence": [
+    "ev_wiesinger_a",
+    "ev_kawaguchi",
+    "ev_wiesinger_b",
+    "ev_lu_a"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_box",
+   "target": "n_vlcfa",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_lu_b",
+    "ev_raas_a",
+    "ev_theda_a",
+    "ev_jaspers",
+    "ev_wiesinger_b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_vlcfa",
+   "target": "n_mito",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_lopez",
+    "ev_kruska",
+    "ev_zhou_a",
+    "ev_fourcade",
+    "ev_marten",
+    "ev_oezen"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_mito",
+   "target": "n_mg",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_ranea",
+    "ev_singh",
+    "ev_bergner_a",
+    "ev_eichler08_a",
+    "ev_eichler08_b",
+    "ev_raas_b",
+    "ev_martinovic_d",
+    "ev_gong",
+    "ev_weinhofer",
+    "ev_tawbeh"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5b",
+   "source": "n_mito",
+   "target": "n_od",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_zhou_b",
+    "ev_martinovic_a",
+    "ev_strachan_a",
+    "ev_schluter"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_mg",
+   "target": "n_bbb",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_hashemi_a",
+    "ev_thibert_a"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6b",
+   "source": "n_mg",
+   "target": "n_inflam",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_bergner_b",
+    "ev_eichler08_c"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_bbb",
+   "target": "n_inflam",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev_hashemi_b",
+    "ev_theda_b",
+    "ev_lundcsf",
+    "ev_mcguinness"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7b",
+   "source": "n_od",
+   "target": "n_cald",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev_feigenbaum_a",
+    "ev_strachan_b",
+    "ev_martinovic_b",
+    "ev_yska_a"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_inflam",
+   "target": "n_cald",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_feigenbaum_b",
+    "ev_peters_b",
+    "ev_gupta",
+    "ev_shapiro_demy",
+    "ev_yska_b",
+    "ev_matsukawa_arrest",
+    "ev_lund20_prog",
+    "ev_golse",
+    "ev_nexus",
+    "ev_advance",
+    "ev_mallack_arrested"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_cald",
+   "target": "n_ald",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev_yska_b",
+    "ev_peters_b"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_hsct",
+   "label": "Allogeneic haematopoietic stem cell transplantation",
+   "modality": "cell_therapy",
+   "acts_on": "n_mg",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "standard of care since the 1980s (no licensed product; Chinese expert consensus 2023, PMID 38527499)",
+   "note": "donor-derived cells engraft as microglia-like cells and perivascular macrophages that carry functional ALDP; it arrests lesion progression and resolves barrier disruption, it does not restore lost myelin",
+   "evidence": [
+    "ev_shapiro_demy",
+    "ev_shapiro_vlcfa",
+    "ev_miller",
+    "ev_peters_a",
+    "ev_orchard",
+    "ev_lauer",
+    "ev_lund26",
+    "ev_morita_a",
+    "ev_morita_b",
+    "ev_matsukawa_gd",
+    "ev_lund20_gd"
+   ]
+  },
+  {
+   "id": "t_elicel",
+   "label": "Elivaldogene autotemcel (Skysona, eli-cel)",
+   "modality": "gene_addition",
+   "acts_on": "n_mg",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2022; EMA 2021 (conditional)",
+   "note": "autologous CD34+ cells transduced with the Lenti-D vector carrying ABCD1 cDNA; same microglial-replacement mechanism as allogeneic HCT, without a donor",
+   "evidence": [
+    "ev_eichler17",
+    "ev_eichler24",
+    "ev_lauer",
+    "ev_lund26"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev_mosser",
+   "pmid": "8441467",
+   "cite": "Mosser 1993 Nature",
+   "year": "1993",
+   "design": "human_genetics",
+   "perturbation": "85 unrelated ALD patients screened for deletions at the candidate locus; familial segregation",
+   "system": {
+    "species": "human",
+    "model": "85 patients with adrenoleukodystrophy and their families",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "deletion of the candidate gene, co-segregation with disease",
+   "agrees": true,
+   "summary": "Positional cloning identifies the ALD gene as a partially deleted ABC-transporter gene that segregates with disease in families.",
+   "source_text": "abstract",
+   "quote": "In familial cases, the deletions segregated with the disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_watkins",
+   "pmid": "7668254",
+   "cite": "Watkins 1995 Am J Hum Genet",
+   "year": "1995",
+   "design": "human_genetics",
+   "perturbation": "ALDP immunofluorescence in fibroblasts of 35 genotyped ALD patients vs controls",
+   "system": {
+    "species": "human",
+    "model": "skin fibroblasts from 35 ALD patients, 7 controls and 8 non-ALD patients",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "ALDP immunoreactivity and subcellular distribution",
+   "agrees": true,
+   "summary": "Most ALD patients have no detectable ALDP, and every deletion or frameshift patient lacks the protein.",
+   "source_text": "abstract",
+   "quote": "Patients with either a deletion or frameshift mutation lacked ALDP immunoreactivity, as expected.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_kemp96",
+   "pmid": "8892025",
+   "cite": "Kemp 1996 J Inherit Metab Dis",
+   "year": "1996",
+   "design": "human_genetics",
+   "perturbation": "ALDP expression measured in fibroblasts from 24 male ALD patients from 17 kindreds with defined mutations",
+   "system": {
+    "species": "human",
+    "model": "fibroblasts from 24 male ALD patients in 17 kindreds",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "presence and level of ALDP protein per mutation class",
+   "agrees": true,
+   "summary": "Nonsense, frameshift and C-terminal missense ABCD1 mutations abolish ALDP protein.",
+   "source_text": "abstract",
+   "quote": "We report the absence of ALDP in 12 kindreds carrying nonsense mutations, frame shifts or amino acid substitutions in the carboxy terminus of ALDP, together accounting for 71% of the ALD kindreds.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_chen",
+   "pmid": "35676282",
+   "cite": "Chen 2022 Nat Commun",
+   "year": "2022",
+   "design": "biochemical",
+   "perturbation": "cryo-EM of ABCD1 in apo, substrate-bound and ATP-bound states plus transport assays",
+   "system": {
+    "species": "human",
+    "model": "purified human ABCD1 protein",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "substrate binding site occupancy and transport cycle",
+   "agrees": true,
+   "summary": "ALDP is the transporter that carries very-long-chain acyl-CoA across the peroxisomal membrane, and X-ALD mutations map onto that transport machinery.",
+   "source_text": "abstract",
+   "quote": "Structural analysis combined with biochemical assays illustrates snapshots of ABCD1-mediated substrate transport cycle.",
+   "figure_panel": null,
+   "perturbed_node": "n_aldp"
+  },
+  {
+   "id": "ev_wiesinger_a",
+   "pmid": "23671276",
+   "cite": "Wiesinger 2013 J Biol Chem",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "ABCD1 function blocked with a specific antibody in human fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "primary human X-ALD and Zellweger fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "C26:0-CoA beta-oxidation rate",
+   "agrees": true,
+   "summary": "Blocking ALDP directly reproduces the beta-oxidation defect of X-ALD cells, so the defect is a consequence of transporter dysfunction.",
+   "source_text": "abstract",
+   "quote": "Furthermore, we show that the β-oxidation defect in X-ALD is directly caused by ABCD1 dysfunction as blocking ABCD1 function with a specific antibody reduced β-oxidation to levels observed in X-ALD fibroblasts.",
+   "figure_panel": null,
+   "perturbed_node": "n_aldp"
+  },
+  {
+   "id": "ev_kawaguchi",
+   "pmid": "33500543",
+   "cite": "Kawaguchi 2021 Sci Rep",
+   "year": "2021",
+   "design": "biochemical",
+   "perturbation": "human ABCD1 expressed in yeast, reconstituted into liposomes, thioesterase activity inhibited with pCMB",
+   "system": {
+    "species": "human",
+    "model": "purified ABCD1 in liposomes",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "transport of NBD-labelled VLCFA-CoA into liposomes",
+   "agrees": true,
+   "summary": "ALDP itself moves the VLCFA moiety into the peroxisomal lumen, the step that feeds beta-oxidation.",
+   "source_text": "abstract",
+   "quote": "The results showed that the fatty acid produced from VLCFA-CoA by ABCD1 is transported into liposomes and that ACOT activity is essential during this transport process.",
+   "figure_panel": null,
+   "perturbed_node": "n_aldp"
+  },
+  {
+   "id": "ev_wiesinger_b",
+   "pmid": "23671276",
+   "cite": "Wiesinger 2013 J Biol Chem",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "patient (ABCD1 mutant) vs control fibroblasts compared for acyl-CoA degradation",
+   "system": {
+    "species": "human",
+    "model": "primary human X-ALD and Zellweger fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "degradation of C26:0-CoA and of unesterified C26:0",
+   "agrees": true,
+   "summary": "X-ALD cells degrade VLCFA-CoA as poorly as they degrade free VLCFA.",
+   "source_text": "abstract",
+   "quote": "Our results show that the degradation of C26:0-CoA esters is as severely impaired as degradation of unesterified very long-chain fatty acids in X-ALD and is abolished in Zellweger syndrome.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lu_a",
+   "pmid": "9256488",
+   "cite": "Lu 1997 PNAS",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "gene targeting of mouse Abcd1",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1 knockout mouse",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "VLCFA beta-oxidation rate and tissue VLCFA levels",
+   "agrees": true,
+   "summary": "Deleting the gene lowers VLCFA beta-oxidation.",
+   "source_text": "abstract",
+   "quote": "The X-ALD mouse exhibits reduced beta-oxidation of VLCFAs, resulting in significantly elevated levels of saturated VLCFAs in total lipids from all tissues measured and in cholesterol esters from adrenal glands.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_lu_b",
+   "pmid": "9256488",
+   "cite": "Lu 1997 PNAS",
+   "year": "1997",
+   "design": "model_genetic",
+   "perturbation": "gene targeting of mouse Abcd1, tissue lipid analysis",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1 knockout mouse, all tissues measured",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "saturated VLCFA in total lipids and cholesterol esters",
+   "agrees": true,
+   "summary": "Loss of the transporter alone raises saturated VLCFA in every tissue measured.",
+   "source_text": "abstract",
+   "quote": "Lipid cleft inclusions were observed in adrenocortical cells of X-ALD mice under the electron microscope.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_raas_a",
+   "pmid": "30769094",
+   "cite": "Raas 2019 BBA Mol Cell Biol Lipids",
+   "year": "2019",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 knockout of Abcd1 and Abcd2 in BV-2 microglial cells",
+   "system": {
+    "species": "mouse",
+    "model": "BV-2 microglial cell clones, single and double knockout",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "cellular VLCFA content and lipid inclusions",
+   "agrees": true,
+   "summary": "Removing the peroxisomal transporters from microglia makes them accumulate VLCFA.",
+   "source_text": "abstract",
+   "quote": "As expected, only the combined absence of ABCD1 and ABCD2 proteins resulted in the accumulation of VLCFA.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_theda_a",
+   "pmid": "1506859",
+   "cite": "Theda 1992 J Neurol Sci",
+   "year": "1992",
+   "design": "patient_observation",
+   "perturbation": "none (post-mortem white matter graded by lesion stage)",
+   "system": {
+    "species": "human",
+    "model": "post-mortem ALD white matter, three lesion stages",
+    "cell_type": "oligodendrocyte, macrophage, lymphocyte",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000235",
+     "CL:0000542"
+    ]
+   },
+   "readout": "fatty acid composition of glycerophospholipids, C26:0 content",
+   "agrees": true,
+   "summary": "C26:0 is already raised in morphologically intact ALD white matter, before demyelination.",
+   "source_text": "abstract",
+   "quote": "In contrast, glycerophospholipids were increased in amount and in very long chain fatty acids (VLCFA), which are the hallmark of ALD, at the active edge of the demyelinative lesion and even in the apparently intact sample.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_jaspers",
+   "pmid": "42320861",
+   "cite": "Jaspers 2026 Pharmacol Ther",
+   "year": "2026",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of C26:0-lysoPC in X-linked adrenoleukodystrophy",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "plasma and dried-blood-spot C26:0-lysoPC",
+   "agrees": true,
+   "summary": "Review: the VLCFA-CoA that cannot be oxidised is routed into phosphatidylcholine and appears as C26:0-lysoPC, the marker used for newborn screening.",
+   "source_text": "abstract",
+   "quote": "LPC(26:0) arises from the accumulation of VLCFA-CoA species that are incorporated into phosphatidylcholine via the lysophospholipid acyltransferase LPLAT10, followed by phospholipase A2-mediated hydrolysis.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_lopez",
+   "pmid": "23604518",
+   "cite": "Lopez-Erauskin 2013 Hum Mol Genet",
+   "year": "2013",
+   "design": "pharmacological",
+   "perturbation": "excess C26:0 added to X-ALD patient fibroblasts; high-resolution respirometry on Abcd1- spinal cord",
+   "system": {
+    "species": "human",
+    "model": "X-ALD patient fibroblasts and Abcd1- mouse spinal cord slices",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "mtDNA oxidation, OXPHOS complex activity, mitochondrial ROS",
+   "agrees": true,
+   "summary": "Adding the accumulating VLCFA to patient cells oxidises mtDNA and specifically cripples oxidative phosphorylation.",
+   "source_text": "abstract",
+   "quote": "Our data indicate that in X-ALD patients' fibroblasts, excess of C26:0 generates mtDNA oxidation and specifically impairs oxidative phosphorylation (OXPHOS) triggering mitochondrial ROS production from electron transport chain complexes.",
+   "figure_panel": null,
+   "perturbed_node": "n_vlcfa"
+  },
+  {
+   "id": "ev_kruska",
+   "pmid": "25583114",
+   "cite": "Kruska 2015 BBA",
+   "year": "2015",
+   "design": "pharmacological",
+   "perturbation": "wild-type and Abcd1-knockout astrocytes and brain mitochondria exposed to C22:0, C24:0 and C26:0",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-knockout and wild-type mouse astrocytes and isolated brain mitochondria",
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "ROS generation, ATP synthesis, mitochondrial membrane potential, Ca2+ uptake",
+   "agrees": true,
+   "summary": "VLCFA exposure raises ROS, blocks oxidative ATP synthesis and depolarises mitochondria, and Abcd1-null astrocytes are the more vulnerable.",
+   "source_text": "abstract",
+   "quote": "In summary, we clearly demonstrate that VLCFA increase the vulnerability of Abcd1(-/-) astrocytes.",
+   "figure_panel": null,
+   "perturbed_node": "n_vlcfa"
+  },
+  {
+   "id": "ev_zhou_a",
+   "pmid": "34944641",
+   "cite": "Zhou 2021 Biomedicines",
+   "year": "2021",
+   "design": "pharmacological",
+   "perturbation": "murine oligodendrocytes exposed to hexacosanoic acid (C26:0, 1-100 uM) for 24 h",
+   "system": {
+    "species": "mouse",
+    "model": "158N murine oligodendrocyte line",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "mitochondrial glutathione, inner membrane potential, ROS, cell death",
+   "agrees": true,
+   "summary": "C26:0 alone depolarises oligodendrocyte mitochondria, depletes mitochondrial glutathione and kills the cells.",
+   "source_text": "abstract",
+   "quote": "These results indicate that VLCFA disturbs the mitochondrial membrane potential causing ROS accumulation, oxidative stress, and cell death.",
+   "figure_panel": null,
+   "perturbed_node": "n_vlcfa"
+  },
+  {
+   "id": "ev_fourcade",
+   "pmid": "18344354",
+   "cite": "Fourcade 2008 Hum Mol Genet",
+   "year": "2008",
+   "design": "model_genetic",
+   "perturbation": "Abcd1 knockout vs wild-type mice; VLCFA excess in organotypic slices and human ALD fibroblasts",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1 knockout mouse spinal cord, organotypic slices, human ALD fibroblasts",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "malonaldehyde-lysine and other oxidative protein modifications",
+   "agrees": true,
+   "summary": "Oxidative damage to proteins appears in Abcd1-null spinal cord long before symptoms.",
+   "source_text": "abstract",
+   "quote": "Here, we present evidence by gas chromatography/mass spectrometry that malonaldehyde-lysine, a consequence of lipoxidative damage to proteins, accumulates in the spinal cord of Abcd1 knockout mice as early as 3.5 months of age.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_marten",
+   "pmid": "41177236",
+   "cite": "Marten 2026 Free Radic Biol Med",
+   "year": "2026",
+   "design": "pharmacological",
+   "perturbation": "CALD and non-CALD patient fibroblasts challenged with tert-butyl hydroperoxide and C26:0",
+   "system": {
+    "species": "human",
+    "model": "fibroblasts from CALD and non-CALD patients and healthy controls",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620"
+    ]
+   },
+   "readout": "ROS, oxygen consumption rate, NRF2-dependent gene expression, mitochondrial structure",
+   "agrees": true,
+   "summary": "Under added oxidative load, cells from cerebral patients compensate worse than cells from non-cerebral patients.",
+   "source_text": "abstract",
+   "quote": "However, when exposed to additional stress, these non-CALD cells show greater potential of defense mechanisms and compensation compared to CALD cells.",
+   "figure_panel": null,
+   "perturbed_node": "n_vlcfa"
+  },
+  {
+   "id": "ev_oezen",
+   "pmid": "15772093",
+   "cite": "Oezen 2005 Hum Mol Genet",
+   "year": "2005",
+   "design": "model_genetic",
+   "perturbation": "Abcd1-deficient vs wild-type mice; mitochondria isolated by organellar fractionation; X-ALD patient fibroblasts",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-deficient mouse muscle and brain, X-ALD patient fibroblasts",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "respiratory chain polarography, mitochondrial enzyme activities, mitochondrial ultrastructure",
+   "agrees": false,
+   "summary": "Contradicting item: isolated mitochondria from Abcd1-deficient mice and from patient fibroblasts behave normally despite VLCFA accumulation.",
+   "source_text": "abstract",
+   "quote": "Polarographic analyses of the respiratory chain as well as enzymatic assays of isolated muscle mitochondria revealed no differences between X-ALD and control mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_ranea",
+   "pmid": "34237158",
+   "cite": "Ranea-Robles 2022 Neuropathol Appl Neurobiol",
+   "year": "2022",
+   "design": "rescue",
+   "perturbation": "genetic inactivation of RIP140/Nrip1 in Abcd1- mice",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1- and Abcd1-/Abcd2- mouse models",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "mitochondrial content and function, inflammatory markers, axonal degeneration, locomotion",
+   "agrees": true,
+   "summary": "Removing a redox-driven coregulator restores mitochondrial function and at the same time stops the inflammatory dysregulation and degeneration.",
+   "source_text": "abstract",
+   "quote": "Genetic inactivation of RIP140 prevented mitochondrial depletion and dysfunction, bioenergetic failure, inflammatory dysregulation, axonal degeneration and associated locomotor disabilities in vivo in X-ALD mouse models.",
+   "figure_panel": null,
+   "perturbed_node": "n_mito",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_singh",
+   "pmid": "25861159",
+   "cite": "Singh 2015 Mediators Inflamm",
+   "year": "2015",
+   "design": "model_genetic",
+   "perturbation": "AMPKalpha1 deleted in mixed glial cells of Abcd1-knockout mice, forcing mitochondrial dysfunction",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-knockout mouse mixed glial cells and ALD patient-derived cells",
+    "cell_type": "microglial cell, astrocyte",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000127"
+    ]
+   },
+   "readout": "oxygen consumption rate, ATP, mitochondrial complex subunits, inducible nitric oxide synthase",
+   "agrees": true,
+   "summary": "Driving mitochondrial failure in Abcd1-null glia switches on a proinflammatory glial response.",
+   "source_text": "abstract",
+   "quote": "More importantly, AMPKα1 deletion induced proinflammatory inducible nitric oxide synthase levels in the unstimulated Abcd1-KO mice mixed glial cells.",
+   "figure_panel": null,
+   "perturbed_node": "n_mito"
+  },
+  {
+   "id": "ev_bergner_a",
+   "pmid": "30980503",
+   "cite": "Bergner 2019 Glia",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (human autopsy cases staged by lesion evolution)",
+   "system": {
+    "species": "human",
+    "model": "human autopsy cases of X-ALD and metachromatic leukodystrophy",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial markers, microglial density, DNA fragmentation",
+   "agrees": true,
+   "summary": "Microglia are altered and then lost before myelin breaks down, with DNA fragmentation showing the phagocytes are dying.",
+   "source_text": "abstract",
+   "quote": "The immune-phenotype of microglia was altered already early in lesion evolution, and microglia loss preceded full-blown myelin degeneration both in X-ALD and MLD.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_eichler08_a",
+   "pmid": "18571777",
+   "cite": "Eichler 2008 Ann Neurol",
+   "year": "2008",
+   "design": "pharmacological",
+   "perturbation": "lysophosphatidylcholine (C24:0) injected into the parietal cortex of mice",
+   "system": {
+    "species": "mouse",
+    "model": "mice injected with C24:0 lysophosphatidylcholine",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial activation and apoptosis",
+   "agrees": true,
+   "summary": "The accumulating VLCFA lysophospholipid is by itself enough to activate and then kill microglia.",
+   "source_text": "abstract",
+   "quote": "Lysophosphatidylcholine (C24:0) injection in mice led to widespread microglial activation and apoptosis.",
+   "figure_panel": null,
+   "perturbed_node": "n_vlcfa"
+  },
+  {
+   "id": "ev_eichler08_b",
+   "pmid": "18571777",
+   "cite": "Eichler 2008 Ann Neurol",
+   "year": "2008",
+   "design": "patient_observation",
+   "perturbation": "none (10 human ALD autopsies examined for microglial distribution)",
+   "system": {
+    "species": "human",
+    "model": "10 autopsies of human cerebral ALD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial density around the demyelinating lesion edge",
+   "agrees": true,
+   "summary": "Human cerebral ALD lesions are ringed by a zone with no microglia at all, with apoptotic microglia just beyond it.",
+   "source_text": "abstract",
+   "quote": "Unexpectedly, we found a zone lacking microglia within perilesional white matter, immediately beyond the actively demyelinating lesion edge.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_raas_b",
+   "pmid": "30769094",
+   "cite": "Raas 2019 BBA Mol Cell Biol Lipids",
+   "year": "2019",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 knockout of Abcd1 and Abcd2 in BV-2 microglial cells",
+   "system": {
+    "species": "mouse",
+    "model": "BV-2 microglial knockout clones",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "ultrastructure, Trem2 and inflammation/phagocytosis gene expression",
+   "agrees": true,
+   "summary": "Peroxisome-deficient microglia fill with the lipid inclusions seen in patients' brain macrophages and change their inflammatory programme.",
+   "source_text": "abstract",
+   "quote": "Ultrastructural analysis by electron microscopy revealed in the double mutant cells the presence of lipid inclusions similar to those observed in brain macrophages of patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_martinovic_d",
+   "pmid": "37331971",
+   "cite": "Martinovic 2023 Acta Neuropathol Commun",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Abcd1 knockout vs wild-type mice given cuprizone to induce demyelination",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1 knockout mouse, cuprizone de- and remyelination model",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial activation during demyelination and remyelination",
+   "agrees": false,
+   "summary": "Contradicting item: in this model the Abcd1-null genotype left microglial function unchanged.",
+   "source_text": "abstract",
+   "quote": "Abcd1 deficiency did not affect the function of microglia in either phase of the treatment.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_zhou_b",
+   "pmid": "34944641",
+   "cite": "Zhou 2021 Biomedicines",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "N-acetylcysteine (500 uM) given to C26:0-treated murine oligodendrocytes",
+   "system": {
+    "species": "mouse",
+    "model": "158N murine oligodendrocyte line treated with C26:0 and NAC",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "mitochondrial glutathione, mitochondrial function, oligodendrocyte survival",
+   "agrees": true,
+   "summary": "Repairing the mitochondrial redox defect keeps VLCFA-loaded oligodendrocytes alive.",
+   "source_text": "abstract",
+   "quote": "Our results demonstrate that NAC improves mtGSH levels and mitochondrial function in oligodendrocytes, indicating that it has potential use in the treatment of ALD and related disorders.",
+   "figure_panel": null,
+   "perturbed_node": "n_mito",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_martinovic_a",
+   "pmid": "37331971",
+   "cite": "Martinovic 2023 Acta Neuropathol Commun",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Abcd1 knockout vs wild-type mice given cuprizone",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1 knockout mouse, cuprizone demyelination model",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "mature oligodendrocyte death, acute axonal damage",
+   "agrees": true,
+   "summary": "Abcd1-null mature oligodendrocytes die more readily than wild-type ones when a demyelinating insult is applied.",
+   "source_text": "abstract",
+   "quote": "By immunohistochemical analyses of oligodendrocytes, myelin, axonal damage and microglia activation during de-and remyelination, we found that the mature oligodendrocytes of Abcd1 KO mice are more susceptible to cuprizone-induced cell death compared to WT mice in the early demyelinating phase.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_strachan_a",
+   "pmid": "28911205",
+   "cite": "Strachan 2017 Hum Mol Genet",
+   "year": "2017",
+   "design": "rescue",
+   "perturbation": "human ABCD1 expressed in oligodendrocytes of abcd1-mutant zebrafish",
+   "system": {
+    "species": "zebrafish",
+    "model": "abcd1 mutant zebrafish lines",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "oligodendrocyte apoptosis",
+   "agrees": true,
+   "summary": "Putting the transporter back into oligodendrocytes rescues their death in an abcd1-null animal.",
+   "source_text": "abstract",
+   "quote": "Expression of human ABCD1 in oligodendrocytes rescued apoptosis in the abcd1 mutant.",
+   "figure_panel": null,
+   "perturbed_node": "n_aldp",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_schluter",
+   "pmid": "29476661",
+   "cite": "Schluter 2018 Brain Pathol",
+   "year": "2018",
+   "design": "patient_observation",
+   "perturbation": "none (genome-wide DNA methylation of morphologically intact frontal white matter from cALD and cAMN patients vs controls)",
+   "system": {
+    "species": "human",
+    "model": "post-mortem frontal white matter from cALD and cAMN patients and male controls",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "DNA methylation and expression of oligodendrocyte differentiation genes",
+   "agrees": true,
+   "summary": "Intact ALD white matter already carries hypermethylation of the oligodendrocyte differentiation programme.",
+   "source_text": "abstract",
+   "quote": "We thus propose the hypothesis that an epigenetically controlled, altered transcriptional program may drive an impaired oligodendrocyte differentiation and aberrant immune activation in X-ALD patients.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_hashemi_a",
+   "pmid": "39467011",
+   "cite": "Hashemi 2025 Ann Neurol",
+   "year": "2025",
+   "design": "model_genetic",
+   "perturbation": "Abcd1-knockout vs wild-type mice given a two-hit cuprizone plus EAE protocol",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-knockout mouse two-hit cerebral ALD model",
+    "cell_type": "lymphocyte, macrophage",
+    "cell_type_ids": [
+     "CL:0000542",
+     "CL:0000235"
+    ]
+   },
+   "readout": "cerebral demyelination, blood-brain barrier disruption, perivascular immune infiltration, fibrin",
+   "agrees": true,
+   "summary": "Loss of Abcd1 makes the barrier break down more and lets peripheral immune cells into the white matter.",
+   "source_text": "abstract",
+   "quote": "Compared to wild-type controls, Abcd1-knockout mice displayed more cerebral demyelination, blood-brain barrier disruption, and perivascular immune cell infiltration.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_thibert_a",
+   "pmid": "23185624",
+   "cite": "Thibert 2012 PLoS One",
+   "year": "2012",
+   "design": "patient_observation",
+   "perturbation": "none (CSF and plasma from boys with cALD vs controls)",
+   "system": {
+    "species": "human",
+    "model": "boys with cerebral ALD and controls, CSF and plasma",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "CSF matrix metalloproteinases, TIMP1 and total protein",
+   "agrees": true,
+   "summary": "The matrix-degrading enzymes that open the barrier are raised in cALD cerebrospinal fluid.",
+   "source_text": "abstract",
+   "quote": "MMPs were found to be elevated in the CSF of boys with cALD and may mechanistically contribute to the breakdown of the blood-brain-barrier.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_hashemi_b",
+   "pmid": "39467011",
+   "cite": "Hashemi 2025 Ann Neurol",
+   "year": "2025",
+   "design": "model_genetic",
+   "perturbation": "Abcd1-knockout vs wild-type mice, two-hit model, with human cALD CSF and brain for comparison",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-knockout mouse two-hit model plus human cALD CSF and post-mortem brain",
+    "cell_type": "lymphocyte, macrophage",
+    "cell_type_ids": [
+     "CL:0000542",
+     "CL:0000235"
+    ]
+   },
+   "readout": "demyelination, immune cell infiltration, IL-18, axonal injury",
+   "agrees": true,
+   "summary": "Barrier disruption is followed by peripheral immune cell infiltration, demyelination and axonal damage, as in patients.",
+   "source_text": "abstract",
+   "quote": "Our results suggest loss of Abcd1 function in mice predisposes to more severe blood-brain barrier disruption, cerebral inflammation driven by the infiltration of peripheral immune cells, demyelination, and axonal damage, replicating human cALD features.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_theda_b",
+   "pmid": "1506859",
+   "cite": "Theda 1992 J Neurol Sci",
+   "year": "1992",
+   "design": "patient_observation",
+   "perturbation": "none (post-mortem white matter graded by lesion stage)",
+   "system": {
+    "species": "human",
+    "model": "post-mortem ALD white matter, three lesion stages",
+    "cell_type": "lymphocyte, macrophage",
+    "cell_type_ids": [
+     "CL:0000542",
+     "CL:0000235"
+    ]
+   },
+   "readout": "histology of the lesion stages",
+   "agrees": true,
+   "summary": "The actively demyelinating zone is the one with perivascular lymphocyte and macrophage infiltration.",
+   "source_text": "abstract",
+   "quote": "The specimen showed three regions with progressive myelin breakdown: morphologically normal white matter; areas with active demyelination and perivascular lymphocyte and macrophage infiltration; and areas with marked gliosis.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_lundcsf",
+   "pmid": "22359672",
+   "cite": "Lund 2012 PLoS One",
+   "year": "2012",
+   "design": "patient_observation",
+   "perturbation": "none (23 cytokines measured in CSF and serum of boys with cALD vs non-ALD patients)",
+   "system": {
+    "species": "human",
+    "model": "boys with cerebral ALD and non-ALD controls",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "CSF cytokines and total protein against Loes MRI severity score",
+   "agrees": true,
+   "summary": "CSF chemokines and total protein are raised in cALD and track the extent of the demyelinating lesion.",
+   "source_text": "abstract",
+   "quote": "IL-8, IL-1ra, MCP-1, MIP-1b and CSF total protein were significantly elevated in patients with cALD; IL-8, MCP-1b, and CSF total protein levels correlated with disease severity determined by MRI.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_mcguinness",
+   "pmid": "9143252",
+   "cite": "McGuinness 1997 J Neuroimmunol",
+   "year": "1997",
+   "design": "patient_observation",
+   "perturbation": "none (HLA typing and cytokine gene expression in X-ALD and multiple sclerosis brain lesions)",
+   "system": {
+    "species": "human",
+    "model": "cerebral X-ALD and multiple sclerosis brain lesions",
+    "cell_type": "lymphocyte, macrophage",
+    "cell_type_ids": [
+     "CL:0000542",
+     "CL:0000235"
+    ]
+   },
+   "readout": "HLA class I and II association, inflammatory cytokine gene expression",
+   "agrees": false,
+   "summary": "Contradicting item: inflammatory cytokine expression in cerebral ALD lesions is much weaker than in multiple sclerosis lesions.",
+   "source_text": "abstract",
+   "quote": "Inflammatory cytokine (tumor necrosis factor-alpha, interleukin-1 beta, interleukin-4, interleukin-6 and interferon-gamma) gene expression was increased in multiple sclerosis brain lesions, as has been reported previously, but much less so in CER brain lesions.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_bergner_b",
+   "pmid": "30980503",
+   "cite": "Bergner 2019 Glia",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (human autopsy cases staged by lesion evolution)",
+   "system": {
+    "species": "human",
+    "model": "human autopsy cases of X-ALD and metachromatic leukodystrophy",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial damage relative to lesion stage",
+   "agrees": true,
+   "summary": "Microglial damage is an early and severe feature of X-ALD pathogenesis, not a reaction to finished demyelination.",
+   "source_text": "abstract",
+   "quote": "In summary, the present study shows an early and severe damage to microglia in the pathogenesis of X-ALD and MLD.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_eichler08_c",
+   "pmid": "18571777",
+   "cite": "Eichler 2008 Ann Neurol",
+   "year": "2008",
+   "design": "patient_observation",
+   "perturbation": "none (10 human ALD autopsies, lesion staging)",
+   "system": {
+    "species": "human",
+    "model": "10 autopsies of human cerebral ALD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial apoptosis as a function of lesion stage",
+   "agrees": true,
+   "summary": "Microglial apoptosis in perilesional white matter is read as the first stage of lesion formation.",
+   "source_text": "abstract",
+   "quote": "Our findings support a hypothesis that microglial apoptosis in perilesional white matter represents an early stage in lesion evolution and may be an appropriate target for intervention in X-ALD patients with evidence of cerebral demyelination.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_feigenbaum_a",
+   "pmid": "11114259",
+   "cite": "Feigenbaum 2000 Neurobiol Dis",
+   "year": "2000",
+   "design": "patient_observation",
+   "perturbation": "none (autopsy tissue from four cerebral ALD patients and three controls)",
+   "system": {
+    "species": "human",
+    "model": "telencephalic and brainstem autopsy tissue, 4 cALD patients, 3 controls",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "internucleosomal DNA fragmentation, TUNEL, caspase-3",
+   "agrees": true,
+   "summary": "Dying oligodendrocytes are what the demyelinating lesion is made of.",
+   "source_text": "abstract",
+   "quote": "We conclude that apoptosis of oligodendrocytes may account, at least in part, for the demyelinating process in the ALD brain.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_strachan_b",
+   "pmid": "28911205",
+   "cite": "Strachan 2017 Hum Mol Genet",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "TALEN-generated abcd1 mutant zebrafish lines vs wild type",
+   "system": {
+    "species": "zebrafish",
+    "model": "abcd1 mutant zebrafish",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "myelination, oligodendrocyte number, cell death, motor function",
+   "agrees": true,
+   "summary": "Losing abcd1 reduces oligodendrocyte numbers and leaves the CNS hypomyelinated.",
+   "source_text": "abstract",
+   "quote": "Interestingly, we found that CNS development of the abcd1 mutants is disrupted, with hypomyelination in the spinal cord, abnormal patterning and decreased numbers of oligodendrocytes, and increased cell death.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_martinovic_b",
+   "pmid": "37331971",
+   "cite": "Martinovic 2023 Acta Neuropathol Commun",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Abcd1 knockout vs wild-type mice given cuprizone",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1 knockout mouse, cuprizone demyelination model",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "axonal damage during demyelination",
+   "agrees": true,
+   "summary": "The extra oligodendrocyte death in Abcd1-null mice is matched by more acute axonal damage in the lesion.",
+   "source_text": "abstract",
+   "quote": "Furthermore, this effect was mirrored by a greater extent of acute axonal damage during demyelination in the KO mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev_yska_a",
+   "pmid": "38549180",
+   "cite": "Yska 2024 Orphanet J Rare Dis",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (review of brain and spinal cord pathology in ALD)",
+   "system": {
+    "species": "human",
+    "model": "review of human ALD neuropathology",
+    "cell_type": "oligodendrocyte, astrocyte, microglial cell",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "histopathology of brain and spinal cord",
+   "agrees": true,
+   "summary": "Review: axons and glia carry the pathology of the ALD leukodystrophy.",
+   "source_text": "abstract",
+   "quote": "The data point to an important role for axons and glia in the pathology of both the myelopathy and leukodystrophy of ALD.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_feigenbaum_b",
+   "pmid": "11114259",
+   "cite": "Feigenbaum 2000 Neurobiol Dis",
+   "year": "2000",
+   "design": "patient_observation",
+   "perturbation": "none (autopsy tissue from four cerebral ALD patients and three controls)",
+   "system": {
+    "species": "human",
+    "model": "telencephalic and brainstem autopsy tissue, 4 cALD patients, 3 controls",
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "apoptotic nuclei by region and lesion activity",
+   "agrees": true,
+   "summary": "Apoptosis is confined to the areas of active demyelination and absent from control white matter.",
+   "source_text": "abstract",
+   "quote": "None of the controls showed significant apoptosis in white matter, while apoptotic nuclei with chromatin alterations were detected in areas of active demyelination in three ALD patients.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_peters_b",
+   "pmid": "15073029",
+   "cite": "Peters 2004 Blood",
+   "year": "2004",
+   "design": "patient_observation",
+   "perturbation": "none (demyelination pattern and deficits recorded in 94 boys with cerebral X-ALD)",
+   "system": {
+    "species": "human",
+    "model": "94 boys with cerebral X-ALD",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "lobar distribution of demyelination and the resulting neurological deficits",
+   "agrees": true,
+   "summary": "Where the demyelination sits is what determines which functions are lost.",
+   "source_text": "abstract",
+   "quote": "Demyelination involved parietal-occipital lobes in 90%, leading to visual and auditory processing deficits in many boys.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_gupta",
+   "pmid": "34499753",
+   "cite": "Gupta 2021 J Inherit Metab Dis",
+   "year": "2021",
+   "design": "patient_observation",
+   "perturbation": "none (matched cohort of 7 frontal and 7 parieto-occipital cALD lesions, all transplanted)",
+   "system": {
+    "species": "human",
+    "model": "14 boys with childhood cerebral ALD matched on MRI severity score",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "neurocognitive and psychiatric outcome by lesion location",
+   "agrees": true,
+   "summary": "The functional loss follows the lesion: frontal lesions give the frontal syndrome, posterior lesions the posterior one.",
+   "source_text": "abstract",
+   "quote": "Aligned with the critical role of the frontal lobes in emotional and behavioral regulation, functional disruption of self-regulation skills is widely observed among patients with frontal lesions.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_shapiro_demy",
+   "pmid": "11085690",
+   "cite": "Shapiro 2000 Lancet",
+   "year": "2000",
+   "design": "clinical_trial",
+   "perturbation": "allogeneic bone-marrow transplantation in 12 boys with childhood-onset cerebral X-ALD, 5-10 year follow-up",
+   "system": {
+    "species": "human",
+    "model": "12 boys with childhood-onset cerebral X-ALD",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "serial MRI demyelination, neurological and neuropsychological function",
+   "agrees": true,
+   "summary": "Stopping the demyelinating process stops the neurological deterioration, but the lesion already formed is not undone in most patients.",
+   "source_text": "abstract",
+   "quote": "All eight patients who showed an initial period of continued demyelination stabilised and remained unchanged thereafter.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_yska_b",
+   "pmid": "38549180",
+   "cite": "Yska 2024 Orphanet J Rare Dis",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (review of brain and spinal cord pathology in ALD)",
+   "system": {
+    "species": "human",
+    "model": "review of human ALD neuropathology",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "end-stage neuropathology of ALD",
+   "agrees": true,
+   "summary": "Review: the described pathology of ALD is the end stage of the neurodegenerative process that defines the disease.",
+   "source_text": "abstract",
+   "quote": "Although the pathology of X-linked adrenoleukodystrophy (ALD) is well described, it represents the end-stage of neurodegeneration.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev_shapiro_vlcfa",
+   "pmid": "11085690",
+   "cite": "Shapiro 2000 Lancet",
+   "year": "2000",
+   "design": "clinical_trial",
+   "perturbation": "allogeneic bone-marrow transplantation in 12 boys with childhood-onset cerebral X-ALD",
+   "system": {
+    "species": "human",
+    "model": "12 boys with childhood-onset cerebral X-ALD",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "plasma very-long-chain fatty acid concentration",
+   "agrees": true,
+   "summary": "Transplantation lowers plasma VLCFA by about half but does not bring it back to normal.",
+   "source_text": "abstract",
+   "quote": "Plasma VLCFA concentrations decreased by 55% and remained slightly above the upper limits of normal.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_miller",
+   "pmid": "21586746",
+   "cite": "Miller 2011 Blood",
+   "year": "2011",
+   "design": "clinical_trial",
+   "perturbation": "allogeneic haematopoietic cell transplantation in 60 boys with cALD (NCT00176904, NCT00668564, NCT00383448)",
+   "system": {
+    "species": "human",
+    "model": "60 boys transplanted for cerebral ALD",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "survival and progression of neurological dysfunction by pre-HCT Loes score",
+   "agrees": true,
+   "summary": "Transplantation gives long-term survival and stabilisation, best when done before the lesion is advanced.",
+   "source_text": "abstract",
+   "quote": "A total of 78% (n = 47) are alive at a median 3.7 years after HCT.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_peters_a",
+   "pmid": "15073029",
+   "cite": "Peters 2004 Blood",
+   "year": "2004",
+   "design": "clinical_trial",
+   "perturbation": "allogeneic haematopoietic cell transplantation in 126 boys with X-ALD, 1982-1999 international experience",
+   "system": {
+    "species": "human",
+    "model": "94 analysed boys with cerebral X-ALD",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "5- and 8-year survival, engraftment, disability",
+   "agrees": true,
+   "summary": "Boys transplanted at an early stage survive; those with advanced disease mostly do not.",
+   "source_text": "abstract",
+   "quote": "Overall 5-year survival of 92% in patients with 0 or 1 neurologic deficits and magnetic resonance imaging (MRI) severity score less than 9 before HCT was superior to survival for all others (45%; P <.01).",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_orchard",
+   "pmid": "30635285",
+   "cite": "Orchard 2019 Blood",
+   "year": "2019",
+   "design": "clinical_trial",
+   "perturbation": "allogeneic haematopoietic cell transplant in 66 males with cerebral ALD, imaging and engraftment biomarkers",
+   "system": {
+    "species": "human",
+    "model": "66 males with cerebral ALD who underwent HCT",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "resolution of gadolinium contrast enhancement, donor chimerism, neutrophil recovery",
+   "agrees": true,
+   "summary": "Donor myeloid engraftment resolves the gadolinium enhancement, that is it repairs the disrupted blood-brain barrier.",
+   "source_text": "abstract",
+   "quote": "In 77% of patients, gadolinium contrast resolved by 60 days post-HCT.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_lauer",
+   "pmid": "37019892",
+   "cite": "Lauer 2023 Nat Commun",
+   "year": "2023",
+   "design": "clinical_trial",
+   "perturbation": "autologous CD34+ cells transduced with Lenti-D (NCT01896102) and allogeneic HSCT, cerebral perfusion imaging",
+   "system": {
+    "species": "human",
+    "model": "boys with cerebral ALD treated with eli-cel gene therapy or allogeneic HSCT",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "white matter permeability and microvascular flow, engraftment in the perivascular space",
+   "agrees": true,
+   "summary": "ALDP-competent bone-marrow-derived cells engraft in the cerebral perivascular space and normalise white matter permeability and microvascular flow.",
+   "source_text": "abstract",
+   "quote": "We found widespread and sustained normalization of white matter permeability and microvascular flow.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev_eichler17",
+   "pmid": "28976817",
+   "cite": "Eichler 2017 NEJM (STARBEAM)",
+   "year": "2017",
+   "design": "clinical_trial",
+   "perturbation": "autologous CD34+ cells transduced with the elivaldogene tavalentivec (Lenti-D) lentiviral vector, phase 2-3",
+   "system": {
+    "species": "human",
+    "model": "17 boys with early-stage cerebral ALD",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "survival free of major functional disability at 24 months, ALD protein expression, MRI lesion",
+   "agrees": true,
+   "summary": "Gene therapy leaves most boys alive and free of major functional disability, with measurable ALD protein, but it halts rather than reverses the disease.",
+   "source_text": "abstract",
+   "quote": "No treatment-related death or graft-versus-host disease had been reported; 15 of the 17 patients (88%) were alive and free of major functional disability, with minimal clinical symptoms.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_eichler24",
+   "pmid": "39383459",
+   "cite": "Eichler 2024 NEJM (ALD-102/LTF-304)",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "elivaldogene autotemcel (eli-cel) in boys with early cerebral ALD, phase 2-3 with 6-year follow-up",
+   "system": {
+    "species": "human",
+    "model": "32 boys with early-stage cerebral ALD",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "major functional disabilities, overall survival, neurologic function score",
+   "agrees": true,
+   "summary": "At 6 years the neurologic function score is stable rather than improved, which is what eli-cel achieves.",
+   "source_text": "abstract",
+   "quote": "At month 24, none of these 29 patients had major functional disabilities; overall survival was 94%.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_lund26",
+   "pmid": "42662429",
+   "cite": "Lund 2026 Mol Ther Adv",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "gene therapy versus allogeneic HCT compared for C26:0-lysoPC, neurofilament light and Loes score",
+   "system": {
+    "species": "human",
+    "model": "boys with cerebral ALD given eli-cel gene therapy or allogeneic HCT",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "C26:0-lysoPC, neurofilament light chain, Loes score progression",
+   "agrees": true,
+   "summary": "Both transplant routes arrest the disease, and allogeneic HCT lowers the VLCFA marker and neurofilament further than gene therapy does.",
+   "source_text": "abstract",
+   "quote": "Cerebral adrenoleukodystrophy (CALD) is a progressive immune-inflammatory neurologic disease that can be arrested with autologous hematopoietic cell transplant-based gene therapy (GT) or allogeneic hematopoietic cell transplantation (Allo-HCT).",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_morita_a",
+   "pmid": "33332637",
+   "cite": "Morita 2021 J Inherit Metab Dis",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "GFP-marked wild-type or Abcd1-knockout bone marrow transplanted into Abcd1-knockout recipient mice",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-knockout recipient mice after bone marrow transplantation",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "distribution and identity of donor GFP+ cells in the brain",
+   "agrees": true,
+   "summary": "Transplanted bone marrow cells settle through the brain parenchyma as microglia-like cells, about 40% of the Iba1-positive population.",
+   "source_text": "abstract",
+   "quote": "Both the WT and KO donor cells were equally distributed throughout the brain parenchyma, and displayed an Iba1-positive, GFAP- and Olig2-negative phenotype, indicating that most of the donor cells were engrafted as microglia-like cells.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg"
+  },
+  {
+   "id": "ev_morita_b",
+   "pmid": "33332637",
+   "cite": "Morita 2021 J Inherit Metab Dis",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "wild-type bone marrow transplanted into Abcd1-knockout mice, cerebral VLCFA measured",
+   "system": {
+    "species": "mouse",
+    "model": "Abcd1-knockout recipient mice after bone marrow transplantation",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "readout": "cerebral VLCFA content and disease progression",
+   "agrees": true,
+   "summary": "The donor microglia-like cells suppress progression without lowering cerebral VLCFA, so the corrected compartment is the microglial one, not the lipid one.",
+   "source_text": "abstract",
+   "quote": "Taken together, murine study suggests that bone marrow-derived microglia-like cells engrafted in the cerebrum of X-ALD patients suppress disease progression without evidently reducing the amount of VLCFA in the cerebrum.",
+   "figure_panel": null,
+   "perturbed_node": "n_mg",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev_gong",
+   "pmid": "29059709",
+   "cite": "Gong 2017 Ann Neurol",
+   "design": "cell_genetic",
+   "perturbed_node": "n_vlcfa",
+   "agrees": true,
+   "system": {
+    "species": "mouse",
+    "model": "ABCD1-deficient microglia in culture, plus human and mouse AMN spinal cord",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "quote": "LPC C26:0 added to ABCD1-deficient microglia in culture further enhances MFGE8 expression, aggravates phagocytosis, and leads to neuronal injury.",
+   "note": "the VLCFA species that accumulates is added to ABCD1-deficient microglia and the microglia become phagocytically deranged and neurotoxic; the in-vivo readout in this paper is the spinal cord (AMN), not the cerebral lesion."
+  },
+  {
+   "id": "ev_weinhofer",
+   "pmid": "29860501",
+   "cite": "Weinhofer 2018 Brain",
+   "design": "cell_genetic",
+   "perturbed_node": "n_var",
+   "agrees": true,
+   "system": {
+    "species": "human",
+    "model": "monocytes and monocyte-derived macrophages from X-ALD patients, plus post-mortem cerebral ALD lesions",
+    "cell_type": "monocyte, macrophage",
+    "cell_type_ids": [
+     "CL:0000576",
+     "CL:0000235"
+    ]
+   },
+   "quote": "Following lipopolysaccharide activation, the ingestion of myelin debris, normally triggering anti-inflammatory polarization, did not fully reverse the pro-inflammatory status of X-linked adrenoleukodystrophy macrophages.",
+   "note": "human patient myeloid cells: the metabolic hit leaves them unable to switch to an anti-inflammatory state. Independent of the mouse and autopsy items on this step."
+  },
+  {
+   "id": "ev_tawbeh",
+   "pmid": "39958993",
+   "cite": "Tawbeh 2025 Front Mol Neurosci",
+   "design": "cell_genetic",
+   "perturbed_node": "n_box",
+   "agrees": true,
+   "system": {
+    "species": "mouse",
+    "model": "BV-2 microglial cells lacking ABCD1, ABCD2 or ACOX1",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "quote": "These findings demonstrate that peroxisomal impairments in microglia exacerbate inflammatory response and ROS/NO production, affecting the survival of neurons and oligodendrocytes, as well as neuronal morphology and function.",
+   "note": "three independent peroxisomal beta-oxidation knockouts in the same microglial line all raise ROS/NO; ties the redox state to microglial dysfunction cell-intrinsically."
+  },
+  {
+   "id": "ev_matsukawa_arrest",
+   "pmid": "32954314",
+   "cite": "Matsukawa 2020 Brain Commun",
+   "design": "clinical_trial",
+   "perturbed_node": "n_mg",
+   "agrees": true,
+   "effect": "attenuates",
+   "system": {
+    "species": "human",
+    "model": "12 adolescent/adult-onset cerebral ALD patients transplanted, 8 untransplanted comparators",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "quote": "The present study showed that haematopoietic stem cell transplantation was conducted safely and arrested the inflammatory demyelination in all the patients",
+   "note": "replacing the brain myeloid compartment stops the inflammatory demyelination, so the lesion stops growing: attenuates, not corrects, because lost myelin is not restored."
+  },
+  {
+   "id": "ev_lund20_prog",
+   "pmid": "32599216",
+   "cite": "Lund 2020 Biol Blood Marrow Transplant",
+   "design": "clinical_trial",
+   "perturbed_node": "n_mg",
+   "agrees": true,
+   "effect": "attenuates",
+   "system": {
+    "species": "human",
+    "model": "66 boys with cerebral ALD undergoing haematopoietic cell transplant",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "quote": "A final analysis indicated that early Gd resolution also correlated with less neurologic progression from baseline to 1 year following HCT",
+   "note": "in 66 transplanted boys, how fast the active inflammatory front is shut down predicts how much neurologic function is lost."
+  },
+  {
+   "id": "ev_golse",
+   "pmid": "38832897",
+   "cite": "Golse 2024 Brain",
+   "design": "clinical_trial",
+   "perturbed_node": "n_inflam",
+   "agrees": true,
+   "effect": "attenuates",
+   "system": {
+    "species": "human",
+    "model": "13 adults with early cerebral ALD given leriglitazone, 2 years follow-up",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "quote": "Five patients presented with gadolinium enhancing CST lesions that all turned gadolinium negative and, remarkably, regressed in four patients.",
+   "note": "leriglitazone is a PPAR-gamma agonist whose stated target is neuroinflammatory gene expression (ADVANCE, PMID 36681445); the readout here is the enhancing lesion and its volume. The authors describe arrest, so attenuates."
+  },
+  {
+   "id": "ev_nexus",
+   "pmid": "40510922",
+   "cite": "Garcia-Cazorla 2025 EClinicalMedicine (NEXUS)",
+   "design": "clinical_trial",
+   "perturbed_node": "n_inflam",
+   "agrees": true,
+   "effect": "attenuates",
+   "system": {
+    "species": "human",
+    "model": "11 boys aged 2-12 with cerebral ALD on open-label leriglitazone, week-24 interim",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "quote": "All remained clinically stable and showed lesion growth deceleration.",
+   "note": "same drug, independent paediatric cohort; Loes score and gadolinium intensity score stabilised. Interim, open-label, no control arm."
+  },
+  {
+   "id": "ev_advance",
+   "pmid": "36681445",
+   "cite": "Kohler 2023 Lancet Neurol (ADVANCE)",
+   "design": "clinical_trial",
+   "perturbed_node": "none",
+   "agrees": true,
+   "effect": "attenuates",
+   "system": {
+    "species": "human",
+    "model": "116 men with adrenomyeloneuropathy randomised 2:1 to leriglitazone or placebo",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "quote": "clinically progressive cerebral adrenoleukodystrophy, occurred in six [5%] of 116 patients, all of whom were in the placebo group.",
+   "note": "the only randomised trial bearing on this step, but its primary endpoint (6-minute walk in AMN) was NOT met and the cerebral-ALD finding is a post-hoc adverse-event observation, so perturbed_node is left none and it scores as correlative."
+  },
+  {
+   "id": "ev_mallack_arrested",
+   "pmid": "32482842",
+   "cite": "Mallack 2020 Neurology",
+   "design": "patient_observation",
+   "perturbed_node": "none",
+   "agrees": true,
+   "system": {
+    "species": "human",
+    "model": "22 patients with arrested cerebral ALD followed a median 2.4 years",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "quote": "No patients who remained GdE- converted to a progressive CALD phenotype.",
+   "note": "nature's own control: a cerebral lesion that never mounts an inflammatory, barrier-leaking front does not progress."
+  },
+  {
+   "id": "ev_matsukawa_gd",
+   "pmid": "32954314",
+   "cite": "Matsukawa 2020 Brain Commun",
+   "design": "clinical_trial",
+   "perturbed_node": "n_mg",
+   "agrees": true,
+   "effect": "corrects",
+   "system": {
+    "species": "human",
+    "model": "12 adolescent/adult-onset cerebral ALD patients transplanted",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "quote": "Gadolinium-enhanced brain lesions disappeared or became obscure within 3.5 months and the white matter lesions of MRI became stable or small.",
+   "note": "the barrier readout, separate from the demyelination readout of the same paper: enhancement goes away, so for the barrier state this is corrects."
+  },
+  {
+   "id": "ev_lund20_gd",
+   "pmid": "32599216",
+   "cite": "Lund 2020 Biol Blood Marrow Transplant",
+   "design": "clinical_trial",
+   "perturbed_node": "n_mg",
+   "agrees": true,
+   "effect": "corrects",
+   "system": {
+    "species": "human",
+    "model": "66 boys with cerebral ALD undergoing haematopoietic cell transplant",
+    "cell_type": "hematopoietic stem cell, microglial cell",
+    "cell_type_ids": [
+     "CL:0000037",
+     "CL:0000129"
+    ]
+   },
+   "quote": "The elimination of active neuroinflammation is indicated radiographically by the resolution of gadolinium (Gd) enhancement and correlates to speed of donor neutrophil recovery.",
+   "note": "barrier repair tracks donor engraftment speed in 66 boys; a third and fourth human corrective item for this state alongside Orchard 2019 and Lauer 2023."
+  }
+ ]
+}

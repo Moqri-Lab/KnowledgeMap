@@ -1,0 +1,1698 @@
+{
+ "arm": "microglia",
+ "label": "Microglia, TREM2 and the NLRP3 inflammasome",
+ "summary": "Microglial risk genes (TREM2 R47H, ABI3 S209F, CD33; protective PLCG2 P522R) point to a deficient plaque-directed microglial response: weaker TREM2-dependent DAM clustering, poorer plaque compaction and Abeta clearance, and more neuritic dystrophy that seeds peri-plaque tau. In parallel, phagocytosed Abeta and tau damage microglial lysosomes, releasing cathepsin B and activating the NLRP3 inflammasome, which yields IL-1beta, ASC specks that cross-seed Abeta, and tau hyperphosphorylation; impaired autophagy removes a brake on this. The strongest human evidence is genetic (TREM2 R47H OR ~2.9; PLCG2/ABI3 exome array) plus post-mortem caspase-1 activation; most mechanistic steps rest on mouse knockouts. The main gap is stage dependence: TREM2 loss is harmful around amyloid but protective in pure tauopathy, where microglia drive neurodegeneration, and both NSAID prevention (ADAPT) and TREM2 agonism (AL002, INVOKE-2) failed clinically.",
+ "nodes": [
+  {
+   "id": "mg_trem2_r47h",
+   "kind": "variant",
+   "label": "TREM2 R47H (rs75932628-T)",
+   "scale": "dna",
+   "state": {
+    "property": "TREM2 p.R47H allele",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ],
+    "frequency_note": "0.46% in Icelandic controls aged 85+ (Jonsson 2013 abstract); gnomAD not looked up"
+   },
+   "review_section": "Risk factors",
+   "causal_class": "risk_allele"
+  },
+  {
+   "id": "mg_plcg2_p522r",
+   "kind": "variant",
+   "label": "PLCG2 P522R (rs72824905), protective",
+   "scale": "dna",
+   "state": {
+    "property": "PLCG2 p.P522R allele",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ],
+    "frequency_note": "MAF 0.0093 controls / 0.0059 cases (Sims 2017 abstract); gnomAD not looked up"
+   },
+   "review_section": "beyond_review",
+   "causal_class": "modifier"
+  },
+  {
+   "id": "mg_abi3_s209f",
+   "kind": "variant",
+   "label": "ABI3 S209F (rs616338)",
+   "scale": "dna",
+   "state": {
+    "property": "ABI3 p.S209F allele",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ],
+    "frequency_note": "MAF 0.008 controls / 0.011 cases (Sims 2017 abstract); gnomAD not looked up"
+   },
+   "review_section": "beyond_review",
+   "causal_class": "risk_allele"
+  },
+  {
+   "id": "mg_cd33_risk",
+   "kind": "variant",
+   "label": "CD33 rs3865444 risk (major) allele",
+   "scale": "dna",
+   "state": {
+    "property": "CD33 rs3865444 genotype",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ],
+    "frequency_note": "not looked up (common GWAS SNP)"
+   },
+   "review_section": "Dysfunctional proteostasis",
+   "causal_class": "risk_allele"
+  },
+  {
+   "id": "mg_trem2_sig",
+   "kind": "protein",
+   "label": "Microglial TREM2 lipid sensing/signalling, decreased",
+   "scale": "protein",
+   "state": {
+    "property": "TREM2 ligand sensing and signalling",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_cd33_expr",
+   "kind": "protein",
+   "label": "Microglial CD33 expression, increased",
+   "scale": "protein",
+   "state": {
+    "property": "CD33 (Siglec-3) level",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_dam",
+   "kind": "cell",
+   "label": "Plaque-associated DAM microglial response, decreased",
+   "scale": "cell",
+   "state": {
+    "property": "DAM program / clustering at plaques",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_barrier",
+   "kind": "cell",
+   "label": "Microglial plaque barrier and compaction, decreased",
+   "scale": "tissue",
+   "state": {
+    "property": "microglial envelopment and compaction of plaques",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_ntp",
+   "kind": "tissue",
+   "label": "Neuritic dystrophy and peri-plaque tau seeding, increased",
+   "scale": "tissue",
+   "state": {
+    "property": "dystrophic neurites, neuritic plaque tau",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_phago",
+   "kind": "process",
+   "label": "Microglial Abeta uptake and clearance, decreased",
+   "scale": "cell",
+   "state": {
+    "property": "Abeta phagocytosis/degradation",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_lmp",
+   "kind": "organelle",
+   "label": "Microglial lysosomal damage, cathepsin B release",
+   "scale": "organelle",
+   "state": {
+    "property": "lysosomal membrane permeabilization; cytosolic cathepsin B",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_nlrp3",
+   "kind": "molecular",
+   "label": "Microglial NLRP3 inflammasome/caspase-1 activation",
+   "scale": "molecular",
+   "state": {
+    "property": "NLRP3-ASC-caspase-1 assembly/activity",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_il1b",
+   "kind": "molecular",
+   "label": "Mature IL-1beta release, increased",
+   "scale": "molecular",
+   "state": {
+    "property": "IL-1beta maturation and secretion",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_asc",
+   "kind": "molecular",
+   "label": "Extracellular ASC specks, increased",
+   "scale": "molecular",
+   "state": {
+    "property": "released ASC specks",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_tauact",
+   "kind": "cell",
+   "label": "Microglial reactivity to tau pathology, increased",
+   "scale": "cell",
+   "state": {
+    "property": "TREM2-dependent microgliosis/phagocytic activation",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_c1q",
+   "kind": "process",
+   "label": "Complement-tagged synapse engulfment (C1q/C3-CR3)",
+   "scale": "cell",
+   "state": {
+    "property": "microglial complement-dependent synaptic pruning",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "review_section": "Dysfunctional proteostasis"
+  }
+ ],
+ "edges": [
+  {
+   "id": "mg_e1",
+   "source": "mg_trem2_r47h",
+   "target": "mg_trem2_sig",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "mg_ev1",
+    "mg_ev2",
+    "mg_ev3"
+   ],
+   "note": "R47H is a partial loss of function: impaired lipid-ligand sensing; human genetics fixes the risk",
+   "review_section": "Risk factors"
+  },
+  {
+   "id": "mg_e2",
+   "source": "mg_trem2_sig",
+   "target": "mg_dam",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "mg_ev4",
+    "mg_ev5",
+    "mg_ev6"
+   ],
+   "note": "TREM2 needed to cluster at plaques and for stage-2 DAM program",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e3",
+   "source": "mg_plcg2_p522r",
+   "target": "mg_dam",
+   "sign": "-",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mg_ev7",
+    "mg_ev8"
+   ],
+   "note": "Protective P522R boosts reactive microglial state (sign minus: P522R opposes the decreased-response state); mechanism to risk unproven",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_e4",
+   "source": "mg_dam",
+   "target": "mg_barrier",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev9",
+    "mg_ev11"
+   ],
+   "note": "Fewer plaque-associated microglia -> plaques poorly enveloped",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_e5",
+   "source": "mg_abi3_s209f",
+   "target": "mg_barrier",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mg_ev13",
+    "mg_ev8"
+   ],
+   "note": "ABI3 risk variant knock-in reduces dense-core compaction and causes microglial death",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_e6",
+   "source": "mg_barrier",
+   "target": "mg_ntp",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev10",
+    "mg_ev11"
+   ],
+   "note": "Loose plaques expose neurites -> dystrophy, p-tau, NP-tau seeding",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_e7",
+   "source": "mg_ntp",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev12",
+    "mg_ev11"
+   ],
+   "note": "Peri-plaque tau seeds spread tau pathology",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_e8",
+   "source": "mg_dam",
+   "target": "mg_phago",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev14",
+    "mg_ev15"
+   ],
+   "note": "DAM carry phagocytosed Abeta; TREM2 loss cuts internalization",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e9",
+   "source": "mg_cd33_risk",
+   "target": "mg_cd33_expr",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev17"
+   ],
+   "note": "Protective minor allele lowers CD33 expression in AD brain (post-mortem)",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e10",
+   "source": "mg_cd33_expr",
+   "target": "mg_phago",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev18",
+    "mg_ev19"
+   ],
+   "note": "CD33 (inhibitory Siglec) suppresses microglial Abeta uptake",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e11",
+   "source": "mg_phago",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "contested",
+   "evidence": [
+    "mg_ev19",
+    "mg_ev4",
+    "mg_ev16"
+   ],
+   "note": "Less clearance -> more plaque; TREM2 effect on amyloid is stage-dependent",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e12",
+   "source": "h_ab",
+   "target": "mg_lmp",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev20"
+   ],
+   "note": "Phagocytosed fibrillar Abeta ruptures lysosomes, releasing cathepsin B",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e13",
+   "source": "mg_lmp",
+   "target": "mg_nlrp3",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev20"
+   ],
+   "note": "Cytosolic cathepsin B triggers NLRP3 assembly",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e14",
+   "source": "h_lys",
+   "target": "mg_nlrp3",
+   "sign": "+",
+   "relation": "causes",
+   "status": "proposed",
+   "evidence": [
+    "mg_ev28"
+   ],
+   "note": "Autophagy brake: impaired microglial autophagy (Atg7 KO) disinhibits Abeta-induced NLRP3",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e15",
+   "source": "h_lys",
+   "target": "mg_phago",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev28"
+   ],
+   "note": "Microglial autophagy required to degrade extracellular Abeta fibrils",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e16",
+   "source": "h_tau",
+   "target": "mg_nlrp3",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev27"
+   ],
+   "note": "Tau itself activates the microglial NLRP3 inflammasome",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_e17",
+   "source": "mg_nlrp3",
+   "target": "mg_il1b",
+   "sign": "+",
+   "relation": "causes",
+   "status": "established",
+   "evidence": [
+    "mg_ev22",
+    "mg_ev23"
+   ],
+   "note": "Caspase-1 matures IL-1beta; active caspase-1 raised in human MCI/AD brain",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e18",
+   "source": "mg_il1b",
+   "target": "h_infl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev21",
+    "mg_ev22"
+   ],
+   "note": "IL-1beta drives microglial proinflammatory output and recruitment",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e19",
+   "source": "mg_nlrp3",
+   "target": "mg_phago",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev43",
+    "mg_ev22"
+   ],
+   "note": "Inflammasome activity suppresses microglial Abeta clearance",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_e20",
+   "source": "mg_nlrp3",
+   "target": "mg_asc",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev24"
+   ],
+   "note": "Pyroptotic microglia release ASC specks",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e21",
+   "source": "mg_asc",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev42",
+    "mg_ev25",
+    "mg_ev24"
+   ],
+   "note": "ASC specks cross-seed Abeta aggregation and spread",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e22",
+   "source": "mg_nlrp3",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev26",
+    "mg_ev27"
+   ],
+   "note": "NLRP3 shifts tau kinases/phosphatases; Abeta-induced tau needs NLRP3",
+   "review_section": "beyond_review"
+  },
+  {
+   "id": "mg_e23",
+   "source": "mg_trem2_sig",
+   "target": "mg_tauact",
+   "sign": "-",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev31",
+    "mg_ev34"
+   ],
+   "note": "In pure tauopathy, TREM2 loss/R47H dampens microglial reactivity (sign minus; stage-dependent, opposite net effect)",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_e24",
+   "source": "mg_tauact",
+   "target": "h_neur",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev29",
+    "mg_ev32",
+    "mg_ev35"
+   ],
+   "note": "Microglia, not tau directly, drive neurodegeneration in tau mice",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_e25",
+   "source": "mg_tauact",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev36",
+    "mg_ev35"
+   ],
+   "note": "Reactive microglia engulf postsynaptic elements (mouse and human AD)",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_e26",
+   "source": "mg_tauact",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "contested",
+   "evidence": [
+    "mg_ev30",
+    "mg_ev33"
+   ],
+   "note": "Microglia depletion slows p-tau, but TREM2 loss does not change tau load",
+   "review_section": "The critical molecules"
+  },
+  {
+   "id": "mg_e27",
+   "source": "h_abo",
+   "target": "mg_c1q",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev38"
+   ],
+   "note": "Soluble Abeta oligomers trigger C1q/CR3-dependent synapse engulfment",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e28",
+   "source": "mg_c1q",
+   "target": "h_syn",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev37"
+   ],
+   "note": "Complement-microglia pruning mediates early synapse loss",
+   "review_section": "Dysfunctional proteostasis"
+  },
+  {
+   "id": "mg_e29",
+   "source": "h_tau",
+   "target": "mg_tauact",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "mg_ev29",
+    "mg_ev31"
+   ],
+   "note": "Tau pathology elicits microglial activation that then damages neurons",
+   "review_section": "The critical molecules"
+  }
+ ],
+ "interventions": [
+  {
+   "id": "mg_t1",
+   "label": "NSAIDs naproxen / celecoxib (ADAPT prevention)",
+   "modality": "small_molecule",
+   "acts_on": "h_infl",
+   "sign": "-",
+   "status": "phase3_failed",
+   "note": "Primary-prevention RCT halted 2004; no prevention of AD, no cognitive benefit, weak harm signal for naproxen",
+   "evidence": [
+    "mg_ev39",
+    "mg_ev40"
+   ]
+  },
+  {
+   "id": "mg_t2",
+   "label": "AL002 TREM2 agonist antibody (INVOKE-2)",
+   "modality": "antibody",
+   "acts_on": "mg_trem2_sig",
+   "sign": "-",
+   "status": "phase2",
+   "note": "Phase 2 negative: CSF target engagement (sTREM2 down, osteopontin up) but no CDR-SB benefit at 96 wk; ARIA-like MRI changes",
+   "evidence": [
+    "mg_ev41"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "mg_ev1",
+   "pmid": "23150934",
+   "cite": "Guerreiro 2013, N Engl J Med",
+   "year": "2013",
+   "design": "human_genetics",
+   "perturbation": "TREM2 rare variants incl. R47H (case-control sequencing)",
+   "system": {
+    "species": "human",
+    "model": "AD cases vs controls",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "AD risk",
+   "agrees": true,
+   "summary": "Heterozygous rare TREM2 variants (R47H) raise AD risk",
+   "source_text": "abstract",
+   "quote": "Heterozygous rare variants in TREM2 are associated with a significant increase in the risk of Alzheimer's disease.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev2",
+   "pmid": "23150908",
+   "cite": "Jonsson 2013, N Engl J Med",
+   "year": "2013",
+   "design": "human_genetics",
+   "perturbation": "TREM2 rs75932628-T (R47H) carriage",
+   "system": {
+    "species": "human",
+    "model": "Icelandic + replication cohorts",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "AD risk; cognition in elderly controls",
+   "agrees": true,
+   "summary": "R47H OR ~2.9; proposed mechanism is impaired containment of inflammation",
+   "source_text": "abstract",
+   "quote": "the R47H substitution may lead to an increased predisposition to Alzheimer's disease through impaired containment of inflammatory processes",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev3",
+   "pmid": "25728668",
+   "cite": "Wang 2015, Cell",
+   "year": "2015",
+   "design": "biochemical",
+   "perturbation": "TREM2 R47H vs WT reporter cells exposed to lipids",
+   "system": {
+    "species": "mouse",
+    "model": "TREM2 reporter cells",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "TREM2 lipid-ligand sensing",
+   "agrees": true,
+   "summary": "R47H impairs TREM2 binding/sensing of anionic lipids",
+   "source_text": "abstract",
+   "quote": "Remarkably, the R47H mutation impairs TREM2 detection of lipid ligands.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev4",
+   "pmid": "25728668",
+   "cite": "Wang 2015, Cell",
+   "year": "2015",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- and Trem2+/- in 5XFAD mice",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial clustering around plaques; Abeta accumulation",
+   "agrees": true,
+   "summary": "TREM2 loss: microglia fail to cluster at plaques, more Abeta",
+   "source_text": "abstract",
+   "quote": "We found that TREM2 deficiency and haploinsufficiency augment β-amyloid (Aβ) accumulation due to a dysfunctional response of microglia, which fail to cluster around Aβ plaques and become apoptotic.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev5",
+   "pmid": "28602351",
+   "cite": "Keren-Shaul 2017, Cell",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in Tg-AD (5XFAD) mice; scRNA-seq",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "DAM program activation",
+   "agrees": true,
+   "summary": "Full DAM program requires TREM2 (two-step activation)",
+   "source_text": "abstract",
+   "quote": "Activation is initiated in a Trem2-independent manner that involves downregulation of microglia checkpoints, followed by activation of a Trem2-dependent program.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev6",
+   "pmid": "28100745",
+   "cite": "Jay 2017, J Neurosci",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in APPPS1-21 mice across ages",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1-21",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "plaque-associated myeloid cell accumulation",
+   "agrees": true,
+   "summary": "TREM2 loss reduces plaque-associated myeloid cell accumulation (late stage)",
+   "source_text": "abstract",
+   "quote": "We also demonstrate that TREM2 deficiency decreases plaque-associated myeloid cell accumulation by reducing cell proliferation, specifically late in pathology.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev7",
+   "pmid": "35142046",
+   "cite": "Claes 2022, Alzheimers Dement",
+   "year": "2022",
+   "design": "cell_genetic",
+   "perturbation": "PLCG2-P522R vs isogenic WT human iPSC microglia xenografted into AD mice",
+   "system": {
+    "species": "human",
+    "model": "iPSC-microglia chimeric AD mice",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial transcriptional state (HLA/antigen presentation)",
+   "agrees": true,
+   "summary": "Protective P522R boosts a reactive antigen-presenting microglial state",
+   "source_text": "abstract",
+   "quote": "The PLCG2-P522R variant induced a significant increase in microglial human leukocyte antigen (HLA) expression and the induction of antigen presentation, chemokine signaling, and T cell proliferation pathways.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev8",
+   "pmid": "28714976",
+   "cite": "Sims 2017, Nat Genet",
+   "year": "2017",
+   "design": "human_genetics",
+   "perturbation": "rare coding variants (exome array, 85,133 subjects)",
+   "system": {
+    "species": "human",
+    "model": "AD case-control",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "AD risk (PLCG2 P522R protective, ABI3 S209F risk)",
+   "agrees": true,
+   "summary": "Protective PLCG2 P522R and risk ABI3 S209F implicate microglial innate immunity",
+   "source_text": "abstract",
+   "quote": "These genetic findings provide additional evidence that the microglia-mediated innate immune response contributes directly to the development of Alzheimer's disease.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev9",
+   "pmid": "27196974",
+   "cite": "Yuan 2016, Neuron",
+   "year": "2016",
+   "design": "model_genetic",
+   "perturbation": "Trem2+/- or DAP12+/- AD mice; human R47H carrier tissue",
+   "system": {
+    "species": "mouse",
+    "model": "AD-like mice + human AD brain",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial envelopment of amyloid deposits",
+   "agrees": true,
+   "summary": "TREM2 haplodeficiency/R47H reduces microglial envelopment of plaques",
+   "source_text": "abstract",
+   "quote": "In Trem2- or DAP12-haplodeficient mice and in humans with R47H TREM2 mutations, microglia had a markedly reduced ability to envelop amyloid deposits.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev10",
+   "pmid": "27196974",
+   "cite": "Yuan 2016, Neuron",
+   "year": "2016",
+   "design": "model_genetic",
+   "perturbation": "Trem2/DAP12 haplodeficiency (impaired barrier)",
+   "system": {
+    "species": "mouse",
+    "model": "AD-like mice + human AD brain",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "plaque compaction; neuritic p-tau and axonal dystrophy",
+   "agrees": true,
+   "summary": "Weaker barrier -> less compact plaques -> more neuritic tau and dystrophy",
+   "source_text": "abstract",
+   "quote": "This was associated with more severe neuritic tau hyperphosphorylation and axonal dystrophy around amyloid deposits.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev11",
+   "pmid": "31235932",
+   "cite": "Leyns 2019, Nat Neurosci",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "Trem2 KO or TREM2 R47H in APPPS1 mice injected with AD tau",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1 + AD-tau seeding",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "peri-plaque microgliosis; neuritic plaque tau seeding/spread",
+   "agrees": true,
+   "summary": "TREM2 loss/R47H reduces plaque microgliosis and boosts NP-tau seeding",
+   "source_text": "abstract",
+   "quote": "germline knockout of Trem2 or the TREM2R47H variant reduces microgliosis around amyloid-β plaques and facilitates the seeding and spreading of neuritic plaque tau aggregates",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev12",
+   "pmid": "31235932",
+   "cite": "Leyns 2019, Nat Neurosci",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "Trem2 KO or TREM2 R47H in APPPS1 mice injected with AD tau",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1 + AD-tau seeding",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "peri-plaque tau pathology",
+   "agrees": true,
+   "summary": "Microglial TREM2 limits peri-plaque tau pathology",
+   "source_text": "abstract",
+   "quote": "These findings demonstrate a key role for TREM2 and microglia in limiting the development of peri-plaque tau pathologies.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev13",
+   "pmid": "42092345",
+   "cite": "Butler 2026, Alzheimers Dement",
+   "year": "2026",
+   "design": "model_genetic",
+   "perturbation": "Abi3 S212F knock-in (S209F homolog) crossed to humanized Abeta models",
+   "system": {
+    "species": "mouse",
+    "model": "Abi3-S212F x humanized Abeta KI",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "dense-core plaque compaction; microglial survival",
+   "agrees": true,
+   "summary": "ABI3 risk variant gives dysfunctional microglia and less plaque compaction",
+   "source_text": "abstract",
+   "quote": "Abi3S212F produced a dysfunctional microglial state that reduced dense-core plaque compaction, selectively lowering dense-core burden without affecting diffuse or total Aβ.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev14",
+   "pmid": "28602351",
+   "cite": "Keren-Shaul 2017, Cell",
+   "year": "2017",
+   "design": "human_postmortem",
+   "perturbation": "none (staining of mouse and human brain)",
+   "system": {
+    "species": "human",
+    "model": "AD brain + Tg-AD mouse",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "intracellular Abeta in DAM",
+   "agrees": true,
+   "summary": "DAM contain phagocytosed Abeta in mouse and human brain",
+   "source_text": "abstract",
+   "quote": "Immunohistochemical staining of mice and human brain slices shows DAM with intracellular/phagocytic Aβ particles.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev15",
+   "pmid": "28100745",
+   "cite": "Jay 2017, J Neurosci",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in APPPS1-21 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1-21",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "myeloid amyloid internalization; amyloid load by stage",
+   "agrees": true,
+   "summary": "TREM2 loss reduces amyloid internalization at all stages",
+   "source_text": "abstract",
+   "quote": "In addition, TREM2 deficiency reduces myeloid cell internalization of amyloid throughout pathology",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev16",
+   "pmid": "28100745",
+   "cite": "Jay 2017, J Neurosci",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in APPPS1-21 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APPPS1-21",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "amyloid pathology early vs late",
+   "agrees": false,
+   "summary": "Stage-dependent: TREM2 loss lowers amyloid early but raises it late",
+   "source_text": "abstract",
+   "quote": "TREM2 deficiency ameliorates amyloid pathology early, but exacerbates it late in disease progression in the APPPS1-21 mouse model of AD",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev17",
+   "pmid": "23623698",
+   "cite": "Griciuc 2013, Neuron",
+   "year": "2013",
+   "design": "human_postmortem",
+   "perturbation": "CD33 rs3865444 genotype",
+   "system": {
+    "species": "human",
+    "model": "AD brain",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "CD33 expression; insoluble Abeta42",
+   "agrees": true,
+   "summary": "Protective CD33 allele lowers CD33 expression and insoluble Abeta42",
+   "source_text": "abstract",
+   "quote": "The minor allele of the CD33 SNP rs3865444, which confers protection against AD, was associated with reductions in both CD33 expression and insoluble amyloid beta 42 (Aβ42) levels in AD brain.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev18",
+   "pmid": "23623698",
+   "cite": "Griciuc 2013, Neuron",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "CD33 expression manipulation in microglial cultures",
+   "system": {
+    "species": "mouse",
+    "model": "microglial cell cultures",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "Abeta42 uptake/clearance",
+   "agrees": true,
+   "summary": "CD33 inhibits microglial Abeta42 uptake",
+   "source_text": "abstract",
+   "quote": "CD33 inhibited uptake and clearance of Aβ42 in microglial cell cultures.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev19",
+   "pmid": "23623698",
+   "cite": "Griciuc 2013, Neuron",
+   "year": "2013",
+   "design": "model_genetic",
+   "perturbation": "Cd33-/- in APP/PS1 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APPSwe/PS1dE9",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "insoluble Abeta42, plaque burden",
+   "agrees": true,
+   "summary": "CD33 knockout lowers plaque burden",
+   "source_text": "abstract",
+   "quote": "Finally, brain levels of insoluble Aβ42 as well as amyloid plaque burden were markedly reduced in APP(Swe)/PS1(ΔE9)/CD33(-/-) mice.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev20",
+   "pmid": "18604209",
+   "cite": "Halle 2008, Nat Immunol",
+   "year": "2008",
+   "design": "model_genetic",
+   "perturbation": "Nlrp3/caspase-1/cathepsin B pathway loss; fibrillar Abeta to microglia",
+   "system": {
+    "species": "mouse",
+    "model": "primary microglia + Abeta injection",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "lysosomal damage, cathepsin B release, NLRP3 activation",
+   "agrees": true,
+   "summary": "Phagocytosed Abeta damages lysosomes, releases cathepsin B, activates NLRP3",
+   "source_text": "abstract",
+   "quote": "Here we identify the NALP3 inflammasome as a sensor of A beta in a process involving the phagocytosis of A beta and subsequent lysosomal damage and release of cathepsin B.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev21",
+   "pmid": "18604209",
+   "cite": "Halle 2008, Nat Immunol",
+   "year": "2008",
+   "design": "model_genetic",
+   "perturbation": "IL-1beta pathway / caspase-1 loss",
+   "system": {
+    "species": "mouse",
+    "model": "primary microglia + Abeta injection",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "proinflammatory/neurotoxic factors, microglial recruitment",
+   "agrees": true,
+   "summary": "IL-1beta signalling needed for microglial proinflammatory output and recruitment",
+   "source_text": "abstract",
+   "quote": "the IL-1 beta pathway was essential for the microglial synthesis of proinflammatory and neurotoxic factors",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev22",
+   "pmid": "23254930",
+   "cite": "Heneka 2013, Nature",
+   "year": "2013",
+   "design": "model_genetic",
+   "perturbation": "Nlrp3-/- or Casp1-/- in APP/PS1 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APP/PS1",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "caspase-1, IL-1beta, Abeta clearance, spatial memory",
+   "agrees": true,
+   "summary": "NLRP3/caspase-1 loss cuts IL-1beta, boosts Abeta clearance, protects memory",
+   "source_text": "abstract",
+   "quote": "Nlrp3(-/-) or Casp1(-/-) mice carrying mutations associated with familial Alzheimer's disease were largely protected from loss of spatial memory and other sequelae associated with Alzheimer's disease, and demonstrated reduced brain caspase-1 and interleukin-1β activation as well as enhanced amyloid-β clearance.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev23",
+   "pmid": "23254930",
+   "cite": "Heneka 2013, Nature",
+   "year": "2013",
+   "design": "human_postmortem",
+   "perturbation": "none (MCI/AD vs control brain)",
+   "system": {
+    "species": "human",
+    "model": "MCI and AD brain",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "active caspase-1",
+   "agrees": true,
+   "summary": "Active caspase-1 elevated in human MCI and AD brain",
+   "source_text": "abstract",
+   "quote": "Here we demonstrate strongly enhanced active caspase-1 expression in human mild cognitive impairment and brains with Alzheimer's disease",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev24",
+   "pmid": "29293211",
+   "cite": "Venegas 2017, Nature",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "ASC specks injection; Asc-/- APP/PS1; anti-ASC antibody",
+   "system": {
+    "species": "mouse",
+    "model": "APPSwePSEN1dE9",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "Abeta seeding and spreading",
+   "agrees": true,
+   "summary": "Microglial ASC specks cross-seed Abeta; ASC loss/antibody blocks spread",
+   "source_text": "abstract",
+   "quote": "ASC specks released by microglia bind rapidly to amyloid-β and increase the formation of amyloid-β oligomers and aggregates, acting as an inflammation-driven cross-seed for amyloid-β pathology.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev25",
+   "pmid": "29293211",
+   "cite": "Venegas 2017, Nature",
+   "year": "2017",
+   "design": "rescue",
+   "perturbation": "anti-ASC antibody co-application; Asc deficiency",
+   "system": {
+    "species": "mouse",
+    "model": "APPSwePSEN1dE9",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "Abeta pathology spreading",
+   "agrees": true,
+   "summary": "Blocking ASC prevents Abeta seeding",
+   "source_text": "abstract",
+   "quote": "By contrast, homogenates from brains of APPSwePSEN1dE9 mice failed to induce seeding and spreading of amyloid-β pathology in ASC-deficient APPSwePSEN1dE9 mice.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev26",
+   "pmid": "31748742",
+   "cite": "Ising 2019, Nature",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "Nlrp3/Asc loss in Tau22 mice; Abeta homogenate injection",
+   "system": {
+    "species": "mouse",
+    "model": "Tau22",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "tau hyperphosphorylation and aggregation",
+   "agrees": true,
+   "summary": "NLRP3 loss reduces tau hyperphosphorylation/aggregation",
+   "source_text": "abstract",
+   "quote": "Here we show that loss of NLRP3 inflammasome function reduced tau hyperphosphorylation and aggregation by regulating tau kinases and phosphatases.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev27",
+   "pmid": "31748742",
+   "cite": "Ising 2019, Nature",
+   "year": "2019",
+   "design": "model_genetic",
+   "perturbation": "tau exposure; Abeta-containing homogenate in Nlrp3-/- tau mice",
+   "system": {
+    "species": "mouse",
+    "model": "Tau22",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "NLRP3 activation; Abeta-induced tau pathology",
+   "agrees": true,
+   "summary": "Tau activates NLRP3; Abeta-induced tau pathology needs NLRP3",
+   "source_text": "abstract",
+   "quote": "Tau activated the NLRP3 inflammasome and intracerebral injection of fibrillar amyloid-beta-containing brain homogenates induced tau pathology in an NLRP3-dependent manner.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev28",
+   "pmid": "25126727",
+   "cite": "Cho 2014, Autophagy",
+   "year": "2014",
+   "design": "model_genetic",
+   "perturbation": "microglia-specific Atg7 knockout",
+   "system": {
+    "species": "mouse",
+    "model": "Atg7 cKO microglia + cultures",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "Abeta fibril clearance; Abeta-induced NLRP3 activation",
+   "agrees": true,
+   "summary": "Microglial autophagy clears Abeta fibrils and restrains NLRP3",
+   "source_text": "abstract",
+   "quote": "Here we demonstrate a novel role for autophagy in the clearance of extracellular Aβ fibrils by microglia and in the regulation of the Aβ-induced NLRP3",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev29",
+   "pmid": "31601677",
+   "cite": "Shi 2019, J Exp Med",
+   "year": "2019",
+   "design": "pharmacological",
+   "perturbation": "CSF1R-inhibitor microglia depletion in P301S tau (APOE KI) mice",
+   "system": {
+    "species": "mouse",
+    "model": "P301S/APOE4 KI",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "neurodegeneration; p-tau",
+   "agrees": true,
+   "summary": "Depleting microglia blocks tau-driven neurodegeneration",
+   "source_text": "abstract",
+   "quote": "Here we demonstrate that microglia-mediated damage, rather than pathological tau-induced direct neurotoxicity, is the leading force driving neurodegeneration in a tauopathy mouse model.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev30",
+   "pmid": "31601677",
+   "cite": "Shi 2019, J Exp Med",
+   "year": "2019",
+   "design": "pharmacological",
+   "perturbation": "microglia depletion in P301S tau mice",
+   "system": {
+    "species": "mouse",
+    "model": "P301S/APOE4 KI",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "p-tau progression",
+   "agrees": true,
+   "summary": "Microglia drive p-tau progression",
+   "source_text": "abstract",
+   "quote": "Importantly, the progression of ptau pathology is also driven by microglia.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev31",
+   "pmid": "29073081",
+   "cite": "Leyns 2017, PNAS",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in PS19 tau mice",
+   "system": {
+    "species": "mouse",
+    "model": "PS19",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial activation, cytokines, astrogliosis",
+   "agrees": true,
+   "summary": "In pure tauopathy TREM2 loss dampens microglial activation",
+   "source_text": "abstract",
+   "quote": "Gene expression analyses and immunostaining revealed microglial activation was significantly attenuated in T2-/-PS mice, and there were lower levels of inflammatory cytokines and astrogliosis.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev32",
+   "pmid": "29073081",
+   "cite": "Leyns 2017, PNAS",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in PS19 tau mice",
+   "system": {
+    "species": "mouse",
+    "model": "PS19",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "brain atrophy",
+   "agrees": true,
+   "summary": "TREM2 loss protects against tau-driven atrophy",
+   "source_text": "abstract",
+   "quote": "Strikingly, by 9 mo of age, T2-/-PS mice exhibited significantly less brain atrophy as quantified by ventricular enlargement and preserved cortical volume in the entorhinal and piriform regions compared with T2+/+PS mice.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev33",
+   "pmid": "29073081",
+   "cite": "Leyns 2017, PNAS",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "Trem2-/- in PS19 tau mice",
+   "system": {
+    "species": "mouse",
+    "model": "PS19",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "p-tau, insoluble tau",
+   "agrees": false,
+   "summary": "TREM2-dependent microglial activation did not change tau pathology itself",
+   "source_text": "abstract",
+   "quote": "However, no TREM2-dependent differences were observed for phosphorylated tau staining or insoluble tau levels.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev34",
+   "pmid": "32544086",
+   "cite": "Gratuze 2020, J Clin Invest",
+   "year": "2020",
+   "design": "model_genetic",
+   "perturbation": "human TREM2 R47H vs common variant in PS19 mice",
+   "system": {
+    "species": "mouse",
+    "model": "PS19-TREM2 R47H",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial reactivity (CD68)",
+   "agrees": true,
+   "summary": "R47H attenuates microglial reactivity to tau pathology",
+   "source_text": "abstract",
+   "quote": "Gene expression analyses and CD68 immunostaining revealed attenuated microglial reactivity in PS19-TREM2R47H versus PS19-TREM2CV mice.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev35",
+   "pmid": "32544086",
+   "cite": "Gratuze 2020, J Clin Invest",
+   "year": "2020",
+   "design": "model_genetic",
+   "perturbation": "human TREM2 R47H vs common variant in PS19 mice",
+   "system": {
+    "species": "mouse",
+    "model": "PS19-TREM2 R47H",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "brain atrophy; synapse loss",
+   "agrees": true,
+   "summary": "R47H reduces tau-driven atrophy and synapse loss",
+   "source_text": "abstract",
+   "quote": "PS19-TREM2R47H mice had significantly attenuated brain atrophy and synapse loss versus PS19-TREM2CV mice.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev36",
+   "pmid": "32544086",
+   "cite": "Gratuze 2020, J Clin Invest",
+   "year": "2020",
+   "design": "human_postmortem",
+   "perturbation": "TREM2 R47H (mouse PS19 and human AD carriers)",
+   "system": {
+    "species": "human",
+    "model": "PS19 mice + human AD brain",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial engulfment of postsynaptic elements",
+   "agrees": true,
+   "summary": "R47H microglia engulf fewer postsynaptic elements, in mice and human AD",
+   "source_text": "abstract",
+   "quote": "There was also a decrease in phagocytosis of postsynaptic elements by microglia expressing TREM2R47H in the PS19 mice and in human AD brains.",
+   "quote_verified": true,
+   "cited_by_review": true
+  },
+  {
+   "id": "mg_ev37",
+   "pmid": "27033548",
+   "cite": "Hong 2016, Science",
+   "year": "2016",
+   "design": "model_genetic",
+   "perturbation": "C1q, C3 or CR3 inhibition/deletion; soluble Abeta oligomers",
+   "system": {
+    "species": "mouse",
+    "model": "J20/APP-PS1 + oAbeta injection",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "phagocytic microglia; early synapse loss",
+   "agrees": true,
+   "summary": "Blocking C1q/C3/CR3 reduces microglial synapse loss",
+   "source_text": "abstract",
+   "quote": "Inhibition of C1q, C3, or the microglial complement receptor CR3 reduces the number of phagocytic microglia, as well as the extent of early synapse loss.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev38",
+   "pmid": "27033548",
+   "cite": "Hong 2016, Science",
+   "year": "2016",
+   "design": "model_genetic",
+   "perturbation": "soluble Abeta oligomers in C1q-deficient or CR3-deficient mice",
+   "system": {
+    "species": "mouse",
+    "model": "wild-type and C1qa-/- mice",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "synapse toxicity; microglial synapse engulfment",
+   "agrees": true,
+   "summary": "oAbeta synaptotoxicity requires C1q; microglia engulf synapses via CR3",
+   "source_text": "abstract",
+   "quote": "Finally, microglia in adult brains engulf synaptic material in a CR3-dependent process when exposed to soluble Aβ oligomers.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev39",
+   "pmid": "17460158",
+   "cite": "ADAPT Research Group 2007, Neurology",
+   "year": "Research",
+   "design": "clinical_trial",
+   "perturbation": "naproxen 220 mg BID or celecoxib 200 mg BID vs placebo",
+   "system": {
+    "species": "human",
+    "model": "ADAPT RCT, age 70+ with AD family history",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "incident AD",
+   "agrees": false,
+   "summary": "NSAIDs did not prevent AD (HRs ~2, trial halted)",
+   "source_text": "abstract",
+   "quote": "These results do not support the hypothesis that celecoxib or naproxen prevent Alzheimer dementia, at least within the early years after initiation of treatment.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev40",
+   "pmid": "18474729",
+   "cite": "ADAPT Research Group 2008, Arch Neurol",
+   "year": "Research",
+   "design": "clinical_trial",
+   "perturbation": "naproxen or celecoxib vs placebo",
+   "system": {
+    "species": "human",
+    "model": "ADAPT RCT (n=2117 followed)",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "cognitive decline",
+   "agrees": false,
+   "summary": "No cognitive benefit; weak evidence naproxen harmful",
+   "source_text": "abstract",
+   "quote": "Use of naproxen or celecoxib did not improve cognitive function.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev41",
+   "pmid": "41787076",
+   "cite": "Mummery 2026, Nat Med",
+   "year": "2026",
+   "design": "clinical_trial",
+   "perturbation": "AL002 TREM2 agonist antibody 15/40/60 mg/kg IV q4w vs placebo (INVOKE-2)",
+   "system": {
+    "species": "human",
+    "model": "early AD, n=381",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "CDR-SB at 96 wk; CSF sTREM2, osteopontin; ARIA",
+   "agrees": false,
+   "summary": "Target engaged but no clinical benefit; ARIA-like MRI changes",
+   "source_text": "abstract",
+   "quote": "This first trial of a TREM2 agonistic antibody in early AD was negative but provides findings relevant to the study of TREM2 therapeutics and ARIA.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev42",
+   "pmid": "29293211",
+   "cite": "Venegas 2017, Nature",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "intrahippocampal ASC speck injection",
+   "system": {
+    "species": "mouse",
+    "model": "APPSwePSEN1dE9",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "Abeta pathology spreading",
+   "agrees": true,
+   "summary": "Injected ASC specks spread Abeta pathology",
+   "source_text": "abstract",
+   "quote": "Here we show that intrahippocampal injection of ASC specks resulted in spreading of amyloid-β pathology in transgenic double-mutant APPSwePSEN1dE9 mice.",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev43",
+   "pmid": "23254930",
+   "cite": "Heneka 2013, Nature",
+   "year": "2013",
+   "design": "model_genetic",
+   "perturbation": "Nlrp3-/- in APP/PS1 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APP/PS1",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial phenotype; Abeta deposition",
+   "agrees": true,
+   "summary": "NLRP3 loss shifts microglia to clearance phenotype, less Abeta deposition",
+   "source_text": "abstract",
+   "quote": "NLRP3 inflammasome deficiency skewed microglial cells to an M2 phenotype and resulted in the decreased deposition of amyloid-β in the APP/PS1 model",
+   "quote_verified": true,
+   "cited_by_review": false
+  }
+ ],
+ "sign_convention": "'+' means the source's stated change promotes the target's stated change."
+}

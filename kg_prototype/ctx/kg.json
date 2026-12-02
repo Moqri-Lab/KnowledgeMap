@@ -1,0 +1,1497 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0008948",
+  "label": "Cerebrotendinous xanthomatosis",
+  "inheritance": "AR",
+  "chain_id": "CTX-1",
+  "note": "Gene CYP27A1. Main chain curated through the CNS; tendon xanthoma, cataract and a proposed cholestanol-tau arm are side branches. Two parallel routes to axonal loss are curated: the toxic-accumulation arm (brain cholestanol) and the product-deficiency arm (missing CDCA), which is the one the therapy tests."
+ },
+ "build": {
+  "started": "2026-12-01T19:40:20Z",
+  "finished": "2026-12-01T20:00:17Z",
+  "minutes": 19.9,
+  "note": "Gene CYP27A1, 28 papers, 43 abstract-level items, all quotes checked verbatim against Europe PMC. Product replacement (chenodeoxycholic acid) normalises plasma cholestanol and urinary bile alcohols in patients and rescues axonal degeneration in patient iPSC neurons; the neurological benefit is prevention or stabilisation when started early, not reversal, so every neuro-outcome item is marked attenuates. v0.7: chain 0.81, solved, weakest step axonal loss to neurological dysfunction."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "CYP27A1 biallelic loss-of-function variants",
+   "xref": [
+    "HGNC:2605",
+    "UniProt:Q02318",
+    "OMIM:606530"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal recessive; frameshift, splice-site, nonsense and missense alleles, >100 reported",
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_cyp27",
+   "kind": "protein",
+   "label": "Mitochondrial sterol 27-hydroxylase (CYP27A1) activity",
+   "xref": [
+    "UniProt:Q02318",
+    "GO:0005739"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "organelle": "mitochondrion",
+    "note": "also active in skin fibroblasts, macrophages and neurons",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   }
+  },
+  {
+   "id": "n_cdca",
+   "kind": "metabolite",
+   "label": "Chenodeoxycholic acid synthesis and bile acid pool",
+   "xref": [
+    "CHEBI:16755"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "liver, enterohepatic circulation",
+    "note": "the missing end product; CDCA pool falls about sevenfold",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   }
+  },
+  {
+   "id": "n_c4",
+   "kind": "metabolite",
+   "label": "7alpha-hydroxylated bile acid precursors (7alpha-hydroxy-4-cholesten-3-one) and 25-hydroxylated bile alcohols",
+   "xref": [
+    "CHEBI:17899"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "liver, plasma, urine",
+    "note": "loss of CDCA feedback leaves cholesterol 7alpha-hydroxylation unrestrained",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   }
+  },
+  {
+   "id": "n_chstl",
+   "kind": "metabolite",
+   "label": "Cholestanol in plasma and peripheral tissues",
+   "xref": [
+    "CHEBI:86570"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "plasma, tendon, lens, artery wall",
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_brst",
+   "kind": "metabolite",
+   "label": "Cholestanol and bile acid precursors accumulating in brain",
+   "xref": [
+    "CHEBI:86570",
+    "CHEBI:17899"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "brain, CSF",
+    "note": "7alpha-hydroxy-4-cholesten-3-one crosses the blood-brain barrier and is converted to cholestanol in situ",
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_axon",
+   "kind": "cell",
+   "label": "Myelinated long-tract axons (corticospinal, cerebellar, optic): degeneration and loss",
+   "xref": [
+    "CL:0000540",
+    "CL:0000598",
+    "CL:0000128"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "CNS white matter, spinal cord, peripheral nerve",
+    "note": "loss of myelinated fibres with foamy macrophages, crystalline clefts and gliosis; myelin sheaths themselves reported normally structured",
+    "cell_type": "neuron (cortical projection neuron), oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000598",
+     "CL:0000128"
+    ]
+   }
+  },
+  {
+   "id": "n_tau",
+   "kind": "process",
+   "label": "Tau fragmentation and hyperphosphorylation",
+   "xref": [
+    "GO:0005739"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "note": "proposed cholestanol-driven arm, via asparagine endopeptidase; evidenced in a tauopathy mouse, not yet in CTX brain",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "sub": true
+  },
+  {
+   "id": "n_neuro",
+   "kind": "phenotype",
+   "label": "Progressive neurological dysfunction: cerebellar ataxia, spastic paraparesis, cognitive decline",
+   "xref": [
+    "HP:0001251"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "note": "dentate nuclei and cerebellar white matter earliest on MRI",
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_xtend",
+   "kind": "phenotype",
+   "label": "Tendon xanthomas",
+   "xref": [
+    "HP:0000991"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "tissue": "Achilles and other tendons",
+    "cell_type": "foam cell, tendon cell",
+    "cell_type_ids": [
+     "CL:0000891",
+     "CL:0000388"
+    ]
+   },
+   "sub": true
+  },
+  {
+   "id": "n_cat",
+   "kind": "phenotype",
+   "label": "Juvenile bilateral cataracts",
+   "xref": [
+    "HP:0000518"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "tissue": "lens",
+    "cell_type": "lens fiber cell",
+    "cell_type_ids": [
+     "CL:0011004"
+    ]
+   },
+   "sub": true
+  },
+  {
+   "id": "n_ctx",
+   "kind": "disease",
+   "label": "Cerebrotendinous xanthomatosis",
+   "xref": [
+    "MONDO:0008948"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_cyp27",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3",
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_cyp27",
+   "target": "n_cdca",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev5",
+    "ev4b",
+    "ev6",
+    "ev10d",
+    "ev11"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_cdca",
+   "target": "n_c4",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev12",
+    "ev10a",
+    "ev13",
+    "ev23",
+    "ev6b",
+    "ev14"
+   ],
+   "support": null,
+   "note": "loss of the end product removes feedback on cholesterol 7alpha-hydroxylase; withdrawing CDCA puts the branch straight back up"
+  },
+  {
+   "id": "e4",
+   "source": "n_c4",
+   "target": "n_chstl",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev7",
+    "ev8",
+    "ev6b",
+    "ev9a",
+    "ev27b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_c4",
+   "target": "n_brst",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev9b",
+    "ev9a",
+    "ev9c",
+    "ev10b",
+    "ev1b",
+    "ev11b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_brst",
+   "target": "n_axon",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "contested",
+   "evidence": [
+    "ev15",
+    "ev15b",
+    "ev16",
+    "ev16b",
+    "ev17",
+    "ev19",
+    "ev28",
+    "ev22",
+    "ev10c"
+   ],
+   "support": null,
+   "note": "the toxic-accumulation arm; one paper finds the accumulated metabolites are not toxic to neurons in culture, and the autopsy study reads lipid deposition as following axonal injury"
+  },
+  {
+   "id": "e9",
+   "source": "n_cdca",
+   "target": "n_axon",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev16",
+    "ev16b",
+    "ev29"
+   ],
+   "support": null,
+   "note": "the product-deficiency arm: CDCA added to CTX patient iPSC-derived cortical neurons rescues axonal degeneration; no intermediate state is curated, so this step is a black box"
+  },
+  {
+   "id": "e7",
+   "source": "n_axon",
+   "target": "n_neuro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev20",
+    "ev21",
+    "ev15b",
+    "ev22",
+    "ev23b",
+    "ev17",
+    "ev19",
+    "ev28",
+    "ev27"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_neuro",
+   "target": "n_ctx",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev27"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_chstl",
+   "target": "n_xtend",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev9c",
+    "ev1c",
+    "ev11b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e11",
+   "source": "n_xtend",
+   "target": "n_ctx",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev27"
+   ],
+   "support": null
+  },
+  {
+   "id": "e12",
+   "source": "n_chstl",
+   "target": "n_cat",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev25",
+    "ev24",
+    "ev1c",
+    "ev11b"
+   ],
+   "support": null
+  },
+  {
+   "id": "e13",
+   "source": "n_cat",
+   "target": "n_ctx",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev27"
+   ],
+   "support": null
+  },
+  {
+   "id": "e14",
+   "source": "n_chstl",
+   "target": "n_tau",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev26b",
+    "ev26"
+   ],
+   "support": null
+  },
+  {
+   "id": "e15",
+   "source": "n_tau",
+   "target": "n_neuro",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev26"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_cdca",
+   "label": "Chenodeoxycholic acid / chenodiol (Xenbilox, Ctexli)",
+   "modality": "cofactor_product_replacement",
+   "acts_on": "n_cdca",
+   "sign": "+",
+   "status": "approved",
+   "approval_ref": "EMA 2017 (chenodeoxycholic acid Leadiant, CTX indication); FDA 2025 (Ctexli, chenodiol, adults with CTX; PMID 43068170)",
+   "note": "product replacement: giving back the missing bile acid restores feedback and shuts off the branch that makes bile alcohols and cholestanol",
+   "evidence": [
+    "ev12",
+    "ev16",
+    "ev10a",
+    "ev13",
+    "ev23",
+    "ev21",
+    "ev20",
+    "ev17"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "2019602",
+   "cite": "Cali 1991 J Biol Chem",
+   "year": "1991",
+   "design": "cell_genetic",
+   "perturbation": "two CTX point mutations in CYP27A1 expressed as mutant cDNAs in cultured cells",
+   "system": {
+    "species": "human",
+    "model": "transfected cultured cells expressing mutant CYP27A1 cDNAs",
+    "cell_type": "transfected COS cell line",
+    "cell_type_ids": []
+   },
+   "readout": "immunoreactive sterol 27-hydroxylase protein and enzyme activity",
+   "agrees": true,
+   "summary": "CTX point mutations give a normally made protein with almost no 27-hydroxylase activity.",
+   "source_text": "abstract",
+   "quote": "Transfection of mutant cDNAs into cultured cells results in the synthesis of immunoreactive sterol 27-hydroxylase protein with greatly diminished enzyme activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev1b",
+   "pmid": "2019602",
+   "cite": "Cali 1991 J Biol Chem",
+   "year": "1991",
+   "design": "patient_observation",
+   "perturbation": "none (clinical description of CTX sterol deposition)",
+   "system": {
+    "species": "human",
+    "model": "CTX patients",
+    "cell_type": "not cell-specific (central nervous system)",
+    "cell_type_ids": []
+   },
+   "readout": "CNS sterol deposition and neurological signs",
+   "agrees": true,
+   "summary": "Sterol deposition in the CNS is what produces the neurological picture of CTX.",
+   "source_text": "abstract",
+   "quote": "Deposition in the central nervous system leads to neurological dysfunction marked by dementia, spinal cord paresis, and cerebellar ataxia.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev1c",
+   "pmid": "2019602",
+   "cite": "Cali 1991 J Biol Chem",
+   "year": "1991",
+   "design": "patient_observation",
+   "perturbation": "none (clinical description of CTX sterol deposition)",
+   "system": {
+    "species": "human",
+    "model": "CTX patients",
+    "cell_type": "not cell-specific (tendon, lens, artery wall)",
+    "cell_type_ids": []
+   },
+   "readout": "tendon xanthomas, cataracts, atherosclerosis",
+   "agrees": true,
+   "summary": "Deposition outside the CNS gives tendon xanthomas and cataracts.",
+   "source_text": "abstract",
+   "quote": "Deposition in other tissues causes tendon xanthomas, premature atherosclerosis, and cataracts.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev2",
+   "pmid": "8514861",
+   "cite": "Leitersdorf 1993 J Clin Invest",
+   "year": "1993",
+   "design": "human_genetics",
+   "perturbation": "CTX mutant CYP27A1 alleles of Moroccan Jewish patients compared with normal alleles",
+   "system": {
+    "species": "human",
+    "model": "CTX patients and families, gene structure and mutation analysis",
+    "cell_type": "patient-derived cells and genomic DNA",
+    "cell_type_ids": []
+   },
+   "readout": "sterol 27-hydroxylase mRNA and mutant alleles",
+   "agrees": true,
+   "summary": "The common CTX alleles are a frameshift and a splice-acceptor mutation that leave no detectable mRNA.",
+   "source_text": "abstract",
+   "quote": "Blotting analysis revealed that the mutant alleles do not produce any detectable sterol 27-hydroxylase mRNA.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "1708392",
+   "cite": "Cali 1991 J Biol Chem (characterization)",
+   "year": "1991",
+   "design": "cell_genetic",
+   "perturbation": "human sterol 27-hydroxylase cDNA introduced into COS cells",
+   "system": {
+    "species": "human",
+    "model": "COS cells expressing the cloned human cDNA",
+    "cell_type": "transfected COS cell line",
+    "cell_type_ids": []
+   },
+   "readout": "27-hydroxylation of bile acid sterol intermediates",
+   "agrees": true,
+   "summary": "The cloned human gene product is the enzyme that oxidises carbon 27 of bile acid intermediates.",
+   "source_text": "abstract",
+   "quote": "Introduction of the sterol 27-hydroxylase cDNA into Simian COS cells resulted in the expression of active enzyme capable of catalyzing multiple oxidation reactions (R-CH3----R-CH2OH----R-COOH) at carbon 27 of sterol intermediates of the bile acid synthesis pathway.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "3745434",
+   "cite": "Skrede 1986 J Clin Invest",
+   "year": "1986",
+   "design": "biochemical",
+   "perturbation": "skin fibroblasts of three CTX patients compared with healthy control fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "cultured skin fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620",
+     "CL:0000057"
+    ]
+   },
+   "readout": "26-hydroxylation of C27-steroids",
+   "agrees": true,
+   "summary": "The primary defect in CTX is loss of C27-steroid 26(27)-hydroxylase activity.",
+   "source_text": "abstract",
+   "quote": "The present results add strong evidence to the concept that the primary metabolic defect in CTX is a deficiency of C27-steroid 26-hydroxylase.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4b",
+   "pmid": "3745434",
+   "cite": "Skrede 1986 J Clin Invest",
+   "year": "1986",
+   "design": "biochemical",
+   "perturbation": "skin fibroblasts of three CTX patients compared with healthy control fibroblasts",
+   "system": {
+    "species": "human",
+    "model": "cultured skin fibroblasts",
+    "cell_type": "skin fibroblast",
+    "cell_type_ids": [
+     "CL:0002620",
+     "CL:0000057"
+    ]
+   },
+   "readout": "rate of C27-steroid 26-hydroxylation relative to controls",
+   "agrees": true,
+   "summary": "CTX cells carry out almost no side-chain hydroxylation, the step that makes bile acids.",
+   "source_text": "abstract",
+   "quote": "In skin fibroblasts from three patients with cerebrotendinous xanthomatosis (CTX), 26-hydroxylation of C27-steroids proceeded at a rate of only 0.2-2.5% of healthy controls.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev5",
+   "pmid": "4031069",
+   "cite": "Salen 1985 J Clin Invest",
+   "year": "1985",
+   "design": "biochemical",
+   "perturbation": "CTX versus control human liver microsomes and mitochondria; isotope dilution of bile acid pools",
+   "system": {
+    "species": "human",
+    "model": "liver specimens from 7 CTX subjects and 5 controls",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   },
+   "readout": "cholic acid and chenodeoxycholic acid synthesis rates and pool sizes",
+   "agrees": true,
+   "summary": "Loss of the mitochondrial 26-hydroxylase cuts chenodeoxycholic acid synthesis roughly sevenfold in patients.",
+   "source_text": "abstract",
+   "quote": "Primary bile acid synthesis was markedly reduced in cerebrotendinous xanthomatosis as follows: cholic acid, 133 +/- 30 vs. 260 +/- 60 mg/d in controls; and chenodeoxycholic acid, 22 +/- 10 vs. 150 +/- 30 mg/d in controls.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev6",
+   "pmid": "11181760",
+   "cite": "Honda 2001 J Lipid Res",
+   "year": "2001",
+   "design": "model_genetic",
+   "perturbation": "Cyp27 gene disruption in mice; untreated and CDCA-treated CTX patients versus controls",
+   "system": {
+    "species": "mouse",
+    "model": "Cyp27(-/-) mice and CTX patients, GC-MS of liver",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   },
+   "readout": "hepatic 27-hydroxylated bile acid intermediates",
+   "agrees": true,
+   "summary": "Losing the enzyme removes the 27-hydroxylated intermediates in both mice and patients.",
+   "source_text": "abstract",
+   "quote": "Mitochondrial 27-hydroxycholesterol and 5beta-cholestane-3alpha,7alpha,12alpha,27-tetrol were virtually absent in both Cyp27(-/-) mice and CTX patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev6b",
+   "pmid": "11181760",
+   "cite": "Honda 2001 J Lipid Res",
+   "year": "2001",
+   "design": "model_genetic",
+   "perturbation": "Cyp27 gene disruption in mice versus wild-type littermates",
+   "system": {
+    "species": "mouse",
+    "model": "Cyp27(-/-) and Cyp27(+/+) mice, GC-MS of liver",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   },
+   "readout": "hepatic bile acid precursors, 25-hydroxylated bile alcohols and cholestanol",
+   "agrees": true,
+   "summary": "Without the enzyme the early 7alpha-hydroxylated precursors, the bile alcohols and cholestanol all rise.",
+   "source_text": "abstract",
+   "quote": "In Cyp27(-/-) mice, microsomal concentrations of intermediates in the early bile acid biosynthetic pathway (7alpha-hydroxycholesterol, 7alpha-hydroxy-4-cholesten-3-one, 7alpha,12alpha-dihydroxy-4-cholesten-3-one, and 5beta-cholestane-3alpha,7alpha,12alpha-triol), 25-hydroxylated bile alcohols (5beta-cholestane-3alpha,7alpha,12alpha,25-tetrol, 5beta-cholestane-3alpha,7alpha,12alpha,23R,25-pentol, and 5beta-cholestane-3alpha,7alpha,12alpha,24R, 25-pentol), and cholestanol were all significantly elevated compared with those in Cyp27(+/+) mice, although the levels were lower than those in untreated CTX patients.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev7",
+   "pmid": "3919058",
+   "cite": "Skrede 1985 J Clin Invest",
+   "year": "1985",
+   "design": "biochemical",
+   "perturbation": "intravenous doubly labelled cholesterol and 7 alpha-hydroxycholesterol given to a CTX patient and to controls",
+   "system": {
+    "species": "human",
+    "model": "CTX patient and healthy control, isotope labelling",
+    "cell_type": "hepatocyte",
+    "cell_type_ids": [
+     "CL:0000182"
+    ]
+   },
+   "readout": "3H/14C ratio of isolated cholestanol",
+   "agrees": true,
+   "summary": "Cholestanol in CTX is made from the 7alpha-hydroxylated precursors that pile up in the liver.",
+   "source_text": "abstract",
+   "quote": "In CTX, the synthesis of cholestanol may be accelerated because the concentrations of 7 alpha-hydroxylated bile acid intermediates in the liver are increased.",
+   "figure_panel": null,
+   "perturbed_node": "n_c4"
+  },
+  {
+   "id": "ev8",
+   "pmid": "12777473",
+   "cite": "Norlin 2003 J Lipid Res",
+   "year": "2003",
+   "design": "biochemical",
+   "perturbation": "recombinant human CYP27A1 incubated with a panel of sterol substrates",
+   "system": {
+    "species": "human",
+    "model": "recombinant human CYP27A1",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "readout": "hydroxylation rate per substrate",
+   "agrees": true,
+   "summary": "The enzyme normally clears the very precursor that otherwise becomes cholestanol.",
+   "source_text": "abstract",
+   "quote": "The very high activity of CYP27A1 towards the cholestanol precursor 4-cholesten-3-one may be of importance in connection with the accumulation of cholestanol in patients with CTX.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev9a",
+   "pmid": "20511491",
+   "cite": "Bavner 2010 J Lipid Res",
+   "year": "2010",
+   "design": "rescue",
+   "perturbation": "0.05% cholic acid fed to cyp27a1(-/-) mice",
+   "system": {
+    "species": "mouse",
+    "model": "cyp27a1(-/-) mice",
+    "cell_type": "not cell-specific (plasma, tendon, brain)",
+    "cell_type_ids": []
+   },
+   "readout": "cholestanol in plasma, tendon and brain",
+   "agrees": true,
+   "summary": "Giving back a bile acid normalises cholestanol in plasma and tendon and lowers it in brain.",
+   "source_text": "abstract",
+   "quote": "Treatment of cyp27a1(-/-) mice with 0.05% cholic acid normalized the cholestanol levels in tendons and plasma and reduced the content in the brain.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev9b",
+   "pmid": "20511491",
+   "cite": "Bavner 2010 J Lipid Res",
+   "year": "2010",
+   "design": "biochemical",
+   "perturbation": "injection of deuterium-labelled 7alpha-hydroxy-4-cholesten-3-one into a cyp27a1(-/-) mouse",
+   "system": {
+    "species": "mouse",
+    "model": "cyp27a1(-/-) mouse",
+    "cell_type": "not cell-specific (brain)",
+    "cell_type_ids": []
+   },
+   "readout": "labelled cholestanol in brain",
+   "agrees": true,
+   "summary": "The accumulating precursor crosses into the brain and is converted there into cholestanol.",
+   "source_text": "abstract",
+   "quote": "Injection of a cyp27a1(-/-) mouse with (2)H(7)-labeled 7alpha-hydroxy-4-cholesten-3-one resulted in a significant incorporation of (2)H(7)-cholestanol in the brain.",
+   "figure_panel": null,
+   "perturbed_node": "n_c4"
+  },
+  {
+   "id": "ev9c",
+   "pmid": "20511491",
+   "cite": "Bavner 2010 J Lipid Res",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "cyp27a1 gene disruption in mice versus wild type",
+   "system": {
+    "species": "mouse",
+    "model": "female cyp27a1(-/-) mice",
+    "cell_type": "not cell-specific (plasma, tendon, brain)",
+    "cell_type_ids": []
+   },
+   "readout": "cholestanol content of plasma, tendons and brain",
+   "agrees": true,
+   "summary": "Loss of the enzyme alone raises cholestanol in plasma, tendon and brain, brain most of all.",
+   "source_text": "abstract",
+   "quote": "We demonstrate here that female cyp27a1(-/-) mice have an increase of cholestanol of about 2.5- fold in plasma, 6-fold in tendons, and 12-fold in brain.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev10a",
+   "pmid": "33891937",
+   "cite": "Hoflinger 2021 J Lipid Res",
+   "year": "2021",
+   "design": "patient_observation",
+   "perturbation": "CDCA-treated versus drug naive CTX patients and healthy controls",
+   "system": {
+    "species": "human",
+    "model": "serum and CSF of CTX patients",
+    "cell_type": "not cell-specific (serum, CSF)",
+    "cell_type_ids": []
+   },
+   "readout": "26 sterol metabolites by LC-MS",
+   "agrees": true,
+   "summary": "Replacing the missing bile acid reduces or normalises every metabolite that is raised in untreated CTX.",
+   "source_text": "abstract",
+   "quote": "CDCA treatment substantially reduced or even normalized levels of all metabolites increased in untreated patients with CTX.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev10b",
+   "pmid": "33891937",
+   "cite": "Hoflinger 2021 J Lipid Res",
+   "year": "2021",
+   "design": "patient_observation",
+   "perturbation": "none (CTX brain tissue and CSF compared with controls)",
+   "system": {
+    "species": "human",
+    "model": "CSF and one CTX brain",
+    "cell_type": "not cell-specific (brain tissue, CSF)",
+    "cell_type_ids": []
+   },
+   "readout": "sterol metabolite profile of brain and CSF",
+   "agrees": true,
+   "summary": "The sterol profile of CTX brain tissue matches the abnormal CSF profile.",
+   "source_text": "abstract",
+   "quote": "Metabolic changes in brain tissue corresponded well with findings in CSF.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev10c",
+   "pmid": "33891937",
+   "cite": "Hoflinger 2021 J Lipid Res",
+   "year": "2021",
+   "design": "pharmacological",
+   "perturbation": "accumulated CTX metabolites applied to neuronal cell culture",
+   "system": {
+    "species": "human",
+    "model": "neuronal cell culture",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuronal toxicity",
+   "agrees": false,
+   "summary": "The two metabolites that accumulate were not toxic to neurons in culture, which argues against direct toxicity as the step.",
+   "source_text": "abstract",
+   "quote": "Interestingly, 7\u03b1,12\u03b1-dihydroxycholest-4-en-3-one and 5\u03b1-cholestanol did not exert toxicity in neuronal cell culture.",
+   "figure_panel": null,
+   "perturbed_node": "n_brst"
+  },
+  {
+   "id": "ev10d",
+   "pmid": "33891937",
+   "cite": "Hoflinger 2021 J Lipid Res",
+   "year": "2021",
+   "design": "patient_observation",
+   "perturbation": "none (CTX patients, treated and untreated, versus healthy controls)",
+   "system": {
+    "species": "human",
+    "model": "serum and CSF of CTX patients",
+    "cell_type": "not cell-specific (serum, CSF)",
+    "cell_type_ids": []
+   },
+   "readout": "27-hydroxylated sterol metabolites",
+   "agrees": true,
+   "summary": "The products of the 27-hydroxylation step are missing in patients whatever the treatment.",
+   "source_text": "abstract",
+   "quote": "Independent of CDCA treatment, metabolites of the 27-hydroxylation pathway were nearly absent in all patients with CTX.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev12",
+   "pmid": "40297984",
+   "cite": "Kisanuki 2025 Genet Med (RESTORE)",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "randomised double-blind withdrawal of chenodeoxycholic acid 750 mg/day versus placebo",
+   "system": {
+    "species": "human",
+    "model": "phase 3 randomised withdrawal crossover trial in adults with CTX",
+    "cell_type": "not cell-specific (patient cohort)",
+    "cell_type_ids": []
+   },
+   "readout": "23S-pentol, cholestanol, 7alphaC4, 7alpha12alphaC4; need for rescue medication",
+   "agrees": true,
+   "summary": "Taking the replaced bile acid away puts the whole abnormal branch straight back up.",
+   "source_text": "abstract",
+   "quote": "CDCA withdrawal caused statistically significant increases in CTX biomarkers and necessitated rescue therapy in most participants.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev13",
+   "pmid": "41793373",
+   "cite": "Bouwhuis 2026 J Inherit Metab Dis",
+   "year": "2026",
+   "design": "patient_observation",
+   "perturbation": "switch from authorised to pharmacy-compounded CDCA, and new patients started on CDCA",
+   "system": {
+    "species": "human",
+    "model": "CTX patients in routine care",
+    "cell_type": "not cell-specific (plasma, urine)",
+    "cell_type_ids": []
+   },
+   "readout": "plasma cholestanol and urinary bile alcohols",
+   "agrees": true,
+   "summary": "On CDCA, plasma cholestanol and urinary bile alcohols stay normalised.",
+   "source_text": "abstract",
+   "quote": "Biochemically, plasma cholestanol levels and urinary bile alcohol levels remained normalized before and after switching from the authorized product to pharmacy compounded capsules.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev14",
+   "pmid": "37508912",
+   "cite": "Ribeiro 2023 Brain Sci",
+   "year": "2023",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "integrative review of lipid abnormalities in CTX",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "cholestanol, cholesterol and bile alcohol levels",
+   "agrees": true,
+   "summary": "Review: it is the fall in CDCA that drives the increased synthesis of the bile alcohols and cholestanol.",
+   "source_text": "abstract",
+   "quote": "A decrease in chenodeoxycholic acid (CDCA) leads to increased synthesis of cholesterol metabolites, such as bile alcohols 23S-pentol and 25-tetrol 3-glucuronide, which may serve as surrogate follow-up markers in patients with CTX.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev11",
+   "pmid": "33967188",
+   "cite": "Koyama 2021 J Atheroscler Thromb",
+   "year": "2021",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of CTX molecular pathogenesis",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "enzyme activity, bile acids, cholestanol, bile alcohols",
+   "agrees": true,
+   "summary": "Review: less 27-hydroxylase means less CDCA and more cholestanol and bile alcohols.",
+   "source_text": "abstract",
+   "quote": "Decreased sterol 27-hydroxylase activity results in impaired bile acid synthesis, leading to reduced production of bile acids, especially chenodeoxycholic acid (CDCA), as well as elevated serum cholestanol and urine bile alcohols.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev11b",
+   "pmid": "33967188",
+   "cite": "Koyama 2021 J Atheroscler Thromb",
+   "year": "2021",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of CTX clinical spectrum",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "tissue sterol accumulation and clinical manifestations",
+   "agrees": true,
+   "summary": "Review: cholestanol and cholesterol accumulating in brain, lens and tendon produce the clinical picture.",
+   "source_text": "abstract",
+   "quote": "The accumulation of cholestanol and cholesterol mainly in the brain, lenses, and tendons results in the characteristic clinical manifestations of CTX.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev27b",
+   "pmid": "25424010",
+   "cite": "Nie 2014 Orphanet J Rare Dis",
+   "year": "2014",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "comprehensive review of CTX pathogenesis",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "bile acid synthesis, cholestanol, tissue accumulation",
+   "agrees": true,
+   "summary": "Review: the mutation lowers bile acid synthesis, overproduces cholestanol and loads it into tissues.",
+   "source_text": "abstract",
+   "quote": "A CYP27A1 mutation leads to decreased synthesis of bile acid, excess production of cholestanol, and consequent accumulation of cholestanol in tissues.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev27",
+   "pmid": "25424010",
+   "cite": "Nie 2014 Orphanet J Rare Dis",
+   "year": "2014",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "comprehensive review of CTX clinical manifestations",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "clinical features of CTX",
+   "agrees": true,
+   "summary": "Review: progressive neurological dysfunction, tendon xanthomas and juvenile cataracts are the defining features of CTX.",
+   "source_text": "abstract",
+   "quote": "Clinical signs and symptoms include adult-onset progressive neurological dysfunction (i.e., ataxia, dystonia, dementia, epilepsy, psychiatric disorders,peripheral neuropathy, and myopathy) and premature non-neurologic manifestations (i.e., tendon xanthomas, childhood-onset cataracts, infantile-onset diarrhea, premature atherosclerosis, osteoporosis, and respiratory insufficiency).",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev15",
+   "pmid": "7484100",
+   "cite": "Soffer 1995 Acta Neuropathol",
+   "year": "1995",
+   "design": "patient_observation",
+   "perturbation": "none (autopsy neuropathology of a CTX case with literature review)",
+   "system": {
+    "species": "human",
+    "model": "CTX brain, brain stem and spinal cord at autopsy",
+    "cell_type": "foamy macrophage, glial cell, neuron",
+    "cell_type_ids": [
+     "CL:0000235",
+     "CL:0000125",
+     "CL:0000540"
+    ]
+   },
+   "readout": "myelinated fibre loss, lipid deposits, gliosis",
+   "agrees": true,
+   "summary": "The CNS lesion of CTX is loss of myelinated fibres in long tracts with lipid-laden macrophages and gliosis.",
+   "source_text": "abstract",
+   "quote": "Lesions are characterized by loss of myelinated fibers and accumulation of lipid products in form of foamy macrophages, clear oil-red-O-positive spaces and crystalline clefts, accompanied by gliosis, occasional axonal spheroids, and in the cerebellum--the most severely affected structure--also by multi-nucleated foreign body giant cells.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev15b",
+   "pmid": "7484100",
+   "cite": "Soffer 1995 Acta Neuropathol",
+   "year": "1995",
+   "design": "patient_observation",
+   "perturbation": "none (autopsy neuropathology of a CTX case with literature review)",
+   "system": {
+    "species": "human",
+    "model": "CTX brain and spinal cord at autopsy",
+    "cell_type": "neuron, foamy macrophage",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000235"
+    ]
+   },
+   "readout": "distribution of white matter and axonal pathology",
+   "agrees": true,
+   "summary": "The authors read the CNS lesion as a central-peripheral distal axonopathy caused by accumulating metabolites, with lipid deposition following it.",
+   "source_text": "abstract",
+   "quote": "We hypothesize that the basic enzymatic defect in CTX leads to accumulation of metabolites in the brain which may be neurotoxic and may impair the metabolic apparatus of neurons with resultant axonopathy and subsequent nonspecific lipid deposition in the injured tracts.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev16",
+   "pmid": "37024986",
+   "cite": "Mou 2023 Orphanet J Rare Dis",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "chenodeoxycholic acid added to CTX patient iPSC-derived cortical projection neurons",
+   "system": {
+    "species": "human",
+    "model": "CTX patient iPSC-derived cortical projection neurons",
+    "cell_type": "cortical projection (pyramidal) neuron",
+    "cell_type_ids": [
+     "CL:0000598",
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuronal sterol biochemistry and axonal degeneration",
+   "agrees": true,
+   "summary": "Restoring the missing bile acid corrects the biochemistry of CTX patient neurons and rescues their axonal degeneration.",
+   "source_text": "abstract",
+   "quote": "Notably, the bile acid chenodeoxycholic acid (CDCA) effectively mitigated the biochemical alterations and rescued axonal degeneration in patient iPSC-derived neurons.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev16b",
+   "pmid": "37024986",
+   "cite": "Mou 2023 Orphanet J Rare Dis",
+   "year": "2023",
+   "design": "cell_genetic",
+   "perturbation": "CTX patient iPSCs versus control iPSCs differentiated into cortical projection neurons",
+   "system": {
+    "species": "human",
+    "model": "patient-specific and control iPSC-derived cortical projection neurons",
+    "cell_type": "cortical projection (pyramidal) neuron",
+    "cell_type_ids": [
+     "CL:0000598",
+     "CL:0000540"
+    ]
+   },
+   "readout": "disease-specific biochemical changes and axonal defects",
+   "agrees": true,
+   "summary": "CTX genotype alone is enough to give human cortical neurons the disease biochemistry and axonal defects.",
+   "source_text": "abstract",
+   "quote": "CTX and SPG5 patient iPSC-derived cortical PNs recapitulated several disease-specific biochemical changes and axonal defects of both diseases.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev17",
+   "pmid": "35918173",
+   "cite": "Stelten 2022 Neurology",
+   "year": "2022",
+   "design": "patient_observation",
+   "perturbation": "CDCA treatment started before versus after the age of 24 in CTX patients",
+   "system": {
+    "species": "human",
+    "model": "12 Dutch CTX patients with 7-27 years of follow-up MRI",
+    "cell_type": "not cell-specific (brain white matter)",
+    "cell_type_ids": []
+   },
+   "readout": "brain MRI abnormality score over time",
+   "agrees": true,
+   "summary": "White matter MRI damage progresses in patients treated late and stays absent in those treated young.",
+   "source_text": "abstract",
+   "quote": "MRI abnormalities showed progression in all 7 patients diagnosed at 24 years or older and only in 1 of 5 patients diagnosed younger than 24 years.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev19",
+   "pmid": "34543727",
+   "cite": "Lin 2022 Biomed J",
+   "year": "2022",
+   "design": "patient_observation",
+   "perturbation": "chenodeoxycholic acid stopped for three years in two CTX siblings",
+   "system": {
+    "species": "human",
+    "model": "2 CTX siblings, serial MRI, tractography, diffusion kurtosis imaging",
+    "cell_type": "not cell-specific (cerebral white matter)",
+    "cell_type_ids": []
+   },
+   "readout": "fibre density, axonal water fraction, executive function",
+   "agrees": true,
+   "summary": "Stopping the bile acid is followed by falling fibre density and axonal water fraction in white matter.",
+   "source_text": "abstract",
+   "quote": "Tractography captured in 2018 showed a general reduction in fiber density, especially involving frontal lobe fibers, compared to 2015.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev20",
+   "pmid": "23673909",
+   "cite": "Yahalom 2013 Clin Neuropharmacol",
+   "year": "2013",
+   "design": "patient_observation",
+   "perturbation": "CDCA treatment started before versus after the age of 25",
+   "system": {
+    "species": "human",
+    "model": "16 Israeli CTX patients followed for years on CDCA",
+    "cell_type": "not cell-specific (patient cohort)",
+    "cell_type_ids": []
+   },
+   "readout": "ambulation and cognitive status",
+   "agrees": true,
+   "summary": "Patients whose treatment began after established pathology were left more disabled and some kept deteriorating.",
+   "source_text": "abstract",
+   "quote": "Patients who started treatment after the age of 25 years had worse outcome and were significantly more limited in ambulation (P = 0.004) and more cognitively impaired (P = 0.047).",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev21",
+   "pmid": "40702717",
+   "cite": "Zubarioglu 2025 J Inherit Metab Dis",
+   "year": "2025",
+   "design": "patient_observation",
+   "perturbation": "CDCA for at least 6 months in 86 genetically confirmed patients, diagnosed before versus after age 28",
+   "system": {
+    "species": "human",
+    "model": "nationwide multicentre CTX cohort",
+    "cell_type": "not cell-specific (patient cohort)",
+    "cell_type_ids": []
+   },
+   "readout": "neurological disability score, plasma cholestanol",
+   "agrees": true,
+   "summary": "Treated before 28 every patient stabilised or improved neurologically; treated later, many progressed.",
+   "source_text": "abstract",
+   "quote": "CDCA effectively stabilized or improved pyramidal and cerebellar symptoms, although myoclonus and parkinsonism remained less responsive.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev22",
+   "pmid": "36619921",
+   "cite": "Nobrega 2022 Front Neurol",
+   "year": "2022",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "practice review of CTX",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "neurological signs of CTX",
+   "agrees": true,
+   "summary": "Review: the white matter and long tract damage of CTX presents as ataxia, spastic paraparesis, neuropathy and cognitive decline.",
+   "source_text": "abstract",
+   "quote": "Cerebellar ataxia, peripheral neuropathy, spastic paraparesis, epilepsy, parkinsonism, cognitive decline, intellectual disability, and neuropsychiatric disturbances represent some of the most common neurological signs observed in this condition.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev23",
+   "pmid": "40289585",
+   "cite": "Clin Genet 2025 (Never Late)",
+   "year": "2025",
+   "design": "patient_observation",
+   "perturbation": "CDCA 750 mg/day started at age 34 in a late-diagnosed CTX patient",
+   "system": {
+    "species": "human",
+    "model": "single adult CTX patient followed two years",
+    "cell_type": "not cell-specific (plasma)",
+    "cell_type_ids": []
+   },
+   "readout": "plasma 7alpha-hydroxy-4-cholesten-3-one, full-scale IQ",
+   "agrees": true,
+   "summary": "Replacing the bile acid normalised the accumulating precursor in a late-treated patient.",
+   "source_text": "abstract",
+   "quote": "Plasma 7a-hydroxy-4-cholesten-3-one level was normalized; plasma 7a,12a dihydroxycholest-4-en-3-one level was markedly improved (0.755\u2009nmol/mL; ref. range <\u20090.1) and full-scale IQ improved to 83 at two years of the CDCA treatment.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev23b",
+   "pmid": "40289585",
+   "cite": "Clin Genet 2025 (Never Late)",
+   "year": "2025",
+   "design": "patient_observation",
+   "perturbation": "CDCA 750 mg/day started at age 34 in a late-diagnosed CTX patient",
+   "system": {
+    "species": "human",
+    "model": "single adult CTX patient followed two years",
+    "cell_type": "not cell-specific (patient)",
+    "cell_type_ids": []
+   },
+   "readout": "neurocognitive function",
+   "agrees": true,
+   "summary": "Even started late, treatment improved neurocognitive function without returning it to normal.",
+   "source_text": "abstract",
+   "quote": "This patient highlights improvements in neurocognitive functions despite late diagnosis and late initiation of treatment and exemplifies the importance of diagnosing a treatable disease at any age to improve neurocognitive outcomes.",
+   "figure_panel": null,
+   "perturbed_node": "n_cdca",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev24",
+   "pmid": "36514115",
+   "cite": "Fernandez-Eulate 2022 Orphanet J Rare Dis",
+   "year": "2022",
+   "design": "patient_observation",
+   "perturbation": "plasma cholestanol measured in 30 patients with juvenile-onset unexplained bilateral cataracts versus a control cohort",
+   "system": {
+    "species": "human",
+    "model": "multicentre prospective cohort of juvenile cataract patients",
+    "cell_type": "not cell-specific (plasma, lens)",
+    "cell_type_ids": []
+   },
+   "readout": "plasma cholestanol and CYP27A1 genotype",
+   "agrees": true,
+   "summary": "Juvenile bilateral cataract is frequent enough in CTX that cholestanol should be measured in every such patient.",
+   "source_text": "abstract",
+   "quote": "Our study argue for the relevance of plasma cholestanol CTX screening in all patients with juvenile-onset unexplained cataracts, even without other CTX identified manifestations.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev25",
+   "pmid": "2285688",
+   "cite": "McKenna 1990 Br J Ophthalmol",
+   "year": "1990",
+   "design": "biochemical",
+   "perturbation": "none (CTX cataractous lens nucleus compared with senile cataractous lenses)",
+   "system": {
+    "species": "human",
+    "model": "lens nucleus from a CTX patient and three senile cataract lenses",
+    "cell_type": "lens fiber cell",
+    "cell_type_ids": [
+     "CL:0011004"
+    ]
+   },
+   "readout": "lens cholestanol content and cholestanol/cholesterol ratio",
+   "agrees": true,
+   "summary": "The cataractous CTX lens itself is loaded with cholestanol several fold above ordinary cataract.",
+   "source_text": "abstract",
+   "quote": "The cholestanol content and cholestanol-cholesterol ratio in the CTX lens were approximately four-fold and six-fold greater respectively than the mean levels found in three senile cataractous lens nuclei analysed simultaneously for comparative purposes.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev26b",
+   "pmid": "41441981",
+   "cite": "Yu 2025 Cell Mol Life Sci",
+   "year": "2025",
+   "design": "pharmacological",
+   "perturbation": "cholestanol applied to cells, with asparagine endopeptidase knockdown",
+   "system": {
+    "species": "mouse",
+    "model": "cells and tau P301S mice",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau fragmentation and phosphorylation",
+   "agrees": true,
+   "summary": "Cholestanol itself drives tau cleavage and hyperphosphorylation through asparagine endopeptidase.",
+   "source_text": "abstract",
+   "quote": "Cholestanol promotes tau fragmentation and hyperphosphorylation by activating asparagine endopeptidase (AEP).",
+   "figure_panel": null,
+   "perturbed_node": "n_chstl"
+  },
+  {
+   "id": "ev26",
+   "pmid": "41441981",
+   "cite": "Yu 2025 Cell Mol Life Sci",
+   "year": "2025",
+   "design": "pharmacological",
+   "perturbation": "cholestanol fed to tau P301S mice, with and without AEP knockout",
+   "system": {
+    "species": "mouse",
+    "model": "tau P301S mice",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau pathology and behaviour",
+   "agrees": true,
+   "summary": "Feeding cholestanol worsens tau pathology and behaviour, and removing the mediator prevents it.",
+   "source_text": "abstract",
+   "quote": "Feeding cholestanol to tau P301S mice aggravates tau pathology and behavioral defects, while knockout of AEP ameliorates cholestanol-induced tau pathology and behavioral defects in tau P301S mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_chstl"
+  },
+  {
+   "id": "ev28",
+   "pmid": "39595922",
+   "cite": "Brain Sci 2024 (CTX polyneuropathy review)",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "literature review of polyneuropathy in CTX",
+    "cell_type": "not cell-specific (peripheral nerve, review)",
+    "cell_type_ids": []
+   },
+   "readout": "nerve conduction, electromyography, nerve ultrasound",
+   "agrees": true,
+   "summary": "Review: axonal and mixed polyneuropathy is present in most patients, and nerve conduction improves on CDCA.",
+   "source_text": "abstract",
+   "quote": "Polyneuropathy in CTX was observed in 50% to 77.7% of patients across multiple case series.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev29",
+   "pmid": "40847535",
+   "cite": "Clayton 2025 J Inherit Metab Dis",
+   "year": "2025",
+   "design": "review",
+   "perturbation": "none (review)",
+   "system": {
+    "species": "human",
+    "model": "review of product replacement in inborn errors of bile acid synthesis",
+    "cell_type": "not cell-specific (review)",
+    "cell_type_ids": []
+   },
+   "readout": "clinical response to bile acid replacement",
+   "agrees": true,
+   "summary": "Review: replacing the missing end product has been dramatically effective against the neurological disease of CTX.",
+   "source_text": "abstract",
+   "quote": "Treatment with CDCA has been dramatically effective in the neurological disease of CTX.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  }
+ ]
+}

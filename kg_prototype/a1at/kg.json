@@ -1,0 +1,705 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0013282",
+  "label": "Alpha-1 antitrypsin deficiency",
+  "inheritance": "AR",
+  "chain_id": "AATD-1",
+  "note": "Two arms from one variant: a gain of toxic function in the liver (Z polymer retained in hepatocytes) and a loss of function in the lung (little AAT secreted, neutrophil elastase unopposed). ER retention is the shared node, so the lung arm is wired through the polymer node rather than straight from the variant."
+ },
+ "build": {
+  "started": "2026-12-01T18:57:30Z",
+  "finished": "2026-12-01T19:05:22Z",
+  "minutes": 7.9,
+  "note": "Branching test: one variant, a gain-of-function liver arm and a loss-of-function lung arm scored separately."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "SERPINA1 Z allele E342K (p.Glu366Lys), homozygous Pi*ZZ",
+   "xref": [
+    "HGNC:8941",
+    "dbSNP:rs28929474"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "AR for severe deficiency; Pi*Z heterozygotes at lower risk"
+   }
+  },
+  {
+   "id": "n_pol",
+   "kind": "protein",
+   "label": "Z-AAT polymers retained in the hepatocyte ER",
+   "xref": [
+    "HGNC:8941"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000182",
+    "organelle": "endoplasmic reticulum",
+    "note": "gain of toxic function arm"
+   }
+  },
+  {
+   "id": "n_hepinj",
+   "kind": "cell",
+   "label": "Hepatocyte injury, senescence and inflammation",
+   "xref": [
+    "CL:0000182"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "liver"
+   }
+  },
+  {
+   "id": "n_cirr",
+   "kind": "phenotype",
+   "label": "Liver fibrosis and cirrhosis",
+   "xref": [
+    "HP:0001394"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   }
+  },
+  {
+   "id": "n_secr",
+   "kind": "protein",
+   "label": "Circulating and alveolar alpha-1 antitrypsin",
+   "xref": [
+    "HGNC:8941"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "plasma and lung epithelial lining fluid",
+    "note": "loss of function arm"
+   }
+  },
+  {
+   "id": "n_eli",
+   "kind": "protein",
+   "label": "Unopposed neutrophil elastase activity in the lung",
+   "xref": [
+    "HGNC:3309"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "alveolar interstitium"
+   }
+  },
+  {
+   "id": "n_elast",
+   "kind": "cell",
+   "label": "Alveolar elastin degradation and loss of alveolar walls",
+   "xref": [],
+   "scale": "cell",
+   "state": {
+    "property": "structure",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "lung parenchyma",
+    "readout": "desmosine, mean linear intercept"
+   }
+  },
+  {
+   "id": "n_emph",
+   "kind": "phenotype",
+   "label": "Panlobular emphysema with airflow obstruction",
+   "xref": [
+    "HP:0002097"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_dis",
+   "kind": "disease",
+   "label": "Alpha-1 antitrypsin deficiency",
+   "xref": [
+    "MONDO:0013282"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_pol",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3",
+    "ev5"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_pol",
+   "target": "n_secr",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev4",
+    "ev5",
+    "ev6",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_secr",
+   "target": "n_eli",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev5",
+    "ev7",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_eli",
+   "target": "n_elast",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev9",
+    "ev10",
+    "ev7",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_elast",
+   "target": "n_emph",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev9",
+    "ev11",
+    "ev12",
+    "ev10"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_emph",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev8",
+    "ev11"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_pol",
+   "target": "n_hepinj",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev4",
+    "ev13",
+    "ev14",
+    "ev15"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_hepinj",
+   "target": "n_cirr",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13",
+    "ev16",
+    "ev17",
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_cirr",
+   "target": "n_dis",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev8",
+    "ev17"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_aug",
+   "label": "Alpha-1 proteinase inhibitor (human) augmentation",
+   "modality": "protein_replacement",
+   "acts_on": "n_secr",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 1987",
+   "note": "weekly IV plasma-derived AAT; restores the plasma level but only slows lung density loss",
+   "evidence": [
+    "ev11"
+   ]
+  },
+  {
+   "id": "t_alv",
+   "label": "Alvelestat",
+   "modality": "small_molecule_inhibitor",
+   "acts_on": "n_eli",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "oral neutrophil elastase inhibitor; biomarker endpoints only so far",
+   "evidence": [
+    "ev10"
+   ]
+  },
+  {
+   "id": "t_faz",
+   "label": "Fazirsiran",
+   "modality": "sirna",
+   "acts_on": "n_pol",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "liver arm only: knocking down Z-AAT clears hepatic globules but lowers AAT further, so it cannot help the lung",
+   "evidence": [
+    "ev14"
+   ]
+  },
+  {
+   "id": "t_bmn",
+   "label": "BMN 349",
+   "modality": "chaperone",
+   "acts_on": "n_pol",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": "polymerisation blocker: the one agent that both clears polymer and raises secreted AAT",
+   "evidence": [
+    "ev4"
+   ]
+  },
+  {
+   "id": "t_hep",
+   "label": "Wild-type hepatocyte transplantation",
+   "modality": "cell_therapy",
+   "acts_on": "n_pol",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": null,
+   "note": null,
+   "evidence": [
+    "ev15"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "20855577",
+   "cite": "Ekeowa 2010 PNAS",
+   "year": "2010",
+   "design": "biochemical",
+   "perturbation": "Z mutant alpha-1 antitrypsin characterised against wild type by mass spectrometry and proteolysis",
+   "system": {
+    "species": "human",
+    "model": "purified recombinant and plasma serpins"
+   },
+   "readout": "polymer intermediate and linkage structure",
+   "agrees": true,
+   "summary": "The Z mutant polymerises through a defined intermediate, and the polymers are retained in the cell of synthesis.",
+   "source_text": "abstract",
+   "quote": "These polymers are retained within the cell of synthesis where they cause a toxic gain of function.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "33087346",
+   "cite": "Faull 2020 Sci Adv",
+   "year": "2020",
+   "design": "biochemical",
+   "perturbation": "polymers isolated from explanted livers of Z homozygotes",
+   "system": {
+    "species": "human",
+    "model": "ex vivo liver tissue, electron microscopy single-particle analysis"
+   },
+   "readout": "polymer structure and intersubunit linkage",
+   "agrees": true,
+   "summary": "Polymer chains recovered from ZZ liver tissue are the same species made by heating Z protein in vitro.",
+   "source_text": "abstract",
+   "quote": "results from the formation and deposition of mutant forms of \u03b11-antitrypsin as \"polymer\" chains in liver tissue",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "2784798",
+   "cite": "Carlson 1989 J Clin Invest",
+   "year": "1989",
+   "design": "model_genetic",
+   "perturbation": "germline introduction of the human PiZ allele versus PiM allele",
+   "system": {
+    "species": "mouse",
+    "model": "PiZ and PiM transgenic mice and littermates"
+   },
+   "readout": "hepatocyte ER accumulation, liver necrosis and inflammation",
+   "agrees": true,
+   "summary": "The Z protein accumulates in hepatocyte ER and causes dose-dependent liver necrosis; PiM mice do not.",
+   "source_text": "abstract",
+   "quote": "PiZ mice developed significantly more liver necrosis and inflammation than PiM transgenic mice or control littermates.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "42065867",
+   "cite": "Handyside 2026 Hepatology (BMN 349)",
+   "year": "2026",
+   "design": "rescue",
+   "perturbation": "oral BMN 349 polymerisation blocker given to PiZ transgenic mice",
+   "system": {
+    "species": "mouse",
+    "model": "PiZ transgenic mice and a Z-AAT cell model"
+   },
+   "readout": "plasma Z-AAT, circulating and liver polymer, liver histology",
+   "agrees": true,
+   "summary": "Blocking polymerisation raised plasma Z-AAT, cut liver polymer and reduced liver inflammation.",
+   "source_text": "abstract",
+   "quote": "dose-dependent increases in total plasma Z-AAT and a concurrent decrease in circulating and liver Z-AAT polymers relative to vehicle-treated controls",
+   "figure_panel": null,
+   "perturbed_node": "n_pol",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev5",
+   "pmid": "3500183",
+   "cite": "Ogushi 1987 J Clin Invest",
+   "year": "1987",
+   "design": "biochemical",
+   "perturbation": "plasma AAT from 10 PiZZ individuals versus 7 PiM1M1 individuals",
+   "system": {
+    "species": "human",
+    "model": "patient plasma, elastase titration"
+   },
+   "readout": "AAT concentration and anti-elastase association rate",
+   "agrees": true,
+   "summary": "PiZZ plasma has sevenfold less AAT and the Z protein that is there inhibits elastase less well.",
+   "source_text": "abstract",
+   "quote": "the present inhibition of PiZZ plasma was significantly less than Pi M1M1 plasma (ZZ 78 +/- 1% vs. M1M1 95 +/- 1%, P less than 0.001)",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev6",
+   "pmid": "23990791",
+   "cite": "Thun 2013 PLoS Genet",
+   "year": "2013",
+   "design": "human_genetics",
+   "perturbation": "SERPINA1 genotype and sequencing in 5569 and 8273 population participants",
+   "system": {
+    "species": "human",
+    "model": "SAPALDIA and Copenhagen City Heart Study cohorts"
+   },
+   "readout": "circulating AAT level by genotype",
+   "agrees": true,
+   "summary": "The S and Z variants are the causal determinants of circulating AAT level at this locus.",
+   "source_text": "abstract",
+   "quote": "AAT serum level is causally determined at this locus by rare (MAF<1%) and low-frequent (MAF 1-5%) variants only, in particular by the well-documented protein inhibitor S and Z (PI S, PI Z) variants",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev7",
+   "pmid": "6169740",
+   "cite": "Gadek 1981 J Clin Invest",
+   "year": "1981",
+   "design": "patient_observation",
+   "perturbation": "none (bronchoalveolar lavage, PiZ homozygotes vs normal non-smokers)",
+   "system": {
+    "species": "human",
+    "model": "lower respiratory tract lavage fluid"
+   },
+   "readout": "anti-elastase capacity of alveolar lining fluid",
+   "agrees": true,
+   "summary": "PiZ lungs have essentially no AAT and no substitute anti-elastase defence.",
+   "source_text": "abstract",
+   "quote": "individuals with PiZ alpha 1-antitrypsin deficiency have little or no alpha 1-antitrypsin in their lower respiratory tract and have no alternative antiprotease protection against neutrophil elastase",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev8",
+   "pmid": "41678135",
+   "cite": "Mawani 2026 Adv Ther",
+   "year": "2026",
+   "design": "review",
+   "perturbation": "none (review of detection, management and treatment)",
+   "system": {
+    "species": "human",
+    "model": "review"
+   },
+   "readout": "consensus mechanism and treatment landscape",
+   "agrees": true,
+   "summary": "Review statement of the accepted chain: deficient or dysfunctional AAT leaves neutrophil proteases unopposed, damaging lung and liver.",
+   "source_text": "abstract",
+   "quote": "characterized by deficient or dysfunctional alpha-1 antitrypsin (AAT), leading to unopposed neutrophil protease activity",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev9",
+   "pmid": "3224598",
+   "cite": "Lucey 1988 Exp Lung Res",
+   "year": "1988",
+   "design": "pharmacological",
+   "perturbation": "single intratracheal injection of 350 micrograms human neutrophil elastase vs saline",
+   "system": {
+    "species": "hamster",
+    "model": "golden Syrian hamsters followed 18 months"
+   },
+   "readout": "mean linear intercept, lung volumes, expiratory flows",
+   "agrees": true,
+   "summary": "Adding neutrophil elastase to the airway alone produces persistent airspace enlargement and airflow obstruction.",
+   "source_text": "abstract",
+   "quote": "HNE treatment caused a significant increase in all lung volumes and a significant decrease in maximum expiratory flows at all study times.",
+   "figure_panel": null,
+   "perturbed_node": "n_eli"
+  },
+  {
+   "id": "ev10",
+   "pmid": "40967767",
+   "cite": "Wells 2025 Eur Respir J (alvelestat)",
+   "year": "2025",
+   "design": "clinical_trial",
+   "perturbation": "oral neutrophil elastase inhibitor alvelestat vs placebo in severe AATD",
+   "system": {
+    "species": "human",
+    "model": "two phase 2 randomised placebo-controlled trials, 161 participants"
+   },
+   "readout": "blood neutrophil elastase, Aa-Val360 and desmosine",
+   "agrees": true,
+   "summary": "Inhibiting elastase in deficient patients lowered elastase activity and elastin breakdown markers.",
+   "source_text": "abstract",
+   "quote": "demonstrated significant reduction in A\u03b1-Val360 and desmosine",
+   "figure_panel": null,
+   "perturbed_node": "n_eli",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev11",
+   "pmid": "20920370",
+   "cite": "Stockley 2010 Respir Res",
+   "year": "2010",
+   "design": "clinical_trial",
+   "perturbation": "intravenous alpha-1 proteinase inhibitor augmentation vs placebo",
+   "system": {
+    "species": "human",
+    "model": "pooled analysis of the two completed randomised trials, 119 patients"
+   },
+   "readout": "CT lung density (PD15) over 2.5 years",
+   "agrees": true,
+   "summary": "Augmentation slows the loss of lung tissue but does not stop or reverse it.",
+   "source_text": "abstract",
+   "quote": "IV AAT augmentation therapy significantly reduces the decline in lung density",
+   "figure_panel": null,
+   "perturbed_node": "n_secr",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev12",
+   "pmid": "12149531",
+   "cite": "Piitulainen 2002 Thorax",
+   "year": "2002",
+   "design": "patient_observation",
+   "perturbation": "PiZZ genotype identified by neonatal screening, followed prospectively",
+   "system": {
+    "species": "human",
+    "model": "98 PiZ young adults from the Swedish 200,000 newborn screen"
+   },
+   "readout": "spirometry and annual FEV1 change",
+   "agrees": true,
+   "summary": "Screened PiZZ adults already lose FEV1 faster than expected by their early twenties, mostly before smoking exposure.",
+   "source_text": "abstract",
+   "quote": "The mean annual change in FEV(1) (% predicted) was -1.2% (95% CI -2.1 to -0.3)",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev13",
+   "pmid": "32726073",
+   "cite": "Mela 2020 Chronic Obstr Pulm Dis",
+   "year": "2020",
+   "design": "patient_observation",
+   "perturbation": "none (polymer load quantified in liver tissue of 92 AATD patients)",
+   "system": {
+    "species": "human",
+    "model": "liver biopsies at first presentation, homozygous and heterozygous"
+   },
+   "readout": "fibrosis stage, senescence markers, liver-related outcome",
+   "agrees": true,
+   "summary": "The amount of polymer inside hepatocytes tracks senescence, fibrosis stage and liver-related death.",
+   "source_text": "abstract",
+   "quote": "The AAT polymer load correlated closely with hepatic fibrosis stage and long-term clinical outcome, independent of homozygous or heterozygous status.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev14",
+   "pmid": "38964420",
+   "cite": "Clark 2024 Gastroenterology (SEQUOIA)",
+   "year": "2024",
+   "design": "clinical_trial",
+   "perturbation": "fazirsiran siRNA degrading Z-AAT mRNA in hepatocytes",
+   "system": {
+    "species": "human",
+    "model": "phase 2 randomised placebo-controlled trial, 40 patients with biopsies"
+   },
+   "readout": "serum and liver Z-AAT, hepatic globule burden, fibrosis histology",
+   "agrees": true,
+   "summary": "Cutting Z-AAT synthesis cleared the hepatic globules and lowered liver Z-AAT.",
+   "source_text": "abstract",
+   "quote": "Fazirsiran reduced serum and liver concentrations of Z-AAT in a dose-dependent manner and reduced hepatic globule burden.",
+   "figure_panel": null,
+   "perturbed_node": "n_pol",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev15",
+   "pmid": "21505264",
+   "cite": "Ding 2011 J Clin Invest",
+   "year": "2011",
+   "design": "rescue",
+   "perturbation": "transplantation of wild-type donor hepatocytes into AAT-Z transgenic mice",
+   "system": {
+    "species": "mouse",
+    "model": "human AAT-Z transgenic mice"
+   },
+   "readout": "extent of repopulation by wild-type hepatocytes",
+   "agrees": true,
+   "summary": "Wild-type hepatocytes outcompete and replace up to 98% of Z-expressing hepatocytes, showing the Z protein itself impairs the cell.",
+   "source_text": "abstract",
+   "quote": "Wild-type donor hepatocytes replaced 20%-98% of mutant host hepatocytes, and repopulation was accelerated by injection of an adenovector expressing hepatocyte growth factor.",
+   "figure_panel": null,
+   "perturbed_node": "n_pol",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev16",
+   "pmid": "2905108",
+   "cite": "Sveger 1988 Acta Paediatr Scand",
+   "year": "1988",
+   "design": "patient_observation",
+   "perturbation": "PiZ genotype ascertained at birth in a 200,000-infant screen",
+   "system": {
+    "species": "human",
+    "model": "127 PiZ children followed from infancy to age 12"
+   },
+   "readout": "clinical and biochemical liver disease",
+   "agrees": true,
+   "summary": "Screened PiZ children show early cholestasis and transaminase rise, and a few die of cirrhosis in childhood.",
+   "source_text": "abstract",
+   "quote": "Of 127 PiZ (Protease inhibitor) children followed from infancy to 12 years of age, four PiZ children with neonatal liver disease have died; two of liver cirrhosis",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev17",
+   "pmid": "34430780",
+   "cite": "Hakim 2021 Hepatol Commun",
+   "year": "2021",
+   "design": "human_genetics",
+   "perturbation": "Pi*Z genotype, 12,603 heterozygotes and 129 homozygotes vs noncarriers",
+   "system": {
+    "species": "human",
+    "model": "UK Biobank 312,671 participants, replicated in MGB Biobank"
+   },
+   "readout": "incident cirrhosis and liver enzymes",
+   "agrees": true,
+   "summary": "Z homozygosity raises cirrhosis odds nearly twelvefold and heterozygosity 1.5-fold.",
+   "source_text": "abstract",
+   "quote": "homozygosity of the Z allele also increased the risk of cirrhosis",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  }
+ ]
+}

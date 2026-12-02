@@ -1,0 +1,312 @@
+{
+ "35750033": {
+  "pmid": "35750033",
+  "doi": "10.1016/j.cell.2022.05.017",
+  "pmcid": "PMC9340815",
+  "title": "Cholesterol and matrisome pathways dysregulated in astrocytes and microglia.",
+  "journal": "Cell",
+  "year": "2022",
+  "abstract": "The impact of apolipoprotein E \u03b54 (APOE4), the strongest genetic risk factor for Alzheimer's disease (AD), on human brain cellular function remains unclear. Here, we investigated the effects of APOE4 on brain cell types derived from population and isogenic human induced pluripotent stem cells, post-mortem brain, and APOE targeted replacement mice. Population and isogenic models demonstrate that APOE4 local haplotype, rather than a single risk allele, contributes to risk. Global transcriptomic analyses reveal human-specific, APOE4-driven lipid metabolic dysregulation in astrocytes and microglia. APOE4 enhances de novo cholesterol synthesis despite elevated intracellular cholesterol due to lysosomal cholesterol sequestration in astrocytes. Further, matrisome dysregulation is associated with upregulated chemotaxis, glial activation, and lipid biosynthesis in astrocytes co-cultured with neurons, which recapitulates altered astrocyte matrisome signaling in human brain. Thus, APOE4 initiates glia-specific cell and non-cell autonomous dysregulation that may contribute to increased AD risk.",
+  "status": "full_text"
+ },
+ "33658354": {
+  "pmid": "33658354",
+  "doi": "10.1126/scitranslmed.aaz4564",
+  "pmcid": "PMC8218593",
+  "title": "&lt;i&gt;APOE4&lt;/i&gt; disrupts intracellular lipid homeostasis in human iPSC-derived glia.",
+  "journal": "Science translational medicine",
+  "year": "2021",
+  "abstract": "The <i>E4</i> allele of the apolipoprotein E gene (<i>APOE</i>) has been established as a genetic risk factor for many diseases including cardiovascular diseases and Alzheimer's disease (AD), yet its mechanism of action remains poorly understood. APOE is a lipid transport protein, and the dysregulation of lipids has recently emerged as a key feature of several neurodegenerative diseases including AD. However, it is unclear how APOE4 perturbs the intracellular lipid state. Here, we report that <i>APOE4</i>, but not <i>APOE3</i>, disrupted the cellular lipidomes of human induced pluripotent stem cell (iPSC)-derived astrocytes generated from fibroblasts of <i>APOE4</i> or <i>APOE3</i> carriers, and of yeast expressing human <i>APOE</i> isoforms. We combined lipidomics and unbiased genome-wide screens in yeast with functional and genetic characterization to demonstrate that human APOE4 induced altered lipid homeostasis. These changes resulted in increased unsaturation of fatty acids and accumulation of intracellular lipid droplets both in yeast and in <i>APOE4</i>-expressing human iPSC-derived astrocytes. We then identified genetic and chemical modulators of this lipid disruption. We showed that supplementation of the culture medium with choline (a soluble phospholipid precursor) restored the cellular lipidome to its basal state in <i>APOE4</i>-expressing human iPSC-derived astrocytes and in yeast expressing human <i>APOE4</i> Our study illuminates key molecular disruptions in lipid metabolism that may contribute to the disease risk linked to the <i>APOE4</i> genotype. Our study suggests that manipulating lipid metabolism could be a therapeutic approach to help alleviate the consequences of carrying the <i>APOE4</i> allele.",
+  "status": "full_text"
+ },
+ "29861287": {
+  "pmid": "29861287",
+  "doi": "10.1016/j.neuron.2018.05.008",
+  "pmcid": "PMC6023751",
+  "title": "APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types.",
+  "journal": "Neuron",
+  "year": "2018",
+  "abstract": "The apolipoprotein E4 (APOE4) variant is the single greatest genetic risk factor for sporadic Alzheimer's disease (sAD). However, the cell-type-specific functions of APOE4 in relation to AD pathology remain understudied. Here, we utilize CRISPR/Cas9 and induced pluripotent stem cells (iPSCs) to examine APOE4 effects on human brain cell types. Transcriptional profiling identified hundreds of differentially expressed genes in each cell type, with the most affected involving synaptic function (neurons), lipid metabolism (astrocytes), and immune response (microglia-like cells). APOE4 neurons exhibited increased synapse number and elevated A\u03b2<sub>42</sub> secretion relative to isogenic APOE3 cells while APOE4 astrocytes displayed impaired A\u03b2 uptake and cholesterol accumulation. Notably, APOE4 microglia-like cells exhibited altered morphologies, which correlated with reduced A\u03b2 phagocytosis. Consistently, converting APOE4 to APOE3 in brain cell types from sAD iPSCs was sufficient to attenuate multiple AD-related pathologies. Our study establishes a reference for human cell-type-specific changes associated with the APOE4 variant. VIDEO ABSTRACT.",
+  "status": "full_text"
+ },
+ "35931030": {
+  "pmid": "35931030",
+  "doi": "10.1016/j.stem.2022.07.005",
+  "pmcid": "PMC9623845",
+  "title": "Lipid accumulation induced by APOE4 impairs microglial surveillance of neuronal-network activity.",
+  "journal": "Cell stem cell",
+  "year": "2022",
+  "abstract": "Apolipoprotein E4 (APOE4) is the greatest known genetic risk factor for developing sporadic Alzheimer's disease. How the interaction of APOE4 microglia with neurons differs from microglia expressing the disease-neutral APOE3 allele remains unknown. Here, we employ CRISPR-edited induced pluripotent stem cells (iPSCs) to dissect the impact of APOE4 in neuron-microglia communication. Our results reveal that APOE4 induces a lipid-accumulated state that renders microglia weakly responsive to neuronal activity. By examining the transcriptional signatures of APOE3 versus APOE4 microglia in response to neuronal conditioned media, we established that neuronal cues differentially induce a lipogenic program in APOE4 microglia that exacerbates pro-inflammatory signals. Through decreased uptake of extracellular fatty acids and lipoproteins, we identified that APOE4 microglia disrupts the coordinated activity of neuronal ensembles. These findings suggest that abnormal neuronal network-level disturbances observed in Alzheimer's disease patients harboring APOE4 may in part be triggered by impairment in lipid homeostasis in non-neuronal cells.",
+  "status": "full_text"
+ },
+ "40457456": {
+  "pmid": "40457456",
+  "doi": "10.1186/s12974-025-03470-y",
+  "pmcid": "PMC12131611",
+  "title": "Inflammation-induced lysosomal dysfunction in human iPSC-derived microglia is exacerbated by APOE 4/4 genotype.",
+  "journal": "Journal of neuroinflammation",
+  "year": "2025",
+  "abstract": "<h4>Background</h4>The \u03b54 isoform of apolipoprotein E (ApoE) is the most significant genetic risk factor for Alzheimer's disease. Glial cells are the main source of ApoE in the brain, and in microglia, the \u03b54 isoform of ApoE has been shown to impair mitochondrial metabolism and the uptake of lipids and A\u03b242. However, whether the \u03b54 isoform alters autophagy or lysosomal activity in microglia in basal and inflammatory conditions is unknown.<h4>Methods</h4>Altogether, microglia-like cells (iMGs) from eight APOE3/3 and six APOE4/4 human induced pluripotent stem cell (iPSC) lines were used in this study. The responses of iMGs to A\u03b242, LPS and IFN\u03b3 were studied by metabolomics, proteomics, and functional assays.<h4>Results</h4>Here, we demonstrate that iMGs with the APOE4/4 genotype exhibit reduced basal pinocytosis levels compared to APOE3/3 iMGs. Inflammatory stimulation with a combination of LPS and IFN\u03b3 or A\u03b242 induced PI3K/AKT/mTORC signaling pathway, increased pinocytosis, and blocked autophagic flux, leading to the accumulation of sequestosome 1 (p62) in both APOE4/4 and APOE3/3 iMGs. Exposure to A\u03b242 furthermore caused lysosomal membrane permeabilization, which was significantly stronger in APOE4/4 iMGs and positively correlated with the secretion of the proinflammatory chemokine IL-8. Metabolomics analysis indicated a dysregulation in amino acid metabolism, primarily L-glutamine, in APOE4/4 iMGs.<h4>Conclusions</h4>Overall, our results suggest that inflammation-induced metabolic reprogramming places lysosomes under substantial stress. Lysosomal stress is more detrimental in APOE4/4 microglia, which exhibit endo-lysosomal defects.",
+  "status": "full_text"
+ },
+ "41103078": {
+  "pmid": "41103078",
+  "doi": "10.1080/15548627.2025.2576613",
+  "pmcid": "PMC12758178",
+  "title": "Lysosomal proteomics reveals mechanisms of neuronal APOE4-associated lysosomal dysfunction.",
+  "journal": "Autophagy",
+  "year": "2025",
+  "abstract": "APOE4 is the primary risk factor for Alzheimer disease (AD). Early AD pathological events first affect the neuronal endolysosomal system, which in turn causes neuronal protein aggregation and cell death. Despite the crucial influence of lysosomes upon AD pathophysiology, and that APOE4 localizes to lysosomes, the influence of APOE4 on lysosomal function remains unexplored. We find that expression of APOE4 in neuronal cell lines results in lysosomal alkalinization and impaired lysosomal function. To identify driving factors for these defects, we performed quantitative lysosomal proteome profiling. This revealed that APOE4 expression results in differential regulation of numerous lysosomal proteins, correlating with APOE allele status and disease severity in AD brains. In particular, APOE4 expression results in the depletion of lysosomal LGALS3BP and the accumulation of lysosomal TMED5. We additionally validated that these lysosomal protein changes can be targeted to modulate lysosomal function. Taken together, this work thereby reveals that APOE4 causes widespread lysosomal defects through remodeling the lysosomal proteome, with the lysosomal TMED5 accumulation and LGALS3BP depletion manifesting as lysosomal alkalinization in APOE4 neurons.<b>Abbreviation</b>: A\u03b2-\u03b2-amyloid; AD-Alzheimer disease; APMS-affinity purification mass spectrometry; APOE-apolipoprotein E; APP-amyloid beta precursor protein; BafA1-bafilomycin A1; CMA-chaperone-mediated autophagy; COP-coatomer; ER-endoplasmic reticulum; ERAD-endoplasmic reticulum-associated degradation; ERGIC-endoplasmic reticulum-Golgi intermediate compartment; FCCP-carbonyl cyanide p-trifluoromethoxyphenylhydrazone; GABA-gamma-aminobutyric acid; GFP-green fluorescent protein; GPI-glycerophosphoinositol; GPN-glycyl-L-phenylalanine 2-naphthylamide; HA-hemagglutinin protein tag; iPSC-induced pluripotent stem cells; LAMP1-lysosomal associated membrane protein 1; LGALS3BP-galectin 3 binding protein; LysoIP-lysosomal immunoprecipitation; MAPT-microtubule associated protein tau; MR-CTSB-magic red cathepsin B; MS-mass spectrometry; NFT-neurofibrillary tangles; PCA-principal component analysis; PLA-proximity ligation assay; PSEN1-presenilin 1; PSEN2-presenilin 2; p-MAPT/Tau-phospho-MAPT/tau; ROS-reactive oxygen species; RT-qPCR-reverse transcriptase quantitative polymerase chain reaction; SEM-standard error of the mean; siRNA-short interfering RNA; SRCR-scavenger receptor cysteine-rich domain; TMED-transmembrane p24 trafficking protein; TMEM192-transmembrane protein 192.",
+  "status": "full_text"
+ },
+ "40675218": {
+  "pmid": "40675218",
+  "doi": "10.1016/j.jbc.2025.110479",
+  "pmcid": "PMC12357307",
+  "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+  "journal": "The Journal of biological chemistry",
+  "year": "2025",
+  "abstract": "Apolipoprotein E4 (ApoE4), the major genetic risk factor for Alzheimer's disease (AD), is vital for understanding cellular processes involved in AD pathogenesis. Evidence implicates endosomes as a central player in AD, where endosomal enlargement in neurons is among the earliest changes in AD. This enlargement was reported to be enhanced in APOE4 carriers. Cells internalize ApoE into endosomes for lipid delivery, and previous studies indicate that ApoE4 influences endosomes. However, the effect of ApoE4 on endosome function seems different depending on cell type, and our understanding of how ApoE4 influences endosomes in mature neurons, the cell type degenerating in AD, remains limited. We aimed to increase understanding of the impact ApoE4 has on endosomal dynamics in primary neurons and whether external triggers, such as time-in-culture/aging, synaptic activity, and cholesterol, influence these endosomal changes. We show that without external triggers, mature primary neurons from ApoE knockout (KO), ApoE3, and ApoE4 mice show no major differences in endosomal appearance and function and adapt similarly to increased synaptic activity. However, with prolonged time in culture, neurons with ApoE4 show reduced degradative ability, along with a decreased number of active lysosomal compartments. Moreover, when supplying aged cultures with cholesterol, ApoE4 neurons have a predisposition to accumulate cholesterol in the endolysosomal system. Taken together, we show that ApoE4 impacts endolysosome function in primary neurons, but that changes emerge only after prolonged time in culture. A better understanding of how ApoE4 impacts neurons could provide important insights into ApoE4-directed therapy for AD.",
+  "status": "full_text"
+ },
+ "42636814": {
+  "pmid": "42636814",
+  "doi": "10.1016/j.stem.2026.08.001",
+  "pmcid": "PMC13528747",
+  "title": "Cholesterol dysregulation in APOE4 astrocytes promotes \u03b1-synuclein pathology in miBrains.",
+  "journal": "Cell stem cell",
+  "year": "2026",
+  "abstract": "The pathological hallmarks of neurodegeneration are the aberrant post-translational modification and aggregation of proteins. Genetic factors, like APOE4, increase the prevalence and severity of tau, amyloid, and \u03b1-synuclein pathologies. However, the human brain is largely inaccessible during this process, limiting mechanistic understanding. Here, we developed an iPSC-based 3D model that integrates neurons, glia, myelin, and cerebrovascular cells into a human brain-like tissue (\"miBrain\"). Single-nucleus RNA sequencing of miBrains confirmed the presence of diverse cell populations and revealed transcriptional responses to \u03b1-synuclein pathology. Like the human brain, pathogenic \u03b1-synuclein is increased in APOE4/4 miBrains. Combinatorial experiments revealed that endolysosomal dysfunction caused by cholesterol accumulation in APOE4/4 astrocytes impairs the degradation of soluble \u03b1-synuclein leading to a pathogenic transformation that seeds \u03b1-synuclein inclusions in neurons. Collectively, this study establishes a robust model for investigating protein inclusions in human iPSC-derived brain tissue and highlights the role of astrocytes and cholesterol in APOE4-mediated pathologies.",
+  "status": "full_text"
+ },
+ "41867897": {
+  "pmid": "41867897",
+  "doi": "10.1093/pnasnexus/pgag053",
+  "pmcid": "PMC13003211",
+  "title": "APOE3 astrocytes can rescue lipid abnormalities and dystrophic neurites of APOE4 human neurons.",
+  "journal": "PNAS nexus",
+  "year": "2026",
+  "abstract": "Lipid abnormalities are emerging as key pathogenic mechanisms in neurodegenerative diseases, such as Alzheimer's disease, Parkinson's disease, and Lewy body dementia. Astrocytes in the brain provide apolipoprotein E (APOE) proteins and influence neuronal metabolism and health. Using live-cell imaging and objective neurite imaging techniques, we induced cellular lipid load (cholesterol and triglycerides) by inhibiting the lysosomal cholesterol transport protein NPC1 in human neuron-astrocyte cocultures and examined the effects of CRISPR-edited APOE3 and APOE4 human astrocytes on the rescue of dystrophic neurites, where axons and dendrites of nerve cells become disfigured. APOE3, but not APOE4 or APOE knockout, astrocytes prevented cholesterol- and lipid-induced neurite damage in APOE4 neurons. In the media of APOE3 neuron-astrocyte cocultures, high-density lipoprotein-like particles were larger and presumably more lipidated than those in equivalent APOE4 cocultures. This discovery highlights that living APOE3 astrocytes control key biological mechanisms by physiologically enhancing lipid cellular homeostasis and rescuing lipid-induced neurite structural abnormalities relevant to Alzheimer's disease and neurodegenerative diseases.",
+  "status": "full_text"
+ },
+ "42749735": {
+  "pmid": "42749735",
+  "doi": "10.1038/s41467-026-76565-6",
+  "pmcid": "PMC13582944",
+  "title": "APOE genotypes differentially remodel the astrocytic lipid droplet proteome to shape lipid droplet dynamics.",
+  "journal": "Nature communications",
+  "year": "2026",
+  "abstract": "Lipid droplets are dynamic cellular organelles that store neutral lipids and coordinate metabolic and stress-response pathways. In the brain, lipid droplets in glial cells, including astrocytes, have been implicated in Alzheimer's disease, but how genetic risk factors influence their composition and turnover remains poorly understood. APOE is the strongest genetic modulator of late-onset Alzheimer's disease and exists in common variants that confer decreased, neutral, or increased risk. Here we show that APOE genotype shapes the lipid droplet proteome, lipidome, and degradation dynamics in human induced pluripotent stem cell-derived astrocytes. By comparing oleic acid-treated astrocytes carrying APOE2, APOE3, or APOE4, we find that each variant is associated with distinct lipid droplet proteins and lipids. These molecular differences correspond to genotype-dependent changes in lipophagy, an autophagy-mediated pathway for lipid droplet clearance. Lipid droplets in APOE2 astrocytes undergo efficient autophagic turnover, whereas those in APOE4 astrocytes resist degradation. These findings identify impaired lipid droplet clearance as a potential mechanism linking APOE4 to Alzheimer's disease risk.",
+  "status": "full_text"
+ },
+ "40451545": {
+  "pmid": "40451545",
+  "doi": "10.1016/j.nbd.2025.106983",
+  "pmcid": "PMC12187248",
+  "title": "APOE4 reshapes the lipid droplet proteome and modulates microglial inflammatory responses.",
+  "journal": "Neurobiology of disease",
+  "year": "2025",
+  "abstract": "Excess lipid droplet (LD) accumulation is implicated in various diseases, including Alzheimer's disease (AD), yet the mechanisms underlying this accumulation remain unclear. Apolipoprotein E (ApoE) is a droplet-associated protein, and its E4 variant confers the greatest genetic risk for late-onset AD while also being linked to increased neuroinflammation and LD accumulation. In this study, we compared the lipid and protein composition of hepatic LDs in targeted replacement mice expressing human E3 (neutral) or E4 (risk variant), under both baseline conditions and following lipopolysaccharide (LPS) administration. Lipidomic analysis revealed that E4 LDs exhibit a shift in glycerophospholipid distribution, with an increase in phosphatidylcholine species, such that their baseline profile resembles that of LPS-treated LDs. Quantitative proteomics indicated that E4 LDs are enriched in proteins related to vesicle transport but show decreased levels of proteins involved in fatty acid \u03b2-oxidation. Notably, many LD-associated proteins overlapped with those identified in AD postmortem and microglial 'omics studies, suggesting a role for LDs in AD pathogenesis. To further explore these findings, primary microglia from E3 and E4 mice were exposed to exogenous lipids, LPS, and necroptotic N2A cells. Under most conditions, E4 microglia accumulated more LDs and secreted higher levels of proinflammatory cytokines (TNF, IL-1\u03b2, IL-10) compared to E3 microglia, although their LPS response was blunted. These data suggest that altered LD dynamics in E4 microglia may contribute to the increased AD risk associated with APOE4.",
+  "status": "full_text"
+ },
+ "40571761": {
+  "pmid": "40571761",
+  "doi": "10.1007/s11064-025-04463-2",
+  "pmcid": null,
+  "title": "APOE Genotype Impacts Polyunsaturated Neutral Lipid Storage and Ferroptosis Vulnerability in Astrocytes.",
+  "journal": "Neurochemical research",
+  "year": "2025",
+  "abstract": "Astrocytes play a critical role in regulating the metabolism of cholesterol and other lipids in the brain. Increasing evidence suggests that dysfunctional lipid metabolism and lipid peroxide-mediated cell death, or ferroptosis, are involved in the pathophysiology of late-onset Alzheimer\u2019s disease. The Alzheimer\u2019s disease risk allele of APOE, APOE4, is expressed in astrocytes and is associated with increased accumulation of cholesterol as well as highly polyunsaturated and peroxidation-prone neutral lipids in lipid droplets. However, a direct connection between APOE4 genotype-dependent lipid dysregulation and sensitivity to ferroptotic cell death has not yet been explored. Here, we show that APOE4 and APOE knockout astrocytes accumulate cholesterol and polyunsaturated lipid-rich droplets in lysosomes and have increased vulnerability to ferroptotic cell death. APOE2 astrocytes are also enriched in polyunsaturated lipids but are less vulnerable to lipid peroxidation. Pharmacological manipulation of neutral lipid content modestly impacted ferroptosis sensitivity. In contrast, modulation of lysosomal lipid content via blockade of autophagy or promotion of cholesterol efflux with methyl-\u03b2-cyclodextrin strongly protects APOE4 cells from lipid-peroxide mediated cell death. In humanized APOE4 mice, reduction of brain lipid peroxidation selectively impacted cholesterol ester storage. Taken together, these findings suggest that correction of APOE4-mediated lipid trafficking defects may reduce risk for ferroptotic in astrocytes.",
+  "status": "abstract_only"
+ },
+ "40301465": {
+  "pmid": "40301465",
+  "doi": "10.1038/s41598-025-96531-4",
+  "pmcid": "PMC12041514",
+  "title": "ApoE4 requires lipidation enhancement to resolve cellular lipid and protein abnormalities following NPC1 inhibition.",
+  "journal": "Scientific reports",
+  "year": "2025",
+  "abstract": "Apolipoprotein E (ApoE) variants are central to Alzheimer's disease (AD), Lewy body dementia (LBD) and Niemann-Pick disease type C (NPC). The ApoE4 variant elevates AD risk by 3-15-fold. ApoE's normal function in lipid transport is known. The question remains how different ApoE isoforms cause cellular pathogenesis. We determined the effects of ApoE isoforms on lipid accumulation induced by inhibiting the endo-lysosomal cholesterol transporter NPC1. In human fibroblasts and astrocytes, NPC1 inhibition caused a 4-fold cholesterol accumulation and mis-localization with altered cholesterol sensing and increased synthesis of cholesterol and triglycerides. Total APP, APP C-terminal fragments (CTF) and BACE1 levels increased 3-fold. Remarkably, the intracellular neutral lipids co-localized with APP and APP C-terminal fragments. ApoE2 and ApoE3, but not ApoE4, reduced intracellular cholesterol levels by 67% and 62%, respectively, normalized APP, BACE, CTF, and improved cell survival. ApoE4 combined with a synthetic lipopeptide, which increased the proportion of large lipidated ApoE4 particles, corrected these abnormalities. This highlights ApoE in lipid pathogenesis and targeting ApoE4 lipidation to restore ApoE4 function.",
+  "status": "full_text"
+ },
+ "39532095": {
+  "pmid": "39532095",
+  "doi": "10.1016/j.cell.2024.10.027",
+  "pmcid": "PMC11724755",
+  "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+  "journal": "Cell",
+  "year": "2025",
+  "abstract": "While apolipoprotein E (APOE) is the strongest genetic modifier for late-onset Alzheimer's disease (LOAD), the molecular mechanisms underlying isoform-dependent risk and the relevance of ApoE-associated lipids remain elusive. Here, we report that impaired low-density lipoprotein (LDL) receptor (LDLR) binding of lipidated ApoE2 (lipApoE2) avoids LDLR recycling defects observed with lipApoE3/E4 and decreases the uptake of cholesteryl esters (CEs), which are lipids linked to neurodegeneration. In human neurons, the addition of ApoE carrying polyunsaturated fatty acids (PUFAs)-CE revealed an allelic series (ApoE4\u00a0>\u00a0ApoE3\u00a0>\u00a0ApoE2) associated with lipofuscinosis, an age-related lysosomal pathology resulting from lipid peroxidation. Lipofuscin increased lysosomal accumulation of tau fibrils and was elevated in the APOE4 mouse brain with exacerbation by tau pathology. Intrahippocampal injection of PUFA-CE-lipApoE4 was sufficient to induce lipofuscinosis in wild-type mice. Finally, the protective Christchurch mutation also reduced LDLR binding and phenocopied ApoE2. Collectively, our data strongly suggest decreased lipApoE-LDLR interactions minimize LOAD risk by reducing the deleterious effects of endolysosomal targeting of ApoE and associated pathogenic lipids.",
+  "status": "full_text"
+ },
+ "39901180": {
+  "pmid": "39901180",
+  "doi": "10.1186/s13024-025-00802-7",
+  "pmcid": "PMC11792374",
+  "title": "Cellular senescence induced by cholesterol accumulation is mediated by lysosomal ABCA1 in APOE4 and AD.",
+  "journal": "Molecular neurodegeneration",
+  "year": "2025",
+  "abstract": "<h4>Background</h4>Cellular senescence, a hallmark of aging, has been implicated in Alzheimer's disease (AD) pathogenesis. Cholesterol accumulation is known to drive cellular senescence; however, its underlying mechanisms are not fully understood. ATP-binding cassette transporter A1 (ABCA1) plays an important role in cholesterol homeostasis, and its expression and trafficking are altered in APOE4 and AD models. However, the role of ABCA1 trafficking in cellular senescence associated with APOE4 and AD remains unclear.<h4>Methods</h4>We examined the association between cellular senescence and ABCA1 expression in human postmortem brain samples using transcriptomic, histological, and biochemical analyses. Unbiased proteomic screening was performed to identify the proteins that mediate cellular ABCA1 trafficking. We created ABCA1 knock out cell lines and mouse models to validate the role of ABCA1 in cholesterol-induced mTORC1 activation and senescence. Additionally, we used APOE4-TR mice and induced pluripotent stem cell (iPSC) models to explore cholesterol-ABCA1-senescence pathways.<h4>Results</h4>Transcriptomic profiling of the human dorsolateral prefrontal cortex from the Religious Order Study/Memory Aging Project (ROSMAP) cohort revealed the upregulation of cellular senescence transcriptome signatures in AD, which correlated with ABCA1 expression and oxysterol levels. Immunofluorescence and immunoblotting analyses confirmed increased lipofuscin-stained lipids and ABCA1 expression in AD brains and an association with mTOR phosphorylation. Discovery proteomics identified caveolin-1, a sensor of cellular cholesterol accumulation, as a key promoter of ABCA1 endolysosomal trafficking. Greater caveolin-1 expression was observed in APOE4-TR mouse models and AD human brains. Oxysterol induced mTORC1 activation and senescence were regulated by ABCA1 lysosomal trapping. Treatment of APOE4-TR mice with cyclodextrin reduced brain oxysterol levels, ABCA1 lysosome trapping, mTORC1 activation, and attenuated senescence and neuroinflammation markers. In human iPSC-derived astrocytes, the reduction of cholesterol by cyclodextrin attenuated inflammatory responses.<h4>Conclusions</h4>Oxysterol accumulation in APOE4 and AD induced ABCA1 and caveolin-1 expression, contributing to lysosomal dysfunction and increased cellular senescence markers. This study provides novel insights into how cholesterol metabolism accelerates features of brain cellular senescence pathway and identifies therapeutic targets to mitigate these processes.",
+  "status": "full_text"
+ },
+ "34982109": {
+  "pmid": "34982109",
+  "doi": "10.1242/jcs.258687",
+  "pmcid": "PMC8917355",
+  "title": "Isoform-dependent lysosomal degradation and internalization of apolipoprotein E requires autophagy proteins.",
+  "journal": "Journal of cell science",
+  "year": "2022",
+  "abstract": "The human apolipoprotein E4 isoform (APOE4) is the strongest genetic risk factor for late-onset Alzheimer's disease (AD), and lysosomal dysfunction has been implicated in AD pathogenesis. We found, by examining cells stably expressing each APOE isoform, that APOE4 increases lysosomal trafficking, accumulates in enlarged lysosomes and late endosomes, alters autophagic flux and the abundance of autophagy proteins and lipid droplets, and alters the proteomic contents of lysosomes following internalization. We investigated APOE-related lysosomal trafficking further in cell culture, and found that APOE from the post-Golgi compartment is degraded through autophagy. We found that this autophagic process requires the lysosomal membrane protein LAMP2 in immortalized neuron-like and hepatic cells, and in mouse brain tissue. Several macroautophagy-associated proteins were also required for autophagic degradation and internalization of APOE in hepatic cells. The dysregulated autophagic flux and lysosomal trafficking of APOE4 that we observed suggest a possible novel mechanism that might contribute to AD pathogenesis. This article has an associated First Person interview with the first author of the paper.",
+  "status": "full_text"
+ },
+ "34450034": {
+  "pmid": "34450034",
+  "doi": "10.1016/j.stemcr.2021.07.017",
+  "pmcid": "PMC8452535",
+  "title": "APOE4-carrying human astrocytes oversupply cholesterol to promote neuronal lipid raft expansion and A\u03b2 generation.",
+  "journal": "Stem cell reports",
+  "year": "2021",
+  "abstract": "The \u03b54 allele of APOE-encoding apolipoprotein (ApoE) is one of the strongest genetic risk factors for Alzheimer's disease (AD). One of the overarching questions is whether and how this astrocyte-enriched risk factor initiates AD-associated pathology in neurons such as amyloid-\u03b2 (A\u03b2) accumulation. Here, we generate neurons and astrocytes from isogenic human induced pluripotent stem cells (hiPSCs) carrying either APOE \u03b53 or APOE \u03b54 allele and investigate the effect of astrocytic ApoE4 on neuronal A\u03b2 production. Secretory factors in conditioned media from ApoE4 astrocytes significantly increased amyloid precursor protein (APP) levels and A\u03b2 secretion in neurons. We further found that increased cholesterol secretion from ApoE4 astrocytes was necessary and sufficient to induce the formation of lipid rafts that potentially provide a physical platform for APP localization and facilitate its processing. Our study reveals the contribution of ApoE4 astrocytes to amyloidosis in neurons by expanding lipid rafts and facilitating A\u03b2 production through an oversupply of cholesterol.",
+  "status": "full_text"
+ },
+ "40983680": {
+  "pmid": "40983680",
+  "doi": "10.1038/s42255-025-01365-z",
+  "pmcid": "PMC12552125",
+  "title": "The Neurolipid Atlas: a lipidomics resource for neurodegenerative diseases.",
+  "journal": "Nature metabolism",
+  "year": "2025",
+  "abstract": "Lipid alterations in the brain have been implicated in many neurodegenerative diseases. To facilitate comparative lipidomic research across brain diseases, we establish a data common named the Neurolipid Atlas that we prepopulated with isogenic induced pluripotent stem cell (iPS cell)-derived lipidomics data for different brain diseases. Additionally, the resource contains lipidomics data of human and mouse brain tissue. Leveraging multiple datasets, we demonstrate that iPS cell-derived neurons, microglia and astrocytes exhibit distinct lipid profiles that recapitulate in vivo lipotypes. Notably, the Alzheimer disease (AD) risk gene ApoE4 drives cholesterol ester (CE) accumulation specifically in human astrocytes and we also observe CE accumulation in whole-brain lipidomics from persons with AD. Multiomics interrogation of iPS cell-derived astrocytes revealed that altered cholesterol metabolism has a major role in astrocyte immune pathways such as the immunoproteasome and major histocompatibility complex class I antigen presentation. Our data commons, available online ( https://neurolipidatlas.com/ ), allows for data deposition by the community and provides a user-friendly tool and knowledge base for a better understanding of lipid dyshomeostasis in neurodegenerative diseases.",
+  "status": "full_text"
+ },
+ "33027662": {
+  "pmid": "33027662",
+  "doi": "10.1016/j.celrep.2020.108224",
+  "pmcid": "PMC8190562",
+  "title": "PICALM Rescues Endocytic Defects Caused by the Alzheimer's Disease Risk Factor APOE4.",
+  "journal": "Cell reports",
+  "year": "2020",
+  "abstract": "The \u03b54 allele of apolipoprotein E (APOE4) is a genetic risk factor for many diseases, including late-onset Alzheimer's disease (AD). We investigate the cellular consequences of APOE4 in human iPSC-derived astrocytes, observing an endocytic defect in APOE4 astrocytes compared with their isogenic APOE3 counterparts. Given the evolutionarily conserved nature of endocytosis, we built a yeast model to identify genetic modifiers of the endocytic defect associated with APOE4. In yeast, only the expression of APOE4 results in dose-dependent defects in both endocytosis and growth. We discover that increasing expression of the early endocytic adaptor protein Yap1802p, a homolog of the human AD risk factor PICALM, rescues the APOE4-induced endocytic defect. In iPSC-derived human astrocytes, increasing expression of PICALM similarly reverses endocytic disruptions. Our work identifies a functional interaction between two AD genetic risk factors-APOE4 and PICALM-centered on the conserved biological process of endocytosis.",
+  "status": "full_text"
+ },
+ "36385529": {
+  "pmid": "36385529",
+  "doi": "10.1038/s41586-022-05439-w",
+  "pmcid": "PMC9870060",
+  "title": "APOE4 impairs myelination via cholesterol dysregulation in oligodendrocytes.",
+  "journal": "Nature",
+  "year": "2022",
+  "abstract": "APOE4 is the strongest genetic risk factor for Alzheimer's disease<sup>1-3</sup>. However, the effects of APOE4 on the human brain are not fully understood, limiting opportunities to develop targeted therapeutics for individuals carrying APOE4 and other risk factors for Alzheimer's disease<sup>4-8</sup>. Here, to gain more comprehensive insights into the impact of APOE4 on the human brain, we performed single-cell transcriptomics profiling of post-mortem human brains from APOE4 carriers compared with non-carriers. This revealed that APOE4 is associated with widespread gene expression changes across all cell types of the human brain. Consistent with the biological function of APOE<sup>2-6</sup>, APOE4 significantly altered signalling pathways associated with cholesterol homeostasis and transport. Confirming these findings with histological and lipidomic analysis of the post-mortem human brain, induced pluripotent stem-cell-derived cells and targeted-replacement mice, we show that cholesterol is aberrantly deposited in oligodendrocytes-myelinating cells that are responsible for insulating and promoting the electrical activity of neurons. We show that altered cholesterol localization in the APOE4 brain coincides with reduced myelination. Pharmacologically facilitating cholesterol transport increases axonal myelination and improves learning and memory in APOE4 mice. We provide a single-cell atlas describing the transcriptional effects of APOE4 on the aging human brain and establish a functional link between APOE4, cholesterol, myelination and memory, offering therapeutic opportunities for Alzheimer's disease.",
+  "status": "full_text"
+ },
+ "40164781": {
+  "pmid": "40164781",
+  "doi": "10.1007/s00011-025-02016-5",
+  "pmcid": "PMC11958439",
+  "title": "APOE4 impairs autophagy and A\u03b2 clearance by microglial cells.",
+  "journal": "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
+  "year": "2025",
+  "abstract": "Alzheimer's disease (AD) is a predominant form of dementia in elderly. In sporadic AD and in families with higher risk of AD, correlation with apolipoprotein E4 (APOE) allele expression has been found. How APOE4 induces its pathological effects is still unclear. Several studies indicate that autophagy, a major degradation pathway trough the lysosome, may be compromised in AD. Here we studied, the effects of APOE isoforms expression in microglia cells. By using an in-situ model, the clearance of A\u03b2 plaques from brain sections of transgenic 5xFAD mice by the APOE expressing microglia was examined. The results show that APOE4 microglia has Impairment In clearance of insoluble A\u03b2 plaques as compared to APOE3 and APOE2 microglia. Furthermore, APOE4 affect the uptake of soluble A\u03b2. We found that microglia expressing APOE4 exhibit reduced autophagic flux as compared to those expressing APOE3. The autophagy inhibitor chloroquine also blocked A\u03b2 plaque uptake in APOE3 expressing cells. Furthermore, we found that APOE4 expressing microglia have altered mitochondrial dynamics protein expression, mitochondrial morphology and mitochondrial activity compared to those expressing APOE2, and APOE3. Rapamycin treatment corrected Mitochondrial Membrane Potential in APOE4-expressing cells. Taken together, these findings suggest that APOE4 impairs the activation of autophagy, mitophagy, and A\u03b2 clearance and that autophagy-inducing treatments, such as rapamycin, can enhance autophagy and mitochondrial functions in APOE4 expressing microglia. Our results reveal a direct link between APOE4 to autophagy activity in microglia, suggesting that the pathological effects of APOE4 could be counteracted by pharmacological treatments inducing autophagy, such as rapamycin.",
+  "status": "full_text"
+ },
+ "40041924": {
+  "pmid": "40041924",
+  "doi": "10.1016/j.apsb.2024.10.009",
+  "pmcid": "PMC11873644",
+  "title": "Microglial APOE4 promotes neuron degeneration in Alzheimer's disease through inhibition of lipid droplet autophagy.",
+  "journal": "Acta pharmaceutica Sinica. B",
+  "year": "2025",
+  "abstract": "",
+  "status": "full_text"
+ },
+ "34453582": {
+  "pmid": "34453582",
+  "doi": "10.1007/s00401-021-02361-9",
+  "pmcid": "PMC8500881",
+  "title": "Apolipoprotein E regulates lipid metabolism and \u03b1-synuclein pathology in human iPSC-derived cerebral organoids.",
+  "journal": "Acta neuropathologica",
+  "year": "2021",
+  "abstract": "APOE4 is a strong genetic risk factor for Alzheimer's disease and Dementia with Lewy bodies; however, how its expression impacts pathogenic pathways in a human-relevant system is not clear. Here using human iPSC-derived cerebral organoid models, we find that APOE deletion increases \u03b1-synuclein (\u03b1Syn) accumulation accompanied with synaptic loss, reduction of GBA levels, lipid droplet accumulation and dysregulation of intracellular organelles. These phenotypes are partially rescued by exogenous apoE2 and apoE3, but not apoE4. Lipidomics analysis detects the increased fatty acid utilization and cholesterol ester accumulation in apoE-deficient cerebral organoids. Furthermore, APOE4 cerebral organoids have increased \u03b1Syn accumulation compared to those with APOE3. Carrying APOE4 also increases apoE association with Lewy bodies in postmortem brains from patients with Lewy body disease. Our findings reveal the predominant role of apoE in lipid metabolism and \u03b1Syn pathology in iPSC-derived cerebral organoids, providing mechanistic insights into how APOE4 drives the risk for synucleinopathies.",
+  "status": "full_text"
+ },
+ "35691989": {
+  "pmid": "35691989",
+  "doi": "10.1038/s41392-022-01006-x",
+  "pmcid": "PMC9189105",
+  "title": "Chimeric cerebral organoids reveal the essentials of neuronal and astrocytic APOE4 for Alzheimer's tau pathology.",
+  "journal": "Signal transduction and targeted therapy",
+  "year": "2022",
+  "abstract": "The apolipoprotein E4 (APOE4) genotype is one of the strongest genetic risk factors for Alzheimer's disease (AD), and is generally believed to cause widespread pathological alterations in various types of brain cells. Here, we developed a novel engineering method of creating the chimeric human cerebral organoids (chCOs) to assess the differential roles of APOE4 in neurons and astrocytes. First, the astrogenic factors NFIB and SOX9 were introduced into induced pluripotent stem cells (iPSCs) to accelerate the induction of astrocytes. Then the above induced iPSCs were mixed and cocultured with noninfected iPSCs under the standard culturing condition of cerebral organoids. As anticipated, the functional astrocytes were detected as early as 45 days, and it helped more neurons matured in chCOs in comparation of the control human cerebral organoids (hCOs). More interestingly, this method enabled us to generate chCOs containing neurons and astrocytes with different genotypes, namely APOE3 or APOE4. Then, it was found in chCOs that astrocytic APOE4 already significantly promoted lipid droplet formation and cholesterol accumulation in neurons while both astrocytic and neuronal APOE4 contributed to the maximum effect. Most notably, we observed that the co-occurrence of astrocytic and neuronal APOE4 were required to elevate neuronal phosphorylated tau levels in chCOs while A\u03b2 levels were increased in chCOs with neuronal APOE4. Altogether, our results not only revealed the essence of both neuronal and astrocytic APOE4 for tau pathology, but also suggested chCOs as a valuable pathological model for AD research and drug discovery.",
+  "status": "full_text"
+ },
+ "15485881": {
+  "pmid": "15485881",
+  "doi": "10.1074/jbc.m409324200",
+  "pmcid": null,
+  "title": "Impaired recycling of apolipoprotein E4 is associated with intracellular cholesterol accumulation.",
+  "journal": "The Journal of biological chemistry",
+  "year": "2004",
+  "abstract": "After internalization of triglyceride-rich lipoproteins (TRL) in hepatoma cells, TRL particles are immediately disintegrated in the early endosomal compartment. This involves the targeting of lipids and apoprotein B along the degradative pathway and the recycling of TRL-derived apoE through recycling endosomes. Re-secretion of apoE is accompanied by the concomitant association of apoE and cellular cholesterol with high-density lipoproteins (HDL). Since epidemiological data showed that apoE3 and apoE4 have differential effects on HDL metabolism, we investigated whether the intracellular processing of TRL-derived apoE4 differs from apoE3-TRL. In this study, we demonstrated by radioactive and immunofluorescence uptake experiments that cell-surface binding and internalization of TRL-derived apoE4 are increased compared with apoE3 in hepatoma cells. Pulse-chase experiments revealed that HDL-induced recycling, but not disintegration and degradation, of apoE4-enriched TRL is strongly reduced in these cells. Furthermore, impaired HDL-induced apoE4 recycling is associated with reduced cholesterol efflux. Studies performed in Tangier fibroblasts showed that apoE recycling does not depend on ATP-binding cassette transporter A1 activity. These studies provide initial evidence that impaired recycling of apoE4 could interfere with intracellular cholesterol transport and contribute to the pathophysiological lipoprotein profile observed in apoE4 homozygotes.",
+  "status": "abstract_only"
+ },
+ "11162242": {
+  "pmid": "11162242",
+  "doi": "10.1006/nbdi.2000.0362",
+  "pmcid": null,
+  "title": "The endosomal trafficking of apolipoprotein E3 and E4 in cultured human brain neurons and astrocytes.",
+  "journal": "Neurobiology of disease",
+  "year": "2001",
+  "abstract": "The association of the E4 isoform of apolipoprotein E (apoE) as a genetic risk factor for late onset Alzheimer's disease (AD) has been well established. Central nervous system (CNS) neurons are specifically affected so that defining the mechanisms by which two of the major human apoE isoforms act within CNS neurons is important to our understanding of their effect on neuronal maintenance and function. We have developed a cell culture model using human brain tissue to characterize exogenous apoE transport. We have tracked the association of apoE3 and E4 with CD63, the GTP-binding protein rab5a and the acidic hydrolase cathepsin D, which localize lysosomes, early endosomes, and late endosomes/lysosomes, respectively. Double immunostaining and confocal laser scanning microscopy revealed by z-series that after 30 min most intraneuronal apoE colocalized with rab5a, whereas no astrocyte apoE/rab5a colocalization was detected. Conversely, apoE3 and CD63 did not colocalize in neurons, even after 1 h, but was colocalized in astrocytes. Also, there was approximately 9% apoE3 colocalization with cathepsin D in neurons, whereas up to 87% of apoE4 vesicles were colocalized. In astrocytes, the proportion of apoE3 colocalized with cathepsin D was greater than that in neurons, but still significantly different from that found with apoE4. These immunohistological data demonstrate that, in neurons, apoE can be endocytosed via a rab5a-regulated vesicle-mediated pathway and that beyond this stage there may be isoform specific differences in apoE trafficking present in both neurons and astrocytes.",
+  "status": "abstract_only"
+ },
+ "32517777": {
+  "pmid": "32517777",
+  "doi": "10.1186/s13024-020-00382-8",
+  "pmcid": "PMC7285605",
+  "title": "Sex-dependent calcium hyperactivity due to lysosomal-related dysfunction in astrocytes from APOE4 versus APOE3 gene targeted replacement mice.",
+  "journal": "Molecular neurodegeneration",
+  "year": "2020",
+  "abstract": "<h4>Background</h4>The apolipoprotein E (APOE) gene exists in three isoforms in humans: APOE2, APOE3 and APOE4. APOE4 causes structural and functional alterations in normal brains, and is the strongest genetic risk factor of the sporadic form of Alzheimer's disease (LOAD). Research on APOE4 has mainly focused on the neuronal damage caused by defective cholesterol transport and exacerbated amyloid-\u03b2 and Tau pathology. The impact of APOE4 on non-neuronal cell functions has been overlooked. Astrocytes, the main producers of ApoE in the healthy brain, are building blocks of neural circuits, and Ca<sup>2+</sup> signaling is the basis of their excitability. Because APOE4 modifies membrane-lipid composition, and lipids regulate Ca<sup>2+</sup> channels, we determined whether APOE4 dysregulates Ca<sup>2+</sup>signaling in astrocytes.<h4>Methods</h4>Ca<sup>2+</sup> signals were recorded in astrocytes in hippocampal slices from APOE3 and APOE4 gene targeted replacement male and female mice using Ca<sup>2+</sup> imaging. Mechanistic analyses were performed in immortalized astrocytes. Ca<sup>2+</sup> fluxes were examined with pharmacological tools and Ca<sup>2+</sup> probes. APOE3 and APOE4 expression was manipulated with GFP-APOE vectors and APOE siRNA. Lipidomics of lysosomal and whole-membranes were also performed.<h4>Results</h4>We found potentiation of ATP-elicited Ca<sup>2+</sup>responses in APOE4 versus APOE3 astrocytes in male, but not female, mice. The immortalized astrocytes modeled the male response, and showed that Ca<sup>2+</sup> hyperactivity associated with APOE4 is caused by dysregulation of Ca<sup>2+</sup> handling in lysosomal-enriched acidic stores, and is reversed by the expression of APOE3, but not of APOE4, pointing to loss of function due to APOE4 malfunction. Moreover, immortalized APOE4 astrocytes are refractory to control of Ca<sup>2+</sup> fluxes by extracellular lipids, and present distinct lipid composition in lysosomal and plasma membranes.<h4>Conclusions</h4>Immortalized APOE4 versus APOE3 astrocytes present: increased Ca<sup>2+</sup> excitability due to lysosome dysregulation, altered membrane lipidomes and intracellular cholesterol distribution, and impaired modulation of Ca<sup>2+</sup> responses upon changes in extracellular lipids. Ca<sup>2+</sup> hyperactivity associated with APOE4 is found in astrocytes from male, but not female, targeted replacement mice. The study suggests that, independently of A\u03b2 and Tau pathologies, altered astrocyte excitability might contribute to neural-circuit hyperactivity depending on APOE allele, sex and lipids, and supports lysosome-targeted therapies to rescue APOE4 phenotypes in LOAD.",
+  "status": "full_text"
+ },
+ "42860522": {
+  "pmid": "42860522",
+  "doi": "10.1002/alz.71882",
+  "pmcid": "PMC13655218",
+  "title": "ApoE lipidation state directs immunometabolic reprogramming of human microglia.",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "year": "2026",
+  "abstract": "<h4>Introduction</h4>ApoE \u03b54 is the strongest genetic risk factor for Alzheimer's disease (AD). Emerging evidence suggests that ApoE4 increases AD risk by disrupting microglial metabolism and function. However, whether ApoE lipidation state contributes to microglial dysfunction remains poorly understood.<h4>Methods</h4>Human microglia were treated with lipid-free (LF) or lipid-bound ApoE3 or ApoE4. Label-free, live-cell holotomography and global proteomics were used to assess isoform- and lipidation-specific effects on lipid droplet (LD) dynamics, mitochondrial morphology, and microglial phenotype.<h4>Results</h4>ApoE4 treatment resulted in fewer but enlarged LDs and increased mitochondrial fragmentation compared to ApoE3, effects that were enhanced by lipid-bound ApoE4. Proteomic analyses revealed a strong type I interferon response in cells exposed to LF-ApoE, which was exacerbated by LF-ApoE4.<h4>Discussion</h4>These findings indicate that lipid-bound ApoE4 drives metabolic reprogramming, whereas LF-ApoE4 promotes inflammatory signaling, identifying ApoE lipidation as a critical modifier of ApoE4-associated AD risk.",
+  "status": "full_text"
+ },
+ "40644302": {
+  "pmid": "40644302",
+  "doi": "10.1016/j.celrep.2025.115961",
+  "pmcid": "PMC12410147",
+  "title": "Triglyceride metabolism controls inflammation and microglial phenotypes associated with APOE4.",
+  "journal": "Cell reports",
+  "year": "2025",
+  "abstract": "Changes to cellular lipids accompany shifts in microglial cell state, but the functional significance of these metabolic changes remains poorly understood. In human induced pluripotent stem cell-derived microglia, we observed that both extrinsic activation (by lipopolysaccharide treatment) and intrinsic triggers (the Alzheimer's disease-associated APOE4 genotype) result in accumulation of triglyceride-rich lipid droplets. We demonstrate that lipid droplet accumulation is not simply concomitant with changes in the cell state. In fact, both triglyceride biosynthesis and catabolism are critical for the activation-induced transcription and secretion of inflammatory cytokines and chemokines, as well as changes in phagocytosis. In microglia harboring the Alzheimer's disease risk APOE4 genotype, inhibiting triglyceride biosynthesis attenuates disease-associated transcriptional states. Triglyceride biosynthesis inhibition also rescues microglial surveillance defects observed in slices from APOE4 humanized transgenic mice. Together, our findings establish that modulating triglyceride metabolism can tune microglial immune activity in response to extrinsic activation and in APOE4-associated disease.",
+  "status": "full_text"
+ },
+ "29946028": {
+  "pmid": "29946028",
+  "doi": "10.1073/pnas.1801612115",
+  "pmcid": "PMC6048470",
+  "title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "year": "2018",
+  "abstract": "Endosomes have emerged as a central hub and pathogenic driver of Alzheimer's disease (AD). The earliest brain cytopathology in neurodegeneration, occurring decades before amyloid plaques and cognitive decline, is an expansion in the size and number of endosomal compartments. The strongest genetic risk factor for sporadic AD is the \u03b54 allele of Apolipoprotein E (ApoE4). Previous studies have shown that ApoE4 potentiates presymptomatic endosomal dysfunction and defective endocytic clearance of amyloid beta (A\u03b2), although how these two pathways are linked at a cellular and mechanistic level has been unclear. Here, we show that aberrant endosomal acidification in ApoE4 astrocytes traps the low-density lipoprotein receptor-related protein (LRP1) within intracellular compartments, leading to loss of surface expression and A\u03b2 clearance. Pathological endosome acidification is caused by \u03b54 risk allele-selective down-regulation of the Na<sup>+</sup>/H<sup>+</sup> exchanger isoform NHE6, which functions as a critical leak pathway for endosomal protons. In vivo, the NHE6 knockout (NHE6<sup>KO</sup>) mouse model showed elevated A\u03b2 in the brain, consistent with a causal effect. Increased nuclear translocation of histone deacetylase 4 (HDAC4) in ApoE4 astrocytes, compared with the nonpathogenic ApoE3 allele, suggested a mechanistic basis for transcriptional down-regulation of NHE6. HDAC inhibitors that restored NHE6 expression normalized ApoE4-specific defects in endosomal pH, LRP1 trafficking, and amyloid clearance. Thus, NHE6 is a downstream effector of ApoE4 and emerges as a promising therapeutic target in AD. These observations have prognostic implications for patients who have Christianson syndrome with loss of function mutations in NHE6 and exhibit prominent glial pathology and progressive hallmarks of neurodegeneration.",
+  "status": "abstract_only"
+ },
+ "31641056": {
+  "pmid": "31641056",
+  "doi": "10.1523/jneurosci.1400-19.2019",
+  "pmcid": "PMC6880458",
+  "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+  "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+  "year": "2019",
+  "abstract": "The <i>APOE</i> \u03b54 allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD). ApoE protein aggregation plays a central role in AD pathology, including the accumulation of \u03b2-amyloid (A\u03b2). Lipid-poor ApoE4 protein is prone to aggregate and lipidating ApoE4 protects it from aggregation. The mechanisms regulating ApoE4 aggregation <i>in vivo</i> are surprisingly not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). ABCA1 recycling and degradation is regulated by ADP-ribosylation factor 6 (ARF6). We found that ApoE4 promoted greater expression of ARF6 compared with ApoE3, trapping ABCA1 in late-endosomes and impairing its recycling to the cell membrane. This was associated with lower ABCA1-mediated cholesterol efflux activity, a greater percentage of lipid-free ApoE particles, and lower A\u03b2 degradation capacity. Human CSF from <i>APOE</i> \u03b54/\u03b54 carriers showed a lower ability to induce ABCA1-mediated cholesterol efflux activity and greater percentage of aggregated ApoE protein compared with CSF from <i>APOE</i> \u03b53/\u03b53 carriers. Enhancing ABCA1 activity rescued impaired A\u03b2 degradation in ApoE4-treated cells and reduced both ApoE and ABCA1 aggregation in the hippocampus of male ApoE4-targeted replacement mice. Together, our data demonstrate that aggregated and lipid-poor ApoE4 increases ABCA1 aggregation and decreases ABCA1 cell membrane recycling. Enhancing ABCA1 activity to reduce ApoE and ABCA1 aggregation is a potential therapeutic strategy for the prevention of ApoE4 aggregation-driven pathology.<b>SIGNIFICANCE STATEMENT</b> ApoE protein plays a key role in the formation of amyloid plaques, a hallmark of Alzheimer's disease (AD). ApoE4 is more aggregated and hypolipidated compared with ApoE3, but whether enhancing ApoE lipidation <i>in vivo</i> can reverse ApoE aggregation is not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). In this study, we demonstrated that the greater propensity of lipid-poor ApoE4 to aggregate decreased ABCA1 membrane recycling and its ability to lipidate ApoE. Importantly, enhancing ABCA1 activity to lipidate ApoE reduced ApoE and ABCA1 aggregation. This work provides critical insights into the interactions among ABCA1, ApoE lipidation and aggregation, and underscores the promise of stabilizing ABCA1 activity to prevent ApoE-driven aggregation pathology.",
+  "status": "abstract_only"
+ }
+}

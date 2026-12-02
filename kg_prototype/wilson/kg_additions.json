@@ -1,0 +1,172 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0010200",
+  "ICD10": "E83.01",
+  "OMIM": "277900",
+  "Orphanet": "905",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs"
+ },
+ "effect": {
+  "ev_mbpet": "corrects"
+ },
+ "node_context": {
+  "n_atp7b": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_bile": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cu": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_mito": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_hep": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cubrain": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_neuro": {
+   "cell_type": "astrocyte",
+   "cell_type_ids": [
+    "CL:0000127"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "rsid": "rs76151636",
+   "allele_freq": "0.0945% of chromosomes in the general population (T allele, 141 alleles seen)",
+   "allele_freq_source": "gnomAD genomes, via NCBI dbSNP esummary, 2026-12-01",
+   "clinvar": "likely-benign,pathogenic",
+   "gene": "ATP7B",
+   "frequency_note": "H1069Q is about half of alleles in central and eastern Europe. Wilson disease is diagnosed in about 1 in 30,000, though variant frequencies imply nearer 1 in 7,000.",
+   "frequency_note_by_hand": true,
+   "allele_freq_pct": 0.09446,
+   "allele_freq_short": "0.0945% in the population"
+  }
+ },
+ "ev_system": {
+  "ev_tanzi": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_h1069q": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_dmitriev": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_lecgene": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_pet": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_hepatocyte": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_traffic": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_mbpet": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_ko": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_diet": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_mb": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_cardiolipin": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev_dmsa": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_braincorr": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_nocu": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_lt": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_chel": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev_aav": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

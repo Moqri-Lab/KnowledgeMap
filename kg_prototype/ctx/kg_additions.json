@@ -1,0 +1,69 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0008948",
+  "ICD10": "E75.5",
+  "OMIM": "213700",
+  "Orphanet": "909",
+  "by_hand": [
+   "ICD10"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs",
+  "note": "MONDO:0008948 carries OMIM:213700 and Orphanet:909 as xrefs but no ICD-10 xref; there is no CTX-specific ICD-10 code, so E75.5 (other lipid storage disorders) is filled in by hand. MONDO also xrefs MESH:D019294, DOID:4810, UMLS:C0238052, MedGen:116041 and icd11.foundation:1556875179."
+ },
+ "drop_nodes": [],
+ "drop_reason": "nothing dropped: every node lies on a variant-to-disease or variant-to-phenotype causal path. Plasma 7alpha-hydroxy-4-cholesten-3-one and 23S-pentol are not curated as separate biomarker nodes for that reason; they are readouts of n_c4, which is itself a causal step.",
+ "notes": {
+  "xrefs_unverified": [
+   "HGNC:2605",
+   "UniProt:Q02318",
+   "OMIM:606530"
+  ],
+  "xrefs_unverified_reason": "genenames.org and rest.uniprot.org are blocked by the egress proxy in this session; MONDO, CHEBI, HP, CL and GO ids were all verified against the EBI OLS4 API.",
+  "two_arms": "e6 (brain cholestanol -> axonal loss) is the toxic-accumulation arm and is contested: PMID 33891937 found neither 7alpha,12alpha-dihydroxycholest-4-en-3-one nor cholestanol toxic to neurons in culture, and PMID 7484100 reads the lipid deposits as following axonal injury rather than causing it. e9 (CDCA deficiency -> axonal loss) is the product-deficiency arm and carries the human corrective rescue (PMID 37024986). Both are kept; e9 is the higher-scoring route.",
+  "effect_calls": "CDCA is marked corrects where the abstract says a state was normalised (plasma cholestanol and urinary bile alcohols, PMID 41793373; all raised metabolites, PMID 33891937; plasma 7alpha-hydroxy-4-cholesten-3-one, PMID 40289585; axonal degeneration in patient iPSC neurons, PMID 37024986; withdrawal reverses the state, PMID 40297984). It is marked attenuates on every neurological outcome item (PMIDs 23673909, 40702717, 35918173, 34543727, 40289585): early treatment prevents or stabilises decline, it does not reverse established neurological damage."
+ },
+ "cell_types_used": {
+  "CL:0000182": "hepatocyte",
+  "CL:0002620": "skin fibroblast",
+  "CL:0000057": "fibroblast",
+  "CL:0000540": "neuron",
+  "CL:0000598": "pyramidal neuron",
+  "CL:0000128": "oligodendrocyte",
+  "CL:0000235": "macrophage",
+  "CL:0000125": "glial cell",
+  "CL:0000891": "foam cell",
+  "CL:0000388": "tendon cell",
+  "CL:0011004": "lens fiber cell"
+ },
+ "cell_types_source": "2026-12-01, EBI OLS4 CL terms; every id above was fetched and its label checked",
+ "node_context": {
+  "n_var": {
+   "frequency": "Incidence estimated from the allele frequencies of pathogenic and predicted-pathogenic CYP27A1 variants in the ExAC cohort of about 60,000 unrelated adults: 1 in 134,970 to 1 in 461,358 in Europeans, 1 in 263,222 to 1 in 468,624 in Africans, 1 in 71,677 to 1 in 148,914 in Americans, 1 in 64,267 to 1 in 64,712 in East Asians and 1 in 36,072 to 1 in 75,601 in South Asians, which makes CTX far commoner than its diagnosis rate (PMID 26643207). By population: p.P384L reaches an allele frequency of at least 1% in Europeans, Latinos and Asians and three further variants at least 0.1% in Asians (PMID 26643207); c.1263+1G>A is a Chinese hotspot, in 7 of 25 (28%) reported Chinese cases (PMID 32714376); and three pathogenic CYP27A1 variants segregate in Ashkenazi Jews at a gene carrier rate of 0.002 (1 in 500) in gnomAD, one of them seen only in that group (PMID 39874852). More than 200 pathogenic CYP27A1 variants are reported, so no single allele dominates outside these clusters (PMID 42310195).",
+   "frequency_pmid": [
+    "26643207",
+    "39874852",
+    "32714376",
+    "42310195"
+   ],
+   "frequency_quote": {
+    "26643207": [
+     "These calculations place CTX incidence ranging from 1:134,970 to 1:461,358 in Europeans, 1:263,222 to 1:468,624 in Africans, 1:71,677 to 1:148,914 in Americans, 1:64,267 to 1:64,712 in East Asians and 1:36,072 to 1:75,601 in South Asians.",
+     "One variant, p.P384L, previously reported in three unrelated CTX families had an allele frequency \u2265 1% in European, Latino and Asian populations. Three additional mutations had a frequency of \u2265 0.1% in Asian populations."
+    ],
+    "39874852": [
+     "We found that there are three pathogenic CYP27A1 variants in the Ashkenazi Jewish population segregating at an appreciable frequency, with a gene carrier rate of 0.002 based on the gnomAD Ashkenazi Jewish data."
+    ],
+    "32714376": [
+     "The 1263+1G>A mutation was commonly seen in Chinese reported case series (7/25, 28%) and could be a latent hotspot for Chinese CTX mutations."
+    ],
+    "42310195": [
+     "Since the identification of CYP27A1, more than 200 pathogenic variants have been reported, including canonical loss of function alleles and missense variants with variable residual enzyme activity."
+    ]
+   },
+   "frequency_source": "2026-12-01, Europe PMC abstracts (REST search, resultType=core, one record per PMID above). Every quote was checked verbatim against that record's abstractText + title by script before being written here; nothing in this field is from memory. The ExAC-derived incidences in PMID 26643207 are the population-sequencing estimates; no newborn-screening incidence for CTX was found."
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

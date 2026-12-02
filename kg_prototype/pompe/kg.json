@@ -1,0 +1,725 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0009290",
+  "label": "Pompe disease (glycogen storage disease type II)",
+  "inheritance": "AR",
+  "chain_id": "POMPE-1",
+  "note": "Main chain curated through skeletal muscle; the infantile cardiomyopathy is a side branch."
+ },
+ "build": {
+  "started": "2026-12-01T19:01:03Z",
+  "finished": "2026-12-01T19:06:10Z",
+  "minutes": 5.1,
+  "note": "Gene GAA. Both approved therapies are enzyme replacements acting on the same node (lysosomal acid alpha-glucosidase activity)."
+ },
+ "nodes": [
+  {
+   "id": "n_var",
+   "kind": "variant",
+   "label": "GAA biallelic loss-of-function variants",
+   "xref": [
+    "HGNC:4065"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "residual activity sets infantile vs late onset; c.-32-13T>G common in LOPD"
+   }
+  },
+  {
+   "id": "n_gaa",
+   "kind": "protein",
+   "label": "Lysosomal acid alpha-glucosidase activity",
+   "xref": [
+    "HGNC:4065",
+    "UniProt:P10253"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_glyc",
+   "kind": "metabolite",
+   "label": "Glycogen inside lysosomes of muscle",
+   "xref": [
+    "CHEBI:28087"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "CL:0000187",
+    "organelle": "lysosome"
+   }
+  },
+  {
+   "id": "n_lyso",
+   "kind": "organelle",
+   "label": "Enlarged glycogen-filled lysosomes with failed autophagosome-lysosome fusion",
+   "xref": [
+    "GO:0005764"
+   ],
+   "scale": "organelle",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "skeletal muscle",
+    "note": "autophagic buildup in the core of myofibres"
+   }
+  },
+  {
+   "id": "n_myo",
+   "kind": "cell",
+   "label": "Myofibre damage and loss (reduced muscle quality)",
+   "xref": [
+    "CL:0000187"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_weak",
+   "kind": "phenotype",
+   "label": "Progressive skeletal and respiratory muscle weakness",
+   "xref": [
+    "HP:0003324",
+    "HP:0002747"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   }
+  },
+  {
+   "id": "n_pompe",
+   "kind": "disease",
+   "label": "Pompe disease (glycogen storage disease type II)",
+   "xref": [
+    "MONDO:0009290"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   }
+  },
+  {
+   "id": "n_cardio",
+   "kind": "phenotype",
+   "label": "Hypertrophic cardiomyopathy of infantile-onset disease",
+   "xref": [
+    "HP:0001639"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "structure",
+    "change": "increased"
+   },
+   "context": {
+    "note": "other-organ branch; the main cause of early death before ERT"
+   },
+   "sub": true
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_var",
+   "target": "n_gaa",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1",
+    "ev2",
+    "ev3",
+    "ev4"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_gaa",
+   "target": "n_glyc",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3b",
+    "ev6",
+    "ev4b",
+    "ev15"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_glyc",
+   "target": "n_lyso",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev8",
+    "ev10",
+    "ev11",
+    "ev12",
+    "ev16"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_lyso",
+   "target": "n_myo",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10b",
+    "ev12b",
+    "ev11",
+    "ev17"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_myo",
+   "target": "n_weak",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3c",
+    "ev12c",
+    "ev7",
+    "ev14",
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_weak",
+   "target": "n_pompe",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_glyc",
+   "target": "n_cardio",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev15b",
+    "ev7"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_cardio",
+   "target": "n_pompe",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": true,
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_algl",
+   "label": "Alglucosidase alfa (Myozyme/Lumizyme)",
+   "modality": "enzyme_replacement",
+   "acts_on": "n_gaa",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2006",
+   "note": null,
+   "evidence": [
+    "ev7"
+   ]
+  },
+  {
+   "id": "t_aval",
+   "label": "Avalglucosidase alfa (Nexviazyme)",
+   "modality": "enzyme_replacement",
+   "acts_on": "n_gaa",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2021",
+   "note": null,
+   "evidence": [
+    "ev14"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "37600231",
+   "cite": "Malekkou 2023 Mol Genet Metab Rep",
+   "year": "2023",
+   "design": "human_genetics",
+   "perturbation": "natural GAA variants in compound heterozygosity (exome sequencing of four siblings)",
+   "system": {
+    "species": "human",
+    "model": "four siblings with GAA p.Trp746Ser / p.Arg89His"
+   },
+   "readout": "GAA enzymatic activity, urine tetrasaccharide",
+   "agrees": true,
+   "summary": "A specific GAA genotype lowers enzyme activity into the late-onset Pompe range.",
+   "source_text": "abstract",
+   "quote": "Our report shows an association between a novel genotype and attenuated GAA enzymatic activity.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev2",
+   "pmid": "11738358",
+   "cite": "Fernandez-Hojas 2002 Neuromuscul Disord",
+   "year": "2002",
+   "design": "human_genetics",
+   "perturbation": "natural GAA variants vs 100 normal chromosomes",
+   "system": {
+    "species": "human",
+    "model": "three infantile-onset GSD II patients"
+   },
+   "readout": "GAA genotype and enzyme deficiency",
+   "agrees": true,
+   "summary": "Six novel GAA mutations, absent from controls, were found in classic infantile patients with enzyme deficiency.",
+   "source_text": "abstract",
+   "quote": "The missense mutations were not found in 100 normal chromosomes and therefore are not normal polymorphic variants.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3",
+   "pmid": "9668092",
+   "cite": "Raben 1998 J Biol Chem",
+   "year": "1998",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse acid alpha-glucosidase gene",
+   "system": {
+    "species": "mouse",
+    "model": "GAA knockout mouse"
+   },
+   "readout": "enzyme activity and lysosomal glycogen",
+   "agrees": true,
+   "summary": "Disrupting the gene removes enzyme activity and starts lysosomal glycogen accumulation in heart and skeletal muscle.",
+   "source_text": "abstract",
+   "quote": "mice homozygous for disruption of the acid alpha-glucosidase gene (6(neo)/6(neo)) lack enzyme activity and begin to accumulate glycogen in cardiac and skeletal muscle lysosomes by 3 weeks of age, with a progressive increase thereafter",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3b",
+   "pmid": "9668092",
+   "cite": "Raben 1998 J Biol Chem",
+   "year": "1998",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse acid alpha-glucosidase gene",
+   "system": {
+    "species": "mouse",
+    "model": "GAA knockout mouse"
+   },
+   "readout": "lysosomal glycogen in cardiac and skeletal muscle",
+   "agrees": true,
+   "summary": "Loss of the enzyme alone is enough to fill muscle lysosomes with glycogen, progressively.",
+   "source_text": "abstract",
+   "quote": "mice homozygous for disruption of the acid alpha-glucosidase gene (6(neo)/6(neo)) lack enzyme activity and begin to accumulate glycogen in cardiac and skeletal muscle lysosomes by 3 weeks of age, with a progressive increase thereafter",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev3c",
+   "pmid": "9668092",
+   "cite": "Raben 1998 J Biol Chem",
+   "year": "1998",
+   "design": "model_genetic",
+   "perturbation": "targeted disruption of the mouse acid alpha-glucosidase gene",
+   "system": {
+    "species": "mouse",
+    "model": "GAA knockout mouse"
+   },
+   "readout": "strength, mobility, gait, muscle wasting",
+   "agrees": true,
+   "summary": "The same mice lose strength and develop muscle wasting and a waddling gait as the myopathy advances.",
+   "source_text": "abstract",
+   "quote": "By 8-9 months of age animals develop obvious muscle wasting and a weak, waddling gait.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev4",
+   "pmid": "38698877",
+   "cite": "Schoser 2024 Mol Genet Metab Rep",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (systematic review of muscle biopsy data)",
+   "system": {
+    "species": "human",
+    "model": "systematic review of GAA activity and glycogen in patient muscle biopsies"
+   },
+   "readout": "GAA activity and glycogen content in muscle",
+   "agrees": true,
+   "summary": "Review: measured GAA activity in patient muscle is low and tracks disease severity.",
+   "source_text": "abstract",
+   "quote": "Quantifying GAA activity and glycogen content in skeletal muscle provides important information about the disease severity.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev4b",
+   "pmid": "38698877",
+   "cite": "Schoser 2024 Mol Genet Metab Rep",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (systematic review of muscle biopsy data)",
+   "system": {
+    "species": "human",
+    "model": "systematic review of GAA activity and glycogen in patient muscle biopsies"
+   },
+   "readout": "glycogen content in muscle biopsies",
+   "agrees": true,
+   "summary": "Review: enzyme deficiency is accompanied by glycogen accumulation in muscle, above all skeletal muscle.",
+   "source_text": "abstract",
+   "quote": "Pompe disease is a rare genetic disorder characterized by a deficiency of acid \u03b1-glucosidase (GAA), leading to the accumulation of glycogen in various tissues, especially in skeletal muscles.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev6",
+   "pmid": "23188827",
+   "cite": "Maga 2013 J Biol Chem",
+   "year": "2013",
+   "design": "rescue",
+   "perturbation": "GILT-tagged recombinant human GAA delivered to lysosomes",
+   "system": {
+    "species": "mouse",
+    "model": "Pompe (GAA knockout) mice and L6 myoblasts"
+   },
+   "readout": "skeletal muscle glycogen content",
+   "agrees": true,
+   "summary": "Delivering active enzyme back to the lysosome clears glycogen from multiple skeletal muscles.",
+   "source_text": "abstract",
+   "quote": "GILT-tagged GAA was significantly more effective than rhGAA in clearing glycogen from numerous skeletal muscle tissues in the Pompe mouse model.",
+   "figure_panel": null,
+   "perturbed_node": "n_gaa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev7",
+   "pmid": "17151339",
+   "cite": "Kishnani 2007 Neurology",
+   "year": "2007",
+   "design": "clinical_trial",
+   "perturbation": "recombinant human GAA (alglucosidase alfa) 20 or 40 mg/kg biweekly",
+   "system": {
+    "species": "human",
+    "model": "18 infants with rapidly progressing infantile-onset Pompe disease vs untreated historical controls"
+   },
+   "readout": "survival, invasive ventilation, cardiomyopathy",
+   "agrees": true,
+   "summary": "Replacing the enzyme cut the risk of death by 99% and of ventilation by 92% in infantile-onset disease.",
+   "source_text": "abstract",
+   "quote": "A Cox proportional hazards analysis demonstrated that treatment reduced the risk of death by 99%, reduced the risk of death or invasive ventilation by 92%, and reduced the risk of death or any type of ventilation by 88%, as compared to an untreated historical control group.",
+   "figure_panel": null,
+   "perturbed_node": "n_gaa",
+   "effect": "corrects"
+  },
+  {
+   "id": "ev8",
+   "pmid": "17008131",
+   "cite": "Fukuda 2006 Mol Ther",
+   "year": "2006",
+   "design": "model_genetic",
+   "perturbation": "GAA knockout vs wild type; rhGAA exposure of live single fibres",
+   "system": {
+    "species": "mouse",
+    "model": "GAA knockout mouse muscle, confocal imaging of live fibres"
+   },
+   "readout": "lysosome size, autophagic buildup, enzyme trafficking",
+   "agrees": true,
+   "summary": "Glycogen-filled lysosomes enlarge and autophagic debris builds up with age in the same muscles, and the autophagic region misroutes the delivered enzyme.",
+   "source_text": "abstract",
+   "quote": "Our findings here demonstrate a progressive age-dependent autophagic buildup in addition to enlargement of glycogen-filled lysosomes in multiple muscle groups in the KO.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev10",
+   "pmid": "18782848",
+   "cite": "Raben 2008 Hum Mol Genet",
+   "year": "2008",
+   "design": "cell_genetic",
+   "perturbation": "muscle-specific autophagy gene deletion in Pompe mice",
+   "system": {
+    "species": "mouse",
+    "model": "muscle-specific autophagy-deficient GAA knockout mice"
+   },
+   "readout": "glycogen delivery to lysosomes, autophagosome-lysosome fusion",
+   "agrees": true,
+   "summary": "Switching autophagy off shows glycogen still reaches the lysosome, and that the autophagic block is a failure of fusion with the engorged lysosome.",
+   "source_text": "abstract",
+   "quote": "We have also found that Pompe disease involves induction of autophagy but manifests as a functional deficiency of autophagy because of impaired autophagosomal-lysosomal fusion.",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso"
+  },
+  {
+   "id": "ev10b",
+   "pmid": "18782848",
+   "cite": "Raben 2008 Hum Mol Genet",
+   "year": "2008",
+   "design": "cell_genetic",
+   "perturbation": "muscle-specific autophagy gene deletion in Pompe mice",
+   "system": {
+    "species": "mouse",
+    "model": "muscle-specific autophagy-deficient GAA knockout mice"
+   },
+   "readout": "ubiquitinated protein aggregates, muscle damage",
+   "agrees": true,
+   "summary": "The failed autophagic pathway lets toxic ubiquitinated aggregates build up in myofibres, the likely cause of the muscle damage.",
+   "source_text": "abstract",
+   "quote": "As a result, autophagic substrates, including potentially toxic aggregate-prone ubiquitinated proteins, accumulate in Pompe myofibers and may cause profound muscle damage.",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso"
+  },
+  {
+   "id": "ev11",
+   "pmid": "19001870",
+   "cite": "Raben 2009 Autophagy",
+   "year": "2009",
+   "design": "review",
+   "perturbation": "none (review of the autophagy work)",
+   "system": {
+    "species": "mouse",
+    "model": "review of GAA knockout and human muscle"
+   },
+   "readout": "autophagic vesicles and buildup in myofibres",
+   "agrees": true,
+   "summary": "Review: in both humans and GAA knockout mice the expanding glycogen-filled lysosomes are accompanied by massive autophagic buildup that behaves as a functional autophagy deficiency.",
+   "source_text": "abstract",
+   "quote": "Only when we suppressed autophagy in the skeletal muscle of the GAA KO mice did we realize that the excess of autophagy manifests as a functional deficiency.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev12",
+   "pmid": "16372321",
+   "cite": "Hesselink 2006 Muscle Nerve",
+   "year": "2006",
+   "design": "model_genetic",
+   "perturbation": "acid alpha-glucosidase knockout vs wild type, 13 and 20 months",
+   "system": {
+    "species": "mouse",
+    "model": "AGLU(-/-) mice"
+   },
+   "readout": "intramyocellular morphology, lysosome swelling, muscle quality",
+   "agrees": true,
+   "summary": "Knockout muscle shows swollen glycogen-filled lysosomes with age.",
+   "source_text": "abstract",
+   "quote": "Swollen, glycogen-filled lysosomes and centrally localized cores with cellular debris partially contribute to the decline in muscle quality.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev12b",
+   "pmid": "16372321",
+   "cite": "Hesselink 2006 Muscle Nerve",
+   "year": "2006",
+   "design": "model_genetic",
+   "perturbation": "acid alpha-glucosidase knockout vs wild type, 13 and 20 months",
+   "system": {
+    "species": "mouse",
+    "model": "AGLU(-/-) mice"
+   },
+   "readout": "cellular debris cores, cytoskeletal protein localisation, lipofuscin",
+   "agrees": true,
+   "summary": "The swollen lysosomes and debris-filled cores are what degrade the fibre itself, with cytoskeletal disorganisation and oxidative damage.",
+   "source_text": "abstract",
+   "quote": "Altered localization and deposition of cytoskeletal proteins desmin and titin may reflect adaptive mechanisms at the age of 13 months, but a decline in quality at 20 months of age.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev12c",
+   "pmid": "16372321",
+   "cite": "Hesselink 2006 Muscle Nerve",
+   "year": "2006",
+   "design": "model_genetic",
+   "perturbation": "acid alpha-glucosidase knockout vs wild type",
+   "system": {
+    "species": "mouse",
+    "model": "AGLU(-/-) mice"
+   },
+   "readout": "muscle contractility, muscle mass, force per unit mass",
+   "agrees": true,
+   "summary": "Fibre loss plus loss of fibre quality together explain the fall in contractile performance.",
+   "source_text": "abstract",
+   "quote": "A previous study has shown that loss of muscle mass can only explain one-third of the decrease in contractile performance.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev13",
+   "pmid": "39482698",
+   "cite": "Parenti 2024 Orphanet J Rare Dis (MetabERN)",
+   "year": "2024",
+   "design": "review",
+   "perturbation": "none (clinical pathway recommendations)",
+   "system": {
+    "species": "human",
+    "model": "European reference network guideline review"
+   },
+   "readout": "pathophysiology, manifestations, therapy",
+   "agrees": true,
+   "summary": "Review: Pompe disease is a metabolic myopathy caused by acid alpha-glucosidase deficiency, defined clinically by progressive muscle and respiratory weakness.",
+   "source_text": "abstract",
+   "quote": "In this paper we propose a methodology for developing CPRs for Pompe disease, a metabolic myopathy caused by deficiency of lysosomal acid alpha-glucosidase.",
+   "figure_panel": null,
+   "perturbed_node": "none"
+  },
+  {
+   "id": "ev14",
+   "pmid": "34800399",
+   "cite": "Diaz-Manera 2021 Lancet Neurol (COMET)",
+   "year": "2021",
+   "design": "clinical_trial",
+   "perturbation": "avalglucosidase alfa vs alglucosidase alfa, randomised double-blind",
+   "system": {
+    "species": "human",
+    "model": "phase 3 trial, 100 treatment-naive patients with late-onset Pompe disease, 55 sites"
+   },
+   "readout": "upright forced vital capacity % predicted, 6-minute walk distance",
+   "agrees": true,
+   "summary": "Better-targeted enzyme replacement improved respiratory function against the approved comparator, but does not restore normal muscle.",
+   "source_text": "abstract",
+   "quote": "We assessed the safety and efficacy of avalglucosidase alfa, a recombinant human GAA enzyme replacement therapy specifically designed for enhanced mannose-6-phosphate-receptor targeting and enzyme uptake aimed at increased glycogen clearance, compared with the current approved standard of care, alglucosidase alfa, in patients with late-onset Pompe disease.",
+   "figure_panel": null,
+   "perturbed_node": "n_gaa",
+   "effect": "attenuates"
+  },
+  {
+   "id": "ev15",
+   "pmid": "11328962",
+   "cite": "Kamphoven 2001 Physiol Genomics",
+   "year": "2001",
+   "design": "model_genetic",
+   "perturbation": "acid alpha-glucosidase knockout vs wild type",
+   "system": {
+    "species": "mouse",
+    "model": "GAA knockout mice, echocardiography and LV pressure"
+   },
+   "readout": "lysosomal glycogen storage in heart and skeletal muscle",
+   "agrees": true,
+   "summary": "Knockout mice store lysosomal glycogen in heart as well as skeletal muscle.",
+   "source_text": "abstract",
+   "quote": "Pompe's disease is an autosomal recessive and often fatal condition, caused by mutations in the acid alpha-glucosidase gene, leading to lysosomal glycogen storage in heart and skeletal muscle.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev15b",
+   "pmid": "11328962",
+   "cite": "Kamphoven 2001 Physiol Genomics",
+   "year": "2001",
+   "design": "model_genetic",
+   "perturbation": "acid alpha-glucosidase knockout vs wild type",
+   "system": {
+    "species": "mouse",
+    "model": "GAA knockout mice, echocardiography and LV pressure"
+   },
+   "readout": "LV weight, wall thickness, lumen diameter, dP/dt max",
+   "agrees": true,
+   "summary": "Glycogen storage in the knockout heart gives a thick-walled, small-lumen, functionally impaired left ventricle.",
+   "source_text": "abstract",
+   "quote": "the markedly increased LV weight and wall thickness, the encroachment of the LV lumen, and LV dysfunction reflect cardiac abnormalities",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  },
+  {
+   "id": "ev16",
+   "pmid": "23726947",
+   "cite": "Yi 2013 Mol Genet Metab",
+   "year": "2013",
+   "design": "cell_genetic",
+   "perturbation": "AAV2/9 shRNA knockdown of Stbd1 in GAA-knockout mice",
+   "system": {
+    "species": "mouse",
+    "model": "GAA-KO mice"
+   },
+   "readout": "lysosomal glycogen accumulation in affected tissues",
+   "agrees": true,
+   "summary": "Lysosomal glycogen still accumulates in GAA-deficient muscle when the proposed glycogen-to-lysosome trafficking protein is knocked down, so the storage does not depend on Stbd1.",
+   "source_text": "abstract",
+   "quote": "An AAV2/9 vector expressing a Stbd1-specific shRNA effectively suppressed Stbd1 expression but did not alter lysosomal glycogen accumulation in the affected tissues of GAA-KO mice.",
+   "figure_panel": null,
+   "perturbed_node": "n_lyso"
+  },
+  {
+   "id": "ev17",
+   "pmid": "38129558",
+   "cite": "Rohm 2023 Sci Rep",
+   "year": "2023",
+   "design": "model_genetic",
+   "perturbation": "Pompe (Gaa6neo/6neo) vs wild-type mice, longitudinal imaging with immunofluorescence",
+   "system": {
+    "species": "mouse",
+    "model": "Pompe mouse quadriceps, diffusion MRI at 7 T"
+   },
+   "readout": "autophagic and lysosomal markers vs muscle fibre diameter",
+   "agrees": true,
+   "summary": "Autophagic buildup tracks with falling muscle fibre diameter in presymptomatic Pompe muscle, while the lysosomal marker alone did not correlate.",
+   "source_text": "abstract",
+   "quote": "Autophagic marker and muscle fibre diameter revealed significant negative correlations with reduced RD and MD, while lysosomal marker did not show any change or correlation.",
+   "figure_panel": null,
+   "perturbed_node": "n_var"
+  }
+ ]
+}

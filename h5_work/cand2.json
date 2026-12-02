@@ -1,0 +1,2876 @@
+{
+ "42948355": {
+  "pmid": "42948355",
+  "pmcid": "PMC13711129",
+  "doi": "10.3389/fnhum.2026.1957032",
+  "title": "Emerging roles of apolipoprotein E4 in cerebral small vessel disease-related cognitive impairment: mechanistic insights and therapeutic perspectives.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "42856764": {
+  "pmid": "42856764",
+  "pmcid": "PMC13649956",
+  "doi": "10.3389/fphar.2026.1917428",
+  "title": "APOE4 differentially alters lipid composition in extracellular vesicles from hiPSC-derived neurons of Alzheimer's disease patients.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "42860522": {
+  "pmid": "42860522",
+  "pmcid": "PMC13655218",
+  "doi": "10.1002/alz.71882",
+  "title": "ApoE lipidation state directs immunometabolic reprogramming of human microglia.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "42636814": {
+  "pmid": "42636814",
+  "pmcid": "PMC13528747",
+  "doi": "10.1016/j.stem.2026.08.001",
+  "title": "Cholesterol dysregulation in APOE4 astrocytes promotes \u03b1-synuclein pathology in miBrains.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 1,
+  "ptype": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42880287": {
+  "pmid": "42880287",
+  "pmcid": null,
+  "doi": "10.1016/j.stem.2026.09.012",
+  "title": "Genome-wide CRISPR screen reveals that Wnt signaling regulates lipid accumulation in APOE4 oligodendrocytes.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40258814": {
+  "pmid": "40258814",
+  "pmcid": "PMC12012174",
+  "doi": "10.1038/s41420-025-02454-4",
+  "title": "APOE4 impairs macrophage lipophagy and promotes demyelination of spiral ganglion neurons in mouse cochleae.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 11,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "40835432": {
+  "pmid": "40835432",
+  "pmcid": null,
+  "doi": "10.5582/bst.2025.01148",
+  "title": "APOE4 reprograms microglial lipid metabolism in Alzheimer's disease: Mechanisms and therapeutic implications.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 9,
+  "ptype": "review; journal article",
+  "via": [
+   "t1",
+   "t2",
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "42831701": {
+  "pmid": "42831701",
+  "pmcid": null,
+  "doi": "10.1111/febs.70759",
+  "title": "Emerging therapeutic strategies to target APOE4 in Alzheimer's disease.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "42692000": {
+  "pmid": "42692000",
+  "pmcid": null,
+  "doi": "10.1016/j.stem.2026.08.007",
+  "title": "APOE4 astrocytes call the shots on neuronal \u03b1-synuclein pathology.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "comment; journal article",
+  "via": [
+   "t1",
+   "q1",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "40669336": {
+  "pmid": "40669336",
+  "pmcid": null,
+  "doi": "10.1016/j.bbrc.2025.152335",
+  "title": "APOE4-driven lipid metabolic dysregulation in Alzheimer's disease: Multi-pathway mechanisms and therapeutic perspectives.",
+  "year": "2025",
+  "oa": "N",
+  "src": "MED",
+  "cited": 15,
+  "ptype": "research support, non-u.s. gov't; review; journal article",
+  "via": [
+   "t1",
+   "t2",
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "43028460": {
+  "pmid": "43028460",
+  "pmcid": "PMC13762396",
+  "doi": "10.3390/diagnostics16213589",
+  "title": "Lipidomics in Brain Health and Neurodegenerative Diseases: Mechanisms, Biomarkers, and Therapeutic Perspectives.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "42841293": {
+  "pmid": "42841293",
+  "pmcid": null,
+  "doi": "10.1515/revneuro-2026-0136",
+  "title": "Microglial lipid metabolism in perioperative neurocognitive risk: aging-related priming, organelle crosstalk, and lipid-redox injury.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "41808104": {
+  "pmid": "41808104",
+  "pmcid": "PMC13088513",
+  "doi": "10.1186/s12974-026-03740-3",
+  "title": "ApoE4 Drives Microglial Lipid Dysregulation in Alzheimer's Disease via Epigenetic Reprogramming of the Asxl1/LXR\u03b1-H3K4me3 Axis.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "42694561": {
+  "pmid": "42694561",
+  "pmcid": "PMC13539185",
+  "doi": "10.3389/fimmu.2026.1925850",
+  "title": "The APOE4-estrogen-microglia axis in perimenopausal cognitive changes: mechanisms and therapeutic implications.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "40675218": {
+  "pmid": "40675218",
+  "pmcid": "PMC12357307",
+  "doi": "10.1016/j.jbc.2025.110479",
+  "title": "Neuronal endolysosomal alterations induced by Apolipoprotein E4 emerge over time in primary neurons.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 1,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1",
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "41867897": {
+  "pmid": "41867897",
+  "pmcid": "PMC13003211",
+  "doi": "10.1093/pnasnexus/pgag053",
+  "title": "APOE3 astrocytes can rescue lipid abnormalities and dystrophic neurites of APOE4 human neurons.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 6,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "42749735": {
+  "pmid": "42749735",
+  "pmcid": "PMC13582944",
+  "doi": "10.1038/s41467-026-76565-6",
+  "title": "APOE genotypes differentially remodel the astrocytic lipid droplet proteome to shape lipid droplet dynamics.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "research support, n.i.h., intramural; research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "42016760": {
+  "pmid": "42016760",
+  "pmcid": "PMC13094536",
+  "doi": "10.1002/exp2.70160",
+  "title": "&lt;i&gt;RBFOX1&lt;/i&gt; Dysfunction Unlocks &lt;i&gt;APOE4&lt;/i&gt;-Associated Microglial Genesis and Exacerbates Alzheimer's Pathology in Human Cerebral Organoids.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40644302": {
+  "pmid": "40644302",
+  "pmcid": "PMC12410147",
+  "doi": "10.1016/j.celrep.2025.115961",
+  "title": "Triglyceride metabolism controls inflammation and microglial phenotypes associated with APOE4.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 41,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40920927": {
+  "pmid": "40920927",
+  "pmcid": "PMC12452947",
+  "doi": "10.1073/pnas.2516103122",
+  "title": "Microglia-to-neuron signaling links &lt;i&gt;APOE4&lt;/i&gt; and inflammation to enhanced neuronal lipid metabolism and network activity.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 23,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40301465": {
+  "pmid": "40301465",
+  "pmcid": "PMC12041514",
+  "doi": "10.1038/s41598-025-96531-4",
+  "title": "ApoE4 requires lipidation enhancement to resolve cellular lipid and protein abnormalities following NPC1 inhibition.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 15,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "42744302": {
+  "pmid": "42744302",
+  "pmcid": null,
+  "doi": "10.1093/brain/awag311",
+  "title": "The longevity gene APOE2 enhances pericyte function and reduces lipid droplets.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "39468688": {
+  "pmid": "39468688",
+  "pmcid": "PMC11520887",
+  "doi": "10.1186/s40035-024-00445-6",
+  "title": "TRPV1 alleviates APOE4-dependent microglial antigen presentation and T cell infiltration in Alzheimer's disease.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 21,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1",
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "40567033": {
+  "pmid": "40567033",
+  "pmcid": null,
+  "doi": "10.1177/13872877251350338",
+  "title": "Astrocytic lipidopathy and bioenergetic failure in ApoE4-associated late-onset Alzheimer's disease: A unifying hypothesis.",
+  "year": "2025",
+  "oa": "N",
+  "src": "MED",
+  "cited": 4,
+  "ptype": "research support, non-u.s. gov't; review; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "39901180": {
+  "pmid": "39901180",
+  "pmcid": "PMC11792374",
+  "doi": "10.1186/s13024-025-00802-7",
+  "title": "Cellular senescence induced by cholesterol accumulation is mediated by lysosomal ABCA1 in APOE4 and AD.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 47,
+  "ptype": "research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "40451545": {
+  "pmid": "40451545",
+  "pmcid": "PMC12187248",
+  "doi": "10.1016/j.nbd.2025.106983",
+  "title": "APOE4 reshapes the lipid droplet proteome and modulates microglial inflammatory responses.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 31,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "38480892": {
+  "pmid": "38480892",
+  "pmcid": "PMC10990924",
+  "doi": "10.1038/s41586-024-07185-7",
+  "title": "APOE4/4 is linked to damaging lipid droplets in Alzheimer's disease\u00a0microglia.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 616,
+  "ptype": "research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40457456": {
+  "pmid": "40457456",
+  "pmcid": "PMC12131611",
+  "doi": "10.1186/s12974-025-03470-y",
+  "title": "Inflammation-induced lysosomal dysfunction in human iPSC-derived microglia is exacerbated by APOE 4/4 genotype.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 19,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42972384": {
+  "pmid": "42972384",
+  "pmcid": "PMC13729323",
+  "doi": "10.1186/s13024-026-00981-x",
+  "title": "Astrocyte lipid metabolism in brain health and neurodegeneration: from regulatory hub to maladaptive stressor.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "41782881": {
+  "pmid": "41782881",
+  "pmcid": "PMC12953125",
+  "doi": "10.3389/fimmu.2026.1770509",
+  "title": "Identification of plasma inflammatory biomarkers for Alzheimer's disease reveals IFN-\u03b3 as a regulator of ACSL1-mediated microglia phenotype.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 2,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40571761": {
+  "pmid": "40571761",
+  "pmcid": null,
+  "doi": "10.1007/s11064-025-04463-2",
+  "title": "APOE Genotype Impacts Polyunsaturated Neutral Lipid Storage and Ferroptosis Vulnerability in Astrocytes.",
+  "year": "2025",
+  "oa": "N",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "journal article",
+  "via": [
+   "t1",
+   "t2",
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "35691989": {
+  "pmid": "35691989",
+  "pmcid": "PMC9189105",
+  "doi": "10.1038/s41392-022-01006-x",
+  "title": "Chimeric cerebral organoids reveal the essentials of neuronal and astrocytic APOE4 for Alzheimer's tau pathology.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 66,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "37995685": {
+  "pmid": "37995685",
+  "pmcid": "PMC10922706",
+  "doi": "10.1016/j.neuron.2023.10.023",
+  "title": "Amelioration of Tau and ApoE4-linked glial lipid accumulation and neurodegeneration with an LXR agonist.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 142,
+  "ptype": "research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "41379271": {
+  "pmid": "41379271",
+  "pmcid": "PMC12698819",
+  "doi": "10.1007/s12035-025-05602-0",
+  "title": "Toward a Unified Framework in Molecular Neurobiology of Alzheimer's Disease: Revisiting the Pathophysiological Hypotheses.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 27,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "37777962": {
+  "pmid": "37777962",
+  "pmcid": null,
+  "doi": "10.1016/j.celrep.2023.113183",
+  "title": "ApoE4-dependent lysosomal cholesterol accumulation impairs mitochondrial homeostasis and oxidative phosphorylation in human astrocytes.",
+  "year": "2023",
+  "oa": "N",
+  "src": "MED",
+  "cited": 84,
+  "ptype": "research support, non-u.s. gov't; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "35351864": {
+  "pmid": "35351864",
+  "pmcid": "PMC8964762",
+  "doi": "10.1038/s41398-022-01881-6",
+  "title": "Effects of APOE4 allelic dosage on lipidomic signatures in the entorhinal cortex of aged mice.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 60,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "40769380": {
+  "pmid": "40769380",
+  "pmcid": "PMC12538436",
+  "doi": "10.1016/j.jlr.2025.100872",
+  "title": "Lipid and lipoprotein metabolism in microglia: Alzheimer's disease mechanisms and interventions.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 33,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "39995873": {
+  "pmid": "39995873",
+  "pmcid": "PMC11848483",
+  "doi": "10.1016/j.isci.2025.111893",
+  "title": "Imaging lipid rafts reveals the principle of ApoE4-induced A\u03b2 upregulation in human neurons.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "38306054": {
+  "pmid": "38306054",
+  "pmcid": null,
+  "doi": "10.3233/jad-230658",
+  "title": "The Contributions of the Endolysosomal Compartment and Autophagy to APOE\u025b4 Allele-Mediated Increase in Alzheimer's Disease Risk.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 9,
+  "ptype": "research support, non-u.s. gov't; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "41382275": {
+  "pmid": "41382275",
+  "pmcid": "PMC12802005",
+  "doi": "10.1186/s12974-025-03639-5",
+  "title": "Microglia-derived APOE2 improves remyelination even in the presence of endogenous APOE4.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1",
+   "t2",
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "37857825": {
+  "pmid": "37857825",
+  "pmcid": "PMC11980647",
+  "doi": "10.1038/s41590-023-01640-9",
+  "title": "Cell-autonomous effects of APOE4 in restricting microglial response in brain homeostasis and Alzheimer's disease.",
+  "year": "2023",
+  "oa": "N",
+  "src": "MED",
+  "cited": 152,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "42505400": {
+  "pmid": "42505400",
+  "pmcid": "PMC13406850",
+  "doi": "10.3390/cells15141291",
+  "title": "Microglia in Alzheimer's Disease: From Homeostatic Guardians to Multifaceted Drivers of Neuropathology.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 1,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "35031484": {
+  "pmid": "35031484",
+  "pmcid": "PMC8934202",
+  "doi": "10.1016/j.nbd.2022.105615",
+  "title": "APOE4 confers transcriptomic and functional alterations to primary mouse microglia.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 72,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "41338186": {
+  "pmid": "41338186",
+  "pmcid": null,
+  "doi": "10.1016/j.neuron.2025.10.040",
+  "title": "Protective ApoE variants support neuronal function by effluxing oxidized phospholipids.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 15,
+  "ptype": "journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "42748650": {
+  "pmid": "42748650",
+  "pmcid": "PMC13641241",
+  "doi": "10.1016/j.neurobiolaging.2026.08.005",
+  "title": "Older adult APOE4 mice exhibit modest immunometabolic adaptation following microglial APOE2 replacement.",
+  "year": "2027",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "33403386": {
+  "pmid": "33403386",
+  "pmcid": null,
+  "doi": "10.1093/glycob/cwaa120",
+  "title": "Reversal of apolipoprotein E4-dependent or chemical-induced accumulation of APP degradation products by vitamin C-induced release of heparan sulfate from glypican-1.",
+  "year": "2021",
+  "oa": "N",
+  "src": "MED",
+  "cited": 8,
+  "ptype": "research support, non-u.s. gov't; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "42442916": {
+  "pmid": "42442916",
+  "pmcid": null,
+  "doi": "10.1016/bs.irn.2026.05.019",
+  "title": "Metabolic drivers of Alzheimer's disease pathogenesis: Impairments in glucose utilization, lipid homeostasis, and alternative substrate metabolism.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "36720919": {
+  "pmid": "36720919",
+  "pmcid": "PMC9981624",
+  "doi": "10.1038/s12276-023-00935-z",
+  "title": "TRPV1 regulates ApoE4-disrupted intracellular lipid homeostasis and decreases synaptic phagocytosis by microglia.",
+  "year": "2023",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 57,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "40275327": {
+  "pmid": "40275327",
+  "pmcid": "PMC12023563",
+  "doi": "10.1186/s13024-025-00843-y",
+  "title": "Apolipoprotein E in Alzheimer's disease: molecular insights and therapeutic opportunities.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 59,
+  "ptype": "research support, non-u.s. gov't; review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "35510513": {
+  "pmid": "35510513",
+  "pmcid": "PMC9796338",
+  "doi": "10.1111/ejn.15685",
+  "title": "A multi-hit hypothesis for an APOE4-dependent pathophysiological state.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 32,
+  "ptype": "research support, non-u.s. gov't; research-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "41964836": {
+  "pmid": "41964836",
+  "pmcid": null,
+  "doi": "10.1007/s11357-026-02229-4",
+  "title": "Genome-wide association study and pathway analysis of healthy aging in Super Seniors.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "34919811": {
+  "pmid": "34919811",
+  "pmcid": "PMC8758949",
+  "doi": "10.1016/j.stemcr.2021.11.007",
+  "title": "APOE2, E3, and E4 differentially modulate cellular homeostasis, cholesterol metabolism, and inflammatory response in isogenic iPSC-derived astrocytes.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 104,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "34475505": {
+  "pmid": "34475505",
+  "pmcid": "PMC8413297",
+  "doi": "10.1038/s41598-021-97117-6",
+  "title": "ApoE4 attenuates autophagy via FoxO3a repression in the brain.",
+  "year": "2021",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 47,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "35321401": {
+  "pmid": "35321401",
+  "pmcid": "PMC8935560",
+  "doi": "10.1177/20406223221081605",
+  "title": "Are apolipoprotein E fragments a promising new therapeutic target for Alzheimer's disease?",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 21,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "41520958": {
+  "pmid": "41520958",
+  "pmcid": null,
+  "doi": "10.1016/j.jep.2026.121183",
+  "title": "Myricanol modulates PPAR\u03b3/ACSL1/SCD1 metabolic signaling pathway to promote mitochondria biogenesis and fatty acid \u03b2-oxidation in high-fat diet-induced obese mice.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "33716161": {
+  "pmid": "33716161",
+  "pmcid": "PMC8627566",
+  "doi": "10.1016/j.pneurobio.2021.102032",
+  "title": "ApoE4 activates C/EBP\u03b2/\u03b4-secretase with 27-hydroxycholesterol, driving the pathogenesis of Alzheimer's disease.",
+  "year": "2021",
+  "oa": "N",
+  "src": "MED",
+  "cited": 49,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "34453582": {
+  "pmid": "34453582",
+  "pmcid": "PMC8500881",
+  "doi": "10.1007/s00401-021-02361-9",
+  "title": "Apolipoprotein E regulates lipid metabolism and \u03b1-synuclein pathology in human iPSC-derived cerebral organoids.",
+  "year": "2021",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 53,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "42194007": {
+  "pmid": "42194007",
+  "pmcid": "PMC13204801",
+  "doi": "10.3390/biom16050656",
+  "title": "The Interplay Between Immunometabolism and Neuroinflammation in Alzheimer's Disease.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 2,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "39532095": {
+  "pmid": "39532095",
+  "pmcid": "PMC11724755",
+  "doi": "10.1016/j.cell.2024.10.027",
+  "title": "Decreased lipidated ApoE-receptor interactions confer protection against pathogenicity of ApoE and its lipid cargoes in lysosomes.",
+  "year": "2025",
+  "oa": "N",
+  "src": "MED",
+  "cited": 80,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "34982109": {
+  "pmid": "34982109",
+  "pmcid": "PMC8917355",
+  "doi": "10.1242/jcs.258687",
+  "title": "Isoform-dependent lysosomal degradation and internalization of apolipoprotein E requires autophagy proteins.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 33,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "38891941": {
+  "pmid": "38891941",
+  "pmcid": "PMC11172317",
+  "doi": "10.3390/ijms25115754",
+  "title": "Temporal Characterization of the Amyloidogenic APPswe/PS1dE9;hAPOE4 Mouse Model of Alzheimer's Disease.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 9,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "32517777": {
+  "pmid": "32517777",
+  "pmcid": "PMC7285605",
+  "doi": "10.1186/s13024-020-00382-8",
+  "title": "Sex-dependent calcium hyperactivity due to lysosomal-related dysfunction in astrocytes from APOE4 versus APOE3 gene targeted replacement mice.",
+  "year": "2020",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 55,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1",
+   "t2"
+  ]
+ },
+ "31641056": {
+  "pmid": "31641056",
+  "pmcid": "PMC6880458",
+  "doi": "10.1523/jneurosci.1400-19.2019",
+  "title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+  "year": "2019",
+  "oa": "N",
+  "src": "MED",
+  "cited": 140,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "35750033": {
+  "pmid": "35750033",
+  "pmcid": "PMC9340815",
+  "doi": "10.1016/j.cell.2022.05.017",
+  "title": "Cholesterol and matrisome pathways dysregulated in astrocytes and microglia.",
+  "year": "2022",
+  "oa": "N",
+  "src": "MED",
+  "cited": 419,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1",
+   "q2",
+   "q4",
+   "seed_references"
+  ]
+ },
+ "37805344": {
+  "pmid": "37805344",
+  "pmcid": "PMC10995109",
+  "doi": "10.1016/j.tcb.2023.09.004",
+  "title": "The cell biology of APOE in the brain.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 93,
+  "ptype": "research support, non-u.s. gov't; research-article; review; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "39600269": {
+  "pmid": "39600269",
+  "pmcid": null,
+  "doi": "10.24976/discov.med.202436190.196",
+  "title": "Exosomes, Endosomes, and Caveolae as Encouraging Targets with Favorable Gut Microbiota for the Innovative Treatment of Alzheimer's Diseases.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 5,
+  "ptype": "review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "35530118": {
+  "pmid": "35530118",
+  "pmcid": "PMC9028744",
+  "doi": "10.3233/adr-210299",
+  "title": "A New Hypothesis for Alzheimer's Disease: The Lipid Invasion Model.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 42,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "33550528": {
+  "pmid": "33550528",
+  "pmcid": null,
+  "doi": "10.1007/s12017-021-08644-4",
+  "title": "Defective Lysosomal Lipid Catabolism as a Common Pathogenic Mechanism for Dementia.",
+  "year": "2021",
+  "oa": "N",
+  "src": "MED",
+  "cited": 16,
+  "ptype": "research support, non-u.s. gov't; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "34068576": {
+  "pmid": "34068576",
+  "pmcid": "PMC8126166",
+  "doi": "10.3390/ijms22095030",
+  "title": "Differences in Recycling of Apolipoprotein E3 and E4-LDL Receptor Complexes-A Mechanistic Hypothesis.",
+  "year": "2021",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 8,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "36153580": {
+  "pmid": "36153580",
+  "pmcid": "PMC9509584",
+  "doi": "10.1186/s13024-022-00566-4",
+  "title": "APOE in the bullseye of neurodegenerative diseases: impact of the APOE genotype in Alzheimer's disease pathology and brain diseases.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 246,
+  "ptype": "research support, non-u.s. gov't; review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "35484240": {
+  "pmid": "35484240",
+  "pmcid": "PMC9757994",
+  "doi": "10.1038/s41380-022-01568-w",
+  "title": "Apolipoprotein E potently inhibits ferroptosis by blocking ferritinophagy.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 99,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "39109174": {
+  "pmid": "39109174",
+  "pmcid": "PMC11302002",
+  "doi": "10.1016/j.isci.2024.110256",
+  "title": "Altering heparan sulfate suppresses cell abnormalities and neuron loss in &lt;i&gt;Drosophila presenilin&lt;/i&gt; model of Alzheimer Disease.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 1,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "32493451": {
+  "pmid": "32493451",
+  "pmcid": "PMC7268631",
+  "doi": "10.1186/s40478-020-00954-1",
+  "title": "The lipid phosphatase Synaptojanin 1 undergoes a significant alteration in expression and solubility and is associated with brain lesions in Alzheimer's disease.",
+  "year": "2020",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 24,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "36888713": {
+  "pmid": "36888713",
+  "pmcid": "PMC9995070",
+  "doi": "10.1126/sciadv.add1101",
+  "title": "Brain injury accelerates the onset of a reversible age-related microglial phenotype associated with inflammatory neurodegeneration.",
+  "year": "2023",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 102,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "32587511": {
+  "pmid": "32587511",
+  "pmcid": "PMC7297981",
+  "doi": "10.3389/fnagi.2020.00150",
+  "title": "&lt;i&gt;APOE&lt;/i&gt; Alleles and Diet in Brain Aging and Alzheimer's Disease.",
+  "year": "2020",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 128,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "33822768": {
+  "pmid": "33822768",
+  "pmcid": "PMC8262309",
+  "doi": "10.1172/jci.insight.142254",
+  "title": "Mitochondria-dependent phase separation of disease-relevant proteins drives pathological features of age-related macular degeneration.",
+  "year": "2021",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 51,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "31911768": {
+  "pmid": "31911768",
+  "pmcid": "PMC6920185",
+  "doi": "10.3389/fnins.2019.01347",
+  "title": "Exosome Production Is Key to Neuronal Endosomal Pathway Integrity in Neurodegenerative Diseases.",
+  "year": "2019",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 68,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "29906458": {
+  "pmid": "29906458",
+  "pmcid": null,
+  "doi": "10.1016/j.bbrc.2018.06.055",
+  "title": "Apolipoprotein E plays crucial roles in maintaining bone mass by promoting osteoblast differentiation via ERK1/2 pathway and by suppressing osteoclast differentiation via c-Fos, NFATc1, and NF-\u03baB pathway.",
+  "year": "2018",
+  "oa": "N",
+  "src": "MED",
+  "cited": 40,
+  "ptype": "research support, non-u.s. gov't; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "31159836": {
+  "pmid": "31159836",
+  "pmcid": "PMC6547588",
+  "doi": "10.1186/s13024-019-0323-7",
+  "title": "Endo-lysosomal dysregulations and late-onset Alzheimer's disease: impact of genetic risk factors.",
+  "year": "2019",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 202,
+  "ptype": "research support, non-u.s. gov't; review-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "15485881": {
+  "pmid": "15485881",
+  "pmcid": null,
+  "doi": "10.1074/jbc.m409324200",
+  "title": "Impaired recycling of apolipoprotein E4 is associated with intracellular cholesterol accumulation.",
+  "year": "2004",
+  "oa": "N",
+  "src": "MED",
+  "cited": 118,
+  "ptype": "research support, non-u.s. gov't; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "27130033": {
+  "pmid": "27130033",
+  "pmcid": null,
+  "doi": "10.1016/j.freeradbiomed.2016.04.031",
+  "title": "Influence of the APOE genotype on hepatic stress response: Studies in APOE targeted replacement mice and human liver cells.",
+  "year": "2016",
+  "oa": "N",
+  "src": "MED",
+  "cited": 12,
+  "ptype": "research support, non-u.s. gov't; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "30207230": {
+  "pmid": "30207230",
+  "pmcid": null,
+  "doi": "10.2174/1567205015666180911151716",
+  "title": "The Role of Lipids and Membranes in the Pathogenesis of Alzheimer's Disease: A Comprehensive View.",
+  "year": "2018",
+  "oa": "N",
+  "src": "MED",
+  "cited": 43,
+  "ptype": "research support, non-u.s. gov't; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "25859562": {
+  "pmid": "25859562",
+  "pmcid": "PMC4387891",
+  "doi": null,
+  "title": "Role of endolysosomes and cholesterol in the pathogenesis of Alzheimer's disease: Insights into why statins might not provide clinical benefit.",
+  "year": "2014",
+  "oa": "N",
+  "src": "MED",
+  "cited": 2,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "16373604": {
+  "pmid": "16373604",
+  "pmcid": null,
+  "doi": "10.1161/01.atv.0000201282.64751.47",
+  "title": "Apolipoprotein E recycling: implications for dyslipidemia and atherosclerosis.",
+  "year": "2006",
+  "oa": "N",
+  "src": "MED",
+  "cited": 110,
+  "ptype": "research support, non-u.s. gov't; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "28149270": {
+  "pmid": "28149270",
+  "pmcid": "PMC5241589",
+  "doi": "10.3389/fnins.2016.00618",
+  "title": "The Alzheimer's Disease-Associated R47H Variant of TREM2 Has an Altered Glycosylation Pattern and Protein Stability.",
+  "year": "2016",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 42,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "24675880": {
+  "pmid": "24675880",
+  "pmcid": "PMC3968057",
+  "doi": "10.1371/journal.pone.0093120",
+  "title": "Extracellular proteolysis of apolipoprotein E (apoE) by secreted serine neuronal protease.",
+  "year": "2014",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 29,
+  "ptype": "research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "21699199": {
+  "pmid": "21699199",
+  "pmcid": null,
+  "doi": "10.1021/bi2006702",
+  "title": "Self-association and stability of the ApoE isoforms at low pH: implications for ApoE-lipid interactions.",
+  "year": "2011",
+  "oa": "N",
+  "src": "MED",
+  "cited": 24,
+  "ptype": "journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "12914965": {
+  "pmid": "12914965",
+  "pmcid": null,
+  "doi": "10.1016/s0006-8993(03)03026-9",
+  "title": "The effect of oxidative stress on accumulation of apolipoprotein E3 and E4 in a cell culture model of beta-amyloid angiopathy (CAA).",
+  "year": "2003",
+  "oa": "N",
+  "src": "MED",
+  "cited": 21,
+  "ptype": "research support, non-u.s. gov't; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "17428983": {
+  "pmid": "17428983",
+  "pmcid": "PMC6672528",
+  "doi": "10.1523/jneurosci.3993-06.2007",
+  "title": "Apolipoprotein receptor 2 and X11 alpha/beta mediate apolipoprotein E-induced endocytosis of amyloid-beta precursor protein and beta-secretase, leading to amyloid-beta production.",
+  "year": "2007",
+  "oa": "N",
+  "src": "MED",
+  "cited": 95,
+  "ptype": "comparative study; research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "20206286": {
+  "pmid": "20206286",
+  "pmcid": "PMC2854213",
+  "doi": "10.1016/j.preteyeres.2010.02.002",
+  "title": "Retinal ultrastructure of murine models of dry age-related macular degeneration (AMD).",
+  "year": "2010",
+  "oa": "N",
+  "src": "MED",
+  "cited": 134,
+  "ptype": "research support, n.i.h., intramural; research support, non-u.s. gov't; research-article; review; journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "11246228": {
+  "pmid": "11246228",
+  "pmcid": null,
+  "doi": "10.1002/1098-1136(20010315)33:4<298::aid-glia1028>3.0.co;2-n",
+  "title": "Synthesis and processing of apolipoprotein E in human brain cultures.",
+  "year": "2001",
+  "oa": "N",
+  "src": "MED",
+  "cited": 40,
+  "ptype": "journal article",
+  "via": [
+   "t1"
+  ]
+ },
+ "16997486": {
+  "pmid": "16997486",
+  "pmcid": null,
+  "doi": "10.1016/j.neuroscience.2006.08.019",
+  "title": "Cathepsin D-mediated proteolysis of apolipoprotein E: possible role in Alzheimer's disease.",
+  "year": "2006",
+  "oa": "N",
+  "src": "MED",
+  "cited": 60,
+  "ptype": "research support, non-u.s. gov't; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t1"
+  ]
+ },
+ "43027393": {
+  "pmid": "43027393",
+  "pmcid": "PMC13762270",
+  "doi": "10.3390/cells15212038",
+  "title": "Isoflurane and Surgery Aggravate APOE4-Dependent Lipid Dysregulation, Neural Dysfunction, and Neurological Impairment in Male Mice.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "42982855": {
+  "pmid": "42982855",
+  "pmcid": "PMC13737102",
+  "doi": "10.1038/s41467-026-78407-x",
+  "title": "APOE2 attenuates APOE4-associated amyloid pathology and related toxicity in a mouse model of Alzheimer's disease.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t2"
+  ]
+ },
+ "40494894": {
+  "pmid": "40494894",
+  "pmcid": "PMC12152157",
+  "doi": "10.1038/s43856-025-00942-3",
+  "title": "Protection against APOE4-associated phenotypes with the longevity-promoting intervention 17\u03b1-estradiol in middle-aged male mice.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 4,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "40983680": {
+  "pmid": "40983680",
+  "pmcid": "PMC12552125",
+  "doi": "10.1038/s42255-025-01365-z",
+  "title": "The Neurolipid Atlas: a lipidomics resource for neurodegenerative diseases.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 16,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "41219507": {
+  "pmid": "41219507",
+  "pmcid": "PMC12672373",
+  "doi": "10.1038/s41593-025-02094-y",
+  "title": "APOE4 to APOE2 allelic switching in mice improves Alzheimer's disease-related metabolic signatures, neuropathology and cognition.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 29,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "41692246": {
+  "pmid": "41692246",
+  "pmcid": "PMC12996666",
+  "doi": "10.1016/j.jlr.2026.101000",
+  "title": "Lipidome and proteome of astrocyte and microglia ApoE lipoprotein reveal differences based on cell type and ApoE isoform.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 9,
+  "ptype": "research-article; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "36385529": {
+  "pmid": "36385529",
+  "pmcid": "PMC9870060",
+  "doi": "10.1038/s41586-022-05439-w",
+  "title": "APOE4 impairs myelination via cholesterol dysregulation in oligodendrocytes.",
+  "year": "2022",
+  "oa": "N",
+  "src": "MED",
+  "cited": 512,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t2"
+  ]
+ },
+ "33658354": {
+  "pmid": "33658354",
+  "pmcid": "PMC8218593",
+  "doi": "10.1126/scitranslmed.aaz4564",
+  "title": "&lt;i&gt;APOE4&lt;/i&gt; disrupts intracellular lipid homeostasis in human iPSC-derived glia.",
+  "year": "2021",
+  "oa": "N",
+  "src": "MED",
+  "cited": 331,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t2"
+  ]
+ },
+ "36200578": {
+  "pmid": "36200578",
+  "pmcid": "PMC10092192",
+  "doi": "10.1111/nyas.14907",
+  "title": "Uncovering mechanisms of brain inflammation in Alzheimer's disease with APOE4: Application of single cell-type lipidomics.",
+  "year": "2022",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 20,
+  "ptype": "research support, non-u.s. gov't; review-article; review; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "via": [
+   "t2"
+  ]
+ },
+ "41701875": {
+  "pmid": "41701875",
+  "pmcid": null,
+  "doi": "10.14336/ad.2025.1464",
+  "title": "Dysregulated Lipid Metabolism and Neurovascular Unit Dysfunction: Novel Mechanisms Linking Alzheimer's Disease and Vascular Dementia.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "41688855": {
+  "pmid": "41688855",
+  "pmcid": "PMC12957698",
+  "doi": "10.1007/s10571-026-01691-0",
+  "title": "Immunometabolism Reframes Alzheimer's Disease: From Systemic Dysmetabolism to Glial Rewiring.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 12,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "t2"
+  ]
+ },
+ "42751576": {
+  "pmid": "42751576",
+  "pmcid": "PMC13580438",
+  "doi": "10.2147/jir.s625961",
+  "title": "APOE-Glia Crosstalk in Epilepsy: Mechanisms, Controversies, and Therapeutic Perspectives.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "42927732": {
+  "pmid": "42927732",
+  "pmcid": "PMC13722570",
+  "doi": "10.1016/j.redox.2026.104453",
+  "title": "Glial lipid reprogramming in brain aging: Lipid identity, organelle stress, and redox vulnerability.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42253927": {
+  "pmid": "42253927",
+  "pmcid": "PMC13238704",
+  "doi": "10.1002/mco2.70789",
+  "title": "Beyond the Known and Established Neurodegenerative Effects: Roles of APOE Across a Wide Spectrum of Pathophysiological Condition.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "41596649": {
+  "pmid": "41596649",
+  "pmcid": "PMC12842209",
+  "doi": "10.3390/ijms27021004",
+  "title": "Apolipoprotein E4 in Alzheimer's Disease: Role in Pathology, Lipid Metabolism, and Drug Treatment.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 4,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42745943": {
+  "pmid": "42745943",
+  "pmcid": "PMC13574747",
+  "doi": "10.1186/s44477-026-00041-0",
+  "title": "Autophagy-lysosomal pathway in neurodegeneration.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42182070": {
+  "pmid": "42182070",
+  "pmcid": "PMC13189737",
+  "doi": "10.3389/fnins.2026.1812081",
+  "title": "Amyloid-&lt;i&gt;\u03b2&lt;/i&gt; clearance: an astrocytic perspective.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 2,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "40628716": {
+  "pmid": "40628716",
+  "pmcid": "PMC12238274",
+  "doi": "10.1038/s41420-025-02600-y",
+  "title": "The multifaceted roles of apolipoprotein E4 in Alzheimer's disease pathology and potential therapeutic strategies.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 42,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "41797922": {
+  "pmid": "41797922",
+  "pmcid": "PMC12962117",
+  "doi": "10.1016/j.isci.2026.115035",
+  "title": "&lt;i&gt;APOE4&lt;/i&gt; drives widespread changes to the hepatic proteome and alters metabolic function.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 5,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q1",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42621038": {
+  "pmid": "42621038",
+  "pmcid": "PMC13486303",
+  "doi": "10.3389/fneur.2026.1895597",
+  "title": "Astrocyte-blood-brain barrier crosstalk in cerebral small vessel disease: linking barrier dysfunction to neurovascular failure.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "39769453": {
+  "pmid": "39769453",
+  "pmcid": "PMC11727783",
+  "doi": "10.3390/ijms252413690",
+  "title": "Inhibiting the Cholesterol Storage Enzyme ACAT1/SOAT1 in Aging Apolipoprotein E4 Mice Alters Their Brains' Inflammatory Profiles.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 7,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "41388301": {
+  "pmid": "41388301",
+  "pmcid": "PMC12781401",
+  "doi": "10.1186/s12974-025-03607-z",
+  "title": "Human iPSC-derived APOE4/4 Alzheimer\u00b4s disease astrocytes exhibit a senescent and pro-inflammatory state that compromises neuronal support.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 8,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42393750": {
+  "pmid": "42393750",
+  "pmcid": "PMC13595677",
+  "doi": "10.1186/s12974-026-03924-x",
+  "title": "Microglial checkpoint collapse in Alzheimer's disease: a tri-axial framework for biomarker-informed neuroimmune therapy.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 1,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "seed_citations"
+  ]
+ },
+ "40855008": {
+  "pmid": "40855008",
+  "pmcid": "PMC12379154",
+  "doi": "10.1038/s41398-025-03550-w",
+  "title": "Fueling the brain - the role of apolipoprotein E in brain energy metabolism and its implications for Alzheimer's disease.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 8,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42443967": {
+  "pmid": "42443967",
+  "pmcid": "PMC13545803",
+  "doi": "10.1186/s12974-026-03946-5",
+  "title": "Microglial mitophagy as an immunometabolic checkpoint in alzheimer's disease: linking mitochondrial quality control to neuroinflammation.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 2,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "seed_citations"
+  ]
+ },
+ "40813385": {
+  "pmid": "40813385",
+  "pmcid": "PMC12354888",
+  "doi": "10.1038/s41467-025-62995-1",
+  "title": "Astrocyte priming enhances microglial A\u03b2 clearance and is compromised by APOE4.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 26,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "41103078": {
+  "pmid": "41103078",
+  "pmcid": "PMC12758178",
+  "doi": "10.1080/15548627.2025.2576613",
+  "title": "Lysosomal proteomics reveals mechanisms of neuronal APOE4-associated lysosomal dysfunction.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 18,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q1",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "40660381": {
+  "pmid": "40660381",
+  "pmcid": "PMC12261696",
+  "doi": "10.1186/s40001-025-02886-9",
+  "title": "Pathological mechanisms and treatment progression of Alzheimer's disease.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 34,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "38906999": {
+  "pmid": "38906999",
+  "pmcid": "PMC12185264",
+  "doi": "10.1038/s41582-024-00988-2",
+  "title": "Multifaceted roles of APOE in Alzheimer disease.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 192,
+  "ptype": "research support, non-u.s. gov't; research-article; review; journal article; research support, n.i.h., extramural",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "42529003": {
+  "pmid": "42529003",
+  "pmcid": "PMC13415768",
+  "doi": "10.3389/fcell.2026.1808059",
+  "title": "The embedding of stress: mitophagy as a mechanism for the central nervous system (CNS) programming and lifelong disease vulnerability.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42123555": {
+  "pmid": "42123555",
+  "pmcid": "PMC13163876",
+  "doi": "10.3390/ijms27093974",
+  "title": "Extracellular Vesicles in Alzheimer's Disease: Mechanisms, Biomarkers, and Therapeutic Engineering.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42022907": {
+  "pmid": "42022907",
+  "pmcid": "PMC13095597",
+  "doi": "10.3389/fendo.2026.1794600",
+  "title": "Lysosomal dysfunction in diabetes and diabetic complications.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "39897039": {
+  "pmid": "39897039",
+  "pmcid": "PMC11781173",
+  "doi": "10.7150/ijbs.103028",
+  "title": "Regulatory Mechanisms and Therapeutic Implications of Lysosomal Dysfunction in Alzheimer's Disease.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 35,
+  "ptype": "research support, non-u.s. gov't; review-article; review; journal article",
+  "via": [
+   "q1",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "38191720": {
+  "pmid": "38191720",
+  "pmcid": "PMC11073858",
+  "doi": "10.1038/s41583-023-00776-9",
+  "title": "Cell type-specific roles of APOE4 in Alzheimer disease.",
+  "year": "2024",
+  "oa": "N",
+  "src": "MED",
+  "cited": 191,
+  "ptype": "research-article; review; journal article; research support, n.i.h., extramural",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "40065324": {
+  "pmid": "40065324",
+  "pmcid": "PMC11892208",
+  "doi": "10.1186/s12974-025-03410-w",
+  "title": "Lysosomal acidification impairment in astrocyte-mediated neuroinflammation.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 44,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q1",
+   "q2",
+   "q3",
+   "q4",
+   "seed_citations"
+  ]
+ },
+ "42826647": {
+  "pmid": "42826647",
+  "pmcid": "PMC13688480",
+  "doi": "10.1016/j.ymgme.2026.110265",
+  "title": "CRISPR screening in neurodegeneration and lysosomal biology: Uncovering disease mechanisms and genetic modifiers.",
+  "year": "2026",
+  "oa": "N",
+  "src": "MED",
+  "cited": 0,
+  "ptype": "research-article; review; journal article",
+  "via": [
+   "q1",
+   "seed_citations"
+  ]
+ },
+ "41102453": {
+  "pmid": "41102453",
+  "pmcid": "PMC12638250",
+  "doi": "10.1038/s42255-025-01389-5",
+  "title": "Interaction of sortilin with apolipoprotein E3 enables neurons to use long-chain fatty acids as alternative metabolic fuel.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 18,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q2",
+   "seed_citations"
+  ]
+ },
+ "40958776": {
+  "pmid": "40958776",
+  "pmcid": "PMC12434100",
+  "doi": "10.3389/fncel.2025.1603657",
+  "title": "APOE genotype-dependent differences in human astrocytic energy metabolism.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q2",
+   "seed_citations"
+  ]
+ },
+ "39394110": {
+  "pmid": "39394110",
+  "pmcid": "PMC11468049",
+  "doi": "10.1186/s12987-024-00580-2",
+  "title": "iPSC-derived blood-brain barrier modeling reveals APOE isoform-dependent interactions with amyloid beta.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 23,
+  "ptype": "research-article; journal article",
+  "via": [
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "39056789": {
+  "pmid": "39056789",
+  "pmcid": "PMC11274733",
+  "doi": "10.3390/cells13141207",
+  "title": "APOE4 Increases Energy Metabolism in APOE-Isogenic iPSC-Derived Neurons.",
+  "year": "2024",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 12,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article",
+  "via": [
+   "q2",
+   "seed_citations"
+  ]
+ },
+ "41198597": {
+  "pmid": "41198597",
+  "pmcid": "PMC12678226",
+  "doi": "10.1111/joim.70036",
+  "title": "Bioenergetics and lipid metabolism in Alzheimer's disease: From cell biology to systemic health.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 17,
+  "ptype": "research support, non-u.s. gov't; review-article; review; journal article; research support, n.i.h., extramural",
+  "via": [
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "41858787": {
+  "pmid": "41858787",
+  "pmcid": "PMC12996062",
+  "doi": "10.3389/fnagi.2026.1767811",
+  "title": "Targeting the astrocytic metabolic cascade in Alzheimer's disease: mechanisms, challenges and opportunities.",
+  "year": "2026",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 1,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q2",
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "35931030": {
+  "pmid": "35931030",
+  "pmcid": "PMC9623845",
+  "doi": "10.1016/j.stem.2022.07.005",
+  "title": "Lipid accumulation induced by APOE4 impairs microglial surveillance of neuronal-network activity.",
+  "year": "2022",
+  "oa": "N",
+  "src": "MED",
+  "cited": 319,
+  "ptype": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "via": [
+   "q2",
+   "seed_references"
+  ]
+ },
+ "34450034": {
+  "pmid": "34450034",
+  "pmcid": "PMC8452535",
+  "doi": "10.1016/j.stemcr.2021.07.017",
+  "title": "APOE4-carrying human astrocytes oversupply cholesterol to promote neuronal lipid raft expansion and A\u03b2 generation.",
+  "year": "2021",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 90,
+  "ptype": "brief-report; research support, non-u.s. gov't; journal article; research support, n.i.h., extramural",
+  "via": [
+   "q2",
+   "seed_references"
+  ]
+ },
+ "41356499": {
+  "pmid": "41356499",
+  "pmcid": "PMC12678284",
+  "doi": "10.3389/fncel.2025.1694643",
+  "title": "Emerging roles of astrocytes in hippocampal circuitry and behavior.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 3,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "41254240": {
+  "pmid": "41254240",
+  "pmcid": "PMC12686521",
+  "doi": "10.1038/s12276-025-01579-x",
+  "title": "Failure of lysosomal acidification and endomembrane network in neurodegeneration.",
+  "year": "2025",
+  "oa": "Y",
+  "src": "MED",
+  "cited": 23,
+  "ptype": "review-article; review; journal article",
+  "via": [
+   "q3",
+   "seed_citations"
+  ]
+ },
+ "PPR1345232": {
+  "pmid": "PPR1345232",
+  "title": "Convergent Mitochondrial and Oxidative Stress Signatures in Spaceflight and Tauopathy: A Comparative Multi-Omics Reanalysis in Drosophila melanogaster",
+  "year": 2026,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42811116": {
+  "pmid": "42811116",
+  "title": "Lysosomal dysfunction in neurodegenerative disease.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42793174": {
+  "pmid": "42793174",
+  "title": "Proton Radiation-Induced Cognitive Impairment via Disruption of Hippocampal Neuronal Mitophagic Homeostasis.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42793089": {
+  "pmid": "42793089",
+  "title": "Inter-Organelle Membrane Contact Sites as Physiological Regulatory Hubs in the Brain: From Neurons to Glial Cells.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42676445": {
+  "pmid": "42676445",
+  "title": "TRIM21 suppresses uterine corpus endometrial carcinoma progression by promoting K48 -linked ubiquitination and degradation of SOAT1.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR1285246": {
+  "pmid": "PPR1285246",
+  "title": "APOE4 disrupts the central dogma by arresting neuronal proteome dynamics",
+  "year": 2026,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42429504": {
+  "pmid": "42429504",
+  "title": "Mechanisms of autophagy-lysosome pathway impairment in Alzheimer's disease.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42269809": {
+  "pmid": "42269809",
+  "title": "Cerebral hypoperfusion and the vascular-metabolic-immune-glymphatic network in Alzheimer's disease: mechanisms, diagnosis, and therapy.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR1238440": {
+  "pmid": "PPR1238440",
+  "title": "<i>APOE4</i>  and  <i>INPP5D</i>  converge on membrane mechanics to regulate endocytosis in human astrocytes",
+  "year": 2026,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42231951": {
+  "pmid": "42231951",
+  "title": "Integration of single-cell transcriptome of female early gonadal development in bovine, goats, and pigs.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42061654": {
+  "pmid": "42061654",
+  "title": "Apolipoprotein E4 and synaptic dysfunction in Alzheimer's disease: Mechanisms and therapeutic implications.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "42019872": {
+  "pmid": "42019872",
+  "title": "Cholesterol overload promotes mitochondria-mediated apoptosis with impaired mitochondrial unfolded protein response and mitophagy in SH-SY5Y cells.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41812941": {
+  "pmid": "41812941",
+  "title": "CRISPR-based correction of apolipoprotein E4 in Alzheimer's disease: Therapeutic strategies and macromolecular delivery innovations.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41778859": {
+  "pmid": "41778859",
+  "title": "The spleen-brain axis in Alzheimer's disease and related dementias: Integrating immune and metabolic regulation.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41673700": {
+  "pmid": "41673700",
+  "title": "APOE4 drives maladaptive heterogeneity and immunometabolic responses of astrocytes.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41653210": {
+  "pmid": "41653210",
+  "title": "Circ-FoxO3 alleviates APOE4-induced brain pathology through FoxO3-mediated autophagy.",
+  "year": 2026,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41466445": {
+  "pmid": "41466445",
+  "title": "The association between APOE allele variants and inflammatory markers in a large-scale Chinese population.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR1231178": {
+  "pmid": "PPR1231178",
+  "title": "DeepDynamics resolves cell-subtype and clinicopathological dynamics from bulk RNA-seq to identify mediators of Alzheimer\u2019s disease risk",
+  "year": 2025,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41266593": {
+  "pmid": "41266593",
+  "title": "APOE \u03b54 potentiates tau related reactive astrogliosis assessed by cerebrospinal fluid YKL40 in Alzheimer's disease.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR1116417": {
+  "pmid": "PPR1116417",
+  "title": "Gene editing in \u201ccell villages\u201d enables exploring disease-relevant mutations in many genetic backgrounds",
+  "year": 2025,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41120278": {
+  "pmid": "41120278",
+  "title": "APOE4 promotes nigral tau hyperphosphorylation through cholesterol in atherosclerosis.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40397994": {
+  "pmid": "40397994",
+  "title": "Environmentally relevant lead exposure impacts gene expression in SH-SY5Y cells throughout neuronal differentiation.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "41035826": {
+  "pmid": "41035826",
+  "title": "Free-water imaging of the nucleus basalis of Meynert in apolipoprotein E4 carriers.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40940752": {
+  "pmid": "40940752",
+  "title": "Beyond Support Cells: Astrocytic Autophagy as a Central Regulator of CNS Homeostasis and Neurodegenerative Diseases.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40959270": {
+  "pmid": "40959270",
+  "title": "Altered Heme and Redox Homeostasis Underpin Late-onset Alzheimer's Disease.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40845983": {
+  "pmid": "40845983",
+  "title": "Single-cell transcriptomics reveal oxidative phosphorylation and oxidative stress in the superior temporal plane of non-syndromic cleft lip and palate fetuses.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40712453": {
+  "pmid": "40712453",
+  "title": "Decoding Parkinson's Disease: The interplay of cell death pathways, oxidative stress, and therapeutic innovations.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40679439": {
+  "pmid": "40679439",
+  "title": "Protein Microplastic Coronation Complexes Trigger Proteome Changes in Brain-Derived Neuronal and Glial Cells.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR1039517": {
+  "pmid": "PPR1039517",
+  "title": "<i>APOE4</i>  drives widespread changes to the hepatic proteome and alters metabolic function",
+  "year": 2025,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR1036691": {
+  "pmid": "PPR1036691",
+  "title": "Proteomic and metabolic profiling reveals  <i>APOE4</i>  -dependent shifts in whole brain, neuronal, and astrocytic mitochondrial function and glycolysis",
+  "year": 2025,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR998602": {
+  "pmid": "PPR998602",
+  "title": "APOE genotype-dependent differences in human astrocytic energy metabolism",
+  "year": 2025,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40069489": {
+  "pmid": "40069489",
+  "title": "MMP-9 inhibitor SB-3CT improves neurological outcomes in ischemic stroke mice by modulation of astrocytic lipid metabolism.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40038674": {
+  "pmid": "40038674",
+  "title": "The circular RNA circbabo(5,6,7,8S) regulates lipid metabolism and neuronal integrity via TGF-\u03b2/ROS/JNK/SREBP signaling axis in Drosophila.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "40066661": {
+  "pmid": "40066661",
+  "title": "The Glutamate/GABA-Glutamine Cycle: Insights, Updates, and Advances.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR976578": {
+  "pmid": "PPR976578",
+  "title": "Cholesterol Dysregulation in APOE4 Astrocytes Promotes \u03b1-Synuclein Pathology in miBrains, a Human Brain Tissue Model",
+  "year": 2025,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39806423": {
+  "pmid": "39806423",
+  "title": "Upregulated astrocyte HDAC7 induces Alzheimer-like tau pathologies via deacetylating transcription factor-EB and inhibiting lysosome biogenesis.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39965246": {
+  "pmid": "39965246",
+  "title": "Upregulation of Na/H Exchanger in Astrogliosis and Early Alzheimer's Disease Pathogenesis.",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39649104": {
+  "pmid": "39649104",
+  "title": "Regulation of adult neurogenesis: the crucial role of astrocytic mitochondria.",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39577793": {
+  "pmid": "39577793",
+  "title": "How Can Early Stress Influence Later Alzheimer's Disease Risk? Possible Mediators and Underlying Mechanisms.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR934391": {
+  "pmid": "PPR934391",
+  "title": "Environmentally Relevant Lead Exposure Impacts Gene Expression in SH-SY5Y Cells Throughout Neuronal Differentiation",
+  "year": 2024,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39462160": {
+  "pmid": "39462160",
+  "title": "Aerobic exercise improves astrocyte mitochondrial quality and transfer to neurons in a mouse model of Alzheimer's disease.",
+  "year": 2025,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39346028": {
+  "pmid": "39346028",
+  "title": "Link Between Obsessive-Compulsive Disorder and ApoE Gene Polymorphisms[Letter].",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39278789": {
+  "pmid": "39278789",
+  "title": "New insights into innate immunity in Alzheimer's disease: from APOE protective variants to therapies.",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR894742": {
+  "pmid": "PPR894742",
+  "title": "Quantitative and Kinetic Proteomics Reveal ApoE Isoform-dependent Proteostasis Adaptations in Mouse Brain",
+  "year": 2024,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "39026666": {
+  "pmid": "39026666",
+  "title": "Editorial: Trends in neuroimmunology: cross-talk between brain-resident and peripheral immune cells in both health and disease.",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "38754814": {
+  "pmid": "38754814",
+  "title": "Blockade of STARD3-mediated cholesterol transport alleviates diabetes-induced podocyte injury by reducing mitochondrial cholesterol accumulation.",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "PPR840924": {
+  "pmid": "PPR840924",
+  "title": "Comparative gene regulatory networks modulating  <i>APOE</i>  expression in microglia and astrocytes",
+  "year": 2024,
+  "src": "PPR",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "38516808": {
+  "pmid": "38516808",
+  "title": "Recognizing Alzheimer's disease from perspective of oligodendrocytes: Phenomena or pathogenesis?",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "38398707": {
+  "pmid": "38398707",
+  "title": "Mitochondria in Alzheimer's Disease Pathogenesis.",
+  "year": 2024,
+  "src": "MED",
+  "via": [
+   "seed_citations"
+  ]
+ },
+ "29397305": {
+  "pmid": "29397305",
+  "title": "Spatial patterns of neuroimaging biomarker change in individuals from families with autosomal dominant Alzheimer's disease: a longitudinal study.",
+  "year": 2018,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "16585474": {
+  "pmid": "16585474",
+  "title": "Perceived loss of memory ability and cerebral metabolic decline in persons with the apolipoprotein E-IV genetic risk for Alzheimer disease.",
+  "year": 2006,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "33479841": {
+  "pmid": "33479841",
+  "title": "Impact of Genetic Risk Factors for Alzheimer's Disease on Brain Glucose Metabolism.",
+  "year": 2021,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "34488832": {
+  "pmid": "34488832",
+  "title": "APO\u03954 lowers energy expenditure in females and impairs glucose oxidation by increasing flux through aerobic glycolysis.",
+  "year": 2021,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "29861287": {
+  "pmid": "29861287",
+  "title": "APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types.",
+  "year": 2018,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "28757165": {
+  "pmid": "28757165",
+  "title": "An Efficient Platform for Astrocyte Differentiation from Human Induced Pluripotent Stem Cells.",
+  "year": 2017,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "33406436": {
+  "pmid": "33406436",
+  "title": "ApoE4 Impairs Neuron-Astrocyte Coupling of Fatty Acid Metabolism.",
+  "year": 2021,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "16199517": {
+  "pmid": "16199517",
+  "title": "Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles.",
+  "year": 2005,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "12808457": {
+  "pmid": "12808457",
+  "title": "PGC-1alpha-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes.",
+  "year": 2003,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "36459969": {
+  "pmid": "36459969",
+  "title": "A reference human induced pluripotent stem cell line for large-scale collaborative studies.",
+  "year": 2022,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "23469056": {
+  "pmid": "23469056",
+  "title": "A genetically encoded FRET lactate sensor and its use to detect the Warburg effect in single cancer cells.",
+  "year": 2013,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "31257151": {
+  "pmid": "31257151",
+  "title": "A Breakdown in Metabolic Reprogramming Causes Microglia Dysfunction in Alzheimer's Disease.",
+  "year": 2019,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "24936472": {
+  "pmid": "24936472",
+  "title": "Genetic and chemical correction of cholesterol accumulation and impaired autophagy in hepatic and neural cells derived from Niemann-Pick Type C patient-specific iPS cells.",
+  "year": 2014,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "33308480": {
+  "pmid": "33308480",
+  "title": "NPC1-mTORC1 Signaling Couples Cholesterol Sensing to Organelle Homeostasis and Is a Targetable Pathway in Niemann-Pick Type C.",
+  "year": 2020,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "28631941": {
+  "pmid": "28631941",
+  "title": "Analytical Characterization of Methyl-\u03b2-Cyclodextrin for Pharmacological Activity to Reduce Lysosomal Cholesterol Accumulation in Niemann-Pick Disease Type C1 Cells.",
+  "year": 2017,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "22923786": {
+  "pmid": "22923786",
+  "title": "Evaluation of cholesterol reduction activity of methyl-\u03b2-cyclodextrin using differentiated human neurons and astrocytes.",
+  "year": 2012,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "34715012": {
+  "pmid": "34715012",
+  "title": "Identification of long-lived proteins in the mitochondria reveals increased stability of the electron transport chain.",
+  "year": 2021,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "28551789": {
+  "pmid": "28551789",
+  "title": "Mitochondria and Cardiac Hypertrophy.",
+  "year": 2017,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "5553400": {
+  "pmid": "5553400",
+  "title": "The turnover of mitochondria in a variety of tissues of young adult and aged rats.",
+  "year": 1971,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "29967007": {
+  "pmid": "29967007",
+  "title": "Human ApoE Isoforms Differentially Modulate Brain Glucose and Ketone Body Metabolism: Implications for Alzheimer's Disease Risk Reduction and Early Intervention.",
+  "year": 2018,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "28768174": {
+  "pmid": "28768174",
+  "title": "Loss of Brain Aerobic Glycolysis in Normal Human Aging.",
+  "year": 2017,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "29317609": {
+  "pmid": "29317609",
+  "title": "Apolipoprotein-E (Apoe) \u03b54 and cognitive decline over the adult life course.",
+  "year": 2018,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "30101060": {
+  "pmid": "30101060",
+  "title": "Left lateralized cerebral glucose metabolism declines in amyloid-\u03b2 positive persons with mild cognitive impairment.",
+  "year": 2018,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "28709938": {
+  "pmid": "28709938",
+  "title": "A cross-sectional comparison of brain glucose and ketone metabolism in cognitively healthy older adults, mild cognitive impairment and early Alzheimer's disease.",
+  "year": 2017,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "31616284": {
+  "pmid": "31616284",
+  "title": "The Interaction Between Sleep and Metabolism in Alzheimer's Disease: Cause or Consequence of Disease?",
+  "year": 2019,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "32739002": {
+  "pmid": "32739002",
+  "title": "APOE and metabolic dysfunction in Alzheimer's disease.",
+  "year": 2020,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "21376239": {
+  "pmid": "21376239",
+  "title": "Astrocyte-neuron lactate transport is required for long-term memory formation.",
+  "year": 2011,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "16120771": {
+  "pmid": "16120771",
+  "title": "Molecular, structural, and functional characterization of Alzheimer's disease: evidence for a relationship between default activity, amyloid, and memory.",
+  "year": 2005,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "31780819": {
+  "pmid": "31780819",
+  "title": "Amyloid-\u03b2-independent regulators of tau pathology in Alzheimer disease.",
+  "year": 2019,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "20837517": {
+  "pmid": "20837517",
+  "title": "Spatial correlation between brain aerobic glycolysis and amyloid-\u03b2 (A\u03b2 ) deposition.",
+  "year": 2010,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "19357304": {
+  "pmid": "19357304",
+  "title": "Distinct patterns of brain activity in young carriers of the APOE-epsilon4 allele.",
+  "year": 2009,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "11223020": {
+  "pmid": "11223020",
+  "title": "Acidic pH promotes the formation of toxic fibrils from beta-amyloid peptide.",
+  "year": 2001,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "26698914": {
+  "pmid": "26698914",
+  "title": "In Vivo Evidence for a Lactate Gradient from Astrocytes to Neurons.",
+  "year": 2015,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "32332733": {
+  "pmid": "32332733",
+  "title": "Stress gates an astrocytic energy reservoir to impair synaptic plasticity.",
+  "year": 2020,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "35386193": {
+  "pmid": "35386193",
+  "title": "Intracellular Cholesterol Synthesis and Transport.",
+  "year": 2022,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "30699343": {
+  "pmid": "30699343",
+  "title": "REST and Neural Gene Network Dysregulation in iPSC Models of Alzheimer's Disease.",
+  "year": 2019,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "27385159": {
+  "pmid": "27385159",
+  "title": "Inhibition of Pyruvate Dehydrogenase Kinase 2 Protects Against Hepatic Steatosis Through Modulation of Tricarboxylic Acid Cycle Anaplerosis and Ketogenesis.",
+  "year": 2016,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "25225550": {
+  "pmid": "25225550",
+  "title": "Voltage-dependent regulation of CaV2.2 channels by Gq-coupled receptor is facilitated by membrane-localized \u03b2 subunit.",
+  "year": 2014,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ },
+ "35529615": {
+  "pmid": "35529615",
+  "title": "Preparation of cellular samples using graphene cover and air-plasma treatment for time-of-flight secondary ion mass spectrometry imaging.",
+  "year": 2019,
+  "src": "MED",
+  "via": [
+   "seed_references"
+  ]
+ }
+}

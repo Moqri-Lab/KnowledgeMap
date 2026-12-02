@@ -1,0 +1,71 @@
+{
+ "doi": "10.1093/pnasnexus/pgag053",
+ "pmid": "41867897",
+ "source_type": "PubMed published",
+ "findings": [
+  {
+   "description": "With the lysosomal cholesterol exporter NPC1 blocked, APOE3 astrocytes clear neutral lipid out of neurons but APOE4 astrocytes do not.",
+   "quote": "In contrast, APOE4 hAs failed to mitigate neutral lipid accumulation (Fig. 1C and D)",
+   "summary": "(APOE3 -> APOE4 astrocytes) -> (no clearance of lipid load imposed through the lysosome)",
+   "relevance": 0.7,
+   "system": "Human iPSC-derived neuron and astrocyte cocultures: CRISPR-edited APOE3, APOE4 or APOE-knockout human astrocytes plated with APOE3 or APOE4 neurons; lipid load induced with the NPC1 inhibitor U18666A. Nile Red staining of neuronal somas.",
+   "location": "Fig 1C-D",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "3",
+   "sample_size_prov": "printed_in_text",
+   "directness": 2,
+   "strength": "2 strong"
+  },
+  {
+   "description": "The same split for the downstream damage: APOE3 astrocytes reduce the neurite swellings caused by the lysosomal lipid load, APOE4 astrocytes do not, whatever the neuron genotype.",
+   "quote": "However, regardless of neuronal APOE genotype, APOE3 hAs significantly reduced the number of GFP+ puncta induced by lipid stress, whereas APOE4 hAs did not (Fig. 4B)",
+   "summary": "(APOE3 -> APOE4 astrocytes) -> (lipid-induced neurite damage not rescued)",
+   "relevance": 0.6,
+   "system": "Human iPSC-derived neuron and astrocyte cocultures: CRISPR-edited APOE3, APOE4 or APOE-knockout human astrocytes plated with APOE3 or APOE4 neurons; lipid load induced with the NPC1 inhibitor U18666A. GFP+ neurite puncta, live imaging.",
+   "location": "Fig 4B",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "3",
+   "sample_size_prov": "printed_in_text",
+   "directness": 4,
+   "strength": "4 weak"
+  },
+  {
+   "description": "Candidate lipid mechanism: HDL-like particles secreted into APOE3 cocultures are larger and more lipidated than in APOE4 cocultures.",
+   "quote": "This difference became more pronounced under lipid challenge, as APOE3 astrocyte cocultures significantly increased large extracellular particle levels in response to NPC1 inhibition, while APOE4 cocultures did not show a similar response (Fig. 5A and B)",
+   "summary": "(APOE3 -> APOE4) -> (no increase in large, lipidated ApoE particles under lipid load)",
+   "relevance": 0.5,
+   "system": "Human iPSC-derived neuron and astrocyte cocultures: CRISPR-edited APOE3, APOE4 or APOE-knockout human astrocytes plated with APOE3 or APOE4 neurons; lipid load induced with the NPC1 inhibitor U18666A. Sizing of extracellular HDL-like particles in coculture media.",
+   "location": "Fig 5A-B",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "3",
+   "sample_size_prov": "printed_in_text",
+   "directness": 4,
+   "strength": "4 weak"
+  },
+  {
+   "description": "CONTRADICTING for neuron-intrinsic APOE: in neurons alone, the lysosomal cholesterol load produced by NPC1 inhibition is the same in APOE3 and APOE4 neurons.",
+   "quote": "In iN alone, NPC1 inhibition significantly increased both the percentage of filipin+ neurons and the number of filipin+ particles per soma in APOE3 and APOE4 iNs compared with Veh, with no significant difference between APOE genotypes (Fig. 2A-C)",
+   "summary": "CONTRADICTS in neurons alone: (APOE3 -> APOE4) -> (no change in lysosomal cholesterol load)",
+   "relevance": 0.6,
+   "system": "Human iPSC-derived APOE3 or APOE4 neurons without astrocytes; filipin imaging after NPC1 inhibition.",
+   "location": "Fig 2A-C",
+   "effect_size": "N/A",
+   "effect_size_prov": "not_found_in_source",
+   "p_value": "N/A",
+   "p_value_prov": "not_found_in_source",
+   "sample_size": "3",
+   "sample_size_prov": "printed_in_text",
+   "directness": 2,
+   "strength": "2 strong"
+  }
+ ]
+}

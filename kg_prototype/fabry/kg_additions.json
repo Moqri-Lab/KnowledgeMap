@@ -1,0 +1,173 @@
+{
+ "disease_codes": {
+  "MONDO": "MONDO:0010526",
+  "ICD10": "E75.21",
+  "OMIM": "301500",
+  "Orphanet": "324",
+  "by_hand": [],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs"
+ },
+ "drop_nodes": [
+  "n_lysogb3"
+ ],
+ "drop_reason": "plasma lyso-Gb3: a biomarker readout, a dead end that leads to no phenotype",
+ "node_context": {
+  "n_aga": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_gb3": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_lyso": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_podo": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_neph": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_cardio": {
+   "cell_type": "cardiac muscle cell",
+   "cell_type_ids": [
+    "CL:0000746"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "Over 900 GLA variants, nearly all private to a family. Classic Fabry disease affects about 1 in 40,000 males; newborn screening finds later-onset variants (such as IVS4+919G>A in Taiwan) far more often, about 1 in 1,500 to 1 in 4,000.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev1b": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4b": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ]
+  },
+  "ev7": {
+   "cell_type": "peripheral sensory neuron and Schwann cell",
+   "cell_type_ids": [
+    "CL:3000004",
+    "CL:0002573"
+   ]
+  },
+  "ev8": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ]
+  },
+  "ev9": {
+   "cell_type": "hepatocyte",
+   "cell_type_ids": [
+    "CL:0000182"
+   ]
+  },
+  "ev10": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ]
+  },
+  "ev10b": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ]
+  },
+  "ev11": {
+   "cell_type": "endothelial cell of vascular tree",
+   "cell_type_ids": [
+    "CL:0002139"
+   ]
+  },
+  "ev12": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ]
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": "podocyte and glomerular endothelial cell",
+   "cell_type_ids": [
+    "CL:0000653",
+    "CL:0002188"
+   ]
+  },
+  "ev15": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian"
+ }
+}

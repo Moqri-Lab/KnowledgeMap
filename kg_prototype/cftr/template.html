@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFTR Mechanism Graph</title>
+<style>
+:root{--bg:#fbfaf7;--panel:#ffffff;--ink:#1d1d1b;--mute:#6b6a65;--line:#d9d6cf;
+--var:#7c5cc4;--gp:#2f6fb3;--mol:#1f8a8a;--cell:#c07a12;--ph:#c0453a;--dis:#3d3d3a;--drug:#2f8f4e;
+--s0:#c9c6bf;--s1:#e3a33b;--s2:#7fb24a;--s3:#2f8f4e;--hl:#fff3c4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171716;--panel:#20201e;--ink:#ecebe6;--mute:#a19f97;--line:#3a3935;
+--var:#a58cf0;--gp:#6ea8e8;--mol:#4fc2c2;--cell:#e5a548;--ph:#ec7a6e;--dis:#cfcdc6;--drug:#5cc27f;--s0:#55534d;--s1:#e3a33b;--s2:#9acb63;--s3:#5cc27f;--hl:#3b3520}}
+:root[data-theme="dark"]{--bg:#171716;--panel:#20201e;--ink:#ecebe6;--mute:#a19f97;--line:#3a3935;
+--var:#a58cf0;--gp:#6ea8e8;--mol:#4fc2c2;--cell:#e5a548;--ph:#ec7a6e;--dis:#cfcdc6;--drug:#5cc27f;--s0:#55534d;--s1:#e3a33b;--s2:#9acb63;--s3:#5cc27f;--hl:#3b3520}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:18px 20px 6px}h1{font-size:20px;margin:0 0 4px}header p{margin:0;color:var(--mute);max-width:900px}
+.wrap{display:flex;gap:14px;padding:10px 16px 20px;align-items:flex-start}
+.graph{flex:1;min-width:0;overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+svg{display:block}
+aside{width:360px;flex:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;max-height:calc(100vh - 40px);overflow:auto;position:sticky;top:10px}
+@media (max-width:900px){.wrap{flex-direction:column}aside{width:100%;position:static;max-height:none}}
+.node rect{stroke-width:1.5;cursor:pointer}.node text{pointer-events:none}.node .t{font-weight:600;font-size:12px;fill:var(--ink)}.node .s{font-size:10.5px;fill:var(--mute)}
+.edge{fill:none;cursor:pointer}.edge.dim,.node.dim{opacity:.15}.edgehit{stroke:transparent;stroke-width:12;fill:none;cursor:pointer}
+.lbl{font-size:11px;fill:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.legend{display:flex;flex-wrap:wrap;gap:12px;padding:0 20px;color:var(--mute);font-size:12px}.legend span{display:inline-flex;align-items:center;gap:5px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.ev{border-top:1px solid var(--line);padding:8px 0}.ev b{font-weight:600}.ev a{color:var(--gp)}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;border:1px solid var(--line);margin-right:4px;color:var(--mute)}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:4px 0 8px}.bar i{display:block;height:100%}
+h2{font-size:15px;margin:0 0 6px}h3{font-size:13px;margin:12px 0 4px;color:var(--mute);font-weight:600}
+button{font:inherit;font-size:12px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:3px 8px;cursor:pointer}
+.mini{margin:6px 0;font-size:13px}.mini a{color:var(--gp);cursor:pointer;text-decoration:underline}
+</style></head><body>
+<header><h1>Cystic fibrosis: CFTR variant classes to disease</h1>
+<p>About 2,100 CFTR variants fall into six mechanism classes that converge on one bottleneck, too little anion current through CFTR at the apical membrane. Drugs act at the class-specific step. Click any box or arrow for its evidence. Arrow colour is the link's <b>solved score</b>, computed from its papers.</p></header>
+<div class="legend" id="legend"></div>
+<div class="wrap"><div class="graph"><svg id="g"></svg></div><aside id="side"></aside></div>
+<script>
+const KG=__DATA__;
+const C={VariantClass:'--var',GeneProductState:'--gp',MolecularProcess:'--mol',CellularPhenotype:'--cell',Phenotype:'--ph',Disease:'--dis',Intervention:'--drug'};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const EV=Object.fromEntries(KG.evidence.map(e=>[e.id,e]));
+const N=Object.fromEntries(KG.entities.map(e=>[e.id,e]));
+function solved(l){const es=l.ev.map(i=>EV[i]);const best=Math.min(...es.map(e=>e.cls));
+ let s={1:.6,2:.4,3:.2}[best]||0; const r=es.some(e=>e.rescue); if(r)s+=.4; if(l.status==='contested')s/=2; return {s:Math.round(s*100)/100,best,r};}
+const sc=s=>s>=.9?css('--s3'):s>=.55?css('--s2'):s>=.3?css('--s1'):css('--s0');
+const W=150,H=54,X0=24,DX=184,Y0=46,DY=82;
+KG.entities.forEach(e=>{if(e.type!=='Intervention'){e.x=X0+e.lvl*DX;e.y=Y0+e.row*DY;}});
+const drugs=KG.entities.filter(e=>e.type==='Intervention');const used={};
+drugs.forEach(d=>{const t=N[d.at];const k=t.x;used[k]=(used[k]||0);d.x=t.x;d.y=Y0+6.55*DY+used[k]*62;d.x=t.x+used[k]*0;used[k]++;});
+const maxY=Math.max(...KG.entities.map(e=>e.y))+H+20, maxX=X0+6*DX+W+20;
+const svg=document.getElementById('g');svg.setAttribute('width',maxX);svg.setAttribute('height',maxY);svg.setAttribute('viewBox',`0 0 ${maxX} ${maxY}`);
+const ns='http://www.w3.org/2000/svg',el=(t,a,p)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);(p||svg).appendChild(n);return n};
+const defs=el('defs',{});
+function draw(){svg.innerHTML='';const d=el('defs',{});
+ ['s0','s1','s2','s3'].forEach(k=>{const m=el('marker',{id:'a'+k,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},d);el('path',{d:'M0,0L10,5L0,10z',fill:css('--'+k)},m);
+  const t=el('marker',{id:'t'+k,viewBox:'0 0 10 10',refX:5,refY:5,markerWidth:8,markerHeight:8,orient:'auto'},d);el('path',{d:'M5,0L5,10',stroke:css('--'+k),'stroke-width':3},t);});
+ ['Variant class','Protein state','Bottleneck','Ion transport','Tissue change','Phenotype','Disease'].forEach((t,i)=>{const x=el('text',{x:X0+i*DX,y:24,class:'lbl'});x.textContent=t;});
+ const dl=el('text',{x:X0,y:Y0+6.55*DY-12,class:'lbl'});dl.textContent='Drugs and rescues (blunt arrow = blocks the defect)';
+ const G=el('g',{});
+ KG.links.forEach(l=>{const a=N[l.s],b=N[l.o];const S=solved(l);const k=S.s>=.9?'s3':S.s>=.55?'s2':S.s>=.3?'s1':'s0';
+  let p;if(a.type==='Intervention'){const di=drugs.indexOf(a);const gx=b.x-6-di*4,y1=a.y+H/2,ty=b.y+H/2+8+(di%3)*6;p=`M${a.x},${y1} L${gx},${y1} L${gx},${ty} L${b.x-3},${ty}`;}
+  else{const x1=a.x+W,y1=a.y+H/2,x2=b.x,y2=b.y+H/2;const mx=(x1+x2)/2;p=`M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2-2},${y2}`;}
+  const inhib=/inhibits/.test(l.pred);
+  const e=el('path',{d:p,class:'edge',stroke:css('--'+k),'stroke-width':1.4+S.s*2.4,'stroke-dasharray':l.status==='contested'?'5 4':(a.type==='Intervention'?'2 3':''),'marker-end':`url(#${inhib?'t':'a'}${k})`},G);
+  e.dataset.id=l.id;const h=el('path',{d:p,class:'edgehit'},G);h.onclick=()=>showLink(l);h.onmouseenter=()=>focus([l.s,l.o],[l.id]);h.onmouseleave=unfocus;});
+ KG.entities.forEach(n=>{const g=el('g',{class:'node'});g.dataset.id=n.id;const col=css(C[n.type]);
+  el('rect',{x:n.x,y:n.y,width:W,height:H,rx:n.type==='Intervention'?26:8,fill:css('--panel'),stroke:col},g);
+  el('rect',{x:n.x,y:n.y,width:5,height:H,rx:2,fill:col,stroke:'none'},g);
+  wrap(g,n.label,n.x+11,n.y+18,'t',22);const s=el('text',{x:n.x+11,y:n.y+H-9,class:'s'},g);s.textContent=n.sub.length>27?n.sub.slice(0,26)+'…':n.sub;
+  g.onclick=()=>showNode(n);g.onmouseenter=()=>focusNode(n.id);g.onmouseleave=unfocus;});
+}
+function wrap(g,t,x,y,c,n){const w=t.split(' ');let L=[''];w.forEach(x=>{if((L[L.length-1]+' '+x).trim().length>n)L.push(x);else L[L.length-1]=(L[L.length-1]+' '+x).trim();});
+ L.slice(0,2).forEach((l,i)=>{const e=el('text',{x,y:y+i*13,class:c},g);e.textContent=i==1&&L.length>2?l+'…':l;});}
+function chain(id){const up=new Set([id]),dn=new Set([id]);let ch=1;while(ch){ch=0;KG.links.forEach(l=>{if(dn.has(l.s)&&!dn.has(l.o)&&N[l.s].type!=='Intervention'||dn.has(l.s)&&N[l.s].type==='Intervention'&&!dn.has(l.o)){dn.add(l.o);ch=1}
+ if(up.has(l.o)&&!up.has(l.s)){up.add(l.s);ch=1}})}return new Set([...up,...dn]);}
+function focusNode(id){const s=chain(id);focus([...s],KG.links.filter(l=>s.has(l.s)&&s.has(l.o)).map(l=>l.id));}
+function focus(ns,ls){svg.querySelectorAll('.node').forEach(g=>g.classList.toggle('dim',!ns.includes(g.dataset.id)));svg.querySelectorAll('.edge').forEach(e=>e.classList.toggle('dim',!ls.includes(e.dataset.id)));}
+function unfocus(){svg.querySelectorAll('.dim').forEach(e=>e.classList.remove('dim'));}
+const side=document.getElementById('side');
+const pm=e=>`<div class="ev"><b>${e.cite}</b> <a href="https://pubmed.ncbi.nlm.nih.gov/${e.pmid}/" target="_blank" rel="noopener">PMID ${e.pmid}</a><br><span class="tag">class ${e.cls}</span>${e.rescue?'<span class="tag">rescue</span>':''}<span class="tag">${e.sys}</span><br>${e.finding}</div>`;
+const bar=s=>`<div class="bar"><i style="width:${s*100}%;background:${sc(s)}"></i></div>`;
+function showLink(l){const a=N[l.s],b=N[l.o],S=solved(l);
+ side.innerHTML=`<h2>${a.label} → ${b.label}</h2><div><span class="tag">${l.pred}</span><span class="tag">direction: ${l.dir||'n/a'}</span><span class="tag">${l.status}</span></div>
+ <h3>Solved score ${S.s.toFixed(2)}</h3>${bar(S.s)}<div style="font-size:12px;color:var(--mute)">Best evidence class ${S.best}${S.r?', has a rescue':', no rescue yet'}${l.status==='contested'?', contested (halved)':''}.</div>
+ <h3>Evidence (${l.ev.length})</h3>${l.ev.map(i=>pm(EV[i])).join('')}`;}
+function showNode(n){const inn=KG.links.filter(l=>l.o===n.id),out=KG.links.filter(l=>l.s===n.id);
+ const li=l=>{const o=N[l.s===n.id?l.o:l.s];return `<div class="mini"><a data-l="${l.id}">${l.s===n.id?'→ '+l.pred+' '+o.label:o.label+' '+l.pred+' →'}</a> <span class="tag">${solved(l).s.toFixed(2)}</span></div>`};
+ side.innerHTML=`<h2>${n.label}</h2><div style="color:var(--mute)">${n.sub}</div><div style="margin-top:6px"><span class="tag">${n.type}</span>${n.drug?`<span class="tag">${n.drug}</span>`:''}${(n.ids||[]).map(i=>`<span class="tag">${i}</span>`).join('')}</div>
+ ${n.examples?`<h3>Variants in this class</h3><div>${n.examples}</div>`:''}
+ ${inn.length?`<h3>Upstream</h3>${inn.map(li).join('')}`:''}${out.length?`<h3>Downstream</h3>${out.map(li).join('')}`:''}`;
+ side.querySelectorAll('[data-l]').forEach(a=>a.onclick=()=>showLink(KG.links.find(l=>l.id===a.dataset.l)));}
+function intro(){const all=KG.links.filter(l=>N[l.s].type!=='Intervention').map(solved);const avg=all.reduce((a,b)=>a+b.s,0)/all.length;
+ const weak=KG.links.filter(l=>N[l.s].type!=='Intervention').map(l=>[l,solved(l).s]).sort((a,b)=>a[1]-b[1]).slice(0,5);
+ side.innerHTML=`<h2>Chain status: solved</h2><div style="color:var(--mute)">${KG.chain.note}</div><h3>Mean solved score, disease chain</h3>${bar(avg)}<div>${avg.toFixed(2)} across ${all.length} links, ${KG.evidence.length} papers</div>
+ <h3>Weakest links</h3>${weak.map(([l,s])=>`<div class="mini"><a data-l="${l.id}">${N[l.s].label} → ${N[l.o].label}</a> <span class="tag">${s.toFixed(2)}</span></div>`).join('')}
+ <h3>How the score works</h3><div style="font-size:12px;color:var(--mute)">${KG.solved_rule} Evidence is at paper level, read from title and abstract.</div>`;
+ side.querySelectorAll('[data-l]').forEach(a=>a.onclick=()=>showLink(KG.links.find(l=>l.id===a.dataset.l)));}
+document.getElementById('legend').innerHTML=Object.entries({VariantClass:'Variant class',GeneProductState:'Protein state',MolecularProcess:'Molecular process',CellularPhenotype:'Tissue change',Phenotype:'Phenotype',Intervention:'Drug'}).map(([k,v])=>`<span><i class="sw" style="background:${css(C[k])}"></i>${v}</span>`).join('')+
+ `<span>Solved: <i class="sw" style="background:${css('--s1')}"></i>low <i class="sw" style="background:${css('--s2')}"></i>mid <i class="sw" style="background:${css('--s3')}"></i>high</span><span>dashed = contested</span><button id="rs">Overview</button>`;
+document.getElementById('rs').onclick=intro;
+draw();intro();matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+</script></body></html>

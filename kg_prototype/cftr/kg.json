@@ -1,0 +1,1931 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0009061",
+  "label": "Cystic fibrosis",
+  "inheritance": "AR",
+  "gene": "CFTR (HGNC:1884)"
+ },
+ "summary": "Many variants grouped into six mechanism classes that converge on one bottleneck (apical CFTR anion current). Modulators act at the class-specific step.",
+ "notes": "Design \"review\" (weight 0.3) is a local addition for review papers that classify variants; not in SCHEMA controlled values. Support left null: computed by the shared viewer. Interventions carry their own evidence list.",
+ "nodes": [
+  {
+   "id": "n_c1",
+   "kind": "variant",
+   "label": "Class I: no protein",
+   "sub": "nonsense, frameshift, canonical splice",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "variant_class": "Class I",
+   "examples": "G542X, W1282X, R553X, 621+1G>T"
+  },
+  {
+   "id": "n_c2",
+   "kind": "variant",
+   "label": "Class II: misfolded",
+   "sub": "trafficking defect",
+   "xref": [
+    "HGNC:1884",
+    "dbSNP:rs113993960"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "variant_class": "Class II",
+   "examples": "F508del (about 85% of patients carry one), N1303K, I507del"
+  },
+  {
+   "id": "n_c3",
+   "kind": "variant",
+   "label": "Class III: gating",
+   "sub": "channel at surface, will not open",
+   "xref": [
+    "HGNC:1884",
+    "dbSNP:rs75527207"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "variant_class": "Class III",
+   "examples": "G551D, S549N, G1244E, G178R"
+  },
+  {
+   "id": "n_c4",
+   "kind": "variant",
+   "label": "Class IV: conductance",
+   "sub": "open pore passes less anion",
+   "xref": [
+    "HGNC:1884",
+    "dbSNP:rs78655421"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "variant_class": "Class IV",
+   "examples": "R117H, R334W, R347P"
+  },
+  {
+   "id": "n_c5",
+   "kind": "variant",
+   "label": "Class V: too little",
+   "sub": "leaky splicing or promoter",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "variant_class": "Class V",
+   "examples": "3849+10kbC>T, 2789+5G>A, A455E, polyT 5T"
+  },
+  {
+   "id": "n_c6",
+   "kind": "variant",
+   "label": "Class VI: unstable",
+   "sub": "cleared fast from surface",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {},
+   "variant_class": "Class VI",
+   "examples": "C-terminal truncations (e.g. Q1412X); rescued F508del"
+  },
+  {
+   "id": "n_p1",
+   "kind": "protein",
+   "label": "No full-length CFTR",
+   "sub": "truncated mRNA decayed",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "lost"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_p2",
+   "kind": "protein",
+   "label": "CFTR stuck in ER, degraded",
+   "sub": "NBD1/MSD1 folding fails",
+   "xref": [
+    "HGNC:1884",
+    "GO:0036503"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "structure",
+    "change": "altered"
+   },
+   "context": {
+    "location": "GO:0005783 ER"
+   }
+  },
+  {
+   "id": "n_p3",
+   "kind": "protein",
+   "label": "CFTR at surface, gate shut",
+   "sub": "low open probability",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_p4",
+   "kind": "protein",
+   "label": "CFTR pore narrowed",
+   "sub": "low single-channel current",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_p5",
+   "kind": "protein",
+   "label": "Less normal CFTR made",
+   "sub": "some correct transcript",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_p6",
+   "kind": "protein",
+   "label": "CFTR short-lived at surface",
+   "sub": "fast endocytic removal",
+   "xref": [
+    "HGNC:1884"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "localization",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_m",
+   "kind": "process",
+   "label": "Low apical CFTR anion current",
+   "sub": "shared bottleneck of all six classes",
+   "xref": [
+    "GO:0005254"
+   ],
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "CL:0000066 epithelial cell",
+    "location": "apical membrane"
+   }
+  },
+  {
+   "id": "n_t1",
+   "kind": "process",
+   "label": "Chloride secretion lost",
+   "sub": "and sweat-duct Cl- reabsorption",
+   "xref": [
+    "GO:1902476"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_t2",
+   "kind": "process",
+   "label": "Bicarbonate secretion lost",
+   "sub": "HCO3- via CFTR",
+   "xref": [
+    "GO:0015701"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_t3",
+   "kind": "process",
+   "label": "Sodium absorption up (ENaC)",
+   "sub": "CFTR no longer restrains ENaC",
+   "xref": [
+    "GO:0035725"
+   ],
+   "scale": "cell",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_x1",
+   "kind": "tissue",
+   "label": "Airway surface acidified",
+   "sub": "antimicrobials work poorly",
+   "xref": [],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "UBERON:0001005 airway"
+   }
+  },
+  {
+   "id": "n_x2",
+   "kind": "tissue",
+   "label": "Mucus thick, fails to detach",
+   "sub": "mucins do not unfold",
+   "xref": [
+    "GO:0070254"
+   ],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "UBERON:0001005 airway; intestine"
+   }
+  },
+  {
+   "id": "n_x3",
+   "kind": "tissue",
+   "label": "Airway liquid depleted",
+   "sub": "periciliary layer collapses",
+   "xref": [],
+   "scale": "tissue",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "UBERON:0001005 airway"
+   }
+  },
+  {
+   "id": "n_x4",
+   "kind": "tissue",
+   "label": "Ducts plug in pancreas, gut, vas",
+   "sub": "protein-rich, acidic secretions",
+   "xref": [],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {
+    "tissue": "UBERON:0001264 pancreas; intestine; vas deferens"
+   }
+  },
+  {
+   "id": "n_x5",
+   "kind": "tissue",
+   "label": "Sweat duct keeps salt",
+   "sub": "Cl- not reabsorbed",
+   "xref": [],
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "UBERON:0001820 sweat gland"
+   }
+  },
+  {
+   "id": "n_h1",
+   "kind": "phenotype",
+   "label": "Chronic airway infection",
+   "sub": "Pseudomonas, bronchiectasis",
+   "xref": [
+    "HP:0002110"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "increased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_h2",
+   "kind": "phenotype",
+   "label": "Pancreatic insufficiency",
+   "sub": "also CF-related diabetes",
+   "xref": [
+    "HP:0001738"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_h3",
+   "kind": "phenotype",
+   "label": "Meconium ileus",
+   "sub": "neonatal bowel obstruction",
+   "xref": [
+    "HP:0004401"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "gained"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_h4",
+   "kind": "phenotype",
+   "label": "Male infertility (CBAVD)",
+   "sub": "absent vas deferens",
+   "xref": [
+    "HP:0012873"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "lost"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_h5",
+   "kind": "phenotype",
+   "label": "High sweat chloride",
+   "sub": "diagnostic test",
+   "xref": [
+    "HP:0012236"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {}
+  },
+  {
+   "id": "n_d",
+   "kind": "disease",
+   "label": "Cystic fibrosis",
+   "sub": "autosomal recessive, about 2,100 CFTR variants",
+   "xref": [
+    "MONDO:0009061"
+   ],
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "gained"
+   },
+   "context": {}
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "source": "n_c1",
+   "target": "n_p1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev4",
+    "ev5",
+    "ev27"
+   ],
+   "support": null
+  },
+  {
+   "id": "e2",
+   "source": "n_c2",
+   "target": "n_p2",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev2",
+    "ev3",
+    "ev40"
+   ],
+   "support": null
+  },
+  {
+   "id": "e3",
+   "source": "n_c3",
+   "target": "n_p3",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev4",
+    "ev29"
+   ],
+   "support": null
+  },
+  {
+   "id": "e4",
+   "source": "n_c4",
+   "target": "n_p4",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10"
+   ],
+   "support": null
+  },
+  {
+   "id": "e5",
+   "source": "n_c5",
+   "target": "n_p5",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev5",
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e6",
+   "source": "n_c6",
+   "target": "n_p6",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev11",
+    "ev12"
+   ],
+   "support": null
+  },
+  {
+   "id": "e7",
+   "source": "n_c2",
+   "target": "n_p3",
+   "sign": "+",
+   "relation": "also causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev13"
+   ],
+   "support": null
+  },
+  {
+   "id": "e8",
+   "source": "n_c2",
+   "target": "n_p6",
+   "sign": "+",
+   "relation": "also causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev12"
+   ],
+   "support": null
+  },
+  {
+   "id": "e9",
+   "source": "n_p1",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev8",
+    "ev9"
+   ],
+   "support": null
+  },
+  {
+   "id": "e10",
+   "source": "n_p2",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev3",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e11",
+   "source": "n_p3",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev29",
+    "ev31"
+   ],
+   "support": null
+  },
+  {
+   "id": "e12",
+   "source": "n_p4",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev10",
+    "ev32"
+   ],
+   "support": null
+  },
+  {
+   "id": "e13",
+   "source": "n_p5",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev36"
+   ],
+   "support": null
+  },
+  {
+   "id": "e14",
+   "source": "n_p6",
+   "target": "n_m",
+   "sign": "+",
+   "relation": "lowers",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev11"
+   ],
+   "support": null
+  },
+  {
+   "id": "e15",
+   "source": "n_m",
+   "target": "n_t1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev6",
+    "ev7",
+    "ev8"
+   ],
+   "support": null
+  },
+  {
+   "id": "e16",
+   "source": "n_m",
+   "target": "n_t2",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev15",
+    "ev16"
+   ],
+   "support": null
+  },
+  {
+   "id": "e17",
+   "source": "n_m",
+   "target": "n_t3",
+   "sign": "+",
+   "relation": "raises",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "contested",
+   "evidence": [
+    "ev20"
+   ],
+   "support": null
+  },
+  {
+   "id": "e18",
+   "source": "n_t2",
+   "target": "n_x1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev17",
+    "ev18"
+   ],
+   "support": null
+  },
+  {
+   "id": "e19",
+   "source": "n_t2",
+   "target": "n_x2",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev16",
+    "ev24"
+   ],
+   "support": null
+  },
+  {
+   "id": "e20",
+   "source": "n_t1",
+   "target": "n_x2",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev24"
+   ],
+   "support": null
+  },
+  {
+   "id": "e21",
+   "source": "n_t1",
+   "target": "n_x3",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "contested",
+   "evidence": [
+    "ev19",
+    "ev46"
+   ],
+   "support": null
+  },
+  {
+   "id": "e22",
+   "source": "n_t3",
+   "target": "n_x3",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "contested",
+   "evidence": [
+    "ev21",
+    "ev46"
+   ],
+   "support": null
+  },
+  {
+   "id": "e23",
+   "source": "n_t1",
+   "target": "n_x4",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev22",
+    "ev25"
+   ],
+   "support": null
+  },
+  {
+   "id": "e24",
+   "source": "n_t2",
+   "target": "n_x4",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev15",
+    "ev25"
+   ],
+   "support": null
+  },
+  {
+   "id": "e25",
+   "source": "n_t1",
+   "target": "n_x5",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev7"
+   ],
+   "support": null
+  },
+  {
+   "id": "e26",
+   "source": "n_x1",
+   "target": "n_h1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev17",
+    "ev23"
+   ],
+   "support": null
+  },
+  {
+   "id": "e27",
+   "source": "n_x2",
+   "target": "n_h1",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev24",
+    "ev23"
+   ],
+   "support": null
+  },
+  {
+   "id": "e28",
+   "source": "n_x3",
+   "target": "n_h1",
+   "sign": "+",
+   "relation": "contributes to",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "contested",
+   "evidence": [
+    "ev19",
+    "ev21",
+    "ev46"
+   ],
+   "support": null
+  },
+  {
+   "id": "e29",
+   "source": "n_x4",
+   "target": "n_h2",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev22",
+    "ev26",
+    "ev25"
+   ],
+   "support": null
+  },
+  {
+   "id": "e30",
+   "source": "n_x4",
+   "target": "n_h3",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev22"
+   ],
+   "support": null
+  },
+  {
+   "id": "e31",
+   "source": "n_x4",
+   "target": "n_h4",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e32",
+   "source": "n_x5",
+   "target": "n_h5",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev7",
+    "ev31"
+   ],
+   "support": null
+  },
+  {
+   "id": "e33",
+   "source": "n_h1",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev31"
+   ],
+   "support": null
+  },
+  {
+   "id": "e34",
+   "source": "n_h2",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev26"
+   ],
+   "support": null
+  },
+  {
+   "id": "e35",
+   "source": "n_h3",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev22"
+   ],
+   "support": null
+  },
+  {
+   "id": "e36",
+   "source": "n_h4",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev14"
+   ],
+   "support": null
+  },
+  {
+   "id": "e37",
+   "source": "n_h5",
+   "target": "n_d",
+   "sign": "+",
+   "relation": "part of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev7"
+   ],
+   "support": null
+  }
+ ],
+ "interventions": [
+  {
+   "id": "t_rt",
+   "label": "Read-through (ataluren, gentamicin)",
+   "sub": "ribosome skips the stop codon",
+   "modality": "small_molecule_activator",
+   "acts_on": "n_p1",
+   "sign": "-",
+   "status": "contested",
+   "approval_ref": "ataluren not approved for CF",
+   "evidence": [
+    "ev27",
+    "ev28"
+   ],
+   "support": null
+  },
+  {
+   "id": "t_cor",
+   "label": "Correctors: lumacaftor, tezacaftor",
+   "sub": "type I, stabilise MSD1",
+   "modality": "corrector_potentiator",
+   "acts_on": "n_p2",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2015 (lumacaftor-ivacaftor), 2018 (tezacaftor-ivacaftor)",
+   "evidence": [
+    "ev33",
+    "ev40",
+    "ev34",
+    "ev35",
+    "ev45"
+   ],
+   "support": null
+  },
+  {
+   "id": "t_elx",
+   "label": "Elexacaftor (with tez + iva = Trikafta)",
+   "sub": "type III corrector + potentiator",
+   "modality": "corrector_potentiator",
+   "acts_on": "n_p2",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2019 (Trikafta)",
+   "evidence": [
+    "ev37",
+    "ev38",
+    "ev39",
+    "ev41"
+   ],
+   "support": null
+  },
+  {
+   "id": "t_iva_1",
+   "label": "Ivacaftor (Kalydeco)",
+   "sub": "potentiator, holds gate open",
+   "modality": "corrector_potentiator",
+   "acts_on": "n_p3",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2012 (Kalydeco)",
+   "evidence": [
+    "ev29",
+    "ev30",
+    "ev31"
+   ],
+   "support": null
+  },
+  {
+   "id": "t_iva_2",
+   "label": "Ivacaftor (Kalydeco)",
+   "sub": "potentiator, holds gate open",
+   "modality": "corrector_potentiator",
+   "acts_on": "n_p4",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2012 (Kalydeco)",
+   "evidence": [
+    "ev32",
+    "ev36"
+   ],
+   "support": null
+  },
+  {
+   "id": "t_iva_3",
+   "label": "Ivacaftor (Kalydeco)",
+   "sub": "potentiator, holds gate open",
+   "modality": "corrector_potentiator",
+   "acts_on": "n_p5",
+   "sign": "-",
+   "status": "approved",
+   "approval_ref": "FDA 2012 (Kalydeco)",
+   "evidence": [
+    "ev36"
+   ],
+   "support": null
+  },
+  {
+   "id": "t_gt",
+   "label": "CFTR gene transfer",
+   "sub": "adds a normal copy",
+   "modality": "gene_addition",
+   "acts_on": "n_m",
+   "sign": "-",
+   "status": "trial",
+   "approval_ref": "phase 2b only",
+   "evidence": [
+    "ev8",
+    "ev9",
+    "ev44"
+   ],
+   "support": null
+  }
+ ],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "2475911",
+   "cite": "Riordan et al. 1989, Science",
+   "title": "Identification of the cystic fibrosis gene: cloning and characterization of complementary DNA.",
+   "design": "human_genetics",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "cDNA cloning from sweat gland and airway"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Cloned the CF gene; its product, CFTR, is a membrane protein with two nucleotide-binding domains and a regulatory domain.",
+   "source_text": "abstract",
+   "quote": "A deletion of three base pairs that results in the omission of a phenylalanine residue at the center of the first predicted nucleotide-binding domain was detected in CF patients.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev2",
+   "pmid": "2570460",
+   "cite": "Kerem et al. 1989, Science",
+   "title": "Identification of the cystic fibrosis gene: genetic analysis.",
+   "design": "human_genetics",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "Haplotype analysis of CF chromosomes"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "A 3-bp deletion removing Phe508 (F508del) is on about 70% of CF chromosomes and on none of the normal ones.",
+   "source_text": "abstract",
+   "quote": "Approximately 70 percent of the mutations in cystic fibrosis patients correspond to a specific deletion of three base pairs, which results in the loss of a phenylalanine residue at amino acid position 508 of the putative product of the cystic fibrosis gene.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev3",
+   "pmid": "1699669",
+   "cite": "Cheng et al. 1990, Cell",
+   "title": "Defective intracellular transport and processing of CFTR is the molecular basis of most cystic fibrosis.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Heterologous expression of mutant CFTR"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "F508del and several other mutants never mature past the ER (no complex glycosylation): defective processing is the basis of most CF.",
+   "source_text": "abstract",
+   "quote": "Examination of the various mutant proteins in COS-7 cells indicated that mature, fully glycosylated CFTR was absent from cells containing delta F508, delta 1507, K464M, F508R, and S5491 cDNA plasmids.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev4",
+   "pmid": "7686820",
+   "cite": "Welsh and Smith 1993, Cell",
+   "title": "Molecular mechanisms of CFTR chloride channel dysfunction in cystic fibrosis.",
+   "design": "review",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Review of mutant channel studies"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Groups CFTR mutations into classes by how they fail: no protein (I), misprocessing (II), defective regulation/gating (III), reduced conductance (IV).",
+   "source_text": "title",
+   "quote": "Molecular mechanisms of CFTR chloride channel dysfunction in cystic fibrosis.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev5",
+   "pmid": "26823392",
+   "cite": "Veit et al. 2016, Mol Biol Cell",
+   "title": "From CFTR biology toward combinatorial pharmacotherapy: expanded classification of cystic fibrosis mutations.",
+   "design": "review",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Review and reclassification"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Expands the classes to include reduced synthesis (V) and peripheral instability (VI), and notes many alleles (F508del included) fall in several classes at once.",
+   "source_text": "title",
+   "quote": "From CFTR biology toward combinatorial pharmacotherapy: expanded classification of cystic fibrosis mutations.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev6",
+   "pmid": "1712984",
+   "cite": "Anderson et al. 1991, Science",
+   "title": "Demonstration that CFTR is a chloride channel by alteration of its anion selectivity.",
+   "design": "cell_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Site-directed mutants in transfected cells"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Mutating charged residues in the membrane spans changes anion selectivity: CFTR itself is the chloride channel.",
+   "source_text": "abstract",
+   "quote": "The sequence of anion selectivity of cAMP-regulated channels in cells containing either endogenous or recombinant CFTR was bromide greater than chloride greater than iodide greater than fluoride.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev7",
+   "pmid": "6823316",
+   "cite": "Quinton 1983, Nature",
+   "title": "Chloride impermeability in cystic fibrosis.",
+   "design": "patient_observation",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "Microperfused sweat ducts from patients"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "CF sweat ducts are impermeable to chloride, explaining salty sweat.",
+   "source_text": "abstract",
+   "quote": "We have microperfused isolated sweat ducts from control subjects and cystic fibrosis patients, and report here results which suggest that abnormally low Cl- permeability in cystic fibrosis leads to poor reabsorption of NaCl in the sweat duct, and hence to a high concentration of NaCl in the sweat.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev8",
+   "pmid": "1699126",
+   "cite": "Rich et al. 1990, Nature",
+   "title": "Expression of cystic fibrosis transmembrane conductance regulator corrects defective chloride channel regulation in cystic fibrosis airway epithelial cells.",
+   "design": "rescue",
+   "perturbation": "CFTR cDNA added",
+   "system": {
+    "species": "human",
+    "model": "CF airway epithelial cells, CFTR cDNA"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Expressing normal CFTR restores cAMP-activated chloride current in CF airway cells.",
+   "source_text": "abstract",
+   "quote": "Expression of CFTR, but not of a mutant form of CFTR (delta F508), corrected the Cl- channel defect.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev9",
+   "pmid": "1698126",
+   "cite": "Drumm et al. 1990, Cell",
+   "title": "Correction of the cystic fibrosis defect in vitro by retrovirus-mediated gene transfer.",
+   "design": "rescue",
+   "perturbation": "CFTR retroviral gene transfer",
+   "system": {
+    "species": "human",
+    "model": "CF pancreatic cells, retroviral CFTR"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Retroviral gene transfer of CFTR corrects the cAMP-regulated chloride defect.",
+   "source_text": "abstract",
+   "quote": "Our findings indicate that expression of the normal CFTR gene confers cAMP-dependent Cl channel regulation on CF epithelial cells.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev10",
+   "pmid": "7680769",
+   "cite": "Sheppard et al. 1993, Nature",
+   "title": "Mutations in CFTR associated with mild-disease-form Cl- channels with altered pore properties.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Single-channel recording of mild-disease mutants"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "R117H, R334W and R347P channels reach the membrane but conduct less chloride: altered pore properties, milder disease.",
+   "source_text": "abstract",
+   "quote": "Patch-clamp analysis revealed that all three mutants had reduced single-channel conductances.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev11",
+   "pmid": "10419506",
+   "cite": "Haardt et al. 1999, J Biol Chem",
+   "title": "C-terminal truncations destabilize the cystic fibrosis transmembrane conductance regulator without impairing its biogenesis. A novel class of mutation.",
+   "design": "cell_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "C-terminal truncation mutants"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Truncations reach the surface and function but are removed from it much faster: unstable at the membrane (class VI).",
+   "source_text": "abstract",
+   "quote": "These experiments suggest that the C terminus has a central role in maintaining the metabolic stability of the complex-glycosylated CFTR following its exit from the ER and provide a plausible explanation for the severe phenotype of CF patients harboring C-terminal truncations.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev12",
+   "pmid": "7691813",
+   "cite": "Lukacs et al. 1993, J Biol Chem",
+   "title": "The delta F508 mutation decreases the stability of cystic fibrosis transmembrane conductance regulator in the plasma membrane. Determination of functional half-lives on transfected cells.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Rescued F508del at the plasma membrane"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Even when rescued to the surface, F508del CFTR is less stable than wild type.",
+   "source_text": "abstract",
+   "quote": "By studying the time dependence of the disappearance of the Cl- conductance, the functional half-life of the mutant protein at the plasma membrane was determined to be < 4 h, which is considerably shorter than the half-life of wild-type CFTR (> 24 h).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev13",
+   "pmid": "1722027",
+   "cite": "Dalemans et al. 1991, Nature",
+   "title": "Altered chloride ion channel kinetics associated with the delta F508 cystic fibrosis mutation.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Single channels of F508del CFTR"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "F508del channels that reach the membrane open less often: F508del also has a gating defect.",
+   "source_text": "abstract",
+   "quote": "Although far less delta F508 CFTR reached the plasma membrane than normal CFTR, sufficient delta F508 CFTR was expressed at the plasma membrane to permit functional analysis. delta F508 CFTR expression induced a reduced activity of the cAMP-activated Cl- channel, with conductance, anion selectivity and open-time kinetics similar to those of CFTR, but with much greater closed times, resulting in a large decrease of open probability.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev14",
+   "pmid": "7739684",
+   "cite": "Chillon et al. 1995, NEJM",
+   "title": "Mutations in the cystic fibrosis gene in patients with congenital absence of the vas deferens.",
+   "design": "human_genetics",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Men with congenital absence of the vas deferens"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Most carry CFTR mutations, often a severe allele with the 5T splicing variant that lowers normal CFTR mRNA.",
+   "source_text": "abstract",
+   "quote": "Congenital bilateral absence of the vas deferens (CBAVD) is a form of male infertility in which mutations in the cystic fibrosis transmembrane conductance regulator (CFTR) gene have been identified.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev15",
+   "pmid": "11242048",
+   "cite": "Choi et al. 2001, Nature",
+   "title": "Aberrant CFTR-dependent HCO3- transport in mutations associated with cystic fibrosis.",
+   "design": "cell_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Mutant CFTR in cells, pancreatic genotype"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Mutations seen in pancreatic insufficiency lose CFTR-dependent HCO3- transport; some keep Cl- transport. Bicarbonate loss tracks pancreatic disease. (PMID to re-check)",
+   "source_text": "abstract",
+   "quote": "Here we show that mutants reported to be associated with CF with pancreatic insufficiency do not support HCO3- transport, and those associated with pancreatic sufficiency show reduced HCO3- transport.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev16",
+   "pmid": "19726884",
+   "cite": "Garcia, Yang and Quinton 2009, J Clin Invest",
+   "title": "Normal mouse intestinal mucus release requires cystic fibrosis transmembrane regulator-dependent bicarbonate secretion.",
+   "design": "rescue",
+   "perturbation": "bicarbonate added",
+   "system": {
+    "species": "mouse",
+    "model": "CF mouse intestine"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Mucus released from CF intestine stays aggregated; adding bicarbonate restores normal mucus release.",
+   "source_text": "abstract",
+   "quote": "These data suggest that normal mucus release requires concurrent HCO3- secretion and that the characteristically aggregated mucus observed in mucin-secreting organs in individuals with CF may be a consequence of defective HCO3- transport.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev17",
+   "pmid": "22763554",
+   "cite": "Pezzulo et al. 2012, Nature",
+   "title": "Reduced airway surface pH impairs bacterial killing in the porcine cystic fibrosis lung.",
+   "design": "rescue",
+   "perturbation": "airway pH raised",
+   "system": {
+    "species": "pig",
+    "model": "Newborn CF pigs"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "CF airway surface liquid is more acidic and kills bacteria poorly; raising pH restores killing.",
+   "source_text": "abstract",
+   "quote": "We found that the ASL pH was more acidic in CF pigs, and reducing pH inhibited the antimicrobial activity of ASL.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev18",
+   "pmid": "26823428",
+   "cite": "Shah et al. 2016, Science",
+   "title": "Airway acidification initiates host defense abnormalities in cystic fibrosis mice.",
+   "design": "model_genetic",
+   "perturbation": "ATP12A added",
+   "system": {
+    "species": "mouse",
+    "model": "CF mice expressing ATP12A"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "CF mice lack the airway acid pump ATP12A; adding it acidifies airways and creates CF-like host-defense defects.",
+   "source_text": "abstract",
+   "quote": "In humans and pigs lacking CFTR, unchecked H(+) secretion by the nongastric H(+)/K(+) adenosine triphosphatase (ATP12A) acidified airway surface liquid, which impaired airway host defenses.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev19",
+   "pmid": "9875854",
+   "cite": "Matsui et al. 1998, Cell",
+   "title": "Evidence for periciliary liquid layer depletion, not abnormal ion composition, in the pathogenesis of cystic fibrosis airways disease.",
+   "design": "patient_observation",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "Cultured CF airway epithelia"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Periciliary liquid is depleted in CF cultures (not abnormal salt content), stopping mucus transport. The depletion hypothesis is contested by CF pig data (E46).",
+   "source_text": "abstract",
+   "quote": "In contrast, CF airway epithelia exhibited abnormally high rates of airway surface liquid absorption, which depleted the periciliary liquid layer and abolished mucus transport.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev20",
+   "pmid": "7543698",
+   "cite": "Stutts et al. 1995, Science",
+   "title": "CFTR as a cAMP-dependent regulator of sodium channels.",
+   "design": "cell_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Cells expressing ENaC with or without CFTR"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "CFTR inhibits ENaC when activated by cAMP; without CFTR sodium absorption rises.",
+   "source_text": "abstract",
+   "quote": "Expression of complementary DNAs for rat epithelial Na+ channel (rENaC) alone in Madin Darby canine kidney (MDCK) epithelial cells generated large amiloride-sensitive sodium currents that were stimulated by cAMP, whereas coexpression of human CFTR with rENaC generated smaller basal sodium currents that were inhibited by cAMP.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev21",
+   "pmid": "15077107",
+   "cite": "Mall et al. 2004, Nat Med",
+   "title": "Increased airway epithelial Na+ absorption produces cystic fibrosis-like lung disease in mice.",
+   "design": "model_genetic",
+   "perturbation": "beta-ENaC overexpressed",
+   "system": {
+    "species": "mouse",
+    "model": "Mice overexpressing beta-ENaC in airways"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Raised sodium absorption alone depletes airway liquid and produces CF-like mucus plugging and inflammation.",
+   "source_text": "abstract",
+   "quote": "Here we show that increased airway Na(+) absorption in vivo caused airway surface liquid (ASL) volume depletion, increased mucus concentration, delayed mucus transport and mucus adhesion to airway surfaces.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev22",
+   "pmid": "18818360",
+   "cite": "Rogers et al. 2008, Science",
+   "title": "Disruption of the CFTR gene produces a model of cystic fibrosis in newborn pigs.",
+   "design": "model_genetic",
+   "perturbation": "CFTR knockout",
+   "system": {
+    "species": "pig",
+    "model": "CFTR-null pigs"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "CF pigs have meconium ileus (100%), pancreatic destruction and other features of human CF at birth.",
+   "source_text": "abstract",
+   "quote": "Newborn pigs lacking CFTR exhibited defective chloride transport and developed meconium ileus, exocrine pancreatic destruction, and focal biliary cirrhosis, replicating abnormalities seen in newborn humans with CF.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev23",
+   "pmid": "20427821",
+   "cite": "Stoltz et al. 2010, Sci Transl Med",
+   "title": "Cystic fibrosis pigs develop lung disease and exhibit defective bacterial eradication at birth.",
+   "design": "model_genetic",
+   "perturbation": "CFTR knockout",
+   "system": {
+    "species": "pig",
+    "model": "CF pigs from birth"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Lungs are uninflamed at birth but fail to clear bacteria, and develop CF lung disease over months.",
+   "source_text": "abstract",
+   "quote": "Their lungs contained multiple bacterial species, suggesting that the lungs of CF pigs have a host defense defect against a wide spectrum of bacteria.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev24",
+   "pmid": "25124441",
+   "cite": "Hoegger et al. 2014, Science",
+   "title": "Impaired mucus detachment disrupts mucociliary transport in a piglet model of cystic fibrosis.",
+   "design": "model_genetic",
+   "perturbation": "CFTR knockout",
+   "system": {
+    "species": "pig",
+    "model": "CF piglet airways"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Mucus strands stay anchored to submucosal gland ducts and fail to detach, impairing mucociliary transport.",
+   "source_text": "abstract",
+   "quote": "Impaired MCT was not due to periciliary liquid depletion; rather, CF submucosal glands secreted mucus strands that remained tethered to gland ducts.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev25",
+   "pmid": "1376016",
+   "cite": "Kristidis et al. 1992, Am J Hum Genet",
+   "title": "Genetic determination of exocrine pancreatic function in cystic fibrosis.",
+   "design": "human_genetics",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "Genotyped patients, pancreatic status"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Pancreatic function is set by the milder of the two alleles: one mild (class IV/V-type) allele preserves pancreatic sufficiency.",
+   "source_text": "abstract",
+   "quote": "This result is thus consistent with the hypothesis that PI and PS in CF are predisposed by the genotype at the CFTR locus; the PS phenotype occurs in patients who have one or two mild CFTR mutations, such as R117H, R334W, R347P, A455E, and P574H, whereas the PI phenotype occurs in patients with two severe alleles, such as delta F508, delta I507, Q493X, G542X, R553X, W1282X, 621 + 1G----T, 1717-1G----A, 556delA, 3659delC, I148T, G480C, V520F, G551D, and R560T.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev26",
+   "pmid": "2233932",
+   "cite": "Kerem et al. 1990, NEJM",
+   "title": "The relation between genotype and phenotype in cystic fibrosis--analysis of the most common mutation (delta F508).",
+   "design": "human_genetics",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "Patients by F508del status"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "F508del homozygotes are nearly all pancreatic insufficient and diagnosed earlier than other genotypes.",
+   "source_text": "abstract",
+   "quote": "The patients who were homozygous for the mutation had received a diagnosis of cystic fibrosis at an earlier age and had a greater frequency of pancreatic insufficiency; pancreatic insufficiency was present in 99 percent of the homozygous patients, but in 72 percent of the heterozygous patients and only 36 percent of the patients with other genotypes.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev27",
+   "pmid": "14534336",
+   "cite": "Wilschanski et al. 2003, NEJM",
+   "title": "Gentamicin-induced correction of CFTR function in patients with cystic fibrosis and CFTR stop mutations.",
+   "design": "clinical_trial",
+   "perturbation": "gentamicin",
+   "system": {
+    "species": "human",
+    "model": "Patients with stop mutations, topical gentamicin"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Gentamicin read through stop codons and partly restored CFTR chloride transport in nasal epithelium.",
+   "source_text": "abstract",
+   "quote": "In patients with cystic fibrosis who have premature stop codons, gentamicin can cause translational \"read through,\" resulting in the expression of full-length CFTR protein at the apical cell membrane, and thus can correct the typical electrophysiological abnormalities caused by CFTR dysfunction.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev28",
+   "pmid": "24836205",
+   "cite": "Kerem et al. 2014, Lancet Respir Med",
+   "title": "Ataluren for the treatment of nonsense-mutation cystic fibrosis: a randomised, double-blind, placebo-controlled phase 3 trial.",
+   "design": "clinical_trial",
+   "perturbation": "ataluren",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, ataluren in nonsense-mutation CF"
+   },
+   "readout": "",
+   "agrees": false,
+   "summary": "Ataluren did not significantly improve FEV1 overall; a later trial also failed and development stopped.",
+   "source_text": "abstract",
+   "quote": "Relative change from baseline in percent-predicted FEV1 did not differ significantly between ataluren and placebo at week 48 (-2.5% vs -5.5%; difference 3.0% [95% CI -0.8 to 6.3]; p=0.12).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev29",
+   "pmid": "19846789",
+   "cite": "Van Goor et al. 2009, PNAS",
+   "title": "Rescue of CF airway epithelial cell function in vitro by a CFTR potentiator, VX-770.",
+   "design": "pharmacological",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Primary CF airway epithelia"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Ivacaftor (VX-770) raises channel open probability of G551D and F508del CFTR and restores fluid transport.",
+   "source_text": "abstract",
+   "quote": "In recombinant cells VX-770 increased CFTR channel open probability (P(o)) in both the F508del processing mutation and the G551D gating mutation.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev30",
+   "pmid": "21083385",
+   "cite": "Accurso et al. 2010, NEJM",
+   "title": "Effect of VX-770 in persons with cystic fibrosis and the G551D-CFTR mutation.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 2, G551D patients"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Ivacaftor lowered sweat chloride and raised nasal potential difference and FEV1.",
+   "source_text": "abstract",
+   "quote": "At day 28, in the group of subjects who received 150 mg of VX-770, the median change in the nasal potential difference (in response to the administration of a chloride-free isoproterenol solution) from baseline was -3.5 mV (range, -8.3 to 0.5; P=0.02 for the within-subject comparison, P=0.13 vs. placebo), and the median change in the level of sweat chloride was -59.5 mmol per liter (range, -66.0 to -19.0; P=0.008 within-subject, P=0.02 vs. placebo).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev31",
+   "pmid": "22047557",
+   "cite": "Ramsey et al. 2011, NEJM",
+   "title": "A CFTR potentiator in patients with cystic fibrosis and the G551D mutation.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, G551D patients"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Ivacaftor improved FEV1 by about 10 points, cut exacerbations, lowered sweat chloride to near the diagnostic threshold.",
+   "source_text": "abstract",
+   "quote": "The change from baseline through week 24 in the percent of predicted FEV(1) was greater by 10.6 percentage points in the ivacaftor group than in the placebo group (P<0.001).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev32",
+   "pmid": "26070913",
+   "cite": "Moss et al. 2015, Lancet Respir Med",
+   "title": "Efficacy and safety of ivacaftor in patients with cystic fibrosis who have an Arg117His-CFTR mutation: a double-blind, randomised controlled trial.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, R117H patients"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Ivacaftor lowered sweat chloride in R117H (class IV) patients; FEV1 benefit only in adults.",
+   "source_text": "abstract",
+   "quote": "Ivacaftor treatment resulted in significant treatment differences in sweat chloride (-24\u00b70 mmol/L, 95% CI -28\u00b701 to -19\u00b793; p<0\u00b70001) and CFQ-R respiratory domain (8\u00b74, 2\u00b717 to 14\u00b761; p=0\u00b7009).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev33",
+   "pmid": "21976485",
+   "cite": "Van Goor et al. 2011, PNAS",
+   "title": "Correction of the F508del-CFTR protein processing defect in vitro by the investigational drug VX-809.",
+   "design": "pharmacological",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "CF bronchial epithelia"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Lumacaftor (VX-809) raises mature F508del CFTR and chloride transport, more with ivacaftor added.",
+   "source_text": "abstract",
+   "quote": "In cultured human bronchial epithelial cells isolated from patients with CF homozygous for F508del, VX-809 improved F508del-CFTR processing in the endoplasmic reticulum and enhanced chloride secretion to approximately 14% of non-CF human bronchial epithelial cells (EC(50), 81 \u00b1 19 nM), a level associated with mild CF in patients with less disruptive CFTR mutations.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev34",
+   "pmid": "25981758",
+   "cite": "Wainwright et al. 2015, NEJM",
+   "title": "Lumacaftor-Ivacaftor in Patients with Cystic Fibrosis Homozygous for Phe508del CFTR.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, F508del homozygotes"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Lumacaftor-ivacaftor gave modest FEV1 gains (about 3 points) and fewer exacerbations.",
+   "source_text": "abstract",
+   "quote": "In both studies, there were significant improvements in the primary end point in both lumacaftor-ivacaftor dose groups; the difference between active treatment and placebo with respect to the mean absolute improvement in the percentage of predicted FEV1 ranged from 2.6 to 4.0 percentage points (P<0.001), which corresponded to a mean relative treatment difference of 4.3 to 6.7% (P<0.001).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev35",
+   "pmid": "29099344",
+   "cite": "Taylor-Cousar et al. 2017, NEJM",
+   "title": "Tezacaftor-Ivacaftor in Patients with Cystic Fibrosis Homozygous for Phe508del.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, F508del homozygotes"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Tezacaftor-ivacaftor improved FEV1 by about 4 points with fewer side effects than lumacaftor.",
+   "source_text": "abstract",
+   "quote": "The effects on the absolute and relative changes in the percentage of the predicted FEV1 in favor of tezacaftor-ivacaftor over placebo were 4.0 percentage points and 6.8%, respectively (P<0.001 for both comparisons).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev36",
+   "pmid": "29099333",
+   "cite": "Rowe et al. 2017, NEJM",
+   "title": "Tezacaftor-Ivacaftor in Residual-Function Heterozygotes with Cystic Fibrosis.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, residual-function heterozygotes"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Tezacaftor-ivacaftor and ivacaftor alone improved FEV1 in patients with one residual-function (class IV/V-type) allele.",
+   "source_text": "abstract",
+   "quote": "The least-squares mean difference versus placebo with respect to the absolute change in the percentage of predicted FEV1 was 6.8 percentage points for tezacaftor-ivacaftor and 4.7 percentage points for ivacaftor alone (P<0.001 for both comparisons).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev37",
+   "pmid": "30334692",
+   "cite": "Keating et al. 2018, NEJM",
+   "title": "VX-445-Tezacaftor-Ivacaftor in Patients with Cystic Fibrosis and One or Two Phe508del Alleles.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 2, elexacaftor triple"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Adding elexacaftor (VX-445) to tezacaftor-ivacaftor raised FEV1 by up to about 14 points even with one F508del allele.",
+   "source_text": "abstract",
+   "quote": "In patients in the Phe508del-Phe508del group, who were already receiving tezacaftor-ivacaftor, the addition of VX-445 resulted in an 11.0-point increase in the percentage of predicted FEV1 (P<0.001).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev38",
+   "pmid": "31697873",
+   "cite": "Middleton et al. 2019, NEJM",
+   "title": "Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, F508del/minimal function"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Elexacaftor-tezacaftor-ivacaftor improved FEV1 by 14 points, cut sweat chloride by 42 mmol/L and exacerbations by 63%.",
+   "source_text": "abstract",
+   "quote": "Elexacaftor-tezacaftor-ivacaftor, relative to placebo, resulted in a percentage of predicted FEV1 that was 13.8 points higher at 4 weeks and 14.3 points higher through 24 weeks, a rate of pulmonary exacerbations that was 63% lower, a respiratory domain score on the Cystic Fibrosis Questionnaire-Revised (range, 0 to 100, with higher scores indicating a higher patient-reported quality of life with regard to respiratory symptoms; minimum clinically important difference, 4 points) that was 20.2 points higher, and a sweat chloride concentration that was 41.8 mmol per liter lower (P<0.001 for all comparisons).",
+   "figure_panel": null
+  },
+  {
+   "id": "ev39",
+   "pmid": "31679946",
+   "cite": "Heijerman et al. 2019, Lancet",
+   "title": "Efficacy and safety of the elexacaftor plus tezacaftor plus ivacaftor combination regimen in people with cystic fibrosis homozygous for the F508del mutation: a double-blind, randomised, phase 3 trial.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 3, F508del homozygotes"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Triple combination beat tezacaftor-ivacaftor by 10 FEV1 points and 45 mmol/L sweat chloride.",
+   "source_text": "abstract",
+   "quote": "The elexacaftor plus tezacaftor plus ivacaftor group had improvements in the primary outcome of ppFEV1 (least squares mean [LSM] treatment difference of 10\u00b70 percentage points [95% CI 7\u00b74 to 12\u00b76], p<0\u00b70001) and the key secondary outcomes of sweat chloride concentration (LSM treatment difference -45\u00b71 mmol/L [95% CI -50\u00b71 to -40\u00b71], p<0\u00b70001), and CFQ-R RD score (LSM treatment difference 17\u00b74 points [95% CI 11\u00b78 to 23\u00b70], p<0\u00b70001) compared with the tezacaftor plus ivacaftor group.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev40",
+   "pmid": "34995514",
+   "cite": "Fiedorczuk and Chen 2022, Cell",
+   "title": "Mechanism of CFTR correction by type I folding correctors.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Cryo-EM of F508del CFTR with correctors"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Lumacaftor and tezacaftor bind the same pocket in the first membrane domain and stabilise it early in folding (type I correctors).",
+   "source_text": "abstract",
+   "quote": "These results support a mechanism in which the correctors stabilize TMD1 at an early stage of biogenesis, prevent its premature degradation, and thereby allosterically rescuing many disease-causing mutations.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev41",
+   "pmid": "36264792",
+   "cite": "Fiedorczuk and Chen 2022, Science",
+   "title": "Molecular structures reveal synergistic rescue of \u0394508 CFTR by Trikafta modulators.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Cryo-EM of F508del CFTR with Trikafta"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Elexacaftor binds a distinct site and the three drugs act at three sites, explaining their synergy.",
+   "source_text": "abstract",
+   "quote": "These data illustrate how the different modulators in Trikafta synergistically rescue \u0394508 CFTR structure and function.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev42",
+   "pmid": "28340353",
+   "cite": "Liu et al. 2017, Cell",
+   "title": "Molecular Structure of the Human CFTR Ion Channel.",
+   "design": "biochemical",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Cryo-EM of human CFTR"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Structure of human CFTR maps disease mutations onto domain interfaces and the gate.",
+   "source_text": "abstract",
+   "quote": "The human CFTR structure reveals a previously unresolved helix belonging to the R domain docked inside the intracellular vestibule, precluding channel opening.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev43",
+   "pmid": "23727931",
+   "cite": "Dekkers et al. 2013, Nat Med",
+   "title": "A functional CFTR assay using primary cystic fibrosis intestinal organoids.",
+   "design": "pharmacological",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Patient rectal organoids"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Forskolin-induced swelling measures CFTR function per patient and predicts modulator response.",
+   "source_text": "abstract",
+   "quote": "Forskolin induces rapid swelling of organoids derived from healthy controls or wild-type mice, but this effect is strongly reduced in organoids of subjects with cystic fibrosis or in mice carrying the Cftr F508del mutation and is absent in Cftr-deficient organoids.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev44",
+   "pmid": "26149841",
+   "cite": "Alton et al. 2015, Lancet Respir Med",
+   "title": "Repeated nebulisation of non-viral CFTR gene therapy in patients with cystic fibrosis: a randomised, double-blind, placebo-controlled, phase 2b trial.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 2b nebulised non-viral CFTR gene therapy"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Monthly CFTR gene therapy gave a small, significant stabilisation of FEV1 versus placebo; not clinically adopted.",
+   "source_text": "abstract",
+   "quote": "Monthly application of the pGM169/GL67A gene therapy formulation was associated with a significant, albeit modest, benefit in FEV1 compared with placebo at 1 year, indicating a stabilisation of lung function in the treatment group.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev45",
+   "pmid": "24973281",
+   "cite": "Boyle et al. 2014, Lancet Respir Med",
+   "title": "A CFTR corrector (lumacaftor) and a CFTR potentiator (ivacaftor) for treatment of patients with cystic fibrosis who have a phe508del CFTR mutation: a phase 2 randomised controlled trial.",
+   "design": "clinical_trial",
+   "perturbation": "see summary",
+   "system": {
+    "species": "human",
+    "model": "Phase 2, lumacaftor plus ivacaftor"
+   },
+   "readout": "",
+   "agrees": true,
+   "summary": "Combination lowered sweat chloride and improved FEV1 in F508del homozygotes; lumacaftor alone had little effect on lung function.",
+   "source_text": "abstract",
+   "quote": "We provide evidence that combination lumacaftor and ivacaftor improves FEV1 for patients with cystic fibrosis who are homozygous for phe508del CFTR, with a modest effect on sweat chloride concentration.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev46",
+   "pmid": "25124441",
+   "cite": "Hoegger et al. 2014, Science",
+   "title": "Impaired mucus detachment disrupts mucociliary transport in a piglet model of cystic fibrosis.",
+   "design": "model_genetic",
+   "perturbation": "see summary",
+   "system": {
+    "species": "pig",
+    "model": "CF piglet airways"
+   },
+   "readout": "",
+   "agrees": false,
+   "summary": "Counter-evidence: in CF piglets, impaired mucociliary transport was not due to periciliary liquid depletion but to mucus strands tethered to gland ducts.",
+   "source_text": "abstract",
+   "quote": "Impaired MCT was not due to periciliary liquid depletion; rather, CF submucosal glands secreted mucus strands that remained tethered to gland ducts.",
+   "figure_panel": null
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "note": "Overlay added in the 2026-12-01 calibration pass. score.py and build_viewer_v2.py merge it into kg.json at load time; kg.json itself is untouched.",
+ "evidence": [
+  {
+   "id": "evA1",
+   "pmid": "22423102",
+   "cite": "Gogliotti 2012, J Neurosci",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "Smn raised only in motor neurons (Hb9-Cre) in severe SMA mice",
+   "system": {
+    "species": "mouse",
+    "model": "inducible severe SMA mice"
+   },
+   "readout": "motor function, motor unit pathology, survival",
+   "agrees": true,
+   "summary": "Restoring SMN only in motor neurons improves motor function and motor-unit pathology; SMA phenotype starts in motor neurons.",
+   "source_text": "abstract",
+   "quote": "Collectively, this work demonstrates that the SMA phenotype autonomously originates in MNs and that sensory-motor synapse loss is a consequence, not a cause, of MN dysfunction.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA2",
+   "pmid": "22723710",
+   "cite": "Martinez 2012, J Neurosci",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "tissue-specific SMN increase (motor neurons vs muscle)",
+   "system": {
+    "species": "mouse",
+    "model": "conditional SMA mice"
+   },
+   "readout": "NMJ synaptic function, survival, motor behavior",
+   "agrees": true,
+   "summary": "SMN in motor neurons, not muscle, prevents neuromuscular junction failure.",
+   "source_text": "abstract",
+   "quote": "While increased SMN expression in motor neurons prevented synaptic dysfunction at the NMJ and restored motor neuron somal synapses, increased SMN expression in muscle did not affect synaptic function although it did improve myofiber size.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA3",
+   "pmid": "9207792",
+   "cite": "Lefebvre 1997, Nat Genet",
+   "year": "1997",
+   "design": "biochemical",
+   "perturbation": "SMA vs control tissue (SMN1 mutant genotypes)",
+   "system": {
+    "species": "human",
+    "model": "SMA patient tissues, western blot and immunohistochemistry"
+   },
+   "readout": "SMN protein level",
+   "agrees": true,
+   "summary": "SMN protein is markedly deficient in SMA patients.",
+   "source_text": "abstract",
+   "quote": "The present study shows a marked deficiency of the SMN protein in SMA.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA4",
+   "pmid": "9259265",
+   "cite": "Coovert 1997, Hum Mol Genet",
+   "year": "1997",
+   "design": "biochemical",
+   "perturbation": "SMA vs control cells and tissue",
+   "system": {
+    "species": "human",
+    "model": "SMA patient fibroblasts, muscle, spinal cord"
+   },
+   "readout": "SMN protein level vs clinical type",
+   "agrees": true,
+   "summary": "SMN protein is reduced in SMA patients and 100-fold lower in type I spinal cord; the level tracks severity.",
+   "source_text": "abstract",
+   "quote": "Western blot analysis of fibroblasts from SMA patients with various clinical severities of SMA showed a moderate reduction in the amount of SMN protein, particularly in type I (most severe) patients.",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA5",
+   "pmid": "12459587",
+   "cite": "Pellizzoni 2002, Science",
+   "year": "2002",
+   "design": "biochemical",
+   "perturbation": "SMN complex depletion and reconstitution in cell extracts",
+   "system": {
+    "species": "human",
+    "model": "cell extracts and purified components"
+   },
+   "readout": "Sm core assembly on U snRNAs",
+   "agrees": true,
+   "summary": "The SMN complex is necessary and sufficient for correct assembly of spliceosomal snRNPs.",
+   "source_text": "abstract",
+   "quote": "Using cell extracts and purified components, we demonstrated that the SMN complex is necessary and sufficient to mediate the ATP-dependent assembly of the core of seven Sm proteins on uridine-rich, small nuclear ribonucleic acids (U snRNAs).",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evA6",
+   "pmid": "28799578",
+   "cite": "Paton 2017, Drugs Today",
+   "year": "2017",
+   "design": "review",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "review of nusinersen development"
+   },
+   "readout": "SMN2 exon 7 inclusion and SMN protein",
+   "agrees": true,
+   "summary": "Review: ISS-N1 antisense oligonucleotides raise SMN2 exon 7 inclusion and SMN protein dose-dependently.",
+   "source_text": "abstract",
+   "quote": "Detailed studies over several years have demonstrated that phosphorothioate and 2'-O-methoxyethyl- modified antisense oligonucleotides (ASOs) targeting the ISS-N1 site increase SMN2 exon 7 inclusion, thus increasing levels of SMN protein in a dose- and time-dependent manner",
+   "figure_panel": null,
+   "added": "2026-12-01 calibration pass"
+  },
+  {
+   "id": "evSMA_SPR",
+   "design": "clinical_trial",
+   "pmid": "35715567",
+   "cite": "Strauss et al. 2022, Nat Med (SPR1NT)",
+   "system": {
+    "species": "human",
+    "model": "presymptomatic infants with biallelic SMN1 deletion and three SMN2 copies, n=15"
+   },
+   "perturbation": "onasemnogene abeparvovec given within six postnatal weeks, before any symptom",
+   "readout": "standing and walking independently, within the normal developmental window",
+   "perturbed_node": "n_smn",
+   "effect": "corrects",
+   "directness": "direct",
+   "summary": "Given before symptoms, SMN gene replacement let every child stand and 14 of 15 walk independently, most within the normal developmental window: the phenotype was prevented, not just slowed.",
+   "source_text": "abstract",
+   "quote": "all stood independently before 24\u2009months (P\u2009<\u20090.0001; 14 within normal developmental window)"
+  }
+ ],
+ "attach": {
+  "e5": [
+   "evA1",
+   "evA2"
+  ],
+  "e1": [
+   "evA3",
+   "evA4"
+  ],
+  "e2": [
+   "evA5"
+  ],
+  "e3": [
+   "evA5"
+  ],
+  "e11": [
+   "evA6",
+   "evSMA_SPR"
+  ]
+ },
+ "perturbed": {
+  "ev1": "n_var",
+  "ev2": "n_skip",
+  "ev3": "n_cn",
+  "ev4": "none",
+  "ev5": "n_smn",
+  "ev6": "n_smn",
+  "ev7": "n_smn",
+  "ev8": "n_smn",
+  "ev9": "n_skip",
+  "ev10": "n_skip",
+  "ev11": "n_skip",
+  "ev12": "n_skip",
+  "ev13": "n_skip",
+  "ev14": "n_skip",
+  "ev15": "n_skip",
+  "ev16": "n_smn",
+  "ev17": "n_smn",
+  "ev18": "n_smn",
+  "evA1": "n_mn",
+  "evA2": "n_mn",
+  "evA3": "n_var",
+  "evA4": "n_var",
+  "evA5": "n_smn",
+  "evA6": "none"
+ },
+ "label2": {
+  "n_var": [
+   "SMN1 deletion",
+   "homozygous"
+  ],
+  "n_cn": [
+   "SMN2 copy number",
+   "disease modifier"
+  ],
+  "n_skip": [
+   "SMN2 exon 7 skipping",
+   "SMN-delta7 transcript"
+  ],
+  "n_dis": [
+   null,
+   "ICD10 G12.0-G12.1 \u00b7 OMIM 253300"
+  ]
+ },
+ "disease_codes": {
+  "MONDO": "MONDO:0001516",
+  "ICD10": "G12.0-G12.1",
+  "OMIM": "253300",
+  "Orphanet": "70",
+  "by_hand": [
+   "ICD10",
+   "Orphanet"
+  ],
+  "source": "2026-12-01, EBI OLS4 MONDO xrefs; some codes by hand (see by_hand)",
+  "note": "MONDO gives only OMIM phenotypic series 253300; ICD-10 G12.0/G12.1 and Orphanet 70 (proximal SMA) added by hand"
+ },
+ "add_edges": [
+  {
+   "id": "e12",
+   "source": "n_cn",
+   "target": "n_skip",
+   "sign": "+",
+   "relation": "causes",
+   "evidence": [
+    "ev2",
+    "ev9"
+   ],
+   "note": "Every SMN2 copy carries the exon 7 C-to-T transition, so most of what it transcribes skips exon 7. Without this edge the skipping node hung off nothing and the two splicing drugs docked outside the causal graph."
+  }
+ ],
+ "effect": {
+  "ev10": "corrects",
+  "ev11": "attenuates",
+  "ev12": "attenuates",
+  "ev13": "corrects",
+  "ev14": "attenuates",
+  "ev15": "attenuates",
+  "ev16": "corrects",
+  "ev17": "attenuates",
+  "ev18": "attenuates"
+ },
+ "tx_evidence": {
+  "t_zol": [
+   "evSMA_SPR"
+  ]
+ },
+ "node_context": {
+  "n_smn": {
+   "cell_type": "every cell; the motor neuron is the one that fails",
+   "cell_type_ids": [],
+   "cell_type_source": "no cell type: this state is extracellular or systemic"
+  },
+  "n_mn": {
+   "cell_type": "lower motor neuron",
+   "cell_type_ids": [
+    "CL:0008039",
+    "CL:0000100"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_weak": {
+   "cell_type": "skeletal muscle fiber",
+   "cell_type_ids": [
+    "CL:0008002"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_snrnp": {
+   "cell_type": "lower motor neuron",
+   "cell_type_ids": [
+    "CL:0008039",
+    "CL:0000100"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_skip": {
+   "cell_type": "lower motor neuron",
+   "cell_type_ids": [
+    "CL:0008039",
+    "CL:0000100"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_fl": {
+   "cell_type": "lower motor neuron",
+   "cell_type_ids": [
+    "CL:0008039",
+    "CL:0000100"
+   ],
+   "cell_type_source": "EBI OLS4 Cell Ontology lookup, 2026-12-01"
+  },
+  "n_var": {
+   "frequency_note": "Homozygous SMN1 deletion: carrier frequency about 1 in 50 and incidence about 1 in 10,000 births, consistent across most populations.",
+   "frequency_note_by_hand": true
+  },
+  "n_cn": {
+   "frequency_note": "SMN2 copy number: most patients carry 2 to 4 copies; copy number is the main modifier of severity.",
+   "frequency_note_by_hand": true
+  }
+ },
+ "ev_system": {
+  "ev1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev2": {
+   "cell_type": "erythrocyte",
+   "cell_type_ids": [
+    "CL:0000232"
+   ]
+  },
+  "ev3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev4": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev7": {
+   "cell_type": "lower motor neuron",
+   "cell_type_ids": [
+    "CL:0008039",
+    "CL:0000100"
+   ]
+  },
+  "ev8": {
+   "cell_type": "lower motor neuron",
+   "cell_type_ids": [
+    "CL:0008039",
+    "CL:0000100"
+   ]
+  },
+  "ev9": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "ev10": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev11": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev12": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev13": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev14": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev15": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev16": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev17": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "ev18": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA1": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA2": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA3": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA4": {
+   "cell_type": "fibroblast",
+   "cell_type_ids": [
+    "CL:0000057"
+   ]
+  },
+  "evA5": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evA6": {
+   "cell_type": null,
+   "cell_type_ids": []
+  },
+  "evSMA_SPR": {
+   "cell_type": null,
+   "cell_type_ids": []
+  }
+ },
+ "causal_class": {
+  "n_var": "mendelian",
+  "n_cn": "modifier"
+ }
+}

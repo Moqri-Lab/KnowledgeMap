@@ -1,0 +1,2818 @@
+{
+ "schema_version": "0.2",
+ "disease": {
+  "id": "MONDO:0004975",
+  "label": "Genetic Alzheimer disease (APOE4, APP, PSEN1/2)",
+  "inheritance": "autosomal dominant (APP, PSEN1, PSEN2) and risk allele (APOE4)"
+ },
+ "build": {
+  "date": "2026-12-01",
+  "note": "Negative control for the solved score. 2026-12-01: three parallel arms added from the APOE4 variant (tau, BBB/pericyte CypA-MMP9, oligodendrocyte cholesterol and myelin), abstract-level evidence only, every quote verified verbatim against Europe PMC. H5 submission files untouched. 2026-12-01 merge: the autosomal dominant forms (APP duplication, APP missense, PSEN1, PSEN2) and the protective APP A673T allele added as separate variant nodes feeding the shared Abeta nodes. Graph slug stays 'apoe4' so the viewer build is not broken mid-run."
+ },
+ "nodes": [
+  {
+   "id": "n_v",
+   "kind": "variant",
+   "label": "APOE e4 allele (Cys112Arg)",
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "chain": "core",
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_lip",
+   "kind": "process",
+   "label": "Cholesterol and lipid build-up in astrocytes",
+   "scale": "organelle",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "astrocyte, microglial cell",
+    "cell_type_ids": [
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "chain": "core"
+  },
+  {
+   "id": "n_lys",
+   "kind": "organelle",
+   "label": "Endolysosome function",
+   "scale": "organelle",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "astrocyte",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "chain": "core"
+  },
+  {
+   "id": "n_ab",
+   "kind": "process",
+   "label": "Abeta production and clearance imbalance",
+   "scale": "cell",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "chain": "core",
+   "context": {
+    "cell_type": "neuron (production), microglial cell (clearance)",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000129"
+    ]
+   }
+  },
+  {
+   "id": "n_nd",
+   "kind": "phenotype",
+   "label": "Neurodegeneration and cognitive decline",
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "chain": "core",
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   }
+  },
+  {
+   "id": "n_ad",
+   "kind": "disease",
+   "label": "Alzheimer disease (late onset)",
+   "scale": "organism",
+   "state": {
+    "property": "function",
+    "change": "altered"
+   },
+   "xref": [
+    "MONDO:0004975"
+   ],
+   "chain": "core",
+   "context": {
+    "cell_type": null,
+    "cell_type_ids": []
+   }
+  },
+  {
+   "id": "n_tau",
+   "kind": "process",
+   "label": "Tau hyperphosphorylation and aggregation",
+   "scale": "molecular",
+   "state": {
+    "property": "aggregation",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "chain": "tau"
+  },
+  {
+   "id": "n_glio",
+   "kind": "process",
+   "label": "Microglial and astrocyte activation (gliosis)",
+   "scale": "cell",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "microglial cell, astrocyte",
+    "cell_type_ids": [
+     "CL:0000129",
+     "CL:0000127"
+    ]
+   },
+   "chain": "tau"
+  },
+  {
+   "id": "n_cypa",
+   "kind": "process",
+   "label": "CypA-NFkB-MMP9 pathway activity in pericytes",
+   "scale": "molecular",
+   "state": {
+    "property": "activity",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "brain pericyte",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "chain": "bbb"
+  },
+  {
+   "id": "n_peri",
+   "kind": "cell",
+   "label": "Brain capillary pericyte degeneration",
+   "scale": "cell",
+   "state": {
+    "property": "survival",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "brain pericyte",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "chain": "bbb",
+   "xref": [
+    "CL:2000043"
+   ]
+  },
+  {
+   "id": "n_bbb",
+   "kind": "tissue",
+   "label": "Blood-brain barrier integrity",
+   "scale": "tissue",
+   "state": {
+    "property": "function",
+    "change": "decreased"
+   },
+   "context": {
+    "tissue": "hippocampus and medial temporal lobe",
+    "cell_type": "brain microvascular endothelial cell, brain pericyte, astrocyte",
+    "cell_type_ids": [
+     "CL:2000044",
+     "CL:2000043",
+     "CL:0000127"
+    ]
+   },
+   "chain": "bbb"
+  },
+  {
+   "id": "n_ochol",
+   "kind": "process",
+   "label": "Cholesterol trapped inside oligodendrocytes",
+   "scale": "organelle",
+   "state": {
+    "property": "localization",
+    "change": "altered"
+   },
+   "context": {
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "chain": "myelin"
+  },
+  {
+   "id": "n_myel",
+   "kind": "process",
+   "label": "Myelination of axons",
+   "scale": "cell",
+   "state": {
+    "property": "amount",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "oligodendrocyte",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "chain": "myelin"
+  },
+  {
+   "id": "n_appdup",
+   "kind": "variant",
+   "label": "APP locus duplication",
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal dominant early-onset AD with cerebral amyloid angiopathy; gene dosage, no coding change",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "chain": "fad"
+  },
+  {
+   "id": "n_appmis",
+   "kind": "variant",
+   "label": "APP missense variants at the Abeta cleavage sites (KM670/671NL Swedish, V717I London)",
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal dominant, fully penetrant",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "chain": "fad"
+  },
+  {
+   "id": "n_psen1",
+   "kind": "variant",
+   "label": "PSEN1 pathogenic variants (catalytic core of gamma-secretase)",
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "the commonest cause of autosomal dominant AD; >300 variants",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "chain": "fad"
+  },
+  {
+   "id": "n_psen2",
+   "kind": "variant",
+   "label": "PSEN2 pathogenic variants (e.g. N141I)",
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "autosomal dominant, lower penetrance and later onset than PSEN1",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "chain": "fad"
+  },
+  {
+   "id": "n_a673t",
+   "kind": "variant",
+   "label": "APP A673T (protective)",
+   "scale": "dna",
+   "state": {
+    "property": "sequence",
+    "change": "altered"
+   },
+   "context": {
+    "note": "protective human allele; about 40% less amyloidogenic peptide formation",
+    "cell_type": null,
+    "cell_type_ids": []
+   },
+   "chain": "fad"
+  },
+  {
+   "id": "n_appx",
+   "kind": "protein",
+   "label": "APP protein level (gene dosage)",
+   "xref": [
+    "HGNC:620"
+   ],
+   "scale": "protein",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "chain": "fad"
+  },
+  {
+   "id": "n_ab42",
+   "kind": "molecular",
+   "label": "Abeta42/Abeta40 ratio",
+   "scale": "molecular",
+   "state": {
+    "property": "amount",
+    "change": "increased"
+   },
+   "context": {
+    "note": "longer, aggregation-prone Abeta species from dysfunctional gamma-secretase",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "chain": "fad"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e0",
+   "source": "n_v",
+   "target": "n_ad",
+   "sign": "+",
+   "relation": "increases_risk",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "ev1"
+   ],
+   "support": null,
+   "chain": "core"
+  },
+  {
+   "id": "e1",
+   "source": "n_v",
+   "target": "n_lip",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev2",
+    "ev3",
+    "ev4"
+   ],
+   "support": null,
+   "chain": "core"
+  },
+  {
+   "id": "e2",
+   "source": "n_lip",
+   "target": "n_lys",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "ev2",
+    "ev5"
+   ],
+   "support": null,
+   "indirect": [
+    "ev2",
+    "ev5"
+   ],
+   "note": "Both papers change APOE genotype and measure lipids and lysosomes together; neither changes the lipid alone, so they do not show the lipid causes the lysosome defect. This is the open H5 question.",
+   "chain": "core"
+  },
+  {
+   "id": "e3",
+   "source": "n_lys",
+   "target": "n_ab",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev6"
+   ],
+   "support": null,
+   "chain": "core"
+  },
+  {
+   "id": "e4",
+   "source": "n_lip",
+   "target": "n_ab",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "ev7",
+    "ev8"
+   ],
+   "support": null,
+   "chain": "core"
+  },
+  {
+   "id": "e5",
+   "source": "n_ab",
+   "target": "n_nd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "evF10",
+    "evF11",
+    "evF8",
+    "evF14",
+    "evF39",
+    "evF40"
+   ],
+   "support": null,
+   "chain": "core"
+  },
+  {
+   "id": "e6",
+   "source": "n_nd",
+   "target": "n_ad",
+   "sign": "+",
+   "relation": "part_of",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [],
+   "support": null,
+   "chain": "core"
+  },
+  {
+   "id": "eT1",
+   "source": "n_v",
+   "target": "n_tau",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evT1",
+    "evT2",
+    "evT3",
+    "evT4"
+   ],
+   "support": null,
+   "chain": "tau"
+  },
+  {
+   "id": "eT2",
+   "source": "n_tau",
+   "target": "n_glio",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evT1",
+    "evT5",
+    "evT6"
+   ],
+   "support": null,
+   "chain": "tau"
+  },
+  {
+   "id": "eT3",
+   "source": "n_glio",
+   "target": "n_nd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evT6",
+    "evT7",
+    "evT5",
+    "evT1b"
+   ],
+   "support": null,
+   "chain": "tau"
+  },
+  {
+   "id": "eT4",
+   "source": "n_tau",
+   "target": "n_nd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evT8",
+    "evT1",
+    "evT7"
+   ],
+   "support": null,
+   "chain": "tau",
+   "note": "Shortcut step kept because tau deletion suppresses APOE4 phenotypes; the resolved route is via gliosis."
+  },
+  {
+   "id": "eB1",
+   "source": "n_v",
+   "target": "n_cypa",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evB1",
+    "evB2",
+    "evB3"
+   ],
+   "support": null,
+   "chain": "bbb"
+  },
+  {
+   "id": "eB2",
+   "source": "n_cypa",
+   "target": "n_peri",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evB1b",
+    "evB3",
+    "evB4"
+   ],
+   "support": null,
+   "chain": "bbb"
+  },
+  {
+   "id": "eB3",
+   "source": "n_peri",
+   "target": "n_bbb",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evB5",
+    "evB6",
+    "evB3"
+   ],
+   "support": null,
+   "chain": "bbb"
+  },
+  {
+   "id": "eB4",
+   "source": "n_bbb",
+   "target": "n_nd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evB5b",
+    "evB4",
+    "evB7",
+    "evB8",
+    "evB2b"
+   ],
+   "support": null,
+   "chain": "bbb"
+  },
+  {
+   "id": "eM1",
+   "source": "n_v",
+   "target": "n_ochol",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evM1",
+    "evM2",
+    "evM8"
+   ],
+   "support": null,
+   "chain": "myelin"
+  },
+  {
+   "id": "eM2",
+   "source": "n_ochol",
+   "target": "n_myel",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evM1b",
+    "evM1c",
+    "evM2",
+    "evM3",
+    "evM4",
+    "evM8b"
+   ],
+   "support": null,
+   "chain": "myelin"
+  },
+  {
+   "id": "eM3",
+   "source": "n_myel",
+   "target": "n_nd",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "proposed",
+   "evidence": [
+    "evM5",
+    "evM6",
+    "evM1b",
+    "evM7"
+   ],
+   "support": null,
+   "chain": "myelin",
+   "note": "Weakest step of the myelin arm: human data are correlative and one long-lived demyelination model shows axons surviving without myelin."
+  },
+  {
+   "id": "eF1",
+   "source": "n_appdup",
+   "target": "n_appx",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evA3",
+    "evF17",
+    "evF18"
+   ],
+   "support": null,
+   "chain": "fad",
+   "note": "One paper at abstract level; the duplication is a dosage change, so the step is near-definitional."
+  },
+  {
+   "id": "eF2",
+   "source": "n_appx",
+   "target": "n_ab",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evA3",
+    "evF18",
+    "evF33",
+    "evF34",
+    "evF35",
+    "evF36"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF3",
+   "source": "n_appmis",
+   "target": "n_ab",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF5",
+    "evF6c",
+    "evF16"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF4",
+   "source": "n_psen1",
+   "target": "n_ab42",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF6",
+    "evF7",
+    "evF8",
+    "evF9",
+    "evF27",
+    "evF28",
+    "evF29"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF5",
+   "source": "n_psen2",
+   "target": "n_ab42",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evF6b",
+    "evF9",
+    "evF30",
+    "evF31",
+    "evF32"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF6",
+   "source": "n_ab42",
+   "target": "n_ab",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF7",
+    "evF9",
+    "evF6c",
+    "evF12",
+    "evF13",
+    "evF14",
+    "evF15",
+    "evF37",
+    "evF38",
+    "evF41"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF7",
+   "source": "n_a673t",
+   "target": "n_ab",
+   "sign": "-",
+   "relation": "prevents",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "supported",
+   "evidence": [
+    "evF10"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF8",
+   "source": "n_appmis",
+   "target": "n_ad",
+   "sign": "+",
+   "relation": "increases_risk",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF1",
+    "evF2"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF9",
+   "source": "n_psen1",
+   "target": "n_ad",
+   "sign": "+",
+   "relation": "increases_risk",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF3"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF10",
+   "source": "n_psen2",
+   "target": "n_ad",
+   "sign": "+",
+   "relation": "increases_risk",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF4"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF11",
+   "source": "n_appdup",
+   "target": "n_ad",
+   "sign": "+",
+   "relation": "increases_risk",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evA3",
+    "evF17"
+   ],
+   "support": null,
+   "chain": "fad"
+  },
+  {
+   "id": "eF12",
+   "source": "n_ab",
+   "target": "n_tau",
+   "sign": "+",
+   "relation": "causes",
+   "necessary": "unknown",
+   "sufficient": "unknown",
+   "status": "established",
+   "evidence": [
+    "evF19",
+    "evF20",
+    "evF21",
+    "evF22",
+    "evF23",
+    "evF24",
+    "evF25",
+    "evF26",
+    "evT3"
+   ],
+   "support": null,
+   "chain": "fad"
+  }
+ ],
+ "interventions": [],
+ "evidence": [
+  {
+   "id": "ev1",
+   "pmid": "8346443",
+   "cite": "Corder 1993, Science",
+   "year": "1993",
+   "design": "human_genetics",
+   "perturbation": "natural APOE e4 allele dose",
+   "system": {
+    "species": "human",
+    "model": "42 late-onset AD families",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "AD risk and age at onset",
+   "agrees": true,
+   "summary": "Each APOE4 allele raises AD risk and lowers age at onset.",
+   "source_text": "abstract",
+   "quote": "Risk for AD increased from 20% to 90% and mean age at onset decreased from 84 to 68 years with increasing number of APOE-epsilon 4 alleles in 42 families with late onset AD.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev2",
+   "pmid": "35750033",
+   "cite": "TCW 2022, Cell",
+   "year": "2022",
+   "design": "cell_genetic",
+   "perturbation": "isogenic APOE4 vs APOE3 iPSC",
+   "system": {
+    "species": "human",
+    "model": "iPSC astrocytes and microglia",
+    "cell_type": "iPSC-derived astrocytes and microglia",
+    "cell_type_ids": [
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "cholesterol synthesis and lysosomal cholesterol",
+   "agrees": true,
+   "summary": "APOE4 astrocytes sequester cholesterol in lysosomes.",
+   "source_text": "abstract",
+   "quote": "APOE4 enhances de novo cholesterol synthesis despite elevated intracellular cholesterol due to lysosomal cholesterol sequestration in astrocytes.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev3",
+   "pmid": "33658354",
+   "cite": "Sienski 2021, Sci Transl Med",
+   "year": "2021",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 vs APOE3 iPSC lines and APOE isoforms in yeast",
+   "system": {
+    "species": "human",
+    "model": "iPSC astrocytes; yeast",
+    "cell_type": "iPSC-derived astrocytes (and yeast)",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "lipidome, lipid droplets",
+   "agrees": true,
+   "summary": "APOE4 raises fatty-acid unsaturation and lipid droplets in astrocytes.",
+   "source_text": "abstract",
+   "quote": "These changes resulted in increased unsaturation of fatty acids and accumulation of intracellular lipid droplets both in yeast and in APOE4-expressing human iPSC-derived astrocytes.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev4",
+   "pmid": "29861287",
+   "cite": "Lin 2018, Neuron",
+   "year": "2018",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR APOE3 to APOE4 conversion and back",
+   "system": {
+    "species": "human",
+    "model": "isogenic iPSC neurons, astrocytes, microglia",
+    "cell_type": "isogenic iPSC-derived neurons, astrocytes and microglia",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "Abeta, cholesterol, morphology",
+   "agrees": true,
+   "summary": "APOE4 astrocytes accumulate cholesterol and take up less Abeta; converting APOE4 to APOE3 attenuates AD-related phenotypes.",
+   "source_text": "abstract",
+   "quote": "APOE4 neurons exhibited increased synapse number and elevated Aβ42 secretion relative to isogenic APOE3 cells while APOE4 astrocytes displayed impaired Aβ uptake and cholesterol accumulation.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev5",
+   "pmid": "32517777",
+   "cite": "Larramona-Arcas 2020, Alzheimers Res Ther",
+   "year": "2020",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 vs APOE3 expression in immortalized astrocytes; targeted-replacement mice",
+   "system": {
+    "species": "mouse",
+    "model": "astrocytes",
+    "cell_type": "mouse astrocytes",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "Ca2+ handling in lysosomal stores, membrane lipids",
+   "agrees": true,
+   "summary": "APOE4 astrocytes show lysosome-linked calcium dysregulation with altered lysosomal membrane lipids; lipid cause not separated from APOE4.",
+   "source_text": "abstract",
+   "quote": "Immortalized APOE4 versus APOE3 astrocytes present: increased Ca2+ excitability due to lysosome dysregulation, altered membrane lipidomes and intracellular cholesterol distribution, and impaired modulation of Ca2+ responses upon changes in extracellular lipids.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev6",
+   "pmid": "29946028",
+   "cite": "Prasad 2018, PNAS",
+   "year": "2018",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 vs APOE3 astrocytes; NHE6 knockout mice",
+   "system": {
+    "species": "mouse",
+    "model": "astrocytes; NHE6 KO mouse brain",
+    "cell_type": "mouse astrocytes and brain",
+    "cell_type_ids": [
+     "CL:0000127"
+    ]
+   },
+   "readout": "endosomal pH, LRP1, Abeta clearance",
+   "agrees": true,
+   "summary": "Over-acidified endosomes in APOE4 astrocytes trap LRP1 and cut Abeta clearance.",
+   "source_text": "abstract",
+   "quote": "Here, we show that aberrant endosomal acidification in ApoE4 astrocytes traps the low-density lipoprotein receptor-related protein (LRP1) within intracellular compartments, leading to loss of surface expression and Aβ clearance.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev7",
+   "pmid": "34450034",
+   "cite": "Lee 2021, Cell Rep",
+   "year": "2021",
+   "design": "cell_genetic",
+   "perturbation": "isogenic APOE4 vs APOE3 iPSC astrocytes, cholesterol manipulation",
+   "system": {
+    "species": "human",
+    "model": "iPSC astrocyte-conditioned media on neurons",
+    "cell_type": "iPSC astrocyte-conditioned media applied to neurons",
+    "cell_type_ids": [
+     "CL:0000127",
+     "CL:0000540"
+    ]
+   },
+   "readout": "neuronal APP and Abeta secretion",
+   "agrees": true,
+   "summary": "Cholesterol oversupplied by APOE4 astrocytes raises neuronal Abeta production.",
+   "source_text": "abstract",
+   "quote": "We further found that increased cholesterol secretion from ApoE4 astrocytes was necessary and sufficient to induce the formation of lipid rafts that potentially provide a physical platform for APP localization and facilitate its processing.",
+   "figure_panel": null
+  },
+  {
+   "id": "ev8",
+   "pmid": "40301465",
+   "cite": "2025, ApoE4 lipidation after NPC1 inhibition",
+   "year": "2025",
+   "design": "pharmacological",
+   "perturbation": "NPC1 inhibition plus ApoE isoforms or lipopeptide",
+   "system": {
+    "species": "human",
+    "model": "fibroblasts and astrocytes",
+    "cell_type": "human fibroblasts and astrocytes",
+    "cell_type_ids": [
+     "CL:0000057",
+     "CL:0000127"
+    ]
+   },
+   "readout": "cholesterol, APP, CTF, BACE1, survival",
+   "agrees": true,
+   "summary": "Lysosomal cholesterol trapping raises APP fragments; ApoE3 but not ApoE4 reverses it.",
+   "source_text": "abstract",
+   "quote": "ApoE2 and ApoE3, but not ApoE4, reduced intracellular cholesterol levels by 67% and 62%, respectively, normalized APP, BACE, CTF, and improved cell survival.",
+   "figure_panel": null
+  },
+  {
+   "id": "evT1",
+   "pmid": "28959956",
+   "cite": "Shi 2017, Nature",
+   "year": "2017",
+   "design": "model_genetic",
+   "perturbation": "human ApoE2/E3/E4 knock-in or ApoE knockout on a P301S tau transgenic background",
+   "system": {
+    "species": "mouse",
+    "model": "P301S tau transgenic mice on human ApoE KI or ApoE KO backgrounds",
+    "cell_type": "mouse brain; neurons and mixed glia",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000129",
+     "CL:0000127"
+    ]
+   },
+   "readout": "brain tau levels, p-tau staining, brain atrophy, neuroinflammation, neuronal viability",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "On a tau transgenic background, ApoE4 raised tau levels and p-tau and produced markedly more atrophy and gliosis than E2 or E3, while ApoE knockout was protective.",
+   "source_text": "abstract",
+   "quote": "P301S/E4 mice develop markedly more brain atrophy and neuroinflammation than P301S/E2 and P301S/E3 mice, whereas P301S/EKO mice are largely protected from these changes.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT2",
+   "pmid": "29632371",
+   "cite": "Wang 2018, Nat Med",
+   "year": "2018",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 to APOE3 gene editing, and APOE knockout plus ApoE4 re-expression, in human iPSC-derived neurons",
+   "system": {
+    "species": "human",
+    "model": "iPSC-derived neurons, isogenic APOE4/APOE3 pairs",
+    "cell_type": "isogenic iPSC-derived neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau phosphorylation, Abeta production, GABAergic neuron degeneration",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "In isogenic human iPSC neurons, ApoE4 raised tau phosphorylation independently of its effect on Abeta, and editing E4 to E3 removed the phenotype.",
+   "source_text": "abstract",
+   "quote": "ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT3",
+   "pmid": "37930695",
+   "cite": "Steward 2023, JAMA Neurol",
+   "year": "2023",
+   "design": "human_genetics",
+   "perturbation": "ApoE4 carriership (genotype comparison) in two longitudinal tau-PET cohorts",
+   "system": {
+    "species": "human",
+    "model": "ADNI (n=237) and Avid-A05 (n=130), cognitively normal or MCI",
+    "cell_type": "patient cohort, tau-PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "annual tau-PET increase across Braak and connectivity-based stages",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "In two human cohorts, tau accumulation was faster in ApoE4 carriers and began at lower amyloid levels.",
+   "source_text": "abstract",
+   "quote": "amyloid-related tau accumulation was accelerated in ApoE4 carriers at lower amyloid levels",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT4",
+   "pmid": "41410687",
+   "cite": "Steward 2026, Brain",
+   "year": "2026",
+   "design": "human_genetics",
+   "perturbation": "ApoE4 allele count (0/1/2) in APOE-genotyped human cohorts",
+   "system": {
+    "species": "human",
+    "model": "ADNI (n=201) and A4-LEARN (n=200)",
+    "cell_type": "patient cohort, plasma and PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "plasma ptau217 thresholds and longitudinal tau-PET spread from epicentres",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "Tau spread per unit of plasma ptau217 scaled with ApoE4 allele dose, and carriers crossed into tauopathy at lower ptau217 levels.",
+   "source_text": "abstract",
+   "quote": "plasma ptau217 elevations were linked to faster tau-PET spread from local epicentres across connected brain regions in an ApoE4 allele dose-dependent manner, independent of amyloid",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT5",
+   "pmid": "37118426",
+   "cite": "Koutsodendris 2023, Nat Aging",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "selective genetic removal of APOE4 from neurons in an APOE4 tauopathy mouse model",
+   "system": {
+    "species": "mouse",
+    "model": "APOE4-expressing tauopathy mice with neuronal APOE4 deleted",
+    "cell_type": "mouse hippocampal neurons, oligodendrocytes, astrocytes, microglia",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000128",
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "tau pathology, gliosis, neurodegeneration, myelin deficits, single-nucleus RNA-seq",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "effect": "attenuates",
+   "summary": "Removing APOE4 from neurons alone reduced tau pathology, gliosis, neurodegeneration and myelin deficits in the same model.",
+   "source_text": "abstract",
+   "quote": "The selective genetic removal of APOE4 from neurons led to a significant reduction in tau pathology, gliosis, neurodegeneration, neuronal hyperexcitability and myelin deficits.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT6",
+   "pmid": "37863057",
+   "cite": "Koutsodendris 2023, Cell Rep (HMGB1)",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "hippocampal HMGB1 injection, and pharmacological HMGB1 inhibitors, in APOE4-tauopathy mice",
+   "system": {
+    "species": "mouse",
+    "model": "APOE4-tauopathy mice",
+    "cell_type": "mouse hippocampal neurons and microglia",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000129"
+    ]
+   },
+   "readout": "gliosis, tau pathology, neurodegeneration, myelin deficits",
+   "agrees": true,
+   "perturbed_node": "n_glio",
+   "effect": "attenuates",
+   "summary": "Injecting HMGB1 produced persistent gliosis, and blocking its release reduced gliosis together with tau pathology and neurodegeneration.",
+   "source_text": "abstract",
+   "quote": "Treatment of APOE4-tauopathy mice with HMGB1 inhibitors effectively blocked the intraneuronal translocation and release of HMGB1 and ameliorated the development of APOE4-driven gliosis, Tau pathology, neurodegeneration, and myelin deficits.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT7",
+   "pmid": "37957317",
+   "cite": "Nelson 2023, Nat Neurosci",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "homozygous or heterozygous APOE3-R136S (Christchurch) mutation introduced into human APOE4",
+   "system": {
+    "species": "mouse",
+    "model": "APOE4 tauopathy mice and human iPSC-derived neurons carrying R136S",
+    "cell_type": "mouse brain and human iPSC-derived neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "tau pathology, neurodegeneration, neuroinflammation, single-nucleus RNA-seq",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "effect": "corrects",
+   "summary": "The Christchurch R136S mutation in APOE4 rescued tau pathology, neurodegeneration and neuroinflammation when homozygous.",
+   "source_text": "abstract",
+   "quote": "We found that the homozygous R136S mutation rescued APOE4-driven Tau pathology, neurodegeneration and neuroinflammation.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT8",
+   "pmid": "42272336",
+   "cite": "Cardona 2026, Dis Model Mech",
+   "year": "2026",
+   "design": "model_genetic",
+   "perturbation": "deletion of ptl-1, the C. elegans MAPT/tau homologue, in an APOE4 model",
+   "system": {
+    "species": "C. elegans",
+    "model": "APOE4-expressing nematodes",
+    "cell_type": "C. elegans HSN and touch receptor neurons",
+    "cell_type_ids": []
+   },
+   "readout": "patterned behavioural decline, axon dysmorphia, HSN neuron degeneration",
+   "agrees": true,
+   "perturbed_node": "n_tau",
+   "summary": "Deleting the worm tau homologue suppressed APOE4-driven behavioural and axonal defects, placing tau downstream of APOE4.",
+   "source_text": "abstract",
+   "quote": "deletion of ptl-1 suppressed defects in multiple behaviors, suggesting broad protective effects across the nervous system including the HSN neurons",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evT1b",
+   "pmid": "28959956",
+   "cite": "Shi 2017, Nature (glia co-culture)",
+   "year": "2017",
+   "design": "cell_genetic",
+   "perturbation": "co-culture of P301S tau neurons with E2-, E3-, E4-expressing or Apoe-null mixed glia",
+   "system": {
+    "species": "mouse",
+    "model": "neuron and mixed-glia co-cultures",
+    "cell_type": "mouse neuron and mixed-glia co-cultures",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000129",
+     "CL:0000127"
+    ]
+   },
+   "readout": "TNF-alpha secretion and neuronal viability",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "Changing only the glial APOE genotype changed how much the glia killed the neurons, with E4 worst and no ApoE best.",
+   "source_text": "abstract",
+   "quote": "markedly reduced neuronal viability compared with neuron/E2 and neuron/E3 co-cultures",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB1",
+   "pmid": "22622580",
+   "cite": "Bell 2012, Nature",
+   "year": "2012",
+   "design": "model_genetic",
+   "perturbation": "APOE2, APOE3, APOE4 transgenic and Apoe-null mice, with ablation and/or inhibition of cyclophilin A",
+   "system": {
+    "species": "mouse",
+    "model": "APOE transgenic mice, CypA ablation and inhibition",
+    "cell_type": "mouse brain capillary pericytes",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "readout": "BBB permeability, CypA-NFkB-MMP9 pathway in pericytes, cerebral blood flow, neuronal uptake of blood proteins",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "effect": "corrects",
+   "summary": "APOE4 and loss of Apoe, but not E2 or E3, broke the BBB by switching on a CypA-NFkB-MMP9 pathway in pericytes; blocking CypA prevented this.",
+   "source_text": "abstract",
+   "quote": "expression of APOE4 and lack of murine Apoe, but not APOE2 and APOE3, leads to BBB breakdown by activating a proinflammatory CypA-nuclear factor-",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB1b",
+   "pmid": "22622580",
+   "cite": "Bell 2012, Nature (CypA inhibition)",
+   "year": "2012",
+   "design": "rescue",
+   "perturbation": "ablation and/or inhibition of cyclophilin A in APOE4-expressing and Apoe-deficient mice",
+   "system": {
+    "species": "mouse",
+    "model": "APOE4 transgenic and Apoe-null mice with CypA ablation/inhibition",
+    "cell_type": "mouse brain capillary pericytes",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "readout": "BBB integrity, cerebral blood flow, neuronal degenerative changes",
+   "agrees": true,
+   "perturbed_node": "n_cypa",
+   "effect": "corrects",
+   "summary": "Suppressing CypA, by gene ablation or drug, protected the barrier in APOE4 mice, identifying CypA as the acting step.",
+   "source_text": "abstract",
+   "quote": "Our data suggest that CypA is a key target for treating APOE4-mediated neurovascular injury and the resulting neuronal dysfunction and degeneration.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB2",
+   "pmid": "32376954",
+   "cite": "Montagne 2020, Nature",
+   "year": "2020",
+   "design": "human_genetics",
+   "perturbation": "APOE genotype comparison (e3/e4 and e4/e4 versus e3/e3) in living people",
+   "system": {
+    "species": "human",
+    "model": "cognitively unimpaired and impaired APOE4 carriers and non-carriers",
+    "cell_type": "living human brain (imaging) and CSF; pericyte injury marker",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "readout": "DCE-MRI BBB permeability, CSF soluble PDGFRbeta, CSF CypA-MMP9 activity, cognitive decline",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "APOE4 carriers showed hippocampal BBB breakdown and pericyte injury unrelated to amyloid or tau, and the pericyte marker predicted their later cognitive decline.",
+   "source_text": "abstract",
+   "quote": "individuals bearing APOE4 (with the ε3/ε4 or ε4/ε4 alleles) are distinguished from those without APOE4 (ε3/ε3) by breakdown of the BBB in the hippocampus and medial temporal lobe",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB2b",
+   "pmid": "32376954",
+   "cite": "Montagne 2020, Nature (sPDGFRb predicts decline)",
+   "year": "2020",
+   "design": "patient_observation",
+   "perturbation": "APOE genotype comparison with baseline CSF soluble PDGFRbeta as predictor",
+   "system": {
+    "species": "human",
+    "model": "APOE4 carriers and non-carriers followed longitudinally",
+    "cell_type": "human CSF pericyte injury marker",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "readout": "future cognitive decline, CSF CypA-MMP9 activity",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "High baseline pericyte injury predicted future cognitive decline only in APOE4 carriers, after controlling for amyloid and tau.",
+   "source_text": "abstract",
+   "quote": "in the cerebrospinal fluid predicted future cognitive decline in APOE4 carriers but not in non-carriers, even after controlling for amyloid-",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB3",
+   "pmid": "25757756",
+   "cite": "Halliday 2016, J Cereb Blood Flow Metab",
+   "year": "2016",
+   "design": "patient_observation",
+   "perturbation": "post-mortem comparison of AD APOE4 carriers, AD APOE3 carriers and non-AD controls",
+   "system": {
+    "species": "human",
+    "model": "post-mortem cortical tissue, APOE4 versus APOE3 AD and controls",
+    "cell_type": "human post-mortem brain pericytes and endothelial cells",
+    "cell_type_ids": [
+     "CL:2000043",
+     "CL:2000044"
+    ]
+   },
+   "readout": "pericyte degeneration, BBB leakage of IgG and fibrin, CypA and MMP-9 in pericytes and endothelium",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "In human brain, pericyte loss was greatest in APOE4 AD carriers and tracked the degree of BBB leakage, with CypA and MMP-9 accumulating in the same cells.",
+   "source_text": "abstract",
+   "quote": "we show accelerated pericyte degeneration in AD APOE4 carriers >AD APOE3 carriers >non-AD controls, which correlates with the magnitude of BBB breakdown to immunoglobulin G and fibrin",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB4",
+   "pmid": "35291561",
+   "cite": "Montagne 2021, Nat Aging",
+   "year": "2021",
+   "design": "rescue",
+   "perturbation": "suppression of the cyclophilin A-MMP9 pathway in aged APOE4;5xFAD mice",
+   "system": {
+    "species": "mouse",
+    "model": "aged APOE knock-in x 5xFAD mice",
+    "cell_type": "mouse brain capillary pericytes",
+    "cell_type_ids": [
+     "CL:2000043"
+    ]
+   },
+   "readout": "BBB integrity, cerebral blood flow, neuronal loss, behaviour, amyloid-beta pathology",
+   "agrees": true,
+   "perturbed_node": "n_cypa",
+   "effect": "attenuates",
+   "summary": "Blocking the CypA pathway restored barrier integrity and stopped further neuron loss and behavioural decline without touching amyloid.",
+   "source_text": "abstract",
+   "quote": "Suppression of this pathway improved BBB integrity and prevented further neuronal loss and behavioral deficits in APOE4;5FAD mice while having no effect on amyloid-",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB5",
+   "pmid": "21040844",
+   "cite": "Bell 2010, Neuron",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "adult viable pericyte-deficient mice (pericyte loss, no APOE manipulation)",
+   "system": {
+    "species": "mouse",
+    "model": "adult pericyte-deficient mice",
+    "cell_type": "mouse brain pericytes, endothelium and neurons",
+    "cell_type_ids": [
+     "CL:2000043",
+     "CL:2000044",
+     "CL:0000540"
+    ]
+   },
+   "readout": "BBB permeability to serum proteins, capillary perfusion, cerebral blood flow, neuronal degeneration, learning and memory",
+   "agrees": true,
+   "perturbed_node": "n_peri",
+   "summary": "Removing pericytes alone broke the BBB and caused secondary neuronal degeneration, with vascular damage preceding the neuronal changes.",
+   "source_text": "abstract",
+   "quote": "blood-brain barrier breakdown associated with brain accumulation of serum proteins and several vasculotoxic and/or neurotoxic macromolecules ultimately leading to secondary neuronal degenerative changes",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB5b",
+   "pmid": "21040844",
+   "cite": "Bell 2010, Neuron (vascular precedes neuronal)",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "age-dependent pericyte loss in adult viable pericyte-deficient mice",
+   "system": {
+    "species": "mouse",
+    "model": "adult pericyte-deficient mice followed with age",
+    "cell_type": "mouse brain vasculature and neurons",
+    "cell_type_ids": [
+     "CL:2000043",
+     "CL:2000044",
+     "CL:0000540"
+    ]
+   },
+   "readout": "order of vascular damage, neuronal degeneration, learning and memory, neuroinflammation",
+   "agrees": true,
+   "perturbed_node": "n_bbb",
+   "summary": "Vascular damage came before neurodegeneration and memory loss in these mice, so barrier failure can lead rather than follow.",
+   "source_text": "abstract",
+   "quote": "age-dependent vascular damage in pericyte-deficient mice precedes neuronal degenerative changes, learning and memory impairment, and the neuroinflammatory response",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB6",
+   "pmid": "20944627",
+   "cite": "Armulik 2010, Nature",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "adult viable pericyte-deficient mouse mutants",
+   "system": {
+    "species": "mouse",
+    "model": "pericyte-deficient mouse mutants",
+    "cell_type": "mouse brain pericytes, endothelial cells and astrocyte end-feet",
+    "cell_type_ids": [
+     "CL:2000043",
+     "CL:2000044",
+     "CL:0000127"
+    ]
+   },
+   "readout": "BBB permeability to water and tracers, endothelial transcytosis, astrocyte end-foot polarity",
+   "agrees": true,
+   "perturbed_node": "n_peri",
+   "summary": "An independent pericyte-deficient model also showed that losing pericytes raises BBB permeability, through endothelial transcytosis.",
+   "source_text": "abstract",
+   "quote": "we show that pericyte deficiency increases the permeability of the BBB to water and a range of low-molecular-mass and high-molecular-mass tracers",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB7",
+   "pmid": "30643288",
+   "cite": "Nation 2019, Nat Med",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none (observational cohort with early cognitive dysfunction)",
+   "system": {
+    "species": "human",
+    "model": "older adults with and without early cognitive dysfunction",
+    "cell_type": "human brain imaging and CSF; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "CSF soluble PDGFRbeta, DCE-MRI hippocampal BBB permeability, cognition, CSF Abeta and tau",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "In people, hippocampal barrier breakdown appeared with the earliest cognitive dysfunction regardless of amyloid or tau status.",
+   "source_text": "abstract",
+   "quote": "individuals with early cognitive dysfunction develop brain capillary damage and BBB breakdown in the hippocampus irrespective of Alzheimer's A",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evB8",
+   "pmid": "39411970",
+   "cite": "Reas 2024, Alzheimers Dement",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "APOE4 carriership and amyloid status in an older cohort (no manipulation)",
+   "system": {
+    "species": "human",
+    "model": "older adults, cognitively normal to mildly impaired, enriched for APOE4",
+    "cell_type": "human brain imaging; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "DCE-MRI BBB permeability and diffusion-MRI brain microstructure",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "BBB permeability was raised in APOE4 carriers even before amyloid or symptoms, and the leakage tracked entorhinal microstructural injury.",
+   "source_text": "abstract",
+   "quote": "BBB permeability was elevated for APOE4 carriers across the cortical gray matter, with the strongest differences among CN amyloid-negative individuals",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM1",
+   "pmid": "36385529",
+   "cite": "Blanchard 2022, Nature",
+   "year": "2022",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 versus APOE3 genotype in isogenic iPSC-derived oligodendrocytes, targeted-replacement mice and post-mortem human brains",
+   "system": {
+    "species": "human",
+    "model": "post-mortem human brain single-cell atlas, isogenic iPSC-derived oligodendrocytes, APOE4 mice",
+    "cell_type": "human post-mortem brain (all cell types) and iPSC-derived oligodendrocytes",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "single-cell transcriptomes, cholesterol histology and lipidomics, myelination, learning and memory",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "APOE4 brains and isogenic APOE4 oligodendrocytes trap cholesterol inside the cell instead of delivering it to myelin.",
+   "source_text": "abstract",
+   "quote": "we show that cholesterol is aberrantly deposited in oligodendrocytes-myelinating cells that are responsible for insulating and promoting the electrical activity of neurons",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM1b",
+   "pmid": "36385529",
+   "cite": "Blanchard 2022, Nature (cholesterol transport rescue)",
+   "year": "2022",
+   "design": "rescue",
+   "perturbation": "pharmacological facilitation of cholesterol transport (cyclodextrin) in APOE4 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APOE4 targeted-replacement mice",
+    "cell_type": "mouse brain oligodendrocytes and myelinated axons",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000540"
+    ]
+   },
+   "readout": "axonal myelination, learning and memory",
+   "agrees": true,
+   "perturbed_node": "n_ochol",
+   "effect": "attenuates",
+   "summary": "Moving the trapped cholesterol out restored myelination and improved memory in APOE4 mice, which tests the cholesterol step directly.",
+   "source_text": "abstract",
+   "quote": "Pharmacologically facilitating cholesterol transport increases axonal myelination and improves learning and memory in APOE4 mice.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM1c",
+   "pmid": "36385529",
+   "cite": "Blanchard 2022, Nature (myelin coincides with cholesterol)",
+   "year": "2022",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 versus APOE3 genotype in human brain and isogenic oligodendrocytes",
+   "system": {
+    "species": "human",
+    "model": "post-mortem human brain and isogenic iPSC-derived oligodendrocytes",
+    "cell_type": "human post-mortem brain and iPSC-derived oligodendrocytes",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "cholesterol localization and myelination",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "Where cholesterol was mislocalised in APOE4 brain, myelination was reduced.",
+   "source_text": "abstract",
+   "quote": "We show that altered cholesterol localization in the APOE4 brain coincides with reduced myelination.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM2",
+   "pmid": "40937943",
+   "cite": "Ramirez 2025, Alzheimers Dement",
+   "year": "2025",
+   "design": "cell_genetic",
+   "perturbation": "APOE e4/e4 versus APOE e3/e3 iPSC lines across African, Amerindian and European ancestries",
+   "system": {
+    "species": "human",
+    "model": "12 iPSC lines differentiated into oligodendrocyte-containing neural spheroids",
+    "cell_type": "iPSC-derived oligodendroglia in neural spheroids",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "single-nucleus RNA-seq, ATAC-seq and Hi-C of cholesterol and myelination genes",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "Across three ancestries, APOE4/4 oligodendroglia turned up cholesterol synthesis genes and turned down myelination markers.",
+   "source_text": "abstract",
+   "quote": "carriers across all ancestries showed upregulated cholesterol biosynthesis genes with decreased myelination markers",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM3",
+   "pmid": "31520917",
+   "cite": "Operto 2019, Neuroimage Clin",
+   "year": "2019",
+   "design": "human_genetics",
+   "perturbation": "APOE-e4 allele load (68 homozygotes, 197 heterozygotes, 250 non-carriers)",
+   "system": {
+    "species": "human",
+    "model": "515 cognitively healthy middle-aged participants, ALFA cohort",
+    "cell_type": "human white matter imaging; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "T1w/T2w ratio as an indirect measure of white matter myelin content",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "Healthy middle-aged e4 carriers already show lower myelin-related signal, more so with two alleles.",
+   "source_text": "abstract",
+   "quote": "Healthy APOE-ε4 carriers display decreased T1w/T2w ratios in extensive regions in a dose-dependent manner.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM4",
+   "pmid": "29793545",
+   "cite": "Operto 2018, Alzheimers Res Ther",
+   "year": "2018",
+   "design": "human_genetics",
+   "perturbation": "APOE-e4 genotype (68 homozygotes, 207 heterozygotes, 257 non-carriers)",
+   "system": {
+    "species": "human",
+    "model": "532 cognitively healthy middle-aged participants, ALFA cohort",
+    "cell_type": "human white matter imaging; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "diffusion MRI radial and axial diffusivity in white matter",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "In healthy e4 homozygotes the diffusion pattern pointed to myelin sheath disruption rather than axon loss.",
+   "source_text": "abstract",
+   "quote": "The effects in AxD were much smaller than in RD, suggesting a disruption of the myelin sheath rather than pure axonal damage.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM5",
+   "pmid": "38049659",
+   "cite": "Rubinski 2024, Eur J Nucl Med Mol Imaging",
+   "year": "2024",
+   "design": "patient_observation",
+   "perturbation": "none (observational; florbetapir-PET white matter signal as a myelin marker, APOE e4 status tested)",
+   "system": {
+    "species": "human",
+    "model": "43 amyloid-negative and 108 amyloid-positive participants, ~2 years of tau-PET",
+    "cell_type": "human white matter PET and cognition; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "white matter florbetapir-PET, longitudinal tau-PET accumulation, global cognition and episodic memory",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "Lower myelin signal predicted faster tau accumulation and faster cognitive decline, and the effect was APOE e4 dependent.",
+   "source_text": "abstract",
+   "quote": "Myelin alterations are associated in an APOE ε4 dependent manner with faster tau progression and cognitive decline, and may therefore play a role in the etiology of AD.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM6",
+   "pmid": "37118426",
+   "cite": "Koutsodendris 2023, Nat Aging (myelin)",
+   "year": "2023",
+   "design": "rescue",
+   "perturbation": "selective genetic removal of APOE4 from neurons in APOE4 tauopathy mice",
+   "system": {
+    "species": "mouse",
+    "model": "APOE4-expressing tauopathy mice",
+    "cell_type": "mouse oligodendrocytes, neurons, astrocytes and microglia",
+    "cell_type_ids": [
+     "CL:0000128",
+     "CL:0000540",
+     "CL:0000127",
+     "CL:0000129"
+    ]
+   },
+   "readout": "myelin deficits, neurodegeneration, oligodendrocyte subpopulations by single-nucleus RNA-seq",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "effect": "attenuates",
+   "summary": "Myelin deficits and neurodegeneration rose and fell together with APOE4 in neurons, and disease-associated oligodendrocyte states tracked both.",
+   "source_text": "abstract",
+   "quote": "the removal of neuronal APOE4 greatly diminished neurodegenerative disease-associated subpopulations of neurons, oligodendrocytes, astrocytes and microglia whose accumulation correlated to the severity of tau pathology, neurodegeneration and myelin deficits",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM7",
+   "pmid": "23392698",
+   "cite": "Smith 2013, J Neurosci",
+   "year": "2013",
+   "design": "model_genetic",
+   "perturbation": "chronic demyelination in the long-lived Long-Evans shaker rat myelin mutant",
+   "system": {
+    "species": "rat",
+    "model": "Long-Evans shaker rat, up to 9 months of chronic demyelination",
+    "cell_type": "rat spinal cord axons and oligodendrocytes",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0000128"
+    ]
+   },
+   "readout": "axonal health, axon survival, neurofilament distribution, mitochondrial number",
+   "agrees": false,
+   "perturbed_node": "n_myel",
+   "summary": "Contradicting evidence: axons stayed alive for months after near-complete demyelination in this model, so myelin loss alone need not cause degeneration.",
+   "source_text": "abstract",
+   "quote": "However, there are no signs of axonal degeneration in les rats up to 9 months.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM8",
+   "pmid": "42880287",
+   "cite": "Akay 2026, Cell Stem Cell",
+   "year": "2026",
+   "design": "cell_genetic",
+   "perturbation": "APOE4 expression in human iPSC-derived oligodendrocytes, with a genome-wide CRISPR screen",
+   "system": {
+    "species": "human",
+    "model": "iPSC-derived oligodendrocytes and 3D brain organoids",
+    "cell_type": "iPSC-derived oligodendrocytes",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "lipid droplet accumulation, chromatin accessibility, myelination",
+   "agrees": true,
+   "perturbed_node": "n_v",
+   "summary": "A second study from the same group confirms that APOE4 piles lipid droplets into oligodendrocytes and lowers myelination, and finds Wnt/GSK3B as the regulator.",
+   "source_text": "abstract",
+   "quote": "We previously found that APOE4 expression causes lipid droplet accumulation in oligodendrocytes, reducing myelination, but the underlying mechanisms were unknown.",
+   "note": "Same laboratory as Blanchard 2022, so not a fully independent replication.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evM8b",
+   "pmid": "42880287",
+   "cite": "Akay 2026, Cell Stem Cell (GSK3B inhibition)",
+   "year": "2026",
+   "design": "rescue",
+   "perturbation": "genetic and pharmacological inhibition of GSK3B in APOE4 oligodendrocytes, organoids and APOE4;PS19 mice",
+   "system": {
+    "species": "human",
+    "model": "APOE4 iPSC oligodendrocytes and 3D brain organoids (plus APOE4;PS19 mice)",
+    "cell_type": "iPSC-derived oligodendrocytes and 3D brain organoids",
+    "cell_type_ids": [
+     "CL:0000128"
+    ]
+   },
+   "readout": "lipid droplet content and myelination",
+   "agrees": true,
+   "perturbed_node": "n_ochol",
+   "effect": "attenuates",
+   "summary": "Lowering the lipid load in APOE4 oligodendrocytes raised myelination in human organoids and in mice, a direct test of the lipid-to-myelin step.",
+   "source_text": "abstract",
+   "quote": "Genetic and pharmacological inhibition of GSK3B reduced lipid droplets in APOE4 oligodendrocytes and increased myelination in three-dimensional iPSC-derived brain organoids.",
+   "figure_panel": null,
+   "added": "2026-12-01 parallel-chain pass"
+  },
+  {
+   "id": "evF1",
+   "pmid": "1671712",
+   "cite": "Goate 1991, Nature",
+   "year": "1991",
+   "design": "human_genetics",
+   "perturbation": "natural APP V717I missense variant, cosegregation in an autopsy-confirmed AD kindred",
+   "system": {
+    "species": "human",
+    "model": "one large early-onset AD family linked to chromosome 21",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "cosegregation of the variant with autosomal dominant AD",
+   "agrees": true,
+   "perturbed_node": "n_appmis",
+   "summary": "The first point mutation in APP shown to travel with early-onset AD through a family.",
+   "source_text": "abstract",
+   "quote": "we demonstrate that in this kindred, which shows linkage to chromosome 21 markers, there is a point mutation in the APP gene",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF2",
+   "pmid": "1302033",
+   "cite": "Mullan 1992, Nat Genet",
+   "year": "1992",
+   "design": "human_genetics",
+   "perturbation": "natural APP KM670/671NL (Swedish) double mutation, cosegregation in two Swedish families",
+   "system": {
+    "species": "human",
+    "model": "two large early-onset AD families from Sweden",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "cosegregation with early-onset AD",
+   "agrees": true,
+   "perturbed_node": "n_appmis",
+   "summary": "A second APP mutation, at the other end of the Abeta sequence, also tracks with dominant AD.",
+   "source_text": "abstract",
+   "quote": "We have identified a double mutation at codons 670 and 671 (APP 770 transcript) in exon 16 which co-segregates with the disease in two large (probably related) early-onset Alzheimer's disease families from Sweden.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF3",
+   "pmid": "7596406",
+   "cite": "Sherrington 1995, Nature",
+   "year": "1995",
+   "design": "human_genetics",
+   "perturbation": "natural PSEN1 missense variants, cosegregation in early-onset AD pedigrees",
+   "system": {
+    "species": "human",
+    "model": "early-onset familial AD pedigrees linked to chromosome 14q24.3",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "cosegregation with early-onset AD",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "Five missense variants in a new chromosome-14 gene, later named PSEN1, cosegregate with aggressive early-onset AD.",
+   "source_text": "abstract",
+   "quote": "Five different missense mutations have been found that cosegregate with early-onset familial Alzheimer's disease.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF4",
+   "pmid": "7638622",
+   "cite": "Levy-Lahad 1995, Science",
+   "year": "1995",
+   "design": "human_genetics",
+   "perturbation": "natural PSEN2 N141I variant in Volga German kindreds",
+   "system": {
+    "species": "human",
+    "model": "Volga German AD kindreds",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "presence of the variant in affected family members",
+   "agrees": true,
+   "perturbed_node": "n_psen2",
+   "summary": "A homologous gene on chromosome 1, PSEN2, carries the N141I variant in affected members of the Volga German families.",
+   "source_text": "abstract",
+   "quote": "A point mutation in STM2, resulting in the substitution of an isoleucine for an asparagine (N141l), was identified in affected people from Volga German AD kindreds.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF5",
+   "pmid": "1465129",
+   "cite": "Citron 1992, Nature",
+   "year": "1992",
+   "design": "cell_genetic",
+   "perturbation": "expression of a beta-APP cDNA carrying the Swedish double mutation in cultured cells",
+   "system": {
+    "species": "human",
+    "model": "cultured cells expressing wild-type or Swedish mutant beta-APP cDNA",
+    "cell_type": "cultured cell line expressing APP",
+    "cell_type_ids": []
+   },
+   "readout": "secreted Abeta production",
+   "agrees": true,
+   "perturbed_node": "n_appmis",
+   "summary": "Putting the Swedish mutation into cells raised Abeta production six- to eight-fold, the first direct genotype-to-Abeta link.",
+   "source_text": "abstract",
+   "quote": "produce approximately 6-8-fold more A beta than cells expressing normal beta-APP",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF6",
+   "pmid": "8705854",
+   "cite": "Scheuner 1996, Nat Med (PSEN1 carriers)",
+   "year": "1996",
+   "design": "human_genetics",
+   "perturbation": "natural PSEN1 FAD variants, blinded comparison of carriers with controls",
+   "system": {
+    "species": "human",
+    "model": "plasma and skin fibroblast media from PSEN1 mutation carriers and controls",
+    "cell_type": "skin fibroblast and plasma",
+    "cell_type_ids": [
+     "CL:0000057"
+    ]
+   },
+   "readout": "plasma and fibroblast-media Abeta42(43) concentration",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "Carrying a PSEN1 variant raised Abeta42 in living people and in their own cultured fibroblasts.",
+   "source_text": "abstract",
+   "quote": "A beta ending at A beta 42(43) was also significantly elevated in fibroblast media from subjects with PS1 (P < 0.0001) or PS2 (P = 0.03) mutations.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF6b",
+   "pmid": "8705854",
+   "cite": "Scheuner 1996, Nat Med (PSEN2 N141I carriers)",
+   "year": "1996",
+   "design": "human_genetics",
+   "perturbation": "natural PSEN2 N141I variant, blinded comparison of carriers with controls",
+   "system": {
+    "species": "human",
+    "model": "plasma from PSEN2 N141I carriers and controls",
+    "cell_type": "patient plasma, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "plasma Abeta42(43) concentration",
+   "agrees": true,
+   "perturbed_node": "n_psen2",
+   "summary": "The same in vivo measurement showed raised Abeta42 in PSEN2 N141I carriers.",
+   "source_text": "abstract",
+   "quote": "A beta 1-42(43) was elevated in plasma from subjects with FAD-linked PS1 (P < 0.0001), PS2N1411 (P = 0.009), APPK670N,M671L (P < 0.0001), and APPV7171 (one subject) mutations.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF6c",
+   "pmid": "8705854",
+   "cite": "Scheuner 1996, Nat Med (APP carriers)",
+   "year": "1996",
+   "design": "human_genetics",
+   "perturbation": "natural APP KM670/671NL and V717I variants, blinded comparison with controls",
+   "system": {
+    "species": "human",
+    "model": "plasma from APP mutation carriers and controls",
+    "cell_type": "patient plasma, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "plasma Abeta42(43) concentration",
+   "agrees": true,
+   "perturbed_node": "n_appmis",
+   "summary": "APP mutation carriers also show the raised Abeta42 in vivo, which is what unites the three genes.",
+   "source_text": "abstract",
+   "quote": "These findings indicate that the FAD-linked mutations may all cause Alzhelmer's disease by increasing the extracellular concentration of A beta 42(43), thereby fostering cerebral deposition of this highly amyloidogenic peptide.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF7",
+   "pmid": "8938131",
+   "cite": "Borchelt 1996, Neuron",
+   "year": "1996",
+   "design": "model_genetic",
+   "perturbation": "three FAD-linked PSEN1 variants expressed in N2a cells and in transgenic mice co-expressing APP",
+   "system": {
+    "species": "mouse",
+    "model": "N2a cell lines and APP/PS1 transgenic mice",
+    "cell_type": "neuroblastoma cell line and mouse brain",
+    "cell_type_ids": []
+   },
+   "readout": "Abeta42(43)/Abeta40 ratio in conditioned media and brain",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "Mutant PSEN1 raised the Abeta42/40 ratio both in cells and in mouse brain, independently of how much APP was made.",
+   "source_text": "abstract",
+   "quote": "the Abeta1-42(43)/Abeta1-40 ratio is elevated in the brains of young transgenic animals coexpressing a chimeric amyloid precursor protein (APP) and an FAD-linked PS1 variant",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF8",
+   "pmid": "39074479",
+   "cite": "Sun 2024, Lancet Neurol (DIAN-OBS)",
+   "year": "2024",
+   "design": "human_genetics",
+   "perturbation": "190 PSEN1 pathogenic variants, each characterised for gamma-secretase activity in PSEN1/PSEN2 double-knockout cells",
+   "system": {
+    "species": "human",
+    "model": "DIAN-OBS cohort of 190 PSEN1 variant carriers, 20 sites",
+    "cell_type": "patient cohort plus HEK293T reporter cells",
+    "cell_type_ids": []
+   },
+   "readout": "age at symptom onset, MMSE, CDR-SB, PiB-PET amyloid, hippocampal volume",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "How much a given PSEN1 variant cripples gamma-secretase predicts how early its carriers fall ill and how fast amyloid accumulates.",
+   "source_text": "abstract",
+   "quote": "Lower GSC values (ie, lower γ-secretase activity than wild-type PSEN1) were associated with earlier AAO",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF9",
+   "pmid": "27100199",
+   "cite": "Veugelen 2016, Neuron",
+   "year": "2016",
+   "design": "cell_genetic",
+   "perturbation": "FAD-causing PSEN1 alleles (L435F, C410Y, R278I) compared with the loss-of-function D257A allele",
+   "system": {
+    "species": "human",
+    "model": "cell-based gamma-secretase assays with mutant PSEN alleles",
+    "cell_type": "cultured cells expressing mutant presenilin",
+    "cell_type_ids": []
+   },
+   "readout": "gamma-secretase carboxy- and endopeptidase activity, length of Abeta peptides produced",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "Even the most severe FAD presenilin alleles keep residual activity and make long, seeding-competent Abeta rather than none at all.",
+   "source_text": "abstract",
+   "quote": "PSEN1 FAD causing mutations generate invariably long A",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF10",
+   "pmid": "22801501",
+   "cite": "Jonsson 2012, Nature (APP A673T)",
+   "year": "2012",
+   "design": "human_genetics",
+   "perturbation": "naturally occurring protective APP A673T coding variant, whole-genome sequence of 1,795 Icelanders",
+   "system": {
+    "species": "human",
+    "model": "Icelandic population cohort plus in vitro cleavage assays",
+    "cell_type": "population cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "AD risk, age-related cognitive decline, formation of amyloidogenic peptides",
+   "agrees": true,
+   "perturbed_node": "n_ab",
+   "effect": "attenuates",
+   "summary": "A human variant that cuts amyloidogenic peptide formation by about 40% lowers AD risk, which tests the amyloid step in people.",
+   "source_text": "abstract",
+   "quote": "We found a coding mutation (A673T) in the APP gene that protects against Alzheimer's disease and cognitive decline in the elderly without Alzheimer's disease.",
+   "note": "Marked attenuates, not corrects: heterozygous carriers have reduced risk, not an abolished phenotype.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF11",
+   "pmid": "22784036",
+   "cite": "Bateman 2012, N Engl J Med (DIAN)",
+   "year": "2012",
+   "design": "patient_observation",
+   "perturbation": "none; mutation carriers followed against predicted years to symptom onset",
+   "system": {
+    "species": "human",
+    "model": "128 participants from dominantly inherited AD families",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "CSF Abeta42, PiB-PET amyloid, CSF tau, brain atrophy, cognition against years from expected onset",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "In dominant AD the amyloid change comes first by a decade or more, then tau and atrophy, then cognitive decline.",
+   "source_text": "abstract",
+   "quote": "Increased concentrations of tau protein in the CSF and an increase in brain atrophy were detected 15 years before expected symptom onset.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge"
+  },
+  {
+   "id": "evF12",
+   "pmid": "8490014",
+   "cite": "Jarrett 1993, Biochemistry",
+   "year": "1993",
+   "design": "biochemical",
+   "perturbation": "synthetic Abeta peptides differing only in C-terminal length (1-39, 1-40, 1-42)",
+   "system": {
+    "species": "human",
+    "model": "purified synthetic Abeta peptides",
+    "cell_type": "cell-free, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "nucleation and rate of amyloid fibril formation",
+   "agrees": true,
+   "perturbed_node": "n_ab42",
+   "summary": "Changing only the C-terminus changes how fast amyloid nucleates, which is why the 42/40 mix matters.",
+   "source_text": "abstract",
+   "quote": "The length of the C-terminus is a critical determinant of the rate of amyloid formation",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF13",
+   "pmid": "8043280",
+   "cite": "Iwatsubo 1994, Neuron",
+   "year": "1994",
+   "design": "patient_observation",
+   "perturbation": "none; end-specific antibodies applied to AD and APP717 familial AD cortex",
+   "system": {
+    "species": "human",
+    "model": "AD cortex and two familial AD cortices carrying APP717",
+    "cell_type": "brain cortex, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "Abeta42(43) versus Abeta40 immunoreactivity in plaques by plaque maturity",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "In human brain the first species deposited is Abeta42, and in APP717 brains the plaques are almost purely Abeta42.",
+   "source_text": "abstract",
+   "quote": "In the AD cortex, all SPs that were labeled with an authentic antibody were A beta 42(43) positive, while only one-third of which, on the average, were A beta 40 positive.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF14",
+   "pmid": "20818335",
+   "cite": "Kuperstein 2010, EMBO J",
+   "year": "2010",
+   "design": "biochemical",
+   "perturbation": "controlled alteration of the Abeta42:Abeta40 ratio in peptide mixtures, in vitro and in vivo",
+   "system": {
+    "species": "human",
+    "model": "defined Abeta42/Abeta40 peptide mixtures, with synaptic recordings",
+    "cell_type": "cell-free plus neuronal synapses",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "aggregation kinetics, fibril morphology, synaptic function, neuronal death",
+   "agrees": true,
+   "perturbed_node": "n_ab42",
+   "summary": "Moving the ratio alone, without changing total Abeta, is enough to stabilise toxic oligomers and damage synapses.",
+   "source_text": "abstract",
+   "quote": "small alterations in the Aβ(42):Aβ(40) ratio dramatically affect the biophysical and biological properties of the Aβ mixtures",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF15",
+   "pmid": "16039562",
+   "cite": "McGowan 2005, Neuron",
+   "year": "2005",
+   "design": "model_genetic",
+   "perturbation": "transgenic mice expressing Abeta1-40 or Abeta1-42 alone, without APP overexpression",
+   "system": {
+    "species": "mouse",
+    "model": "BRI-Abeta40 and BRI-Abeta42 transgenic mice",
+    "cell_type": "mouse brain parenchyma and vasculature",
+    "cell_type_ids": []
+   },
+   "readout": "parenchymal amyloid plaques, cerebral amyloid angiopathy, insoluble Abeta",
+   "agrees": true,
+   "perturbed_node": "n_ab42",
+   "summary": "Abeta42 alone makes plaques; the same experiment with Abeta40 makes none, so the species is what counts.",
+   "source_text": "abstract",
+   "quote": "Mice expressing high levels of Abeta1-40 do not develop overt amyloid pathology. In contrast, mice expressing lower levels of Abeta1-42 accumulate insoluble Abeta1-42 and develop compact amyloid plaques",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF16",
+   "pmid": "8191290",
+   "cite": "Suzuki 1994, Science",
+   "year": "1994",
+   "design": "cell_genetic",
+   "perturbation": "APP717 familial AD mutant constructs expressed in human neuroblastoma cells",
+   "system": {
+    "species": "human",
+    "model": "M17 human neuroblastoma cells expressing wild-type or APP717 mutant APP",
+    "cell_type": "neuroblastoma cell line",
+    "cell_type_ids": []
+   },
+   "readout": "proportion of secreted Abeta1-42 versus Abeta1-40",
+   "agrees": true,
+   "perturbed_node": "n_appmis",
+   "summary": "The London-type APP mutations shift secreted Abeta towards the longer, aggregation-prone form.",
+   "source_text": "abstract",
+   "quote": "An increased percentage of long amyloid beta protein secreted by familial amyloid beta protein precursor (beta APP717) mutants.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF17",
+   "pmid": "16921174",
+   "cite": "Sleegers 2006, Brain",
+   "year": "2006",
+   "design": "human_genetics",
+   "perturbation": "genomic APP locus duplication identified in a Dutch population-based early-onset AD sample",
+   "system": {
+    "species": "human",
+    "model": "Dutch multigenerational early-onset AD families",
+    "cell_type": "patient cohort, no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "segregation of the duplication with early-onset AD and cerebral amyloid angiopathy",
+   "agrees": true,
+   "perturbed_node": "n_appdup",
+   "summary": "A second, independent cohort finds that duplicating APP alone is enough to cause early-onset AD with amyloid angiopathy.",
+   "source_text": "abstract",
+   "quote": "APP duplication is sufficient to cause early onset Alzheimer's dementia with cerebral amyloid angiopathy.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF18",
+   "pmid": "27983553",
+   "cite": "Doran 2017, J Alzheimers Dis",
+   "year": "2017",
+   "design": "patient_observation",
+   "perturbation": "natural partial trisomy 21 that does not include APP (APP in two copies, rest of chromosome 21 in three)",
+   "system": {
+    "species": "human",
+    "model": "one elderly man with phenotypic Down syndrome and partial trisomy 21 lacking APP triplication",
+    "cell_type": "patient, brain autopsy and amyloid PET",
+    "cell_type_ids": []
+   },
+   "readout": "amyloid PET, plasma Abeta, neuropsychological decline, brain autopsy",
+   "agrees": true,
+   "perturbed_node": "n_appx",
+   "summary": "A person with Down syndrome but only two copies of APP escaped amyloid and dementia, which tests the dosage step in a human.",
+   "source_text": "abstract",
+   "quote": "An elderly man with phenotypic DS and partial trisomy of chromosome 21 (PT21) lacked triplication of APP affording an opportunity to study the role of this gene in the pathogenesis of dementia.",
+   "figure_panel": null,
+   "added": "2026-12-01 familial-AD merge, second pass"
+  },
+  {
+   "id": "evF19",
+   "pmid": "11520988",
+   "cite": "Gotz 2001, Science",
+   "year": "2001",
+   "design": "model_genetic",
+   "perturbation": "stereotactic injection of Abeta42 fibrils into the brains of P301L mutant tau transgenic mice",
+   "system": {
+    "species": "mouse",
+    "model": "P301L mutant tau transgenic mice injected with Abeta42 fibrils",
+    "cell_type": "brain neurons (amygdala projection neurons)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "number of Gallyas-positive neurofibrillary tangles, tau phospho-epitopes S212/T214 and S422",
+   "agrees": true,
+   "perturbed_node": "n_ab",
+   "summary": "Injecting Abeta42 fibrils into tau transgenic brain multiplied neurofibrillary tangles fivefold within 18 days, the most direct perturbation of amyloid with a tau readout.",
+   "source_text": "abstract",
+   "quote": "Injection of beta-amyloid Abeta42 fibrils into the brains of P301L mutant tau transgenic mice caused fivefold increases in the numbers of NFTs in cell bodies within the amygdala",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF20",
+   "pmid": "11520987",
+   "cite": "Lewis 2001, Science",
+   "year": "2001",
+   "design": "model_genetic",
+   "perturbation": "crossing JNPL3 mutant tau mice with Tg2576 mutant APP mice (transgene genotype comparison)",
+   "system": {
+    "species": "mouse",
+    "model": "JNPL3 x Tg2576 double transgenic progeny vs singly transgenic littermates",
+    "cell_type": "brain neurons (mouse)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "neurofibrillary tangle burden in limbic system and olfactory cortex and Abeta deposition",
+   "agrees": true,
+   "perturbed_node": "n_ab",
+   "summary": "Adding a mutant APP/Abeta transgene to tau mice substantially enhanced neurofibrillary degeneration without changing the age of Abeta deposition, so Abeta acts on tau and not the reverse.",
+   "source_text": "abstract",
+   "quote": "the double mutants exhibited neurofibrillary tangle pathology that was substantially enhanced in the limbic system and olfactory cortex",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF21",
+   "pmid": "20802182",
+   "cite": "Hurtado 2010, Am J Pathol",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "Abeta-producing transgene added to a tau transgenic background (genotype comparison)",
+   "system": {
+    "species": "mouse",
+    "model": "novel Abeta plus tau transgenic mouse, Braak-like spatiotemporal NFT staging",
+    "cell_type": "brain neurons (mouse)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "spatiotemporal progression and burden of neurofibrillary tangles, tau amyloidosis",
+   "agrees": true,
+   "perturbed_node": "n_ab",
+   "summary": "In a mouse carrying both pathologies Abeta accelerated and spatially extended tangle formation, while tau did not affect Abeta: the arrow runs amyloid to tau.",
+   "source_text": "abstract",
+   "quote": "the presence of Aβ accelerated NFT formation and enhanced tau amyloidosis",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF22",
+   "pmid": "32170138",
+   "cite": "Kwak 2020, Nat Commun",
+   "year": "2020",
+   "design": "cell_genetic",
+   "perturbation": "clonal human neural progenitor lines engineered to different Abeta42/40 ratios (APP TMD I45F vs I47F, APP and PS1 FAD mutations), plus co-culture with naive cells",
+   "system": {
+    "species": "human",
+    "model": "3D-differentiated clonal human neural progenitor cell cultures and co-cultures",
+    "cell_type": "human neural progenitor-derived neurons",
+    "cell_type_ids": [
+     "CL:0000540",
+     "CL:0011020"
+    ]
+   },
+   "readout": "pathogenic tau accumulation and aggregation (neurofibrillary tangle-like)",
+   "agrees": true,
+   "perturbed_node": "n_ab42",
+   "summary": "Varying the Abeta42/40 ratio in human neurons, with total Abeta held apart, set the amount of tau pathology, including in untouched neighbouring cells.",
+   "source_text": "abstract",
+   "quote": "we provide direct evidence that Aβ42/40 ratio, not total Aβ level, plays a critical role in inducing neurofibrillary tangles (NTFs) in human neurons",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF23",
+   "pmid": "31157827",
+   "cite": "Hanseeuw 2019, JAMA Neurol (Harvard Aging Brain)",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "none; 7 years of serial amyloid-PET and tau-PET in clinically normal older adults",
+   "system": {
+    "species": "human",
+    "model": "60 clinically normal participants of the Harvard Aging Brain Study with repeat PiB-PET and flortaucipir-PET",
+    "cell_type": "patient cohort, amyloid and tau PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "rate of change in PiB-PET amyloid, flortaucipir-PET tau, and the Preclinical Alzheimer Cognitive Composite",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "In humans an antecedent rise in amyloid predicted the later rise in tau, and a serial mediation model put the order amyloid, then tau, then cognition.",
+   "source_text": "abstract",
+   "quote": "An antecedent rise in Aβ was associated with subsequent changes in tau",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF24",
+   "pmid": "30717814",
+   "cite": "Hanseeuw 2019, Alzheimers Res Ther (PSEN1 E280A)",
+   "year": "2019",
+   "design": "patient_observation",
+   "perturbation": "PSEN1 E280A carriership (genotype comparison with age-matched non-carriers)",
+   "system": {
+    "species": "human",
+    "model": "14 PSEN1 E280A carriers and 20 non-carriers from the Colombian kindred, PiB-PET and flortaucipir-PET",
+    "cell_type": "patient cohort, amyloid and tau PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "striatal and neocortical PiB binding, entorhinal flortaucipir binding, CERAD word-list memory",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "In dominantly inherited AD the amount of amyloid, striatal amyloid above all, predicted entorhinal tau and worse memory after adjusting for age.",
+   "source_text": "abstract",
+   "quote": "In mutation carriers, PiB binding in both the neocortex and the striatum is related to entorhinal FTP; however, the association was stronger with the striatum",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF25",
+   "pmid": "28077397",
+   "cite": "Pontecorvo 2017, Brain",
+   "year": "2017",
+   "design": "patient_observation",
+   "perturbation": "none; amyloid-PET status compared across clinical stages (Abeta+ vs Abeta-)",
+   "system": {
+    "species": "human",
+    "model": "217 participants: young and older cognitively normal, MCI and Alzheimer disease, flortaucipir and florbetapir PET",
+    "cell_type": "patient cohort, amyloid and tau PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "regional flortaucipir tau SUVR by amyloid status, clinical stage and cognition",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "Neocortical tau was confined almost entirely to amyloid-positive people, so tau spread beyond the medial temporal lobe appears to depend on amyloid.",
+   "source_text": "abstract",
+   "quote": "These results suggest development of tau beyond the mesial temporal lobe is associated with, and may be dependent on, amyloid accumulation.",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF26",
+   "pmid": "27025652",
+   "cite": "Selkoe 2016, EMBO Mol Med (review)",
+   "year": "2016",
+   "design": "review",
+   "perturbation": "none; review of the amyloid hypothesis at 25 years",
+   "system": {
+    "species": "human",
+    "model": "review of human genetics, biomarker, mouse and human-neuron work",
+    "cell_type": "review; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "tau hyperphosphorylation and neuritic dystrophy caused by patient-derived Abeta42 oligomers",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "The consensus review states that Abeta oligomers taken from patients' brains induce AD-type tau hyperphosphorylation in neurons, and that crossing APP with tau mice enhances tau toxicity.",
+   "source_text": "abstract",
+   "quote": "The human oligomers also induce hyperphosphorylation of tau at AD-relevant epitopes and cause neuritic dystrophy in cultured neurons.",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF27",
+   "pmid": "21900357",
+   "cite": "Yagi 2011, Hum Mol Genet",
+   "year": "2011",
+   "design": "cell_genetic",
+   "perturbation": "patient-derived iPSC lines carrying PS1 A246E differentiated to neurons, compared with controls",
+   "system": {
+    "species": "human",
+    "model": "iPSC-derived neurons from familial AD patients with PS1 A246E and PS2 N141I mutations",
+    "cell_type": "iPSC-derived cortical neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "secreted amyloid beta42, response to gamma-secretase inhibitors and modulators",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "The first human iPSC model of familial AD: neurons carrying the PSEN1 A246E mutation secreted more Abeta42 without any overexpression.",
+   "source_text": "abstract",
+   "quote": "FAD-iPSC-derived differentiated neurons have increased amyloid β42 secretion, recapitulating the molecular pathogenesis of mutant presenilins",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF28",
+   "pmid": "25285942",
+   "cite": "Liu 2014, JAMA Neurol",
+   "year": "2014",
+   "design": "cell_genetic",
+   "perturbation": "purified neurons from iPSCs of carriers of three PSEN1 mutations (A246E, H163R, M146L) vs non-demented controls, no overexpression",
+   "system": {
+    "species": "human",
+    "model": "purified human iPSC-derived neurons from three PSEN1 mutation carriers and non-demented controls",
+    "cell_type": "iPSC-derived cortical neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "Abeta38, Abeta40, Abeta42 and the Abeta42:Abeta40 ratio in the medium by ELISA",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "Three different PSEN1 mutations each raised the Abeta42:Abeta40 ratio in patient-derived human neurons expressing only endogenous APP, and a gamma-secretase modulator lowered it again.",
+   "source_text": "abstract",
+   "quote": "mutant PS1 neurons exhibited an elevated Aβ42:Aβ40 ratio (P < .05) at the basal state as compared with the nondemented control neurons",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF29",
+   "pmid": "30980041",
+   "cite": "Arber 2020, Mol Psychiatry",
+   "year": "2020",
+   "design": "cell_genetic",
+   "perturbation": "seven familial AD patient iPSC lines (PSEN1 and APP mutations) vs five control lines, 2D and 3D neurons",
+   "system": {
+    "species": "human",
+    "model": "iPSC-derived neurons from seven familial AD patients and five controls, with matched CSF and post-mortem tissue",
+    "cell_type": "iPSC-derived cortical neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "full Abeta secretome: Abeta42:40, Abeta43, Abeta38 and short Abeta fragments",
+   "agrees": true,
+   "perturbed_node": "n_psen1",
+   "summary": "Every familial AD line, PSEN1 mutations included, raised the Abeta42:40 ratio in human neurons, by four distinguishable effects on gamma-secretase.",
+   "source_text": "abstract",
+   "quote": "All fAD mutation lines demonstrated an increased Aβ42:40 ratio relative to controls",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF30",
+   "pmid": "21900357",
+   "cite": "Yagi 2011, Hum Mol Genet (PSEN2 N141I)",
+   "year": "2011",
+   "design": "cell_genetic",
+   "perturbation": "patient-derived iPSC lines carrying PS2 N141I differentiated to neurons, compared with controls",
+   "system": {
+    "species": "human",
+    "model": "iPSC-derived neurons from a familial AD patient with the PS2 N141I mutation",
+    "cell_type": "iPSC-derived cortical neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "secreted amyloid beta42",
+   "agrees": true,
+   "perturbed_node": "n_psen2",
+   "summary": "Neurons made from a PSEN2 N141I carrier's iPSCs were among the lines with raised Abeta42 secretion, the PSEN2 half of the same experiment.",
+   "source_text": "abstract",
+   "quote": "we generate iPSCs from fibroblasts of FAD patients with mutations in PS1 (A246E) and PS2 (N141I), and characterize the differentiation of these cells into neurons",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF31",
+   "pmid": "29078805",
+   "cite": "Ortiz-Virumbrales 2017, Acta Neuropathol Commun",
+   "year": "2017",
+   "design": "cell_genetic",
+   "perturbation": "CRISPR/Cas9 correction of the PSEN2 N141I point mutation in patient iPSCs, isogenic comparison with the uncorrected line",
+   "system": {
+    "species": "human",
+    "model": "isogenic patient iPSC-derived basal forebrain cholinergic neurons, PSEN2 N141I and its CRISPR-corrected counterpart",
+    "cell_type": "iPSC-derived basal forebrain cholinergic neurons",
+    "cell_type_ids": [
+     "CL:0000108",
+     "CL:0000540"
+    ]
+   },
+   "readout": "Abeta42/40 ratio and action-potential firing in basal forebrain cholinergic neurons",
+   "agrees": true,
+   "perturbed_node": "n_psen2",
+   "summary": "Correcting the PSEN2 point mutation in the patient's own cells normalised the Abeta42/40 ratio, the isogenic human test of this step.",
+   "source_text": "abstract",
+   "quote": "Increased Aβ42/40 was also normalized following CRISPR/Cas-mediated correction of the PSEN2",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass",
+   "effect": "corrects"
+  },
+  {
+   "id": "evF32",
+   "pmid": "40281586",
+   "cite": "Fernandez 2025, Mol Neurodegener",
+   "year": "2025",
+   "design": "biochemical",
+   "perturbation": "biochemical gamma-secretase assays on 28 PSEN2 and 19 APP variants, including benign and unclear ones",
+   "system": {
+    "species": "human",
+    "model": "cell-based and cell-free gamma-secretase activity assays on human PSEN2 and APP variants, against age at onset in carriers",
+    "cell_type": "cell-free and reconstituted gamma-secretase assays; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "molecular composition of the Abeta peptide profile versus age at symptom onset",
+   "agrees": true,
+   "perturbed_node": "n_psen2",
+   "summary": "Across 28 PSEN2 variants the shift in the Abeta profile scales linearly with age at onset, which quantifies the PSEN2 to Abeta42/40 step across the whole allelic series.",
+   "source_text": "abstract",
+   "quote": "Our analysis reveals linear correlations between the molecular composition of Aβ profiles and AAO for both PSEN2",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF33",
+   "pmid": "29861166",
+   "cite": "Ovchinnikov 2018, Stem Cell Reports",
+   "year": "2018",
+   "design": "cell_genetic",
+   "perturbation": "deletion of the supernumerary APP copy in trisomic Down syndrome iPSCs, and CRISPRa upregulation of APP in euploid human pluripotent stem cells",
+   "system": {
+    "species": "human",
+    "model": "isogenic trisomy 21 and euploid human iPSC-derived cortical neurons",
+    "cell_type": "iPSC-derived cortical neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "beta-amyloid production, Abeta42/40 ratio, pyroglutamate-E3 amyloid aggregates, tau phospho-epitopes, apoptosis",
+   "agrees": true,
+   "perturbed_node": "n_appx",
+   "summary": "Removing the third APP copy from Down syndrome cells, and raising APP in euploid cells, showed APP dosage alone sets amyloid production but not the tau or death phenotypes.",
+   "source_text": "abstract",
+   "quote": "an increased APP gene dosage is responsible for increased β-amyloid production, altered Aβ42/40 ratio, and deposition of the pyroglutamate (E3)-containing amyloid aggregates",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass",
+   "effect": "corrects"
+  },
+  {
+   "id": "evF34",
+   "pmid": "38527856",
+   "cite": "Hung 2024, Brain",
+   "year": "2024",
+   "design": "rescue",
+   "perturbation": "antisense oligonucleotides against APP lowering APP protein back towards two-copy levels in APP-duplication and trisomy 21 human iPSC neurons",
+   "system": {
+    "species": "human",
+    "model": "APP duplication and trisomy 21 patient hiPSC-derived cortical neurons treated with APP ASOs",
+    "cell_type": "iPSC-derived cortical neurons",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "APP protein level, single-aggregate imaging of intracellular and extracellular Abeta aggregates, endolysosome and autophagy function",
+   "agrees": true,
+   "perturbed_node": "n_appx",
+   "summary": "Lowering APP protein with an ASO in patient neurons cut amyloid aggregates and rescued endolysosomal function: a corrective perturbation of this step in human cells.",
+   "source_text": "abstract",
+   "quote": "we show that APP targeting ASOs significantly reduce both intracellular and extracellular amyloid-β-containing aggregates",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass",
+   "effect": "corrects"
+  },
+  {
+   "id": "evF35",
+   "pmid": "26362596",
+   "cite": "Annus 2016, Alzheimers Dement",
+   "year": "2016",
+   "design": "patient_observation",
+   "perturbation": "constitutional trisomy 21, i.e. three copies of APP, in 49 adults scanned across the age range",
+   "system": {
+    "species": "human",
+    "model": "49 adults with Down syndrome aged 25-65, PiB-PET",
+    "cell_type": "patient cohort, amyloid PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "regional PiB binding against age, diagnosis and cognition",
+   "agrees": true,
+   "perturbed_node": "n_appx",
+   "summary": "Everyone carrying a third copy of APP accumulates amyloid, beginning in the striatum around age 40 and tracking with dementia: the human dosage experiment at cohort scale.",
+   "source_text": "abstract",
+   "quote": "Abnormal PIB binding became evident from 39 years, first in striatum",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF36",
+   "pmid": "27025652",
+   "cite": "Selkoe 2016, EMBO Mol Med (APP dosage)",
+   "year": "2016",
+   "design": "review",
+   "perturbation": "none; review of the amyloid hypothesis at 25 years",
+   "system": {
+    "species": "human",
+    "model": "review of human genetics, biomarker, mouse and human-neuron work",
+    "cell_type": "review; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "Abeta deposition following wild-type APP gene duplication in Down syndrome",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "The consensus review puts APP gene dosage first in the sequence: duplication of wild-type APP gives Abeta deposits in the teens, then gliosis and tangles.",
+   "source_text": "abstract",
+   "quote": "Duplication of the wild-type APP gene in Down's syndrome leads to Aβ deposits in the teens",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF37",
+   "pmid": "17234594",
+   "cite": "Kim 2007, J Neurosci",
+   "year": "2007",
+   "design": "model_genetic",
+   "perturbation": "BRI-Abeta40 mice crossed with Tg2576 and with BRI-Abeta42A mice, raising steady-state Abeta40 and so lowering the Abeta42/40 ratio",
+   "system": {
+    "species": "mouse",
+    "model": "BRI-Abeta40 x Tg2576 and BRI-Abeta40 x BRI-Abeta42A bitransgenic mice vs singly transgenic littermates",
+    "cell_type": "brain neurons (mouse)",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "parenchymal and cerebrovascular Abeta deposition",
+   "agrees": true,
+   "perturbed_node": "n_ab42",
+   "summary": "Shifting the ratio towards Abeta40 cut amyloid deposition by 60-90 percent, which tests the ratio itself rather than total Abeta.",
+   "source_text": "abstract",
+   "quote": "These results demonstrate that Abeta42 and Abeta40 have opposing effects on amyloid deposition: Abeta42 promotes amyloid deposition but Abeta40 inhibits it.",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF38",
+   "pmid": "16341263",
+   "cite": "Levites 2006, J Clin Invest",
+   "year": "2006",
+   "design": "rescue",
+   "perturbation": "passive immunisation with Abeta42-selective and Abeta40-selective monoclonal antibodies, depleting one species and so moving the ratio",
+   "system": {
+    "species": "mouse",
+    "model": "young Tg2576 mice (prevention) and Tg2576 or CRND8 mice with preexisting deposits (therapeutic)",
+    "cell_type": "mouse brain plaque burden; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "parenchymal plaque deposition and total Abeta load",
+   "agrees": true,
+   "perturbed_node": "n_ab42",
+   "summary": "Antibodies that remove either Abeta42 or Abeta40 selectively lowered plaque deposition when given before deposits formed, but did little once plaques existed.",
+   "source_text": "abstract",
+   "quote": "Anti-Abeta42, anti-Abeta40, and anti-Abeta(1-16) mAbs attenuated plaque deposition in the prevention study.",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass",
+   "effect": "attenuates"
+  },
+  {
+   "id": "evF39",
+   "pmid": "30217935",
+   "cite": "McDade 2018, Neurology (DIAN)",
+   "year": "2018",
+   "design": "human_genetics",
+   "perturbation": "PSEN1, PSEN2 or APP mutation carriership (carriers vs non-carrier relatives), followed longitudinally against estimated years to symptom onset",
+   "system": {
+    "species": "human",
+    "model": "217 Dominantly Inherited Alzheimer Network participants, mean 2.7 visits, clinical, cognitive, CSF and imaging",
+    "cell_type": "patient cohort, CSF and PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "longitudinal ordering of amyloid, cortical metabolism, CSF tau and p-tau, hippocampal atrophy and cognition",
+   "agrees": true,
+   "perturbed_node": "n_appmis",
+   "summary": "In dominantly inherited AD the amyloid measures move first, about 25 years before onset, with metabolism, tau, atrophy and cognition following in that order.",
+   "source_text": "abstract",
+   "quote": "Longitudinal β-amyloid measures changed first (starting 25 years before estimated symptom onset), followed by declines in measures of cortical metabolism (approximately 7-10 years later), then cognition and hippocampal atrophy",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF40",
+   "pmid": "23477989",
+   "cite": "Villemagne 2013, Lancet Neurol (AIBL)",
+   "year": "2013",
+   "design": "patient_observation",
+   "perturbation": "none; 3-5 years of serial PiB-PET, MRI and neuropsychology in controls, MCI and AD",
+   "system": {
+    "species": "human",
+    "model": "200 participants (145 controls, 36 MCI, 19 AD) of the AIBL prospective cohort",
+    "cell_type": "patient cohort, amyloid PET and MRI; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "rates of amyloid deposition, hippocampal atrophy and memory decline before dementia onset",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "In sporadic AD amyloid reaches threshold about 17 years before dementia, hippocampal atrophy about 4 years before and memory impairment about 3, so the same order holds without a mutation.",
+   "source_text": "abstract",
+   "quote": "Our projections suggest a prolonged preclinical phase of AD in which Aβ deposition reaches our threshold of positivity at 17·0 (95% CI 14·9-19·9) years, hippocampal atrophy at 4·2 (3·6-5·1) years, and memory impairment at 3·3 (2·5-4·5) years before the onset of dementia",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  },
+  {
+   "id": "evF41",
+   "pmid": "34906975",
+   "cite": "Li 2022, Neurology",
+   "year": "2022",
+   "design": "patient_observation",
+   "perturbation": "none; plasma and CSF Abeta42/Abeta40 compared against amyloid PET status in three cohorts",
+   "system": {
+    "species": "human",
+    "model": "465 participants from US (n=182), Australian (n=183) and Swedish (n=100) AD cohorts",
+    "cell_type": "patient cohort, plasma, CSF and amyloid PET; no cell type studied",
+    "cell_type_ids": []
+   },
+   "readout": "concordance of the Abeta42/Abeta40 ratio with amyloid-PET plaque status (AUC)",
+   "agrees": true,
+   "perturbed_node": "none",
+   "summary": "In 465 people across three cohorts the Abeta42/Abeta40 ratio tracked amyloid plaque status on PET, which is this step read out in patients.",
+   "source_text": "abstract",
+   "quote": "In the combined cohort of 465 participants, plasma Aβ42/Aβ40 had good concordance with amyloid PET status",
+   "figure_panel": null,
+   "added": "2026-12-01 amyloid main-route pass"
+  }
+ ]
+}

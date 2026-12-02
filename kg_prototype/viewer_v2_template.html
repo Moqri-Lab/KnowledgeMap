@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disease Mechanism Graphs</title>
+<script src="https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dagre@0.8.5/dist/dagre.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cytoscape-dagre@2.5.0/cytoscape-dagre.js"></script>
+<style>
+:root{--bg:#f7f6f2;--panel:#fff;--ink:#1d1d1b;--mute:#6b6a64;--line:#dcdad2;--edge:#55544e;--grey:#b3b1a8;--sel:#e0a100;
+ --variant:#7a4cc2;--gene:#2f6fd6;--molecular:#0f8a8a;--cell:#c9771a;--pheno:#c2453b;--disease:#2a2a28;--good:#2f8a3e;--bad:#b3261e;--v1:#0072b2;--v2:#d55e00;--v3:#009e73;--v4:#cc79a7;--v5:#e69f00;--v6:#56b4e9;--v7:#6a3d9a;--v8:#a6761d;--shared:#50606b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151513;--panel:#1f1f1c;--ink:#ecebe6;--mute:#a09f98;--line:#3a3934;--edge:#c4c3bc;--grey:#5f5e58;--sel:#ffc83a;
+ --variant:#a985e6;--gene:#6ea0f0;--molecular:#3fc2c2;--cell:#e6a050;--pheno:#ec7a70;--disease:#ecebe6;--good:#5cc46c;--bad:#f07a70;--v1:#5aa9e0;--v2:#f0894b;--v3:#3fc5a2;--v4:#e4a3c7;--v5:#f2b84b;--v6:#8fd3f4;--v7:#a98be0;--v8:#cba05e;--shared:#9db3c0}}
+:root[data-theme="dark"]{--bg:#151513;--panel:#1f1f1c;--ink:#ecebe6;--mute:#a09f98;--line:#3a3934;--edge:#c4c3bc;--grey:#5f5e58;--sel:#ffc83a;
+ --variant:#a985e6;--gene:#6ea0f0;--molecular:#3fc2c2;--cell:#e6a050;--pheno:#ec7a70;--disease:#ecebe6;--good:#5cc46c;--bad:#f07a70;--v1:#5aa9e0;--v2:#f0894b;--v3:#3fc5a2;--v4:#e4a3c7;--v5:#f2b84b;--v6:#8fd3f4;--v7:#a98be0;--v8:#cba05e;--shared:#9db3c0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{max-width:1800px;margin:0 auto;padding:18px 16px 8px}
+h1{font-size:19px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 10px;font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select,button{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+.strip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.badge{font-weight:700;font-size:12px;padding:3px 10px;border-radius:99px;color:#fff}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12px;color:var(--mute)}
+.kpi b{color:var(--ink);font-size:16px;margin-right:4px}
+.wrap{max-width:1800px;margin:0 auto;padding:0 16px 24px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+/* the panel floats over the graph: opening it never resizes or re-fits the canvas */
+#panel{display:none;position:fixed;top:14px;right:14px;width:360px;max-height:calc(100vh - 28px);overflow:auto;z-index:60;box-shadow:0 10px 34px rgba(0,0,0,.20)}
+.wrap.open #panel{display:block}
+#panel .x{position:sticky;top:0;float:right;background:var(--panel);z-index:2}
+@media (max-width:920px){#panel{left:14px;right:14px;width:auto;top:auto;bottom:14px;max-height:72vh}}
+details.howto{margin-top:8px;font-size:12.5px;color:var(--mute);max-width:900px}details.howto summary{cursor:pointer;color:var(--ink)}
+.x{float:right;border:0;background:none;font-size:18px;line-height:1;padding:0 4px;cursor:pointer;color:var(--mute)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+#cy{height:calc(100vh - 230px);min-height:420px;width:100%}
+#zoomctl{position:absolute;right:12px;top:12px;z-index:40;display:flex;gap:4px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:8px;padding:3px}
+#zoomctl button{min-width:28px;padding:2px 7px;font-size:13px;line-height:1.5}
+#tip{position:fixed;z-index:50;display:none;pointer-events:none;background:var(--ink);color:var(--panel);font-size:11.5px;line-height:1.3;padding:3px 7px;border-radius:5px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+#evtab td:first-child{white-space:nowrap;font-weight:600}
+#evtab q{display:block;margin-top:2px}
+@media (max-width:920px){#cy{height:70vh;min-height:380px}}
+.legend{display:flex;flex-wrap:wrap;gap:12px;padding:8px 12px;border-top:1px solid var(--line);font-size:12px;color:var(--mute)}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+aside{padding:14px;max-height:calc(100vh - 150px);overflow:auto}
+aside h2{font-size:15px;margin:0 0 6px}
+.muted{color:var(--mute);font-size:12.5px}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;border:1px solid var(--line);margin:0 4px 4px 0}
+.ev{border-top:1px solid var(--line);padding:8px 0}
+.ev a{color:var(--gene)}
+q{font-style:italic;color:var(--mute)}
+.meter{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:4px 0 10px}
+.meter i{display:block;height:100%;background:var(--good)}
+table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}
+td,th{overflow-wrap:anywhere}
+.card{overflow-x:auto}
+select#pick{max-width:100%}
+.bar{flex-wrap:wrap}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-size:12px}
+tr.row{cursor:pointer}
+.steps{grid-column:1/-1;overflow-x:auto}
+.steps h2{font-size:15px;margin:12px 12px 4px}
+.note{font-size:12px;color:var(--mute);padding:4px 12px 12px}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+ <h1>Disease mechanism graphs</h1>
+ <p class="sub">Solved gene-to-disease chains in one shared schema (v0.2, scoring v0.10). Evidence comes from titles and abstracts only. Private draft, not for sharing.</p>
+ <div class="bar"><select id="pick" aria-label="Disease"></select><label style="font-size:13px"><input type="checkbox" id="full"> Full graph</label><label id="armwrap" style="font-size:13px;display:none">Arm <select id="arm" aria-label="Arm"></select></label><label id="ctwrap" style="font-size:13px;display:none">Cell type <select id="ct" aria-label="Cell type"></select></label><span class="muted">Scroll moves the page; Ctrl/⌘ + scroll or pinch zooms the graph</span><button id="theme">Theme</button></div>
+ <div class="strip" id="strip"></div>
+ <details class="howto"><summary>How to read this</summary><p>Left to right runs from DNA to the whole organism. Each node is a changed state, and the word in brackets says which way it changed (up, down, lost or gained); labels without one name the change itself. Variant nodes name the DNA change in HGVS notation, for example c.20A&gt;T means base 20 of the coding sequence changes from A to T. An arrow means the source state causes the target state; a flat bar means it prevents it. Line width is support computed from the evidence. Coloured tags under a node are therapies acting there (struck through if withdrawn).</p><p>Click a node, edge or therapy for its evidence with the quoted abstract sentence and PubMed link. Click empty space to close the panel. The graph opens on the main chain (the best variant-to-disease path) on one straight row; tick Full graph to see every branch, laid out for the whole graph rather than around one route, with the main path marked by its amber halo, the same amber in both views. Use the dropdown to switch disease, and Fit to bring the whole graph back into view.</p><p>The <b>main pathway</b> is not simply the highest scoring route. Among routes within 0.10 of the best score, one that starts from a variant that causes the disease on its own (a mendelian variant, rather than a risk allele or a modifier) wins, and then one that runs through the node where the variants converge, then one a therapy acts on, then the longer one. Where that is not the highest scoring route, the header says so and both are tagged in the path table.</p><p>Where a disease has more than one variant, each variant has its own colour, carried by the arrows and by a soft halo behind the nodes downstream of it. Once two or more variants' routes merge onto the same state, that state and everything after it switch to one shared slate colour, and that shared colour means the same thing in every disease. Hover a colour in the variant legend to trace one variant's territory, click to pin it. A disease with a single variant keeps the neutral colouring, because there is nothing to tell apart.</p><p>The <b>best path score</b> in the header is that path's weakest step, so it is a floor, not an average. Risk associations between a variant and a disease are not drawn as arrows, because they say that an allele raises risk and not how; they are listed in the variant's panel instead.</p></details>
+</header>
+<div class="wrap" id="wrap">
+ <div class="card" style="position:relative"><div id="cy"></div><div id="tip"></div><div id="zoomctl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="fit">Fit</button></div>
+  <div class="legend">
+   <span><i class="sw" style="background:var(--variant)"></i>variant</span><span><i class="sw" style="background:var(--gene)"></i>gene / protein</span>
+   <span><i class="sw" style="background:var(--molecular)"></i>molecular / organelle</span><span><i class="sw" style="background:var(--cell)"></i>cell / tissue</span>
+   <span><i class="sw" style="background:var(--pheno)"></i>phenotype</span><span><i class="sw" style="background:var(--disease)"></i>disease</span>
+   <span>→ causes (+)</span><span>⊣ prevents (−)</span><span>width = support</span><span>- - proposed</span><span>grey = contested</span><span>small tags = therapies</span>
+  </div>
+  <div class="legend" id="vleg" style="display:none"></div></div>
+ <div class="card steps" id="drugcard"><h2>How much does each drug address the disease <span class="muted" id="drugn"></span></h2>
+  <table id="drugs"><thead><tr><th>Drug</th><th>Score</th><th>How far upstream it acts</th><th>How much it corrects</th><th>Evidence</th></tr></thead><tbody></tbody></table>
+ </div>
+ <div class="card steps" id="pathcard"><h2>Every path from the variant to the disease <span class="muted" id="pathn"></span></h2>
+  <table id="paths"><thead><tr><th>Path</th><th>Confidence</th><th>Why that score</th><th>Weakest step, which sets the score</th><th>What would raise it</th></tr></thead><tbody></tbody></table>
+ </div>
+ <aside class="card" id="panel"></aside>
+ <div class="card steps"><h2>Evidence <span class="muted" id="evfilter"></span></h2>
+  <table id="evtab"><thead><tr><th>Year</th><th>Paper</th><th>Design</th><th>Step</th><th>Finding and quote</th></tr></thead><tbody></tbody></table>
+ </div>
+ <div class="card steps"><h2>Every step</h2>
+  <table id="steps"><thead><tr><th>Step</th><th>Sign</th><th>Status</th><th>Evidence designs</th><th>Support</th></tr></thead><tbody></tbody></table>
+  <p class="note">Scores are computed by score.py (rule v0.5, see SCHEMA.md) and embedded here. Each paper is weighted by design (rescue 0.8; model or cell genetics 0.7; human genetics, clinical trial 0.6; pharmacological 0.5; one review per step 0.5; biochemical 0.4; patient observation 0.3), ×0.8 if not human, and by what it changed: full weight if it changed this step's source state (or a therapy acting there), ×0.5 if it changed an earlier state, another state, or nothing. Support = 1 − ∏(1 − w), minus half the same for disagreeing papers, capped at 0.50 for one paper and 0.75 for two, and capped at 1 − 0.15 per extra scale rank skipped unless a human rescue spans it, so a skipped rank limits what a step may claim instead of being charged against what it has (skipping steps are flagged black-box). Chain score = weakest step on the main variant-to-disease pathway, which the main-path rule picks from the routes within 0.10 of the best score. Solved = chain ≥ 0.6, human evidence on the path, and a correction of the mechanism in patients — or one shown in the patient's own cells where a therapy acting on that same state also changes the disease in people. A correction shown only in cells, or only in a model, does not count.</p>
+ </div>
+</div>
+<script>
+const ALL=/*__DATA__*/[];
+const W={rescue:.8,model_genetic:.7,cell_genetic:.7,human_genetics:.6,clinical_trial:.6,pharmacological:.5,biochemical:.4,patient_observation:.3,review:.5};
+const GENO=/variant|allele|mutat|genotyp|delet|homozyg|heterozyg|polymorph|copy number|knock|transgen|\bFH\b/i;
+const SCALE=['dna','rna','protein','molecular','organelle','cell','tissue','organism'];
+const MOD={enzyme_replacement:'#2f8a3e',protein_replacement:'#2f8a3e',gene_addition:'#7a4cc2',gene_editing:'#7a4cc2',aso:'#2f6fd6',sirna:'#2f6fd6',splice_modifier:'#2f6fd6',
+ corrector_potentiator:'#0f8a8a',chaperone:'#0f8a8a',small_molecule_inhibitor:'#c9771a',small_molecule_activator:'#c9771a',antibody:'#c2453b',substrate_reduction:'#8a6d1f',
+ scavenger_chelator:'#8a6d1f',cofactor_product_replacement:'#8a6d1f',cell_therapy:'#7a4cc2'};
+const kindVar={variant:'--variant',gene:'--gene',transcript:'--gene',protein:'--gene',complex:'--gene',metabolite:'--molecular',process:'--molecular',organelle:'--molecular',cell:'--cell',tissue:'--cell',phenotype:'--pheno',disease:'--disease'};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pm=id=>id?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(id)}/" target="_blank" rel="noopener">PMID ${esc(id)}</a>`:'';
+let cy,K,EV,ND,score,VCOL={},VPIN='';
+// Each variant in a disease gets its own highlight colour; where two or more variants' routes merge,
+// the merged part takes one shared colour, and that shared colour is the same in every disease.
+const VKEYS=['--v1','--v2','--v3','--v4','--v5','--v6','--v7','--v8'];
+function ownersOf(id){return ((K._score&&K._score.node_var)||{})[id]||[]}
+function edgeOwners(id){return ((K._score&&K._score.edge_var)||{})[id]||[]}
+function colFor(own){ // one owner: that variant's colour. More than one: the shared colour. None: neutral.
+ if(!own||!own.length)return '';
+ return own.length===1?(VCOL[own[0]]||''):css('--shared')}
+function nodeCol(id){return colFor(ownersOf(id))}
+function edgeCol(id){return colFor(edgeOwners(id))}
+function buildPalette(){ // stable per disease: palette position follows the order the variants appear in the graph
+ const vs=(K._score&&K._score.variants)||K.nodes.filter(n=>n.kind==='variant').map(n=>n.id);
+ const leg=document.getElementById('vleg');
+ // with a single variant there is nothing to tell apart, so the graph keeps its neutral colouring
+ VCOL={};if(vs.length>1)vs.forEach((v,i)=>VCOL[v]=css(VKEYS[i%VKEYS.length]));
+ if(vs.length<2){leg.style.display='none';leg.innerHTML='';return}
+ leg.style.display='';
+ leg.innerHTML='<span class="muted">Variant colours:</span>'+vs.map(v=>`<span class="vchip" data-v="${esc(v)}" style="cursor:pointer"><i class="sw" style="background:${VCOL[v]}"></i>${esc((ND[v]&&(ND[v].head||ND[v].label))||v)}</span>`).join('')+
+  `<span class="vchip" data-v="_shared" style="cursor:pointer"><i class="sw" style="background:${css('--shared')}"></i>shared once the routes merge</span>`+
+  '<span class="muted">hover to trace a variant, click to pin</span>';
+ leg.querySelectorAll('.vchip').forEach(c=>{
+  c.onmouseenter=()=>{if(!VPIN)highlightVariant(c.dataset.v)};
+  c.onmouseleave=()=>{if(!VPIN)highlightVariant('')};
+  c.onclick=()=>{VPIN=VPIN===c.dataset.v?'':c.dataset.v;highlightVariant(VPIN);
+   leg.querySelectorAll('.vchip').forEach(d=>d.style.fontWeight=(VPIN&&d.dataset.v===VPIN)?'700':'')};
+ });
+}
+function highlightVariant(v){ // dim everything that is not downstream of this variant (or not shared, for the shared chip)
+ if(!cy)return;
+ if(!v){cy.elements().removeClass('dim');return}
+ const want=o=>v==='_shared'?o.length>1:o.includes(v);
+ cy.elements().addClass('dim');
+ cy.nodes().forEach(n=>{const id=n.hasClass('tx')?n.data('parent_node'):n.id();if(want(ownersOf(id)))n.removeClass('dim')});
+ cy.edges().forEach(e=>{const id=e.data('eid');if(id&&want(edgeOwners(id)))e.removeClass('dim')});
+}
+
+function compute(kg){
+ const S=kg._score; if(!S)return computeLocal(kg);
+ const ev=Object.fromEntries((kg.evidence||[]).map(e=>[e.id,e]));
+ for(const ed of kg.edges){const i=S.info[ed.id]||{};ed._support=S.support[ed.id]??0;ed._papers=i.papers||0;ed._gap=i.gap||0;ed._hres=!!i.human_rescue;
+  ed._bb=!!i.blackbox;ed._def=!!i.definitional;ed._tx=i.via_therapy||[];ed._rel=Object.fromEntries(Object.entries(i.items||{}).map(([k,v])=>[k,v.rel]));
+  ed._rescue=Object.keys(i.items||{}).some(k=>ev[k]&&ev[k].design==='rescue')}
+ const E=Object.fromEntries(kg.edges.map(e=>[e.id,e]));
+ return {chain:S.chain,path:new Set(S.path),solved:S.solved,rescue:S.rescue,human:S.human,blackbox:(S.blackbox||[]).length,
+  weakest:S.weakest_id?E[S.weakest_id]:null,txRescue:(kg.interventions||[]).filter(t=>(S.tx||[]).includes(t.id))};
+}
+function computeLocal(kg){
+ const ev=Object.fromEntries((kg.evidence||[]).map(e=>[e.id,e]));
+ const nonhuman=e=>!!(e.system&&e.system.species&&!/human/i.test(e.system.species));
+ const correl=e=>{ if(e.directness==='correlative')return true; if(e.directness==='direct')return false;
+  const p=String(e.perturbation||'none').trim().toLowerCase(); const geno=GENO.test(p)&&!p.startsWith('none');
+  if(e.design==='patient_observation')return !geno; if(e.design==='human_genetics'||e.design==='review')return false; if(geno)return false;
+  return p.startsWith('none')||p.startsWith('natural'); };
+ // a therapy's rescue or trial items are direct evidence for the steps leaving the node it acts on
+ const txItems={};(kg.interventions||[]).forEach(t=>(t.evidence||[]).forEach(i=>{if(ev[i]&&(ev[i].design==='rescue'||ev[i].design==='clinical_trial'))(txItems[t.acts_on]=txItems[t.acts_on]||new Set()).add(i)}));
+ const ND0=Object.fromEntries(kg.nodes.map(n=>[n.id,n]));
+ const rank=n=>Math.max(0,SCALE.indexOf((n&&n.scale)||'molecular'));
+ for(const ed of kg.edges){
+  const dtx=txItems[ed.source]||new Set();
+  const ids=[...new Set([...(ed.evidence||[]),...dtx])];
+  const indirect=e=>(ed.indirect||[]).includes(e.id)||e.directness==='indirect'||(e.directness!=='direct'&&e.design==='clinical_trial'&&!dtx.has(e.id));
+  const w=e=>(W[e.design]??.3)*(nonhuman(e)?.8:1)*(correl(e)?.5:1)*(indirect(e)?.5:1);
+  const items=ids.map(i=>ev[i]).filter(Boolean);
+  let agree=items.filter(e=>e.agrees!==false); const dis=items.filter(e=>e.agrees===false);
+  agree=agree.filter(e=>e.design!=='review').concat(agree.filter(e=>e.design==='review').slice(0,1));
+  const p=1-agree.reduce((a,e)=>a*(1-w(e)),1), n=1-dis.reduce((a,e)=>a*(1-w(e)),1);
+  const papers=new Set(agree.map(e=>e.pmid||e.id)).size;
+  const gap=Math.max(0,rank(ND0[ed.target])-Math.max(rank(ND0[ed.source]),2));
+  const hres=agree.some(e=>!nonhuman(e)&&(e.design==='rescue'||dtx.has(e.id)));
+  let s=p-.5*n; s=papers?Math.min(s,papers===1?.5:papers===2?.75:1):0; if(!hres)s=Math.min(s,1-.15*Math.max(0,gap-1));
+  ed._def=String(ed.relation||'').replace(' ','_')==='part_of'; if(ed._def)s=1;
+  ed._papers=papers; ed._gap=gap; ed._hres=hres; ed._bb=gap>=2&&!ed._def; ed._tx=[...dtx].filter(i=>!(ed.evidence||[]).includes(i));
+  ed._support=Math.max(0,Math.round(s*100)/100);
+  ed._rescue=agree.some(e=>e.design==='rescue');
+ }
+ // best path: maximin from variants to disease nodes
+ const out={};kg.edges.forEach(e=>(out[e.source]=out[e.source]||[]).push(e));
+ const starts=kg.nodes.filter(n=>n.kind==='variant').map(n=>n.id), ends=new Set(kg.nodes.filter(n=>n.kind==='disease').map(n=>n.id));
+ let best={s:0,path:[]};
+ const dfs=(n,min,path,seen)=>{ if(ends.has(n)&&path.length){ if(!best.path.length||min>best.s||(min===best.s&&path.some(e=>e._rescue)&&!best.path.some(e=>e._rescue)))best={s:min,path:[...path]}; }
+  for(const e of out[n]||[]){ if(seen.has(e.target)||e.sign==='-'||/^(increases|associated)[_ ]/.test(e.relation||''))continue; seen.add(e.target);path.push(e);dfs(e.target,Math.min(min,e._support),path,seen);path.pop();seen.delete(e.target);} };
+ starts.forEach(s=>dfs(s,1,[],new Set([s])));
+ const pathNodes=new Set(best.path.flatMap(e=>[e.source,e.target]));
+ const txRescue=(kg.interventions||[]).filter(t=>pathNodes.has(t.acts_on)&&(t.evidence||[]).some(i=>ev[i]&&ev[i].agrees!==false&&(ev[i].design==='rescue'||ev[i].design==='clinical_trial')));
+ const rescue=best.path.some(e=>e._rescue)||txRescue.length>0;
+ const human=best.path.some(e=>(e.evidence||[]).some(i=>ev[i]&&ev[i].agrees!==false&&(ev[i].design==='human_genetics'||ev[i].design==='clinical_trial')))||txRescue.some(t=>(t.evidence||[]).some(i=>ev[i]&&ev[i].design==='clinical_trial'));
+ const blackbox=best.path.filter(e=>e._bb).length;
+ const weakest=best.path.reduce((a,e)=>!a||e._support<a._support||(e._support===a._support&&a._def&&!e._def)?e:a,null);
+ return {chain:best.s,path:new Set(best.path.map(e=>e.id)),solved:best.s>=.6&&rescue&&human,rescue,human,blackbox,weakest,txRescue};
+}
+const yearOf=v=>v.year||((String(v.cite||'').match(/\b(1[89]\d\d|20\d\d)\b/)||[])[1])||'';
+function evRows(filter){ // filter: null (all) or {edges:Set, tx:Set, label}
+ const uses=[];
+ for(const e of K.edges)for(const i of e.evidence||[])uses.push({i,step:`${ND[e.source]?.label} ${e.sign==='-'?'⊣':'→'} ${ND[e.target]?.label}`,e:e.id});
+ for(const t of K.interventions||[])for(const i of t.evidence||[])uses.push({i,step:`therapy: ${t.label}`,t:t.id});
+ const g={};uses.filter(u=>!filter||(u.e&&filter.edges.has(u.e))||(u.t&&filter.tx.has(u.t))).forEach(u=>{if(!EV[u.i])return;
+  const r=g[u.i]=g[u.i]||{i:u.i,v:EV[u.i],steps:[],e:u.e};r.steps.push(u.step);if(!r.e&&u.e)r.e=u.e});
+ const rows=Object.values(g).map(r=>({...r,step:r.steps.join('<br>')})).sort((a,b)=>(yearOf(a.v)||9999)-(yearOf(b.v)||9999));
+ document.querySelector('#evtab tbody').innerHTML=rows.map(u=>`<tr class="row" ${u.e?`data-e="${esc(u.e)}"`:''}><td>${esc(yearOf(u.v))}</td><td>${esc(u.v.cite)}<br>${pm(u.v.pmid)}</td><td>${esc(u.v.design)}${u.v.agrees===false?' <span style="color:var(--bad)">(disagrees)</span>':''}</td><td>${u.steps.map(esc).join('<br>')}</td><td>${esc(u.v.summary)}${u.v.quote?`<br><q>${esc(u.v.quote)}</q>`:''}</td></tr>`).join('')||'<tr><td colspan="5" class="muted">No evidence for this selection.</td></tr>';
+ document.getElementById('evfilter').innerHTML=filter?`· ${rows.length} rows for <b>${esc(filter.label)}</b> · <a href="#" id="evall">show all</a>`:`· all ${rows.length} rows`;
+ const a=document.getElementById('evall');if(a)a.onclick=ev=>{ev.preventDefault();cy.elements().removeClass('sel dim');panelIntro();evRows(null)};
+ document.querySelectorAll('#evtab tr.row[data-e]').forEach(r=>r.onclick=ev=>{if(ev.target.tagName!=='A')pickEdge(r.dataset.e)});
+}
+function wrapT(s,max,lines){const raw=String(s||'').split(/\s+/).filter(Boolean),w=[],out=[];let cur='';
+ for(const x of raw){ // a single word longer than the line is split, not clipped
+  if(x.length<=max){w.push(x);continue}
+  for(let k=0;k<x.length;k+=max-1)w.push(x.slice(k,k+max-1)+(k+max-1<x.length?'-':''))}
+ for(const x of w){if((cur+' '+x).trim().length>max&&cur){out.push(cur);cur=x}else cur=(cur+' '+x).trim()}if(cur)out.push(cur);
+ if(out.length>lines){out.length=lines;out[lines-1]=out[lines-1].replace(/.{0,2}$/,'…')}return out}
+// a variant label now carries gene, allele, both numberings and zygosity, so a variant box gets more lines than
+// the four a state label needs, rather than losing the zygosity to an ellipsis
+const LINES=n=>n.kind==='variant'?[7,3]:[4,2];
+function textH(n){const head=n.head||n.label,sub=subOf(n),[lh,ls]=LINES(n);const a=wrapT(head,17,lh).length,b=sub?wrapT(sub,22,ls).length:0;return Math.max(52,a*15+(b?4+b*12.5:0)+16)}
+function nodeSvg(n,h){const th=textH(n);const head=n.head||n.label,sub=subOf(n);
+ const dark=n.kind==='disease',ink=dark?css('--panel'):css('--ink'),mute=dark?css('--panel'):css('--mute');
+ const [lh,ls]=LINES(n);const H=wrapT(head,17,lh),S=sub?wrapT(sub,22,ls):[];const lh1=15,lh2=12.5,tot=H.length*lh1+(S.length?4+S.length*lh2:0);
+ let y=(th-tot)/2+12;const x=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ let t='';for(const l of H){t+=`<text x="63" y="${y}" font-size="13" font-weight="${dark||n.kind==='variant'?700:600}" fill="${ink}" text-anchor="middle">${x(l)}</text>`;y+=lh1}
+ if(S.length)y+=3;for(const l of S){t+=`<text x="63" y="${y}" font-size="10.5" fill="${mute}" text-anchor="middle">${x(l)}</text>`;y+=lh2}
+ return 'data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="126" height="${h}" font-family="system-ui,-apple-system,Segoe UI,sans-serif">${t}</svg>`)}
+function subOf(n){const c=n.context||{};const base=n.sub!==undefined&&n.sub!==''?n.sub:(arrow(n).replace(/[()]/g,'').trim());
+ if(n.kind!=='variant')return base;const f=c.allele_freq_short||'';return [base,f].filter(Boolean).join(' · ')}
+function arrow(n){const c=n.state&&n.state.change;if(n.kind==='variant'||n.kind==='disease'||n.kind==='phenotype')return '';return {increased:' (up)',decreased:' (down)',gained:' (gained)',lost:' (lost)'}[c]||''}
+function show(i){
+ K=ALL[i].kg;EV=Object.fromEntries((K.evidence||[]).map(e=>[e.id,e]));ND=Object.fromEntries(K.nodes.map(n=>[n.id,n]));score=compute(K);markShortcuts();VPIN='';buildPalette();
+ const d=K.disease||{};
+ (function(){const types=[...new Set(K.nodes.map(n=>n.context&&n.context.cell_type).filter(Boolean))].sort();
+  const w=document.getElementById('ctwrap'),sel=document.getElementById('ct');
+  sel.innerHTML='';if(!types.length){w.style.display='none';return}
+  w.style.display='';sel.add(new Option('any cell type','all'));types.forEach(t=>sel.add(new Option(t,t)));sel.value='all';})();
+ (function(){const arms=[...new Set(K.nodes.map(n=>n.chain).concat(K.edges.map(e=>e.chain)).filter(Boolean))].filter(a=>a!=='core');
+  const w=document.getElementById('armwrap'),sel=document.getElementById('arm');
+  sel.innerHTML='';if(!arms.length){w.style.display='none';return}
+  w.style.display='';sel.add(new Option('all branches','all'));arms.forEach(a=>sel.add(new Option(a,a)));sel.value='all';})();
+ const wk=score.weakest?`${ND[score.weakest.source]?.label} → ${ND[score.weakest.target]?.label} (${score.weakest._support.toFixed(2)})`:'none';
+ document.getElementById('strip').innerHTML=`<span class="badge" style="background:${score.solved?css('--good'):css('--bad')}">${score.solved?'SOLVED':'NOT SOLVED'}</span>
+  <span class="kpi"><b>${esc(d.label||ALL[i].slug)}</b>${codeLine(d)}${d.inheritance?' · '+esc(d.inheritance):''}</span>
+  <span class="kpi"><b>${score.chain.toFixed(2)}</b>best path score</span><span class="kpi">weakest step on that path: <b style="font-size:13px">${esc(wk)}</b></span>
+  ${(K._score&&K._score.main_rule&&K._score.main_rule.differs)?`<span class="kpi" title="The main pathway is chosen by the main-path rule, not only by score: a route from a variant that causes the disease on its own, and a route through the node where the variants converge, outrank a slightly better evidenced side route within 0.10.">main path chosen by the <b style="font-size:13px">main-path rule</b>; the best evidenced route scores ${K._score.main_rule.best_evidenced_score.toFixed(2)}</span>`:''}
+  <span class="kpi"><b>${score.blackbox}</b>black-box step${score.blackbox===1?'':'s'} on main chain</span><span class="kpi"><b>${K.nodes.length}</b>nodes <b>${K.edges.length}</b>edges <b>${(K.interventions||[]).length}</b>therapies <b>${new Set((K.evidence||[]).map(e=>e.pmid)).size}</b>papers</span>`;
+ draw();panelIntro();routes();drugRows();steps();evRows(null);
+}
+const ASSOC=['increases_risk','associated_with','associated with','increases risk'];
+const isAssoc=e=>ASSOC.includes((e.relation||'').trim());
+// An association edge is a redundant shortcut when the mechanism edges already lead from its source to its target;
+// those we hide (the gene -> disease risk arrow). One that is the only thing holding a node on is drawn dashed instead,
+// so no node is ever left floating with no connection.
+let SHORT=new Set();
+function markShortcuts(){const adj={};for(const e of K.edges){if(isAssoc(e))continue;(adj[e.source]=adj[e.source]||[]).push(e.target)}
+ const reach=(a,b)=>{const seen=new Set([a]),q=[a];while(q.length){const x=q.shift();for(const y of (adj[x]||[])){if(y===b)return true;if(!seen.has(y)){seen.add(y);q.push(y)}}}return false};
+ SHORT=new Set(K.edges.filter(e=>isAssoc(e)&&reach(e.source,e.target)).map(e=>e.id))}
+const shortcut=e=>SHORT.has(e.id);
+function straighten(){
+ // keep the main path on one straight centre row; side branches stack above and below it, keeping dagre's columns
+ const chain=new Set(cy.nodes().filter(n=>n.data('main')===1).map(n=>n.id()));
+ if(!chain.size)return;
+ const ys=cy.nodes().filter(n=>chain.has(n.id())).map(n=>n.position('y')).sort((a,b)=>a-b);
+ const Y0=ys[Math.floor(ys.length/2)], GAP=26, cols={};
+ cy.nodes().forEach(n=>{const k=Math.round(n.position('x')/8)*8;(cols[k]=cols[k]||[]).push(n)});
+ Object.values(cols).forEach(list=>{
+  list.sort((a,b)=>a.position('y')-b.position('y'));
+  const c=list.find(n=>chain.has(n.id()));
+  if(c){const i=list.indexOf(c);c.position({x:c.position('x'),y:Y0});
+   let y=Y0-c.height()/2;
+   for(let k=i-1;k>=0;k--){const n=list[k];y-=GAP+n.height()/2;n.position({x:n.position('x'),y});y-=n.height()/2}
+   y=Y0+c.height()/2;
+   for(let k=i+1;k<list.length;k++){const n=list[k];y+=GAP+n.height()/2;n.position({x:n.position('x'),y});y+=n.height()/2}
+  }else{const tot=list.reduce((t,n)=>t+n.height(),0)+GAP*(list.length-1);let y=Y0-tot/2;
+   list.forEach(n=>{y+=n.height()/2;n.position({x:n.position('x'),y});y+=n.height()/2+GAP})}
+ });
+}
+function bowSkips(){
+ // an edge that spans more than one column would otherwise run straight through the nodes between: arc it clear of the row
+ const xs=[...new Set(cy.nodes().map(n=>Math.round(n.position('x')/8)*8))].sort((a,b)=>a-b);
+ const col=x=>xs.indexOf(Math.round(x/8)*8);
+ let up=true;
+ cy.edges().not('.tx').forEach(e=>{
+  const s=e.source(),t=e.target();const span=col(t.position('x'))-col(s.position('x'));
+  const dy=Math.abs(t.position('y')-s.position('y'));
+  if(span>1&&dy<20){const mag=52+18*(span-1);e.addClass('skip');e.data('bow',(up?-1:1)*mag);up=!up}
+ });
+}
+function draw(){
+ const els=[];const full=document.getElementById('full').checked;
+ const keepN=new Set(K.edges.filter(e=>score.path.has(e.id)).flatMap(e=>[e.source,e.target]));
+ const armSel=(document.getElementById('arm')||{}).value||'all';
+ const inArm=x=>armSel==='all'||!x.chain||x.chain==='core'||x.chain===armSel;
+ const showN=n=>inArm(n)&&(full||keepN.has(n.id)), showE=e=>!(isAssoc(e)&&shortcut(e))&&inArm(e)&&(full||score.path.has(e.id));
+ const TX=(K.interventions||[]).filter(t=>full||keepN.has(t.acts_on));
+ const nTx={};TX.forEach(t=>nTx[t.acts_on]=(nTx[t.acts_on]||0)+1);
+ for(const n of K.nodes.filter(showN))els.push({data:{id:n.id,label:'',svg:nodeSvg(n,textH(n)),sh:textH(n),th:textH(n),kind:n.kind,col:(n.kind==='variant'&&nodeCol(n.id))||css(kindVar[n.kind]||'--molecular'),vcol:nodeCol(n.id)||css('--sel'),vc:nodeCol(n.id)?1:0,scale:n.scale,h:textH(n)+(nTx[n.id]||0)*26+8,h2:textH(n)+(nTx[n.id]||0)*26+38,tx:nTx[n.id]?1:0,main:keepN.has(n.id)?1:0,chain:n.chain||'core',ct:(n.context&&n.context.cell_type)||''}});
+ for(const e of K.edges.filter(showE))els.push({data:{id:'E_'+e.id,eid:e.id,source:e.source,target:e.target,w:1+e._support*5+(score.path.has(e.id)?1.5:0),sign:e.sign,status:e.status,main:score.path.has(e.id)?1:0,chain:e.chain||'core',vcol:edgeCol(e.id)||css('--edge'),assoc:isAssoc(e)?1:0,rel:e.relation||''}});
+ cy&&cy.destroy();
+ cy=cytoscape({container:document.getElementById('cy'),elements:els,userZoomingEnabled:false,
+  style:[
+   {selector:'node',style:{label:'data(label)','background-image':'data(svg)','background-fit':'none','background-clip':'none','background-width':126,'background-height':'data(sh)','background-position-y':0,'text-wrap':'wrap','text-max-width':116,'font-size':12.5,color:css('--ink'),'text-valign':'center','text-halign':'center',
+     shape:'round-rectangle',width:126,height:'data(h)','background-color':css('--panel'),'border-width':2,'border-color':'data(col)'}},
+   {selector:'node[tx=1]',style:{'text-valign':'top','text-margin-y':46}},
+   {selector:'node[kind="phenotype"]',style:{'border-style':'solid',shape:'ellipse',width:180,height:'data(h2)','text-max-width':106,'background-position-y':'50%','background-position-x':'50%'}},
+   {selector:'node[kind="disease"]',style:{'background-color':css('--disease'),color:css('--panel'),'font-weight':700,'border-width':0}},
+   {selector:'node[kind="variant"]',style:{shape:'cut-rectangle'}},
+   {selector:'node.tx',style:{shape:'round-rectangle',width:'label',height:'label',padding:4,'background-image':'none','font-size':10,'text-max-width':118,color:'#fff','background-color':'data(col)','border-width':0}},
+   {selector:'node.tx.withdrawn',style:{'text-decoration':'line-through','background-opacity':.55}},
+   {selector:'edge',style:{width:'data(w)','line-color':'data(vcol)','target-arrow-color':'data(vcol)','target-arrow-shape':'triangle','curve-style':'bezier','arrow-scale':.9}},
+   {selector:'edge[sign="-"]',style:{'target-arrow-shape':'tee'}},
+   {selector:'edge[status="proposed"]',style:{'line-style':'dashed'}},
+   {selector:'edge[w<=1.01]',style:{'line-style':'dashed','line-color':css('--grey'),'target-arrow-color':css('--grey')}},
+   {selector:'edge[status="contested"],edge[status="refuted"]',style:{'line-color':css('--grey'),'target-arrow-color':css('--grey')}},
+   {selector:'edge[assoc=1]',style:{'line-style':'dashed','line-color':css('--grey'),'target-arrow-color':css('--grey'),width:1.4,label:'raises risk','font-size':9,color:css('--grey'),'text-background-color':css('--bg'),'text-background-opacity':1,'text-background-padding':2,'text-rotation':'autorotate'}},
+   {selector:'edge.tx',style:{width:1,'line-style':'dotted','line-color':css('--grey'),'target-arrow-shape':'none'}},
+   {selector:'.sel',style:{'border-color':css('--sel'),'line-color':css('--sel'),'target-arrow-color':css('--sel'),'border-width':3}},
+   {selector:'node.hov',style:{'border-color':css('--sel'),'border-width':3}},
+   {selector:'edge.hov',style:{'line-color':css('--sel'),'target-arrow-color':css('--sel')}},
+   {selector:'edge.skip',style:{'curve-style':'unbundled-bezier','control-point-weights':.5,'control-point-distances':'data(bow)'}},
+   {selector:'node[vc=1]',style:{'underlay-color':'data(vcol)','underlay-opacity':.2,'underlay-padding':10,'underlay-shape':'round-rectangle'}},
+   // the main pathway's own highlight is one colour, the same in the main-chain view and in the full graph, so it
+   // always reads as "this is the main pathway"; the variant colours stay on the arrows and on the variant nodes' borders
+   {selector:'node[main=1]',style:{'underlay-color':css('--sel'),'underlay-opacity':.26,'underlay-padding':12,'underlay-shape':'round-rectangle'}},
+   {selector:'node[main=0]',style:{opacity:.6}},
+   {selector:'edge[main=0]',style:{opacity:.45}},
+   {selector:'.off',style:{opacity:.12}},
+   {selector:'.dim',style:{opacity:.2}}],
+  layout:{name:'dagre',rankDir:'LR',nodeSep:26,rankSep:64,edgeSep:10}});
+ if(!full)straighten();   // the main-chain view is one route, so it goes on a straight row; the full graph is laid out for the whole graph instead
+ bowSkips();
+ // therapies as tags under the node they act on
+ const stack={};
+ for(const t of TX){const tgt=cy.getElementById(t.acts_on);if(!tgt.length)continue;
+  const k=(stack[t.acts_on]=(stack[t.acts_on]||0)+1);const p=tgt.position();
+  cy.add([{group:'nodes',data:{id:'T_'+t.id,tid:t.id,parent_node:t.acts_on,label:(t.sign==='-'?'⊣ ':'+ ')+t.label,col:MOD[t.modality]||'#6b6a64'},classes:'tx '+(t.status||''),position:{x:p.x,y:p.y-tgt.height()/2+tgt.data('th')+(k-1)*24+14}},
+   ]);}
+ // a drug tag can wrap to two lines, so stack the tags by their measured height and grow the box to hold them
+ (function layoutTags(){const byP={};cy.nodes('.tx').forEach(t=>{(byP[t.data('parent_node')]=byP[t.data('parent_node')]||[]).push(t)});
+  for(const pid of Object.keys(byP)){const n=cy.getElementById(pid);if(!n.length)continue;
+   const tags=byP[pid],th=n.data('th'),tot=tags.reduce((a,t)=>a+t.height()+5,0);
+   n.data('h',Math.max(n.data('h'),th+tot+10));n.data('h2',Math.max(n.data('h2'),th+tot+40));
+   let y=n.position('y')-n.height()/2+th+2;
+   for(const t of tags){y+=t.height()/2;t.position({x:n.position('x'),y});y+=t.height()/2+5}}
+ })();
+ // drug tags belong to their node: not draggable on their own, and they follow the node when it is moved
+ cy.nodes('.tx').ungrabify();
+ cy.nodes().not('.tx').forEach(n=>{
+  const tags=cy.nodes('.tx').filter(t=>t.data('parent_node')===n.id());
+  if(!tags.length)return;
+  const off=tags.map(t=>({t,dx:t.position('x')-n.position('x'),dy:t.position('y')-n.position('y')}));
+  n.on('position',()=>off.forEach(o=>o.t.position({x:n.position('x')+o.dx,y:n.position('y')+o.dy})));
+ });
+ sizeBox();
+ fitBox();
+ cy.on('tap','node',ev=>{const n=ev.target;
+  if(n.hasClass('tx')){const t=K.interventions.find(t=>t.id===n.data('tid'));evRows({edges:new Set(),tx:new Set([t.id]),label:t.label});return sel(n,txHTML(t))}
+  const id=n.id();evRows({edges:new Set(K.edges.filter(e=>e.source===id||e.target===id).map(e=>e.id)),tx:new Set((K.interventions||[]).filter(t=>t.acts_on===id).map(t=>t.id)),label:ND[id].label});
+  sel(n,nodeHTML(ND[id]))});
+ cy.on('tap','edge',ev=>{const e=ev.target;if(e.hasClass('tx'))return;pickEdge(e.data('eid'))});
+ cy.on('tap',ev=>{if(ev.target===cy){cy.elements().removeClass('sel dim');panelIntro();evRows(null)}});
+ const tip=document.getElementById('tip');
+ const hideTip=()=>{tip.style.display='none'};
+ const showTip=(ev,text)=>{const o=ev.originalEvent;if(!o)return;tip.textContent=text;tip.style.display='block';tip.style.left=Math.min(o.clientX+12,window.innerWidth-tip.offsetWidth-8)+'px';tip.style.top=(o.clientY-28)+'px'};
+ cy.on('mouseover','edge',ev=>{const e=ev.target;if(e.hasClass('tx'))return;const x=K.edges.find(x=>x.id===e.data('eid'));if(!x)return;
+  e.addClass('hov');const n=x._papers||0;showTip(ev,`${(x._support??0).toFixed(2)} · ${n} paper${n===1?'':'s'}`)});
+ cy.on('mousemove','edge',ev=>{if(tip.style.display==='block')showTip(ev,tip.textContent)});
+ cy.on('mouseout','edge',ev=>{ev.target.removeClass('hov');hideTip()});
+ cy.on('mouseover','node',ev=>{const n=ev.target;if(n.hasClass('tx')){const d=drugOf(n.data('tid'));if(d)showTip(ev,`${d.score.toFixed(2)} · ${d.why_correction}`);return}
+  n.addClass('hov');n.connectedEdges().not('.tx').addClass('hov')});
+ cy.on('mousemove','node',ev=>{if(ev.target.hasClass('tx')&&tip.style.display==='block')showTip(ev,tip.textContent)});
+ cy.on('mouseout','node',ev=>{cy.elements().removeClass('hov');hideTip()});
+ document.getElementById('cy').addEventListener('mouseleave',()=>{hideTip();cy.elements().removeClass('hov')});
+}
+function sizeBox(){ // a tall graph gets a taller pane instead of being squeezed into one screen
+ const el=document.getElementById('cy');if(!cy||!cy.elements().length)return;
+ const bb=cy.elements().boundingBox(),pad=68;
+ const w=Math.max(200,el.clientWidth-pad);
+ const scale=Math.min(1,w/Math.max(1,bb.w));           // the layout is laid out left to right, so width decides the scale
+ const need=bb.h*scale+pad;                            // the height that scale needs
+ const base=Math.max(420,window.innerHeight-230);      // never shorter than one screen
+ const cap=window.innerHeight*2.4;                     // and never so tall that the tables below are lost
+ el.style.height=Math.round(Math.max(base,Math.min(need,cap)))+'px';
+ cy.resize();
+}
+function fitBox(animate){if(!cy)return;cy.resize();const o={eles:cy.elements(),padding:34};if(animate){cy.stop();cy.animate({fit:o},{duration:300})}else cy.fit(o.eles,o.padding)}
+window.addEventListener('resize',()=>{if(cy){sizeBox();fitBox()}});
+function sel(el,html){cy.elements().removeClass('sel').addClass('dim');el.removeClass('dim').addClass('sel');el.connectedNodes&&el.connectedNodes().removeClass('dim');
+ if(el.isNode()){el.connectedEdges().removeClass('dim').connectedNodes().removeClass('dim')}
+ const p=document.getElementById('panel');p.innerHTML='<button class="x" aria-label="Close" id="pclose">×</button>'+html;document.getElementById('pclose').onclick=()=>{cy.elements().removeClass('sel dim');panelIntro();evRows(null)};document.getElementById('wrap').classList.add('open');placePanel();p.querySelectorAll('tr.row').forEach(r=>r.onclick=()=>pickEdge(r.dataset.e));}
+function pickEdge(id){const e=cy.getElementById('E_'+id);const x=K.edges.find(x=>x.id===id);if(!e.length){const f=document.getElementById('full');if(!f.checked&&x){f.checked=true;draw();return pickEdge(id)}return}evRows({edges:new Set([id]),tx:new Set(),label:`${ND[x.source]?.label} → ${ND[x.target]?.label}`});sel(e,edgeHTML(x))}
+const RELW={direct:'direct: changes this step\'s source',upstream:'upstream: changes an earlier state (×0.5)',indirect:'indirect: changes another state (×0.5)',correlative:'correlative: nothing changed (×0.5)'};
+function evHTML(ids,rel){return (ids||[]).map(i=>EV[i]).filter(Boolean).map(v=>`<div class="ev">${rel&&rel[v.id]?`<span class="tag" title="${esc(RELW[rel[v.id]]||'')}">${esc(rel[v.id])}</span>`:''}<b>${esc(v.cite)}</b>${yearOf(v)&&!String(v.cite).includes(yearOf(v))?' ('+esc(yearOf(v))+')':''} · ${pm(v.pmid)} ${v.agrees===false?'<span class="tag" style="color:var(--bad)">disagrees</span>':''}<br>
+ <span class="tag">${esc(v.design)}</span><span class="muted">${esc(v.system?.species||'')} · ${esc(v.system?.model||'')}${v.system?.cell_type?' · '+esc(v.system.cell_type):''}${v.readout?' · readout: '+esc(v.readout):''}</span>
+ <div>${esc(v.summary)}</div>${v.quote?`<div class="muted">${esc(v.source_text||'abstract')}: <q>${esc(v.quote)}</q></div>`:''}</div>`).join('')}
+function edgeHTML(e){const s=ND[e.source],t=ND[e.target];
+ return `<h2>${esc(s?.label)} ${e.sign==='-'?'⊣':'→'} ${esc(t?.label)}</h2>
+ <span class="tag">${esc(e.relation||'')}</span><span class="tag">sign ${esc(e.sign)}</span><span class="tag">${esc(e.status)}</span>${score.path.has(e.id)?'<span class="tag">best path</span>':''}${e._rescue?'<span class="tag">rescue</span>':''}
+ <div class="muted" style="margin-top:6px">Support ${e._support.toFixed(2)}${e._def?' (definitional: phenotype is part of the disease)':` from ${e._papers} independent paper${e._papers===1?'':'s'}${e._papers<3?', capped':''}${e._gap>1?`, skips ${e._gap-1} scale rank${e._gap>2?'s':''} so it is capped at ${(1-.15*(e._gap-1)).toFixed(2)}${e._hres?' (no ceiling: a human rescue or therapy acts across it)':''}`:''}`}${e._bb?'<br><b>Black-box step:</b> the mechanism between these states is not in the graph.':''}</div><div class="meter"><i style="width:${e._support*100}%"></i></div>
+ <div class="muted" style="margin-top:4px">${esc(stepMix(e))}</div>
+ ${e.note?`<p>${esc(e.note)}</p>`:''}<h2>Evidence (${(e.evidence||[]).length+e._tx.length})</h2>${evHTML([...(e.evidence||[]),...e._tx],e._rel)||'<p class="muted">No evidence attached.</p>'}`}
+const HAND='\u00b0'; // a code marked with this was filled in by hand, not taken from MONDO's cross-reference list
+function codeParts(d){const c=d.codes||{},h=new Set(c.by_hand||[]),L=[];
+ const a=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`,m=k=>h.has(k)?HAND:'';
+ if(c.ICD10)L.push('ICD-10 '+esc(c.ICD10)+m('ICD10'));
+ if(c.OMIM)L.push(a('https://omim.org/entry/'+c.OMIM,'OMIM '+c.OMIM)+m('OMIM'));
+ if(c.Orphanet)L.push(a('https://www.orpha.net/en/disease/detail/'+c.Orphanet,'Orphanet '+c.Orphanet)+m('Orphanet'));
+ if(d.id)L.push(a('https://monarchinitiative.org/'+d.id,d.id));
+ return {list:L,hand:h.size>0,note:c.note||'',source:c.source||''}}
+function codeLine(d){const p=codeParts(d);if(!p.list.length)return esc(d.id||'');
+ return `<span title="${esc((p.source?'Source: '+p.source:'')+(p.note?'  '+p.note:''))}">${p.list.join(' · ')}</span>`}
+function codeLinks(d){const p=codeParts(d);
+ return `<div class="muted" style="margin-bottom:6px">${p.list.join(' · ')}</div>`+
+  (p.source?`<div class="muted" style="margin-bottom:6px;font-size:11px">Codes: ${esc(p.source)}${p.hand?`. ${HAND} marks a code filled in by hand rather than taken from MONDO's cross-references.`:''}${p.note?' '+esc(p.note)+'.':''}</div>`:'')}
+function nodeHTML(n){const io=K.edges.filter(e=>e.source===n.id||e.target===n.id);const tx=(K.interventions||[]).filter(t=>t.acts_on===n.id);
+ const C=n.context||{},clIds=C.cell_type_ids||[];
+ const byHand=C.frequency_note_by_hand===true||C.frequency_note_by_hand==='True';
+ const note=C.frequency||C.frequency_note;
+ const fev=(C.frequency_evidence||[]).map(x=>typeof x==='string'?null:x).filter(Boolean);
+ const freq=(C.rsid||C.allele_freq||note)?`<div class="muted" style="margin:4px 0">How common: ${C.allele_freq?`<b>${esc(C.allele_freq)}</b>`:(C.rsid?'<span>no population frequency in dbSNP</span>':'')}${C.rsid?` · <a href="https://www.ncbi.nlm.nih.gov/snp/${encodeURIComponent(C.rsid)}" target="_blank" rel="noopener">${esc(C.rsid)}</a>`:''}${C.allele_freq_source?`<br><span style="font-size:11px">${esc(C.allele_freq_source)}</span>`:''}${C.clinvar?`<br><span style="font-size:11px">ClinVar: ${esc(C.clinvar)}</span>`:''}
+ ${note?`<br>${esc(note)}${byHand?' <span class="tag" title="not from an API lookup or a cited abstract">from knowledge, not looked up</span>':''}`:''}
+ ${C.frequency_source?`<br><span style="font-size:11px">Source: ${esc(C.frequency_source)}</span>`:''}
+ ${C.frequency_unsourced?`<br><span style="font-size:11px">${HAND} ${esc(C.frequency_unsourced)}</span>`:''}
+ ${fev.length?fev.map(x=>`<div class="ev" style="margin-top:4px">${x.cite?`<b>${esc(x.cite)}</b> · `:''}${x.pmid?pm(x.pmid):''}${x.quote?`<div class="muted"><q>${esc(x.quote)}</q></div>`:''}</div>`).join(''):''}</div>`:'';
+ const cellTag=C.cell_type?`<div class="muted" style="margin:4px 0">Cell type: <b>${esc(C.cell_type)}</b>${clIds.map(i=>' <a href="https://www.ebi.ac.uk/ols4/ontologies/cl/classes?obo_id='+encodeURIComponent(i)+'" target="_blank" rel="noopener">'+esc(i)+'</a>').join('')}</div>`
+  :(C.cell_type===null?'<div class="muted" style="margin:4px 0">Cell type: none recorded (this state is extracellular or systemic)</div>':'');
+ return `<h2>${esc(n.label)}</h2>${n.kind==='disease'&&K.disease.codes?codeLinks(K.disease):''}<div class="muted">${esc(n.kind)} · scale ${esc(n.scale)} · ${esc(n.state?.property)} ${esc(n.state?.change)}</div>${cellTag}${freq}
+ <div style="margin-top:6px">${(n.xref||[]).map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>
+ ${(()=>{const HIDE=/^(cell_type|frequency|allele_freq|rsid|clinvar|gene)/;const rest=Object.entries(n.context||{}).filter(([k,v])=>!HIDE.test(k)&&v!==null&&v!==''&&typeof v!=='object');return rest.length?`<div class="muted">${rest.map(([k,v])=>esc(k.replace(/_/g,' '))+': '+esc(v)).join(' · ')}</div>`:''})()}
+ ${(()=>{const as=io.filter(isAssoc);return as.length?`<h2 style="margin-top:12px">Association, not a mechanism step</h2>${as.map(e=>`<div class="muted">${esc(ND[e.source]?.label)} → ${esc(ND[e.target]?.label)} · ${esc(e.relation)}</div>`+evHTML(e.evidence)).join('')}<p class="muted">A risk association says the allele raises risk, not how, so the score ignores it. It is drawn as a dashed arrow only where nothing else connects that node; where the mechanism arrows already lead the same way, it is listed here instead.</p>`:''})()}
+ <h2 style="margin-top:12px">Edges</h2><table>${io.filter(e=>!isAssoc(e)).map(e=>`<tr class="row" data-e="${esc(e.id)}"><td>${e.source===n.id?'→ '+esc(ND[e.target]?.label):'← '+esc(ND[e.source]?.label)}</td><td>${e.sign}</td><td>${e._support.toFixed(2)}</td></tr>`).join('')}</table>
+ ${tx.length?`<h2 style="margin-top:12px">Therapies acting here</h2>${tx.map(t=>`<div>${esc(t.label)} <span class="muted">${esc(t.modality)} · ${esc(t.status)}</span></div>`).join('')}`:''}`}
+function txHTML(t){const d=drugOf(t.id);return `<h2>${esc(t.label)}</h2><span class="tag">${esc(t.modality)}</span><span class="tag">${esc(t.status)}</span><span class="tag">sign ${esc(t.sign)} on ${esc(ND[t.acts_on]?.label)}</span>
+ <p class="muted">${esc(t.approval_ref||'')}</p>${t.note?`<p>${esc(t.note)}</p>`:''}
+ ${d?`<h2>Addresses the disease: ${d.score.toFixed(2)}</h2><div class="meter"><i style="width:${d.score*100}%"></i></div>
+ <div class="muted" style="margin-top:4px">${(d.reach*100).toFixed(0)}% of the disease downstream of where it acts (${d.covers.length} of ${d.covers.length+d.misses.length} phenotypes, ${d.routes_hit} of ${d.routes_total} paths)${d.misses.length?'; does not reach '+d.misses.map(esc).join(', '):''}<br>
+ correction ${d.correction.toFixed(2)}: ${esc(d.why_correction)}${d.why_avail?'; '+esc(d.why_avail):''}<br>
+ evidence ${d.strength.toFixed(2)} from ${d.papers} paper${d.papers===1?'':'s'}: ${esc((d.designs||[]).map(x=>x[1]+' '+x[0].replace(/_/g,' ')).join(', '))}<br>
+ <b>${esc(d.band)}</b>. The three parts multiply, so a drug that acts late, only slows the state, or rests on one paper cannot score high.</div>`:''}
+ <h2>Evidence</h2>${evHTML(t.evidence)||'<p class="muted">No evidence attached.</p>'}`}
+function placePanel(){ // line the floating panel up with the top of the graph, so it never covers the header
+ const p=document.getElementById('panel');if(!document.getElementById('wrap').classList.contains('open'))return;
+ if(window.innerWidth<=920){p.style.top='';p.style.maxHeight='';return}
+ const r=document.getElementById('cy').getBoundingClientRect();
+ const top=Math.max(14,Math.min(r.top,window.innerHeight-160));
+ p.style.top=top+'px';p.style.maxHeight=(window.innerHeight-top-14)+'px'}
+addEventListener('scroll',placePanel,{passive:true});addEventListener('resize',placePanel);
+function panelIntro(){document.getElementById('wrap').classList.remove('open')}
+const DESIGN={rescue:'rescue',model_genetic:'model-organism genetics',cell_genetic:'isogenic cell genetics',human_genetics:'human genetics',clinical_trial:'clinical trial',pharmacological:'pharmacological',biochemical:'biochemical',patient_observation:'patient observation',review:'review'};
+const SPECLESS=new Set(['model_genetic','human_genetics','cell_genetic']); // these design names already say whose system it was
+const dName=(d,sp)=>SPECLESS.has(d)?(DESIGN[d]||d):`${sp==='human'?'human':'model'} ${DESIGN[d]||d}`;
+function mixText(mix){return (mix||[]).map(m=>`${m[2]} ${dName(m[0],m[1])}`).join(', ')}
+function stepMix(e){ // the same breakdown for a single step: what kinds of evidence hold it up
+ const ids=[...(e.evidence||[]),...(e._tx||[])],c={};
+ for(const i of ids){const v=EV[i];if(!v||v.agrees===false)continue;
+  const sp=(v.system&&v.system.species&&!/human/i.test(v.system.species))?'model':'human';const k=dName(v.design,sp);c[k]=(c[k]||0)+1}
+ const parts=Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${n} ${k}`);
+ const dis=ids.filter(i=>EV[i]&&EV[i].agrees===false).length;
+ const dir=Object.values(e._rel||{}).filter(r=>r==='direct').length;
+ return parts.join(', ')+(dis?` · ${dis} disagree`:'')+(ids.length?` · ${dir?dir+' of them perturb this step\u2019s own source':'none of them perturb this step\u2019s own source, so each counts half'}`:'')}
+function drugRows(){
+ const D=(K._score&&K._score.drugs)||[];
+ document.getElementById('drugcard').style.display=D.length?'':'none';
+ document.getElementById('drugn').textContent=D.length?'· reach x correction x evidence, each 0 to 1':'';
+ const body=document.querySelector('#drugs tbody');
+ body.innerHTML=D.map(d=>`<tr class="row" data-t="${esc(d.id)}">
+  <td><b>${esc(d.label)}</b><div class="muted">${esc(d.modality||'')}${d.status?' · '+esc(d.status):''} · acts on ${esc(ND[d.acts_on]?ND[d.acts_on].label:d.acts_on)}</div></td>
+  <td style="min-width:92px"><b style="font-size:15px">${d.score.toFixed(2)}</b><div class="meter" style="margin:3px 0"><i style="width:${d.score*100}%"></i></div><span class="muted">${esc(d.band)}</span></td>
+  <td>${(d.reach*100).toFixed(0)}% of the disease<div class="muted">${d.covers.length} of ${d.covers.length+d.misses.length} phenotypes, ${d.routes_hit} of ${d.routes_total} paths${d.misses.length?'<br>does not reach: '+d.misses.map(esc).join(', '):''}</div></td>
+  <td>${d.correction.toFixed(2)}<div class="muted">${esc(d.why_correction)}${d.why_avail?'<br>'+esc(d.why_avail):''}</div></td>
+  <td>${d.strength.toFixed(2)}<div class="muted">${d.papers} paper${d.papers===1?'':'s'}: ${esc((d.designs||[]).map(x=>x[1]+' '+x[0].replace(/_/g,' ')).join(', '))}</div></td></tr>`).join('')||'';
+ body.querySelectorAll('tr.row').forEach(tr=>tr.onclick=()=>pickTx(tr.dataset.t));
+}
+function drugOf(id){return ((K._score&&K._score.drugs)||[]).find(d=>d.id===id)}
+function pickTx(id){const t=(K.interventions||[]).find(x=>x.id===id);if(!t)return;
+ const f=document.getElementById('full');if(!f.checked){f.checked=true;draw()}
+ const n=cy.getElementById('T_'+id);
+ evRows({edges:new Set(),tx:new Set([id]),label:t.label});
+ if(n.length)sel(n,txHTML(t));else{const p=document.getElementById('panel');p.innerHTML='<button class="x" aria-label="Close" id="pclose">×</button>'+txHTML(t);
+  document.getElementById('pclose').onclick=()=>{cy.elements().removeClass('sel dim');panelIntro();evRows(null)};document.getElementById('wrap').classList.add('open');placePanel()}
+}
+function routes(){
+ const R=(K._score&&K._score.routes)||[];
+ document.getElementById('pathn').textContent=R.length?`· ${R.length} complete path${R.length===1?'':'s'}, best first; each score is that path\u2019s weakest step`:'';
+ const body=document.querySelector('#paths tbody');
+ body.innerHTML=R.map((r,i)=>`<tr class="row" data-p="${i}">
+  <td><b>${esc(r.start)}</b> → ${esc(r.end)}<div class="muted">${r.steps} steps${r.blackbox?` · ${r.blackbox} black-box`:''}<br>${r.nodes.map(n=>esc(ND[n]?ND[n].label:n)).join(' → ')}</div></td>
+  <td style="min-width:104px"><b style="font-size:15px">${r.score.toFixed(2)}</b>${r.best?' <span class="tag" title="the main pathway, chosen by the main-path rule">main path</span>':''}${r.best_evidenced&&!r.best?' <span class="tag" title="the highest scoring route; the main-path rule prefers another one">best evidenced</span>':''}${r.solved?' <span class="tag">solved</span>':''}<div class="meter" style="margin:3px 0"><i style="width:${r.score*100}%"></i></div></td>
+  <td>${r.papers} paper${r.papers===1?'':'s'}: ${esc(mixText(r.mix))}${r.disagree?` · ${r.disagree} disagree`:''}<div class="muted">${r.rescue?'a corrective rescue acts on this path':'no corrective rescue on this path'} · ${r.human?'human evidence on the path':'models only'}</div></td>
+  <td>${esc(r.weakest)}</td>
+  <td class="muted">${(r.raise_it||[]).map(esc).join('; ')||'nothing obvious'}</td></tr>`).join('')||'<tr><td colspan="5" class="muted">No complete path from a variant to the disease.</td></tr>';
+ body.querySelectorAll('tr.row').forEach(tr=>tr.onclick=()=>pickPath(+tr.dataset.p));
+}
+function pickPath(i){const r=(K._score&&K._score.routes||[])[i];if(!r)return;
+ const f=document.getElementById('full');if(!f.checked){f.checked=true;draw()}
+ const ids=new Set([...r.edges.map(x=>'E_'+x),...r.nodes]);
+ cy.elements().removeClass('sel').addClass('dim');
+ cy.elements().filter(el=>ids.has(el.id())).removeClass('dim').addClass('sel');
+ evRows({edges:new Set(r.edges),tx:new Set(),label:`${r.start} → ${r.end}`});
+ const ste=r.edges.map(id=>K.edges.find(e=>e.id===id)).filter(Boolean);
+ const html=`<h2>${esc(r.start)} → ${esc(r.end)}</h2>
+  <div class="muted">Confidence <b>${r.score.toFixed(2)}</b> · ${r.steps} steps · ${r.papers} papers${r.solved?' · counts as solved':''}</div><div class="meter"><i style="width:${r.score*100}%"></i></div>
+  <p class="muted">The score is the support of the weakest step on this path, not an average: one unsupported step is enough to make the whole route a guess.</p>
+  <h2>Why that score</h2><div class="muted">${esc(mixText(r.mix))}${r.disagree?` · ${r.disagree} disagree`:''}<br>${r.rescue?'A corrective rescue acts on this path.':'No corrective rescue acts on this path.'} ${r.human?'It carries human evidence.':'It rests on models only.'}</div>
+  <h2>Step by step</h2><table><tbody>${ste.map(e=>`<tr class="row" data-e="${esc(e.id)}"><td>${e.id===r.weakest_id?'<b>':''}${esc(ND[e.source]?ND[e.source].label:'')} → ${esc(ND[e.target]?ND[e.target].label:'')}${e.id===r.weakest_id?'</b> ← weakest':''}<div class="muted">${esc(stepMix(e))}</div></td><td style="min-width:80px">${e._support.toFixed(2)}<div class="meter" style="margin:2px 0"><i style="width:${e._support*100}%"></i></div></td></tr>`).join('')}</tbody></table>
+  <h2>What would raise it</h2><div class="muted">${(r.raise_it||[]).map(esc).join('<br>')||'Nothing obvious: every step is held up by three or more independent papers with a direct perturbation.'}</div>`;
+ const el=cy.getElementById(r.edges[0]?'E_'+r.edges[0]:'');
+ const p=document.getElementById('panel');p.innerHTML='<button class="x" aria-label="Close" id="pclose">×</button>'+html;
+ document.getElementById('pclose').onclick=()=>{cy.elements().removeClass('sel dim');panelIntro();evRows(null)};
+ document.getElementById('wrap').classList.add('open');placePanel();
+ p.querySelectorAll('tr.row').forEach(tr=>tr.onclick=()=>pickEdge(tr.dataset.e));
+ document.getElementById('pathcard').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function steps(){const rows=[...K.edges].filter(e=>!isAssoc(e)).sort((a,b)=>score.path.has(b.id)-score.path.has(a.id));
+ document.querySelector('#steps tbody').innerHTML=rows.map(e=>`<tr class="row" data-e="${esc(e.id)}"><td>${score.path.has(e.id)?'<b>':''}${esc(ND[e.source]?.label)} → ${esc(ND[e.target]?.label)}${score.path.has(e.id)?'</b>':''}</td><td>${esc(e.sign)}</td><td>${esc(e.status)}</td>
+ <td>${[...new Set((e.evidence||[]).map(i=>EV[i]?.design).filter(Boolean))].join(', ')}</td><td style="min-width:90px">${e._support.toFixed(2)}<div class="meter" style="margin:2px 0"><i style="width:${e._support*100}%"></i></div></td></tr>`).join('');
+ document.querySelectorAll('#steps tr.row').forEach(r=>r.onclick=()=>{pickEdge(r.dataset.e);window.scrollTo({top:0,behavior:'smooth'})});}
+const pick=document.getElementById('pick');
+if(!ALL.length){document.getElementById('cy').innerHTML='<div class="empty">No v0.2 graphs found.</div>'}
+else{ALL.forEach((a,i)=>pick.add(new Option(a.kg.disease?.label||a.slug,i)));
+ let start=0;try{const h=location.hash.slice(1);const j=ALL.findIndex(a=>a.slug===h);if(j>=0)start=j}catch(e){}
+ pick.value=start;pick.onchange=()=>{try{history.replaceState(null,'','#'+ALL[pick.value].slug)}catch(e){}show(+pick.value)};show(start);}
+document.getElementById('full').onchange=()=>{draw();panelIntro();evRows(null)};
+document.getElementById('ct').onchange=()=>{const v=document.getElementById('ct').value;if(!cy)return;
+ cy.elements().removeClass('off');
+ if(v==='all')return;
+ const keep=new Set(cy.nodes().filter(n=>n.data('ct')===v||n.hasClass('tx')&&false).map(n=>n.id()));
+ cy.nodes().forEach(n=>{if(n.hasClass('tx')){if(!keep.has(n.data('parent_node')))n.addClass('off')}else if(!keep.has(n.id()))n.addClass('off')});
+ cy.edges().forEach(e=>{if(!(keep.has(e.data('source'))&&keep.has(e.data('target'))))e.addClass('off')})};
+document.getElementById('arm').onchange=()=>{const f=document.getElementById('full');if(!f.checked){f.checked=true}draw();panelIntro();evRows(null)};
+const zoomBy=(f,pos)=>{if(!cy)return;const z=Math.max(.15,Math.min(4,cy.zoom()*f));cy.zoom({level:z,renderedPosition:pos||{x:cy.width()/2,y:cy.height()/2}})};
+document.getElementById('zin').onclick=()=>zoomBy(1.25);document.getElementById('zout').onclick=()=>zoomBy(.8);
+document.getElementById('cy').addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const r=e.currentTarget.getBoundingClientRect();zoomBy(Math.exp(-e.deltaY*.002),{x:e.clientX-r.left,y:e.clientY-r.top})},{passive:false,capture:true});
+document.getElementById('fit').onclick=()=>fitBox(true);
+document.getElementById('theme').onclick=()=>{const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';show(+pick.value)};
+</script>
+</body>
+</html>
