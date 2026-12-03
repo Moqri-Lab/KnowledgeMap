@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -70,7 +70,8 @@
    "label": "Soluble Abeta oligomers, increased",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Aβ oligomers ↑"
   },
   {
    "id": "h_ab",
@@ -79,7 +80,8 @@
    "label": "Abeta aggregation and plaque deposition",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Aβ plaques"
   },
   {
    "id": "h_tau",
@@ -88,7 +90,8 @@
    "label": "Tau hyperphosphorylation, aggregation and spread",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Tau aggregation & spread"
   },
   {
    "id": "h_infl",
@@ -97,7 +100,8 @@
    "label": "Microglial and astrocyte activation (neuroinflammation)",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Neuroinflammation"
   },
   {
    "id": "h_lys",
@@ -106,7 +110,8 @@
    "label": "Endolysosomal and autophagy dysfunction",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Endolysosome dysfunction"
   },
   {
    "id": "h_lip",
@@ -115,7 +120,8 @@
    "label": "Brain cholesterol and lipid dysregulation",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Lipid dysregulation"
   },
   {
    "id": "h_bbb",
@@ -124,7 +130,8 @@
    "label": "Blood-brain barrier and cerebrovascular dysfunction",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "BBB / vascular dysfunction"
   },
   {
    "id": "h_mito",
@@ -133,7 +140,8 @@
    "label": "Mitochondrial dysfunction, glucose hypometabolism",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Mitochondria & glucose ↓"
   },
   {
    "id": "h_syn",
@@ -142,7 +150,8 @@
    "label": "Synaptic dysfunction and synapse loss",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Synapse loss"
   },
   {
    "id": "h_neur",
@@ -151,7 +160,8 @@
    "label": "Neuronal loss and brain atrophy",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Neuronal loss, atrophy"
   },
   {
    "id": "h_cog",
@@ -160,7 +170,8 @@
    "label": "Cognitive decline and dementia",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Cognitive decline"
   },
   {
    "id": "h_ad",
@@ -169,7 +180,8 @@
    "label": "Alzheimer disease",
    "hub": true,
    "arm": "hub",
-   "review_section": "Mechanisms/pathophysiology"
+   "review_section": "Mechanisms/pathophysiology",
+   "short": "Alzheimer disease"
   },
   {
    "id": "ap_e4",
@@ -249,7 +261,8 @@
    "origin": "kg_prototype/apoe4",
    "also_in": [
     "apoe"
-   ]
+   ],
+   "short": "APOE ε4"
   },
   {
    "id": "g_cypa",
@@ -270,7 +283,8 @@
    "arm": "apoe",
    "sub": "bbb",
    "review_section": "beyond_review",
-   "origin": "kg_prototype/apoe4"
+   "origin": "kg_prototype/apoe4",
+   "short": "Pericyte CypA–MMP9 ↑"
   },
   {
    "id": "g_peri",
@@ -294,7 +308,8 @@
    "arm": "apoe",
    "sub": "bbb",
    "review_section": "beyond_review",
-   "origin": "kg_prototype/apoe4"
+   "origin": "kg_prototype/apoe4",
+   "short": "Pericyte loss"
   },
   {
    "id": "g_ochol",
@@ -315,7 +330,8 @@
    "arm": "apoe",
    "sub": "myelin",
    "review_section": "beyond_review",
-   "origin": "kg_prototype/apoe4"
+   "origin": "kg_prototype/apoe4",
+   "short": "Oligodendrocyte cholesterol ↑"
   },
   {
    "id": "g_myel",
@@ -336,7 +352,8 @@
    "arm": "apoe",
    "sub": "myelin",
    "review_section": "beyond_review",
-   "origin": "kg_prototype/apoe4"
+   "origin": "kg_prototype/apoe4",
+   "short": "Myelination ↓"
   },
   {
    "id": "am_app_mut",
@@ -356,7 +373,8 @@
    },
    "causal_class": "mendelian",
    "review_section": "Risk factors",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "APP mutations"
   },
   {
    "id": "am_psen1",
@@ -376,7 +394,8 @@
    },
    "causal_class": "mendelian",
    "review_section": "Risk factors",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "PSEN1 mutations"
   },
   {
    "id": "am_psen2",
@@ -396,7 +415,8 @@
    },
    "causal_class": "mendelian",
    "review_section": "Risk factors",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "PSEN2 mutations"
   },
   {
    "id": "am_app_dup",
@@ -416,7 +436,8 @@
    },
    "causal_class": "mendelian",
    "review_section": "Risk factors",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "APP dup / Down syndrome"
   },
   {
    "id": "am_a673t",
@@ -436,7 +457,8 @@
    },
    "causal_class": "modifier",
    "review_section": "Risk factors",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "APP A673T (protective)"
   },
   {
    "id": "am_bace",
@@ -454,7 +476,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "BACE1 cleavage"
   },
   {
    "id": "am_gsec",
@@ -472,7 +495,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "γ-secretase cleavage"
   },
   {
    "id": "am_ab42",
@@ -490,7 +514,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "Aβ42/40 ratio ↑"
   },
   {
    "id": "am_mglur5",
@@ -508,7 +533,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "amyloid"
+   "arm": "amyloid",
+   "short": "Aβ–mGluR5/NMDAR binding"
   },
   {
    "id": "ap_e2",
@@ -526,7 +552,8 @@
    },
    "causal_class": "modifier",
    "review_section": "Risk factors",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "APOE ε2 (protective)"
   },
   {
    "id": "ap_e3ch",
@@ -544,7 +571,8 @@
    },
    "causal_class": "modifier",
    "review_section": "beyond_review",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "APOE Christchurch (prot.)"
   },
   {
    "id": "ap_e3jac",
@@ -562,7 +590,8 @@
    },
    "causal_class": "modifier",
    "review_section": "beyond_review",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "APOE Jacksonville (prot.)"
   },
   {
    "id": "ap_clr",
@@ -580,7 +609,8 @@
     ]
    },
    "review_section": "Mechanisms / pathophysiology",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "Aβ clearance ↓"
   },
   {
    "id": "ap_seed",
@@ -596,7 +626,8 @@
     "cell_type_ids": []
    },
    "review_section": "Mechanisms / pathophysiology",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "Aβ seeding ↑"
   },
   {
    "id": "ap_mgnd",
@@ -614,7 +645,8 @@
     ]
    },
    "review_section": "Mechanisms / pathophysiology",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "APOE neurodegen. microglia"
   },
   {
    "id": "ap_eln",
@@ -632,7 +664,8 @@
     ]
    },
    "review_section": "Mechanisms / pathophysiology",
-   "arm": "apoe"
+   "arm": "apoe",
+   "short": "Endosome–exosome dysfunction"
   },
   {
    "id": "cv_sleep",
@@ -648,7 +681,8 @@
     "cell_type_ids": []
    },
    "review_section": "The critical molecules",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Sleep loss"
   },
   {
    "id": "cv_age",
@@ -664,7 +698,8 @@
     "cell_type_ids": []
    },
    "review_section": "Risk factors",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Ageing"
   },
   {
    "id": "cv_htn",
@@ -680,7 +715,8 @@
     "cell_type_ids": []
    },
    "review_section": "Risk factors",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Midlife hypertension"
   },
   {
    "id": "cv_dm",
@@ -696,7 +732,8 @@
     "cell_type_ids": []
    },
    "review_section": "Risk factors",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Type 2 diabetes"
   },
   {
    "id": "cv_isfab",
@@ -714,7 +751,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "ISF/CSF Aβ ↑"
   },
   {
    "id": "cv_isftau",
@@ -732,7 +770,8 @@
     ]
    },
    "review_section": "beyond_review",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "ISF/CSF tau ↑"
   },
   {
    "id": "cv_glym",
@@ -750,7 +789,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Glymphatic clearance ↓"
   },
   {
    "id": "cv_aqp4",
@@ -768,7 +808,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "AQP4 polarization ↓"
   },
   {
    "id": "cv_mlv",
@@ -784,7 +825,8 @@
     "cell_type_ids": []
    },
    "review_section": "beyond_review",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Meningeal lymphatics ↓"
   },
   {
    "id": "cv_svd",
@@ -800,7 +842,8 @@
     "cell_type_ids": []
    },
    "review_section": "Risk factors",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Small vessel disease"
   },
   {
    "id": "cv_cbf",
@@ -816,7 +859,8 @@
     "cell_type_ids": []
    },
    "review_section": "beyond_review",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Cerebral blood flow ↓"
   },
   {
    "id": "cv_caa",
@@ -832,7 +876,8 @@
     "cell_type_ids": []
    },
    "review_section": "beyond_review",
-   "arm": "clearance_vascular"
+   "arm": "clearance_vascular",
+   "short": "Amyloid angiopathy"
   },
   {
    "id": "el_v_sorl1",
@@ -852,7 +897,8 @@
    },
    "causal_class": "mendelian",
    "review_section": "beyond_review",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "SORL1 loss of function"
   },
   {
    "id": "el_v_bin1",
@@ -872,7 +918,8 @@
    },
    "causal_class": "risk_allele",
    "review_section": "beyond_review",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "BIN1 risk allele"
   },
   {
    "id": "el_v_picalm",
@@ -892,7 +939,8 @@
    },
    "causal_class": "risk_allele",
    "review_section": "beyond_review",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "PICALM risk allele"
   },
   {
    "id": "el_retro",
@@ -910,7 +958,8 @@
     ]
    },
    "review_section": "beyond_review",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "Retromer trafficking ↓"
   },
   {
    "id": "el_app_endo",
@@ -928,7 +977,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "APP cleavage in endosomes"
   },
   {
    "id": "el_bctf",
@@ -946,7 +996,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "βCTF (C99) ↑"
   },
   {
    "id": "el_rab5",
@@ -964,7 +1015,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "Rab5 overactivation"
   },
   {
    "id": "el_endo",
@@ -982,7 +1034,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "Endosome enlargement"
   },
   {
    "id": "el_acid",
@@ -1000,7 +1053,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "Lysosome acidification ↓"
   },
   {
    "id": "el_autofail",
@@ -1018,7 +1072,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "Autophagy failure"
   },
   {
    "id": "el_panthos",
@@ -1036,7 +1091,8 @@
     ]
    },
    "review_section": "beyond_review",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "PANTHOS neurons"
   },
   {
    "id": "el_lmp",
@@ -1054,7 +1110,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "endolysosome"
+   "arm": "endolysosome",
+   "short": "Lysosomal leak (LMP)"
   },
   {
    "id": "mx_bir",
@@ -1073,7 +1130,8 @@
    },
    "sub": "metabolic",
    "review_section": "Mechanisms/pathophysiology",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Brain insulin resistance"
   },
   {
    "id": "mx_ox",
@@ -1092,7 +1150,8 @@
    },
    "sub": "metabolic",
    "review_section": "Mechanisms/pathophysiology",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Oxidative damage"
   },
   {
    "id": "mx_inf",
@@ -1109,7 +1168,8 @@
    },
    "sub": "infection",
    "review_section": "beyond_review",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Herpesvirus / microbes"
   },
   {
    "id": "mx_amp",
@@ -1126,7 +1186,8 @@
    },
    "sub": "infection",
    "review_section": "beyond_review",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Aβ antimicrobial response"
   },
   {
    "id": "mx_pg",
@@ -1143,7 +1204,8 @@
    },
    "sub": "infection",
    "review_section": "beyond_review",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Periodontitis (P. gingivalis)"
   },
   {
    "id": "mx_ging",
@@ -1160,7 +1222,8 @@
    },
    "sub": "infection",
    "review_section": "beyond_review",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Brain gingipains"
   },
   {
    "id": "mx_sen",
@@ -1180,7 +1243,8 @@
    },
    "sub": "aging",
    "review_section": "beyond_review",
-   "arm": "metabolic_infection"
+   "arm": "metabolic_infection",
+   "short": "Senescent glia"
   },
   {
    "id": "mg_trem2_r47h",
@@ -1200,7 +1264,8 @@
    },
    "review_section": "Risk factors",
    "causal_class": "risk_allele",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "TREM2 R47H"
   },
   {
    "id": "mg_plcg2_p522r",
@@ -1220,7 +1285,8 @@
    },
    "review_section": "beyond_review",
    "causal_class": "modifier",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "PLCG2 P522R (protective)"
   },
   {
    "id": "mg_abi3_s209f",
@@ -1240,7 +1306,8 @@
    },
    "review_section": "beyond_review",
    "causal_class": "risk_allele",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "ABI3 S209F"
   },
   {
    "id": "mg_cd33_risk",
@@ -1260,7 +1327,8 @@
    },
    "review_section": "Dysfunctional proteostasis",
    "causal_class": "risk_allele",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "CD33 risk allele"
   },
   {
    "id": "mg_trem2_sig",
@@ -1278,7 +1346,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "TREM2 signalling ↓"
   },
   {
    "id": "mg_cd33_expr",
@@ -1296,7 +1365,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "CD33 expression ↑"
   },
   {
    "id": "mg_dam",
@@ -1314,7 +1384,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "DAM response ↓"
   },
   {
    "id": "mg_barrier",
@@ -1332,7 +1403,8 @@
     ]
    },
    "review_section": "beyond_review",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "Plaque barrier ↓"
   },
   {
    "id": "mg_ntp",
@@ -1350,7 +1422,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "Neuritic dystrophy ↑"
   },
   {
    "id": "mg_phago",
@@ -1368,7 +1441,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "Microglial Aβ uptake ↓"
   },
   {
    "id": "mg_lmp",
@@ -1386,7 +1460,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "Microglial lysosome damage"
   },
   {
    "id": "mg_nlrp3",
@@ -1404,7 +1479,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "NLRP3 inflammasome"
   },
   {
    "id": "mg_il1b",
@@ -1422,7 +1498,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "IL-1β ↑"
   },
   {
    "id": "mg_asc",
@@ -1440,7 +1517,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "ASC specks ↑"
   },
   {
    "id": "mg_tauact",
@@ -1458,7 +1536,8 @@
     ]
    },
    "review_section": "The critical molecules",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "Microglia react to tau"
   },
   {
    "id": "mg_c1q",
@@ -1476,7 +1555,8 @@
     ]
    },
    "review_section": "Dysfunctional proteostasis",
-   "arm": "microglia"
+   "arm": "microglia",
+   "short": "Complement engulfment"
   },
   {
    "id": "sy_hyper",
@@ -1494,7 +1574,8 @@
     ]
    },
    "review_section": "Loss of synaptic homeostasis",
-   "arm": "synapse"
+   "arm": "synapse",
+   "short": "Network hyperactivity"
   },
   {
    "id": "sy_nmda",
@@ -1512,7 +1593,8 @@
     ]
    },
    "review_section": "beyond_review",
-   "arm": "synapse"
+   "arm": "synapse",
+   "short": "Extrasynaptic NMDAR ↑"
   },
   {
    "id": "sy_c1q",
@@ -1530,7 +1612,8 @@
     ]
    },
    "review_section": "Loss of synaptic homeostasis",
-   "arm": "synapse"
+   "arm": "synapse",
+   "short": "C1q/C3 synapse tagging"
   },
   {
    "id": "sy_engulf",
@@ -1548,7 +1631,8 @@
     ]
    },
    "review_section": "Loss of synaptic homeostasis",
-   "arm": "synapse"
+   "arm": "synapse",
+   "short": "Synapse engulfment ↑"
   },
   {
    "id": "sy_bf",
@@ -1566,7 +1650,8 @@
     ]
    },
    "review_section": "beyond_review",
-   "arm": "synapse"
+   "arm": "synapse",
+   "short": "Basal forebrain loss"
   },
   {
    "id": "sy_ach",
@@ -1584,7 +1669,8 @@
     ]
    },
    "review_section": "Pharmacological treatment",
-   "arm": "synapse"
+   "arm": "synapse",
+   "short": "Acetylcholine ↓"
   },
   {
    "id": "ta_ptm",
@@ -1602,7 +1688,8 @@
     ]
    },
    "review_section": "Alzheimer disease (tau mechanisms)",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Tau hyperphosphorylation"
   },
   {
    "id": "ta_sol",
@@ -1620,7 +1707,8 @@
     ]
    },
    "review_section": "Alzheimer disease (tau mechanisms)",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Tau seeds ↑"
   },
   {
    "id": "ta_rel",
@@ -1638,7 +1726,8 @@
     ]
    },
    "review_section": "Loss of synaptic homeostasis",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Tau release"
   },
   {
    "id": "ta_lrp1",
@@ -1656,7 +1745,8 @@
     ]
    },
    "review_section": "Loss of synaptic homeostasis",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "LRP1 tau uptake"
   },
   {
    "id": "ta_spread",
@@ -1674,7 +1764,8 @@
     ]
    },
    "review_section": "Aβ, tau and cortical networks",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Trans-synaptic tau spread"
   },
   {
    "id": "ta_mtl",
@@ -1692,7 +1783,8 @@
     ]
    },
    "review_section": "Alzheimer disease (tau mechanisms)",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Medial temporal tangles"
   },
   {
    "id": "ta_neo",
@@ -1710,7 +1802,8 @@
     ]
    },
    "review_section": "Aβ, tau and cortical networks",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Neocortical tau spread"
   },
   {
    "id": "ta_silence",
@@ -1728,7 +1821,8 @@
     ]
    },
    "review_section": "Loss of synaptic homeostasis",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Circuit silencing"
   },
   {
    "id": "ta_dmn",
@@ -1744,7 +1838,8 @@
     "cell_type_ids": []
    },
    "review_section": "Aβ, tau and cortical networks",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Default-mode network failure"
   },
   {
    "id": "ta_mg",
@@ -1762,7 +1857,8 @@
     ]
    },
    "review_section": "Alzheimer disease (tau mechanisms)",
-   "arm": "tau"
+   "arm": "tau",
+   "short": "Microglia drive tau damage"
   }
  ],
  "edges": [

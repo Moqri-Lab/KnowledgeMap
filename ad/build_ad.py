@@ -130,8 +130,11 @@ def main():
         for t in a.get('interventions', []):
             t['arm'] = key; t['acts_on'] = ALIASES.get(t.get('acts_on'), t.get('acts_on')); tx.append(t)
     nodes.pop('_alias_notes', None)
+    short = json.loads((D / 'short_labels.json').read_text())
     for i, l in RELABEL.items():
         if i in nodes: nodes[i]['label'] = l
+    for i, n in nodes.items():
+        n['short'] = short.get(i) or n['label']
     if not any(a['key'] == 'apoe' for a in arms):
         arms.append({'key': 'apoe', 'label': ARM_LABELS['apoe'], 'summary': ''})
     edges.append({'id': 'h_def1', 'source': 'h_cog', 'target': 'h_ad', 'sign': '+', 'relation': 'defines',
