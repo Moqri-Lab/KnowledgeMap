@@ -1,5 +1,7 @@
 # Mechanism maps: Alzheimer disease and solved genetic diseases
 
+**Website: [moqri-lab.org/KnowledgeMap/ad](https://moqri-lab.org/KnowledgeMap/ad/)**
+
 Public snapshot of the Moqri Lab mechanism project.
 
 - **Alzheimer disease mechanism map** (`ad/`): a causal map of every leading AD mechanism, from genetic and
