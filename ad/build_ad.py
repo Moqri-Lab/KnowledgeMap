@@ -201,7 +201,7 @@ def main():
     (D / 'index.html').write_text(page)
     lines = ['# Quote check', '', f"Built {kg['built']}. Every evidence quote was matched (case and whitespace insensitive, HTML stripped) "
              'against the Europe PMC title and abstract of its PMID.', '',
-             f"- evidence items checked: {len(status)}", f"- verified: {sum(s == 'ok' for s in status.values())}",
+             f"- evidence items checked: {len(evidence)}", f"- verified: {sum(v['quote_check'] == 'ok' for v in evidence)}",
              f"- failed and excluded: {len(bad_ev)}", '', '## Excluded items', '']
     lines += [f"- {k} PMID {evs[k].get('pmid')} ({evs[k].get('cite')}): {status[k]}" for k in sorted(bad_ev)] or ['none']
     lines += ['', '## Structural problems (dropped)', ''] + ([f'- {p}' for p in problems] or ['none'])
