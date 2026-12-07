@@ -1,9 +1,9 @@
 # Quote check
 
-Built 2026-12-05. Every evidence quote was matched (case and whitespace insensitive, HTML stripped) against the Europe PMC title and abstract of its PMID.
+Built 2026-12-06. Every evidence quote was matched (case and whitespace insensitive, HTML stripped) against the Europe PMC title and abstract of its PMID.
 
-- evidence items checked: 298
-- verified: 298
+- evidence items checked: 293
+- verified: 293
 - failed and excluded: 0
 
 ## Excluded items
