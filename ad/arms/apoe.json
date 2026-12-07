@@ -475,7 +475,7 @@
   {
    "id": "ap_ev2",
    "pmid": "28246336",
-   "cite": "Yamazaki 2017, J Lipid Res",
+   "cite": "Huynh 2017, J Lipid Res",
    "year": "2017",
    "design": "biochemical",
    "perturbation": "review of apoE on Abeta",
@@ -651,7 +651,7 @@
   {
    "id": "ap_ev10",
    "pmid": "37018391",
-   "cite": "Lussier 2023, Sci Adv",
+   "cite": "Ferrari-Souza 2023, Sci Adv",
    "year": "2023",
    "design": "human_biomarker",
    "perturbation": "APOEe4 status, PBR28 TSPO PET",
