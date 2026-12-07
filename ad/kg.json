@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-03",
+ "built": "2026-12-05",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -4052,9 +4052,11 @@
    "status": "contested",
    "evidence": [
     "mg_ev30",
-    "mg_ev33"
+    "mg_ev33",
+    "mg_ev44",
+    "mg_ev45"
    ],
-   "note": "Microglia depletion slows p-tau, but TREM2 loss does not change tau load",
+   "note": "Microglia depletion slows p-tau, but TREM2 loss does not change tau load; two 2023 TREM2-agonist antibody studies disagree with each other too, one worsens tau seeding, one reduces it",
    "review_section": "The critical molecules",
    "arm": "microglia"
   },
@@ -9805,6 +9807,54 @@
    "summary": "NLRP3 loss shifts microglia to clearance phenotype, less Abeta deposition",
    "source_text": "abstract",
    "quote": "NLRP3 inflammasome deficiency skewed microglial cells to an M2 phenotype and resulted in the decreased deposition of amyloid-β in the APP/PS1 model",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "mg_ev44",
+   "pmid": "36219197",
+   "cite": "Jain 2023, J Exp Med",
+   "year": "2023",
+   "design": "pharmacological",
+   "perturbation": "chronic activating TREM2 antibody in Abeta-tau seeding mouse model",
+   "system": {
+    "species": "mouse",
+    "model": "amyloidosis + AD-tau seeding",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "peri-plaque tau pathology, neuritic dystrophy",
+   "agrees": true,
+   "summary": "Chronic TREM2 agonism increases peri-plaque tau seeding and neuritic dystrophy without changing Abeta burden",
+   "source_text": "abstract",
+   "quote": "chronic administration of an activating TREM2 antibody increases peri-plaque microglial activation but surprisingly increases peri-plaque NP-tau pathology and neuritic dystrophy, without altering Aβ plaque burden",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "mg_ev45",
+   "pmid": "37296669",
+   "cite": "Fassler 2023, Cells",
+   "year": "2023",
+   "design": "pharmacological",
+   "perturbation": "agonistic TREM2 monoclonal antibody (Ab-T1) in hTau mice",
+   "system": {
+    "species": "mouse",
+    "model": "hTau",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "tau pathology, propagation, neurodegeneration",
+   "agrees": false,
+   "summary": "TREM2 agonism with Ab-T1 reduces tau pathology and attenuates neurodegeneration, opposite direction from Jain 2023",
+   "source_text": "abstract",
+   "quote": "TREM2 engagement with an agonistic antibody result in reduced Tau burden concomitant with attenuated neurodegeneration ascribed to the education of resident microglia",
    "quote_verified": true,
    "cited_by_review": false,
    "quote_check": "ok"
