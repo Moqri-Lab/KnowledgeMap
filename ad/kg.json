@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-06",
+ "built": "2026-12-07",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -5819,7 +5819,7 @@
   {
    "id": "ap_ev10",
    "pmid": "37018391",
-   "cite": "Lussier 2023, Sci Adv",
+   "cite": "Ferrari-Souza 2023, Sci Adv",
    "year": "2023",
    "design": "human_biomarker",
    "perturbation": "APOEe4 status, PBR28 TSPO PET",
@@ -6049,7 +6049,7 @@
   {
    "id": "ap_ev2",
    "pmid": "28246336",
-   "cite": "Yamazaki 2017, J Lipid Res",
+   "cite": "Huynh 2017, J Lipid Res",
    "year": "2017",
    "design": "biochemical",
    "perturbation": "review of apoE on Abeta",
@@ -7744,7 +7744,7 @@
   {
    "id": "g_ev5",
    "pmid": "32517777",
-   "cite": "Larramona-Arcas 2020, Alzheimers Res Ther",
+   "cite": "Larramona-Arcas 2020, Mol Neurodegener",
    "year": "2020",
    "design": "cell_genetic",
    "perturbation": "APOE4 vs APOE3 expression in immortalized astrocytes; targeted-replacement mice",
@@ -7794,7 +7794,7 @@
   {
    "id": "g_ev7",
    "pmid": "34450034",
-   "cite": "Lee 2021, Cell Rep",
+   "cite": "Lee 2021, Stem Cell Reports",
    "year": "2021",
    "design": "cell_genetic",
    "perturbation": "isogenic APOE4 vs APOE3 iPSC astrocytes, cholesterol manipulation",
@@ -7820,7 +7820,7 @@
   {
    "id": "g_ev8",
    "pmid": "40301465",
-   "cite": "2025, ApoE4 lipidation after NPC1 inhibition",
+   "cite": "Di Biase 2025, Sci Rep",
    "year": "2025",
    "design": "pharmacological",
    "perturbation": "NPC1 inhibition plus ApoE isoforms or lipopeptide",
@@ -8360,7 +8360,7 @@
   {
    "id": "g_evF8",
    "pmid": "39074479",
-   "cite": "Sun 2024, Lancet Neurol (DIAN-OBS)",
+   "cite": "Schultz 2024, Lancet Neurol (DIAN-OBS)",
    "year": "2024",
    "design": "human_genetics",
    "perturbation": "190 PSEN1 pathogenic variants, each characterised for gamma-secretase activity in PSEN1/PSEN2 double-knockout cells",
@@ -9675,7 +9675,7 @@
    "id": "mg_ev39",
    "pmid": "17460158",
    "cite": "ADAPT Research Group 2007, Neurology",
-   "year": "Research",
+   "year": "2007",
    "design": "clinical_trial",
    "perturbation": "naproxen 220 mg BID or celecoxib 200 mg BID vs placebo",
    "system": {
@@ -9721,7 +9721,7 @@
    "id": "mg_ev40",
    "pmid": "18474729",
    "cite": "ADAPT Research Group 2008, Arch Neurol",
-   "year": "Research",
+   "year": "2008",
    "design": "clinical_trial",
    "perturbation": "naproxen or celecoxib vs placebo",
    "system": {
