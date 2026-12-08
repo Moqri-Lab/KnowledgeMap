@@ -1,0 +1,26 @@
+import { boot, showLoadError } from "./boot.js";
+
+boot().then(run).catch(showLoadError);
+
+function run({ model: KM }) {
+  const s = KM.stats;
+  document.querySelectorAll("[data-stat]").forEach((el) => { el.textContent = String(s[el.dataset.stat]); });
+  const links = [...document.querySelectorAll(".toc a")], toc = document.querySelector(".toc");
+  const set = (id) => links.forEach((a) => {
+    const on = a.getAttribute("href") === "#" + id;
+    a.classList.toggle("on", on);
+    if (on && getComputedStyle(toc).overflowX === "auto") toc.scrollTo({ left: a.offsetLeft - 20, behavior: "smooth" });
+  });
+  const io = new IntersectionObserver((es) => {
+    const v = es.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+    if (v) set(v.target.id);
+  }, { rootMargin: "-20% 0px -70% 0px" });
+  links.forEach((a) => io.observe(document.querySelector(a.getAttribute("href"))));
+  set("summary");
+  document.getElementById("copy-cite").onclick = (e) => {
+    const button = e.target;
+    const say = (text) => { button.textContent = text; setTimeout(() => (button.textContent = "Copy"), 1500); };
+    if (!navigator.clipboard) return say("Not available");
+    navigator.clipboard.writeText(document.getElementById("cite-text").innerText).then(() => say("Copied"), () => say("Copy failed"));
+  };
+}

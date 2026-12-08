@@ -1,0 +1,322 @@
+// Browser checks for the pages. Not run by CI (it needs Chrome). Run it by hand:
+//   python3 -m http.server -d ad 8791 &   then   node tests/km/browser/smoke.mjs   (set CHROME_BIN and KM_URL if needed)
+import { launch } from "./cdp.mjs";
+import { readFileSync } from "node:fs";
+const B = process.env.KM_URL || "http://127.0.0.1:8791/";
+const kg = JSON.parse(readFileSync(new URL("../../../ad/kg.json", import.meta.url), "utf8"));
+const b = await launch();
+const results = [];
+const ok = (name, cond, extra = "") => { results.push([cond ? "PASS" : "FAIL", name, extra]); };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const TAB = ["Tab", "Tab", 9], ENTER = ["Enter", "Enter", 13], ESC = ["Escape", "Escape", 27], DOWN = ["ArrowDown", "ArrowDown", 40];
+
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+ok("96 nodes, 182 edges drawn", await b.eval(`document.querySelectorAll('.nd').length===96&&document.querySelectorAll('.edge').length===182`));
+ok("no console errors or CSP violations", b.logs.filter((l) => /error|Refused|EXCEPTION/i.test(l) && !/favicon/.test(l)).length === 0, b.logs.join(" | ").slice(0, 200));
+// open a node by click, check the drawer and the focus trap
+await b.eval(`const g=document.querySelector('.nd[data-n="h_tau"]');g.focus();g.dispatchEvent(new MouseEvent('click',{bubbles:true}))`);
+await sleep(400);
+ok("drawer opens with the state name", await b.eval(`document.querySelector('.drawer.on #dr-title')?.textContent.includes('au')`));
+ok("drawer is not inert when open", await b.eval(`document.querySelector('.drawer').inert===false`));
+let trapped = true;
+for (let i = 0; i < 45; i++) { await b.key(...TAB); if (!(await b.eval(`document.querySelector('.drawer').contains(document.activeElement)`))) { trapped = false; break; } }
+ok("Tab stays inside the open drawer for 45 presses", trapped);
+await b.key(...ESC); await sleep(400);
+ok("Escape closes the drawer and makes it inert", await b.eval(`!document.querySelector('.drawer').classList.contains('on')&&document.querySelector('.drawer').inert===true`));
+ok("focus returns to the page, not the body", await b.eval(`document.activeElement!==document.body`));
+// open a step from a hub and check quotes render, escaped
+await b.eval(`document.querySelector('.hit[data-e="g_e2"]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}))`);
+await sleep(400);
+ok("step drawer shows quotes with PMID links", await b.eval(`document.querySelectorAll('.drawer.on .quote').length>0&&[...document.querySelectorAll('.drawer.on .quote a')].every(a=>/^https:\\/\\/pubmed\\.ncbi\\.nlm\\.nih\\.gov\\/\\d+\\/$/.test(a.href)&&a.rel.includes('noopener'))`));
+ok("quotes keep their verified mark", await b.eval(`document.querySelectorAll('.drawer.on .ok-mark').length>0`));
+await b.key(...ESC); await sleep(300);
+// same-page hash link traces
+await b.eval(`location.hash='#trace=h_tau'`); await sleep(800);
+ok("a same-page #trace link turns on the trace bar", await b.eval(`document.getElementById('trace-bar').classList.contains('on')`));
+await b.eval(`document.getElementById('trace-clear').click()`);
+// filters and list view agree
+await b.eval(`document.querySelector('[data-only="el"]').click()`); await sleep(300);
+const mapCount = await b.eval(`+/(\\d+) steps/.exec(document.getElementById('vis-count').textContent)[1]`);
+await b.eval(`document.getElementById('v-list').click()`); await sleep(300);
+const listCount = await b.eval(`document.querySelectorAll('#listview .lrow').length`);
+ok("map and list show the same steps after filtering to one arm", mapCount === listCount, `map ${mapCount}, list ${listCount}`);
+await b.eval(`document.getElementById('arms-all').click();document.getElementById('v-map').click()`); await sleep(300);
+// status chips: all four present
+ok("four status chips", await b.eval(`document.querySelectorAll('#status [data-s]').length===4`));
+await b.eval(`document.querySelector('#status [data-s="S"]').click()`); await sleep(200);
+ok("hiding Supported hides its edges", await b.eval(`document.querySelectorAll('.edge.S.hide').length===document.querySelectorAll('.edge.S').length&&document.querySelectorAll('.edge.E.hide').length===0`));
+await b.eval(`document.querySelector('#status [data-s="S"]').click()`);
+// search combobox
+await b.eval(`const q=document.getElementById('q');q.focus();q.value='tau';q.dispatchEvent(new Event('input'))`); await sleep(200);
+await b.key(...DOWN); await sleep(100);
+ok("search options have ids and the input names the active one", await b.eval(`(()=>{const q=document.getElementById('q');const id=q.getAttribute('aria-activedescendant');return !!id&&!!document.getElementById(id)&&document.querySelectorAll('#sugg [role=option]').length>0})()`));
+await b.key(...ESC);
+// keyboard: tab order follows columns (the first nodes are Cause-column nodes)
+const firstCol = await b.eval(`(()=>{const xs=[...document.querySelectorAll('.nd')].slice(0,5).map(g=>g.getAttribute('transform'));return xs.every(t=>t.startsWith('translate(30,'))})()`);
+ok("DOM order starts with the Cause column", firstCol);
+// dark theme and phone width screenshots
+await b.eval(`document.querySelector('[data-theme-toggle]').click()`); await sleep(300);
+ok("theme toggle sets dark", await b.eval(`document.documentElement.dataset.theme==='dark'`));
+await b.eval(`document.querySelector('[data-theme-toggle]').click()`);
+
+// explore
+await b.goto(B + "explore.html", 2000);
+ok("tabs show 181, 96, 293, 31", (await b.eval(`[...document.querySelectorAll('#tabs .n')].map(e=>e.textContent).join(',')`)) === "181,96,293,31");
+await b.eval(`document.querySelector('[data-tab="papers"]').click()`); await sleep(300);
+await b.eval(`document.querySelector('#tbl [data-sort="pmid"]').click()`); await sleep(200);
+const pm = await b.eval(`[...document.querySelectorAll('#tbl tbody tr td:nth-child(3)')].map(e=>+e.textContent.replace(/\\D/g,''))`);
+ok("PMID sorts as a number", pm.length>1 && (pm.every((v,i)=>i===0||v>=pm[i-1])||pm.every((v,i)=>i===0||v<=pm[i-1])), pm.slice(0,4).join(','));
+await b.eval(`document.querySelector('#tbl [data-sort="pmid"]').focus()`);
+await b.key(...ENTER); await sleep(300);
+ok("a real Enter on a sort button sorts and keeps the focus on it", await b.eval(`document.activeElement?.dataset?.sort==='pmid'`));
+await b.eval(`document.querySelector('[data-tab="steps"]').click()`); await sleep(300);
+await b.eval(`document.querySelector('#tbl tbody tr').click()`); await sleep(400);
+ok("clicking a row opens the step drawer", await b.eval(`document.querySelector('.drawer.on')!==null`));
+await b.key(...ESC);
+// gaps
+await b.goto(B + "gaps.html", 2000);
+await b.eval(`document.querySelector('#gfilter [data-g="contested"]').click()`); await sleep(300);
+ok("contested filter lists only contested steps", await b.eval(`[...document.querySelectorAll('#gaps .card')].every(c=>c.textContent.includes('Contested'))&&document.querySelectorAll('#gaps .card').length>0`));
+ok("no definitional link in the gaps list", await b.eval(`!document.getElementById('gaps').textContent.includes('h_def1')`));
+ok("matrix cells have text alternatives", await b.eval(`document.querySelectorAll('#matrix td .sr-only').length>0`));
+// phone widths
+for (const w of [360, 390]) {
+  await b.emulate(w, 800, true);
+  for (const p of ["index.html", "explore.html", "gaps.html", "about.html"]) {
+    await b.goto(B + p, 1500);
+    const r = await b.eval(`({sw:document.documentElement.scrollWidth,vw:document.documentElement.clientWidth})`);
+    ok(`no sideways scroll at ${w}px on ${p}`, r.sw <= r.vw + 1, JSON.stringify(r));
+  }
+}
+
+// --- regressions found by the judges
+await b.emulate(1440, 900);
+await b.goto(B + "index.html#trace=constructor", 2500);
+ok("#trace=constructor does not break the map", await b.eval(`document.querySelectorAll('.nd').length===96&&!document.getElementById('trace-bar').classList.contains('on')`));
+await b.eval(`document.querySelector('#status [data-s="P"]').click()`); await sleep(200);
+ok("filters still work afterwards", await b.eval(`document.querySelectorAll('.edge.P.hide').length>0`));
+await b.goto(B + "explore.html?tab=constructor", 2000);
+ok("?tab=constructor falls back to Steps", await b.eval(`document.querySelector('#tabs [aria-pressed="true"]').dataset.tab==='steps'&&document.querySelectorAll('#tbl tbody tr').length>0`));
+await b.eval(`const sw=document.querySelector('[data-f="single"]');sw.click();const q=document.querySelector('[data-f="q"]');q.value='tau';q.dispatchEvent(new Event('input'))`); await sleep(300);
+await b.eval(`document.querySelector('#active [data-k="q"]').click()`); await sleep(300);
+ok("removing the search chip keeps the switch in step with the filter", await b.eval(`(()=>{const sw=document.querySelector('[data-f="single"]');return sw.checked===true&&!!document.querySelector('#active [data-k="single"]')})()`));
+await b.eval(`document.querySelector('#active [data-k="single"]').click()`); await sleep(300);
+ok("removing the switch chip turns the switch off", await b.eval(`document.querySelector('[data-f="single"]').checked===false`));
+await b.eval(`document.querySelector('[data-tab="papers"]').click()`); await sleep(300);
+await b.eval(`const a=document.querySelector('#tbl tbody a');a.focus()`);
+await b.key("Enter","Enter",13); await sleep(300);
+ok("Enter on a PMID link does not also open the drawer", await b.eval(`!document.querySelector('.drawer.on')`));
+await b.emulate(390, 800, true);
+await b.goto(B + "index.html", 2000);
+ok("closed filter panel is inert on a phone", await b.eval(`document.getElementById('side').inert===true`));
+await b.eval(`document.getElementById('filters-btn').click()`); await sleep(300);
+ok("open filter panel is not inert", await b.eval(`document.getElementById('side').inert===false`));
+await b.key("Escape","Escape",27); await sleep(300);
+ok("Escape closes the filter panel and returns focus to its button", await b.eval(`!document.getElementById('side').classList.contains('open')&&document.activeElement===document.getElementById('filters-btn')&&document.getElementById('side').inert===true`));
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2000);
+ok("filter panel is never inert on a wide screen", await b.eval(`document.getElementById('side').inert===false`));
+ok("arm counts include shared steps (Tau)", await b.eval(`+[...document.querySelectorAll('#arms .arm-row')].find(r=>r.textContent.includes('Tau')).querySelector('.ct').textContent>=19`));
+
+// --- found by later reviews
+await b.goto(B + "explore.html?tab=states", 2000);
+await b.eval(`const sel=document.querySelector('[data-f="scale"]');sel.value='3';sel.dispatchEvent(new Event('change'))`); await sleep(300);
+ok("filtering states by the Cell scale gives 18", await b.eval(`/18 of 96/.test(document.getElementById('active').textContent)`));
+await b.eval(`document.querySelector('#active [data-k="scale"]').focus()`);
+await b.key(...ENTER); await sleep(300);
+ok("removing the Scale chip with Enter shows all 96 states", await b.eval(`/96 of 96/.test(document.getElementById('active').textContent)&&document.querySelector('[data-f="scale"]').value===''`));
+ok("focus moves to the filter whose chip was removed, not to the page", await b.eval(`document.activeElement?.dataset?.f==='scale'`));
+await b.goto(B + "explore.html", 2000);
+ok("the Steps arm filter has no empty Shared option", await b.eval(`![...document.querySelectorAll('[data-f="arm"] option')].some(o=>/shared/i.test(o.textContent))`));
+
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.documentElement.dataset.theme='light'`);
+await b.eval(`const g=document.querySelector('.nd[data-n="h_tau"]');g.focus();g.dispatchEvent(new MouseEvent('click',{bubbles:true}))`); await sleep(400);
+ok("the backdrop covers the page in the light theme", await b.eval(`(()=>{const s=document.querySelector('.scrim');const c=getComputedStyle(s);return c.position==='fixed'&&s.getBoundingClientRect().height>=window.innerHeight-1})()`));
+await b.key(...ESC); await sleep(300);
+await b.eval(`document.querySelector('[data-only="ta"]').click();document.getElementById('v-list').click()`); await sleep(300);
+ok("with only Tau on, the list has only the Tau heading and 21 steps", await b.eval(`(()=>{const h=[...document.querySelectorAll('#listview .arm-sec h2')].map(x=>x.textContent);return h.length===1&&h[0].includes('Tau')&&document.querySelectorAll('#listview .lrow').length===21})()`));
+await b.eval(`document.getElementById('arms-all').click();document.getElementById('v-map').click()`);
+await b.goto(B + "explore.html?tab=therapies", 2000);
+ok("a therapy shows its own arm, not Hub", await b.eval(`(()=>{const r=[...document.querySelectorAll('#tbl tbody tr')].find(x=>x.textContent.includes('Lecanemab'));return !!r&&r.textContent.includes('Amyloid')&&!r.textContent.includes('Hub')})()`));
+await b.goto(B + "explore.html?q=apoe%20e4", 2000);
+await b.eval(`location.reload()`); await sleep(1800);
+ok("?q= survives a reload and filters", await b.eval(`document.querySelector('[data-f="q"]').value.toLowerCase()==='apoe e4'&&document.querySelectorAll('#tbl tbody tr').length>0&&document.querySelectorAll('#tbl tbody tr').length<25`));
+await b.emulate(360, 800, true);
+await b.goto(B + "index.html", 2000);
+await b.eval(`document.getElementById('v-list').click()`); await sleep(300);
+ok("inhibiting steps are labelled in the phone list", await b.eval(`[...document.querySelectorAll('#listview .lrow')].some(r=>r.textContent.includes('inhibits'))`));
+await b.emulate(1440, 900);
+await b.goto(B + "gaps.html", 2000);
+ok("the matrix says no arm reaches the disease hub by a causal step", await b.eval(`(()=>{const f=[...document.querySelectorAll('#matrix tfoot td')];return f[f.length-1].textContent.trim()==='0 of 8'})()`));
+ok("the metabolism arm reaches the mitochondria hub", await b.eval(`(()=>{const hdr=[...document.querySelectorAll('#matrix thead th')];const i=hdr.findIndex(h=>/Mitochondrial/.test(h.textContent));const row=[...document.querySelectorAll('#matrix tbody tr')].find(r=>/Metabolism/.test(r.textContent));return i>0&&row.children[i].classList.contains('y')})()`));
+
+// --- third round of reviews
+await b.emulate(1440, 900);
+await b.goto(B + "explore.html", 2000);
+await b.eval(`document.querySelector('#pager [aria-label="Next page"]').focus()`);
+for (let i = 0; i < 3; i++) { await b.key(...ENTER); await sleep(200); }
+ok("Enter on Next page moves one page each time (page 4 after three presses)", await b.eval(`document.querySelector('#pager [aria-current="page"]').textContent==='4'&&document.activeElement.getAttribute('aria-label')==='Next page'`));
+await b.eval(`const q=document.querySelector('[data-f="q"]');q.value='tau';q.dispatchEvent(new Event('input'))`); await sleep(300);
+ok("a live region announces the filtered count and the page range", await b.eval(`(()=>{const t=document.getElementById('live').textContent;const m=/^(\\d+) of 181 steps, showing 1 to (\\d+)$/.exec(t);return !!m&&+m[1]<181&&+m[2]===Math.min(25,+m[1])&&document.getElementById('live').getAttribute('role')==='status'})()`));
+ok("the evidence sections are buttons, not a half-built tab widget", await b.eval(`!document.querySelector('[role="tab"]')&&document.querySelectorAll('#tabs [aria-pressed]').length===4`));
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(300); // an earlier check left the list view saved
+await b.eval(`document.querySelector('.nd[data-n="h_tau"]').focus()`);
+await b.key("T", "KeyT", 84); await sleep(500);
+ok("Shift+T traces as well as t", await b.eval(`document.getElementById('trace-bar').classList.contains('on')`));
+await b.goto(B + "index.html#step=h_def1", 2500);
+ok("the defining link is described as one, with no status badge", await b.eval(`(()=>{const d=document.querySelector('.drawer.on');return !!d&&/Defining link/.test(d.textContent)&&!d.querySelector('.dr-head .badge')})()`));
+
+// --- fourth round
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+await b.eval(`document.querySelector('[data-only="mi"]').click();document.getElementById('v-list').click()`); await sleep(400);
+const chip = await b.eval(`+[...document.querySelectorAll('#arms .arm-row')].find(r=>r.textContent.includes('Metabolism')).querySelector('.ct').textContent`);
+const listed = await b.eval(`document.querySelectorAll('#listview .lrow').length`);
+ok("with only Metabolism on, the list shows as many steps as the arm chip counts", chip === listed, `chip ${chip}, list ${listed}`);
+await b.eval(`document.getElementById('arms-all').click();document.getElementById('v-map').click()`);
+await b.goto(B + "index.html#node=h_ad", 2500);
+ok("the disease state is 'Defined by' cognitive decline, with no status badge", await b.eval(`(()=>{const d=document.querySelector('.drawer.on');return !!d&&/Defined by/.test(d.textContent)&&!/Caused by/.test(d.textContent)&&!d.querySelector('.step-list .badge')})()`));
+await b.goto(B + "index.html#node=am_a673t", 2500);
+ok("a protective variant's drawer shows that its step decreases the next state", await b.eval(`/decreases/.test(document.querySelector('.drawer.on .step-list')?.textContent||'')`));
+
+// --- fifth round: the defining link
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+await b.eval(`document.querySelector('#status [data-s="E"]').click()`); await sleep(300);
+ok("switching Established off keeps the Alzheimer disease state on the map", await b.eval(`!document.querySelector('.nd[data-n="h_ad"]').classList.contains('hide')`));
+await b.eval(`document.querySelector('#status [data-s="E"]').click()`);
+await b.eval(`document.querySelector('.nd[data-n="h_ad"]').dispatchEvent(new MouseEvent('click',{bubbles:true}))`); await sleep(400);
+ok("the disease state says Defined by, offers no dead search link and counts 0 causes", await b.eval(`(()=>{const d=document.querySelector('.drawer.on');return /Defined by/.test(d.textContent)&&!/All steps with this state/.test(d.textContent)})()`));
+ok("the disease state's label counts 0 causes", await b.eval(`/0 causes/.test(document.querySelector('.nd[data-n="h_ad"]').getAttribute('aria-label'))`));
+await b.key(...ESC);
+await b.goto(B + "index.html#node=h_cog", 2500);
+ok("cognitive decline says Defines, not Leads to", await b.eval(`/Defines/.test(document.querySelector('.drawer.on').textContent)&&!/Leads to/.test(document.querySelector('.drawer.on').textContent)`));
+
+// --- found by a last review: step ids with capital letters
+await b.goto(B + "explore.html?q=g_eT1", 2000);
+ok("a step id with a capital letter can be found by its id", await b.eval(`document.querySelectorAll('#tbl tbody tr').length===1&&/g_eT1/.test(document.querySelector('#tbl tbody tr').textContent)`));
+
+// --- the numbers leave out the defining link
+await b.goto(B + "index.html#trace=h_ad", 2500);
+ok("tracing the disease state counts 0 downstream and no states reached only through the defining link", await b.eval(`/0 downstream/.test(document.getElementById('trace-text').textContent)&&!/ 95 upstream/.test(document.getElementById('trace-text').textContent)`));
+await b.eval(`document.getElementById('trace-clear').click()`);
+await b.goto(B + "index.html#node=h_neur", 2500);
+ok("a state's downstream count agrees with its list of effects when there is one chain", await b.eval(`(()=>{const d=document.querySelector('.drawer.on').textContent;return /Leads to\\s*1/.test(d)&&/Downstream states\\s*1/.test(d)})()`));
+
+// --- last low findings
+await b.goto(B + "index.html#trace=h_tau", 2500);
+await b.eval(`window.__w=0;new MutationObserver(m=>{window.__w+=m.length}).observe(document.getElementById('vis-count'),{childList:true,characterData:true,subtree:true})`);
+await b.eval(`document.querySelector('.nd[data-n="h_tau"]').focus()`);
+for (let i = 0; i < 4; i++) await b.key(...TAB);
+ok("the live regions of the map are not rewritten when their text is the same", await b.eval(`window.__w<=1`));
+await b.goto(B + "explore.html?tab=papers", 2000);
+const therapyOnly = kg.evidence.find((v) => !kg.edges.some((e) => (e.evidence || []).includes(v.id)));
+await b.eval(`[...document.querySelectorAll('#tbl tbody tr')].length`);
+await b.goto(B + "explore.html?tab=papers&q=" + therapyOnly.pmid, 2000);
+await b.eval(`document.querySelector('#tbl tbody tr').click()`); await sleep(500);
+ok("a quote that backs only a therapy is shown in the drawer of that therapy's state", await b.eval(`document.querySelector('.drawer.on')?.textContent.includes(${JSON.stringify(therapyOnly.pmid)})`));
+ok("the table says that a row can be opened", await b.eval(`/press Enter on it/.test(document.getElementById('row-hint').textContent)&&document.getElementById('tbl').getAttribute('aria-describedby')==='row-hint'`));
+
+// --- last review of the redesign
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+await b.eval(`document.querySelector('[data-only="am"]').click()`); await sleep(300);
+await b.eval(`const q=document.getElementById('q');q.focus();q.value='sleep loss';q.dispatchEvent(new Event('input'))`); await sleep(200);
+await b.key(...DOWN); await b.key(...ENTER); await sleep(900);
+ok("a state found by search is shown even when a filter hid it", await b.eval(`(()=>{const n=document.querySelector('.nd[data-n="cv_sleep"]');return !!n&&!n.classList.contains('hide')&&document.getElementById('trace-bar').classList.contains('on')})()`));
+await b.goto(B + "explore.html?tab=papers&q=8705854", 2000);
+await b.eval(`document.querySelector('#tbl tbody tr').click()`); await sleep(500);
+ok("a quote used by several steps lists all of them", await b.eval(`(()=>{const d=document.querySelector('.drawer.on');return !!d&&/Steps that cite it/.test(d.textContent)&&d.querySelectorAll('.step-list [data-step]').length>=3})()`));
+await b.emulate(360, 800, true);
+await b.goto(B + "explore.html?tab=papers", 2000);
+ok("phone quote cards say when a quote contradicts", await b.eval(`document.querySelectorAll('#cards .badge.cont').length>0`));
+await b.goto(B + "explore.html?tab=therapies", 2000);
+ok("phone therapy cards name the arm", await b.eval(`/Amyloid/.test([...document.querySelectorAll('#cards .ecard')].find(c=>/Lecanemab/.test(c.textContent)).textContent)`));
+await b.goto(B + "index.html", 2000);
+await b.eval(`document.getElementById('filters-btn').click()`); await sleep(300);
+let stayed = true;
+for (let i = 0; i < 45; i++) { await b.key(...TAB); if (!(await b.eval(`document.getElementById('side').contains(document.activeElement)||document.activeElement===document.body`))) { stayed = false; break; } }
+ok("with the filter panel open on a phone, Tab never reaches the page behind it", stayed);
+await b.eval(`document.getElementById('side-close').click()`); await sleep(300);
+ok("the Close button closes the panel and frees the page", await b.eval(`!document.getElementById('side').classList.contains('open')&&document.getElementById('stage').inert===false`));
+await b.emulate(1440, 900);
+await b.goto(B + "gaps.html", 2000);
+ok("the gaps list says how many steps there are", await b.eval(`/first 12 of \\d+ steps/.test(document.getElementById('gap-note').textContent)`));
+
+// --- last findings of the sixth round
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+await b.eval(`document.querySelector('[data-only="am"]').click()`); await sleep(300);
+await b.eval(`location.hash='#trace=cv_sleep'`); await sleep(900);
+ok("a #trace link to a hidden state shows the state", await b.eval(`(()=>{const n=document.querySelector('.nd[data-n="cv_sleep"]');return !n.classList.contains('hide')&&document.getElementById('trace-bar').classList.contains('on')})()`));
+await b.goto(B + "about.html", 2000);
+await b.eval(`Object.defineProperty(navigator,'clipboard',{value:{writeText:()=>Promise.reject(new Error('denied'))},configurable:true})`);
+await b.eval(`document.getElementById('copy-cite').click()`); await sleep(400);
+ok("the Copy button does not say Copied when the copy was refused", await b.eval(`document.getElementById('copy-cite').textContent==='Copy failed'`));
+await b.emulate(390, 800, true);
+await b.goto(B + "explore.html?tab=states", 2000);
+ok("phone state cards carry the Outside review badge", await b.eval(`document.querySelectorAll('#cards .badge.flag').length>0`));
+await b.emulate(1440, 900);
+await b.goto(B + "explore.html", 2000);
+await b.eval(`window.__w=0;new MutationObserver(m=>{window.__w+=m.length}).observe(document.getElementById('live'),{childList:true,characterData:true,subtree:true})`);
+await b.eval(`document.querySelector('#tbl [data-sort="id"]').click()`); await sleep(300);
+await b.eval(`document.querySelector('#tbl [data-sort="id"]').click()`); await sleep(300);
+ok("sorting does not rewrite the live region when its text is the same", await b.eval(`window.__w===0`));
+
+// --- seventh round
+await b.emulate(390, 844, true);
+await b.goto(B + "index.html#trace=h_tau", 2500);
+ok("on a phone the trace bar is inside the first screen", await b.eval(`(()=>{const r=document.getElementById('trace-bar').getBoundingClientRect();const z=document.querySelector('.zoom').getBoundingClientRect();return r.bottom<=innerHeight&&r.bottom<=z.top+1})()`));
+await b.goto(B + "index.html", 2000);
+await b.eval(`document.getElementById('filters-btn').focus();document.getElementById('filters-btn').click()`); await sleep(300);
+ok("opening the phone filter panel puts focus inside it", await b.eval(`document.getElementById('side').contains(document.activeElement)`));
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+await b.eval(`(()=>{const q=document.getElementById('q');q.focus();q.value='BBB';q.dispatchEvent(new Event('input'))})()`); await sleep(200);
+ok("search also finds the short name of a state", await b.eval(`document.querySelectorAll('#sugg [role=option]').length>0`));
+await b.eval(`(()=>{const q=document.getElementById('q');q.value='tau';q.dispatchEvent(new Event('input'))})()`); await sleep(200);
+ok("search says when more states match than it lists", await b.eval(`/Showing 8 of \\d+/.test(document.getElementById('sugg').textContent)`));
+await b.key(...DOWN); await b.key(...ENTER); await sleep(500);
+ok("after choosing a suggestion the search box is not marked expanded", await b.eval(`document.getElementById('q').getAttribute('aria-expanded')==='false'`));
+await b.goto(B + "explore.html?q=g_eT1", 2000);
+ok("a step outside the anchor review says so in the table", await b.eval(`/Outside review/.test(document.querySelector('#tbl tbody').textContent)`));
+await b.emulate(390, 844, true);
+await b.goto(B + "explore.html", 2000);
+ok("the row hint is hidden when the table is", await b.eval(`getComputedStyle(document.getElementById('row-hint')).display==='none'`));
+
+// --- round 7 of Grok
+await b.emulate(1440, 900);
+await b.goto(B + "explore.html?tab=states&q=BBB", 2000);
+ok("Evidence search finds a state by its short name", await b.eval(`document.querySelectorAll('#tbl tbody tr').length>0`));
+await b.goto(B + "explore.html?q=BBB", 2000);
+ok("Evidence search finds steps by the short name of a state", await b.eval(`document.querySelectorAll('#tbl tbody tr').length>=5`));
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+ok("the Map and List buttons have a name when their text is hidden", await b.eval(`document.getElementById('v-map').getAttribute('aria-label')==='Map'&&document.getElementById('v-list').getAttribute('aria-label')==='List'`));
+await b.eval(`const q=document.getElementById('q');q.focus();q.value='tau';q.dispatchEvent(new Event('input'))`.replace("const q=","(()=>{const q=")+"})()"); await sleep(150);
+await b.key(...TAB); await sleep(400);
+ok("leaving the search box marks it as not expanded", await b.eval(`document.getElementById('q').getAttribute('aria-expanded')==='false'`));
+await b.emulate(390, 844, true);
+await b.goto(B + "explore.html", 2000);
+ok("phone cards are announced as buttons", await b.eval(`document.querySelector('#cards .ecard').getAttribute('role')==='button'`));
+
+// quotes with < > & characters are shown as text, not markup
+const odd = kg.evidence.find((v) => /[<>&]/.test(v.quote) && kg.edges.some((e) => (e.evidence || []).includes(v.id)));
+const oddStep = kg.edges.find((e) => (e.evidence || []).includes(odd.id));
+await b.emulate(1440, 900);
+await b.goto(B + "index.html#step=" + oddStep.id, 2500);
+ok("a quote with < > & is shown as plain text", await b.eval(`(()=>{const q=[...document.querySelectorAll('.drawer.on blockquote')].find(x=>x.textContent===${JSON.stringify(odd.quote)});return !!q&&q.children.length===0})()`));
+
+await b.close();
+for (const [s, n, e] of results) console.log(s, n, e);
+const failed = results.filter((r) => r[0] === "FAIL").length;
+console.log(failed, "failed of", results.length);
+process.exit(failed ? 1 : 0);

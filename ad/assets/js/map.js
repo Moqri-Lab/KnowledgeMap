@@ -1,0 +1,251 @@
+import { select, zoom as d3zoom, zoomIdentity, zoomTransform } from "./vendor/d3-zoom.js";
+import { boot, showLoadError } from "./boot.js";
+
+boot().then(run).catch(showLoadError);
+
+function run({ model: KM, ui }) {
+const {nodes,edges,ARMS,SCALES,ETYPES,STATUS,byId,stats}=KM;
+const {esc,I,armColor,armName,open,reach,reachCausal}=ui;
+const $=s=>document.querySelector(s);
+const NS='http://www.w3.org/2000/svg';
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ms=n=>still?0:n;
+const el=(t,a={},p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.append(e);return e};
+
+$('#ver').textContent=KM.version;
+$('#v-map').innerHTML=I.map+'<span class="tg-label">Map</span>';$('#v-list').innerHTML=I.list+'<span class="tg-label">List</span>';
+$('#v-map').setAttribute('aria-label','Map');$('#v-list').setAttribute('aria-label','List');
+$('#s-ic').outerHTML=I.search;
+$('#stats').innerHTML=[['Arms',stats.arms],['States',stats.states],['Causal steps',stats.steps],['Quotes',stats.quotes],['Papers',stats.papers],['Therapies',stats.therapies]].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+
+/* ---------- Filter state ---------- */
+const VIEWS=['map','list'];
+function savedView(){try{const v=localStorage.getItem('km-view');return VIEWS.includes(v)?v:'map'}catch{return 'map'}}
+function saveView(v){try{localStorage.setItem('km-view',v)}catch{/* private mode: the view is just not remembered */}}
+const F={arms:new Set(ARMS.map(a=>a.id)),status:new Set(Object.keys(STATUS)),types:new Set(),rx:true,outside:true,trace:null,view:savedView()};
+const edgeVisible=e=>e.defines||((!e.armIds.length||e.armIds.some(a=>F.arms.has(a)))&&F.status.has(e.status)&&(!F.types.size||e.types.some(t=>F.types.has(t)))&&(F.outside||e.knopman)); // the defining link is not a causal step and is never filtered out
+const nodeVisible=n=>(n.arm?n.arms.some(a=>F.arms.has(a)):true)&&(F.outside||n.knopman)&&(n.in.concat(n.out).some(edgeVisible)||(!n.in.length&&!n.out.length));
+
+$('#arms').innerHTML=ARMS.map(a=>{const c=edges.filter(e=>e.armIds.includes(a.id)).length;return `<label class="arm-row" style="--c:${armColor(a.id)}" title="${esc(a.desc)}"><input type="checkbox" value="${a.id}" checked><span class="sw">${I.check}</span><span>${esc(a.name)}</span><button class="only" data-only="${a.id}" type="button">Only</button><span class="ct">${c}</span></label>`}).join('');
+$('#arms').querySelectorAll('input').forEach(i=>i.onchange=()=>{i.checked?F.arms.add(i.value):F.arms.delete(i.value);apply()});
+$('#arms').querySelectorAll('[data-only]').forEach(b=>b.onclick=e=>{e.preventDefault();F.arms=new Set([b.dataset.only]);syncArms();apply()});
+$('#arms-all').onclick=()=>{F.arms=new Set(ARMS.map(a=>a.id));syncArms();apply()};
+const syncArms=()=>$('#arms').querySelectorAll('input').forEach(i=>i.checked=F.arms.has(i.value));
+const dash={E:'',S:'',P:'6 4',C:'1 4.5'};
+$('#status').innerHTML=Object.entries(STATUS).map(([k,s])=>`<button class="tg" aria-pressed="true" data-s="${k}"><svg viewBox="0 0 22 8"><path d="M1 4h20" stroke="currentColor" stroke-width="${k==='C'?2.4:k==='E'?2.4:1.5}" stroke-linecap="round" stroke-dasharray="${dash[k]}"/></svg>${s.label} <span class="muted">${edges.filter(e=>!e.defines&&e.status===k).length}</span></button>`).join('');
+$('#status').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const k=b.dataset.s;F.status.has(k)?F.status.delete(k):F.status.add(k);b.setAttribute('aria-pressed',F.status.has(k));apply()});
+$('#types').innerHTML=ETYPES.map(t=>`<button class="tg" aria-pressed="false" data-t="${esc(t)}">${esc(t)}</button>`).join('');
+const syncTypes=()=>$('#types').querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',F.types.has(b.dataset.t)));
+$('#types').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dataset.t;F.types.has(t)?F.types.delete(t):F.types.add(t);syncTypes();apply()});
+$('#types-all').onclick=()=>{F.types.clear();syncTypes();apply()};
+$('#opt-rx').onchange=e=>{F.rx=e.target.checked;apply()};
+$('#opt-out').onchange=e=>{F.outside=e.target.checked;apply()};
+const narrow=matchMedia('(max-width:900px)');
+const syncSide=()=>{const open=$('#side').classList.contains('open');$('#side').inert=narrow.matches&&!open;['#stage','[data-km-header]','.mobile-intro','.skip'].forEach(s=>{const el=document.querySelector(s);if(el)el.inert=narrow.matches&&open})};
+$('#side-close').onclick=()=>{$('#side').classList.remove('open');$('#filters-btn').setAttribute('aria-expanded','false');syncSide();$('#filters-btn').focus()};
+narrow.addEventListener('change',syncSide);syncSide();
+$('#filters-btn').onclick=()=>{const o=$('#side').classList.toggle('open');$('#filters-btn').setAttribute('aria-expanded',o);syncSide();if(o&&narrow.matches)$('#side-close').focus()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#side').classList.contains('open')&&!document.querySelector('.drawer.on')){$('#side').classList.remove('open');$('#filters-btn').setAttribute('aria-expanded','false');syncSide();$('#filters-btn').focus()}});
+document.addEventListener('click',e=>{const s=$('#side');if(s.classList.contains('open')&&!s.contains(e.target)&&!$('#filters-btn').contains(e.target)){s.classList.remove('open');$('#filters-btn').setAttribute('aria-expanded','false');syncSide()}});
+
+/* ---------- Layout ---------- */
+const COLW=262,NW=196,GAP=14,TOP=78;
+const wrap=(s,n=25)=>{const w=s.split(' ');const L=[];let c='';w.forEach(x=>{if((c+' '+x).trim().length>n&&c){L.push(c);c=x}else c=(c+' '+x).trim()});L.push(c);return L};
+nodes.forEach(n=>{n.lines=wrap(n.label+(n.knopman?'':' *'));n.h=(n.kind==='p'||n.kind==='g'||n.kind==='n'?16:0)+n.lines.length*16+20});
+const armIdx=Object.fromEntries(ARMS.map((a,i)=>[a.id,i]));
+nodes.forEach(n=>{const as=n.arm?[n.arm]:n.in.concat(n.out).map(e=>e.arm).filter(Boolean);n.key=as.length?as.reduce((s,a)=>s+armIdx[a],0)/as.length:3.5});
+const cols=SCALES.map((_,i)=>nodes.filter(n=>n.scale===i).sort((a,b)=>a.key-b.key));
+const place=()=>cols.forEach(c=>{let y=0;c.forEach(n=>{n.y=y;y+=n.h+GAP});c.H=y-GAP});
+place();
+for(let it=0;it<6;it++){
+  const fwd=it%2===0;
+  (fwd?cols.slice(1):cols.slice(0,-1).reverse()).forEach(c=>{
+    c.forEach(n=>{const nb=(fwd?n.in.map(e=>byId[e.from]):n.out.map(e=>byId[e.to])).filter(o=>o.scale!==n.scale);n.bc=nb.length?nb.reduce((s,o)=>s+o.y+o.h/2,0)/nb.length:n.y+n.h/2});
+    c.sort((a,b)=>(a.bc*.7+a.key*40*.3)-(b.bc*.7+b.key*40*.3));
+  });
+  place();
+}
+cols[5].sort((a,b)=>nodes.indexOf(a)-nodes.indexOf(b));place();
+const maxH=Math.max(...cols.map(c=>c.H));
+cols.forEach((c,i)=>{const off=(maxH-c.H)/2;c.forEach(n=>{n.x=i*COLW+30;n.y+=off+TOP})});
+const W=SCALES.length*COLW+20,H=maxH+TOP+40;
+
+/* ---------- Draw ---------- */
+const svg=$('#svg'),root=el('g',{},svg);
+const defs=el('defs',{},svg);
+['core',...ARMS.map(a=>a.id)].forEach(a=>{const m=el('marker',{id:'ah-'+a,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);el('path',{d:'M0,1 L9,5 L0,9 z',style:`fill:var(--a-${a})`},m)});
+const bg=el('g',{},root);
+SCALES.forEach((s,i)=>{
+  if(i%2===0)el('rect',{class:'col-band',x:i*COLW+12,y:10,width:COLW-6,height:H-20,rx:14},bg);
+  const t=el('text',{class:'col-label',x:i*COLW+30,y:40},bg);t.textContent=s;
+  const st=el('text',{class:'col-sub',x:i*COLW+30,y:57},bg);st.textContent=`${cols[i].length} states`;
+});
+const gE=el('g',{class:'g-edges'},root),gH=el('g',{},root),gN=el('g',{class:'g-nodes'},root);
+// port offsets so parallel edges don't stack
+nodes.forEach(n=>{
+  const outs=n.out.slice().sort((a,b)=>byId[a.to].y-byId[b.to].y),ins=n.in.slice().sort((a,b)=>byId[a.from].y-byId[b.from].y);
+  outs.forEach((e,i)=>e.oy=(i-(outs.length-1)/2)*Math.min(6,(n.h-12)/Math.max(1,outs.length)));
+  ins.forEach((e,i)=>e.iy=(i-(ins.length-1)/2)*Math.min(6,(n.h-12)/Math.max(1,ins.length)));
+});
+function edgePath(e){
+  const a=byId[e.from],b=byId[e.to];
+  const y1=a.y+a.h/2+e.oy,y2=b.y+b.h/2+e.iy;
+  if(b.scale>a.scale){const x1=a.x+NW,x2=b.x-2,dx=(x2-x1)*.5;return `M${x1},${y1} C${x1+dx},${y1} ${x2-dx},${y2} ${x2},${y2}`}
+  if(b.scale===a.scale){const x=a.x+NW,bul=44+Math.abs(y2-y1)*.12;return `M${x},${y1} C${x+bul},${y1} ${x+bul},${y2} ${x+2},${y2}`}
+  const x1=a.x,x2=b.x+NW+2,dx=Math.max(50,(x1-x2)*.35);return `M${x1},${y1} C${x1-dx},${y1} ${x2+dx},${y2} ${x2},${y2}`;
+}
+const eEls={},nEls={};
+edges.forEach(e=>{
+  const d=edgePath(e);
+  const p=el('path',{d,class:`edge ${e.status}`,'marker-end':`url(#ah-${e.arm||'core'})`,style:`stroke:var(--a-${e.arm||'core'})`},gE);
+  const h=el('path',{d,class:'hit','data-e':e.id},gH);
+  eEls[e.id]={p,h};
+});
+cols.flat().forEach(n=>{
+  const g=el('g',{class:`nd${n.hub?' hub':''}${n.kind==='n'?' ng':''}${n.kind==='p'?' pr':''}`,transform:`translate(${n.x},${n.y})`,tabindex:0,role:'button','aria-label':`${n.label}${n.knopman?'':' (outside the anchor review)'}, ${SCALES[n.scale]}${n.hub?', hub':''}. ${n.causeCount} causes, ${n.effectCount} effects.`,'data-n':n.id,style:`--c:${armColor(n.arm)}`},gN);
+  el('rect',{class:'box',width:NW,height:n.h,rx:9},g);
+  if(!n.hub)el('rect',{class:'bar',x:0,y:0,width:4,height:n.h,rx:2},g);
+  let y=17;
+  if(n.kind!=='s'){const k=el('text',{class:'kind',x:13,y:y},g);k.textContent=n.kind==='g'?'Genetic':n.kind==='n'?'Non-genetic':'Protective variant';y+=16}
+  n.lines.forEach((l,i)=>{const t=el('text',{x:13,y:y+i*16},g);t.textContent=l});
+  if(n.therapies.length){
+    const rx=el('g',{class:'rx',transform:`translate(${NW-38},${n.h-9})`},g);
+    el('rect',{width:44,height:18,rx:9},rx);
+    const t=el('text',{x:22,y:12.5,'text-anchor':'middle'},rx);t.textContent=`Rx ${n.therapies.length}`;
+    n.rxEl=rx;
+  }
+  nEls[n.id]=g;
+});
+
+/* ---------- Zoom ---------- */
+const zoom=d3zoom().scaleExtent([.25,2.6]).on('zoom',ev=>root.setAttribute('transform',ev.transform));
+const sel=select(svg).call(zoom).on('dblclick.zoom',null);
+function fit(dur=0,all=true){
+  const r=svg.getBoundingClientRect();if(!r.width)return;
+  let k=Math.min(r.width/W,r.height/H)*.98;
+  if(!all)k=Math.max(k,Math.min(r.width/W*.98,.8));  // first view: readable text, scroll for the rest
+  let t=zoomIdentity.translate((r.width-W*k)/2,Math.max(4,(r.height-H*k)/2)).scale(k);
+  if(!all&&H*k>r.height)t=zoomIdentity.translate((r.width-W*k)/2,4).scale(k);
+  if(r.width<700&&k<.55){k=.55;t=zoomIdentity.translate(4,4).scale(k)}
+  (dur?sel.transition().duration(ms(dur)):sel).call(zoom.transform,t);
+}
+function keepInView(n){
+  const r=svg.getBoundingClientRect(),t=zoomTransform(svg);
+  const x=t.applyX(n.x),y=t.applyY(n.y),w=NW*t.k,h=n.h*t.k;
+  if(x>=0&&y>=0&&x+w<=r.width&&y+h<=r.height)return;
+  sel.call(zoom.translateTo,n.x+NW/2,n.y+n.h/2);
+}
+function focusNode(n){
+  const r=svg.getBoundingClientRect();const k=Math.max(1,zoomTransform(svg).k);
+  sel.transition().duration(ms(450)).call(zoom.transform,zoomIdentity.translate(r.width/2-(n.x+NW/2)*k,r.height/2-(n.y+n.h/2)*k).scale(k));
+}
+$('#z-in').onclick=()=>sel.transition().duration(ms(200)).call(zoom.scaleBy,1.3);
+$('#z-out').onclick=()=>sel.transition().duration(ms(200)).call(zoom.scaleBy,1/1.3);
+$('#z-fit').onclick=()=>fit(350);
+let fitted=false;const tryFit=()=>{if(fitted||F.view!=='map')return;const r=svg.getBoundingClientRect();if(r.width>40&&r.height>40){fit(0,false);fitted=true}};
+new ResizeObserver(tryFit).observe(svg);addEventListener('load',tryFit);setTimeout(tryFit,300);
+
+/* ---------- Highlight ---------- */
+function lineage(id){
+  const up=reach(id,'in'),down=reach(id,'out');up.add(id);down.add(id);
+  const ns=new Set([...up,...down]);
+  const es=new Set(edges.filter(e=>(up.has(e.from)&&up.has(e.to))||(down.has(e.from)&&down.has(e.to))).map(e=>e.id));
+  return {ns,es,up:reachCausal(id,'in').size,down:reachCausal(id,'out').size}; // the highlight follows the defining link, the numbers do not
+}
+let hoverId=null;
+// a live region is only written when its text changes, or a screen reader would repeat it on every hover and Tab
+function setIfChanged(el,prop,value){if(el.dataset.last!==value){el.dataset.last=value;el[prop]=value}}
+function paint(){
+  const focus=hoverId||F.trace;
+  const L=focus?lineage(focus):null;
+  let vis=0;
+  edges.forEach(e=>{
+    const v=edgeVisible(e)&&nodeVisible(byId[e.from])&&nodeVisible(byId[e.to]);
+    const {p,h}=eEls[e.id];
+    p.classList.toggle('hide',!v);h.style.display=v?'':'none';
+    p.classList.toggle('dim',v&&!!L&&!L.es.has(e.id));
+    p.classList.toggle('focus-edge',v&&!!L&&L.es.has(e.id));
+  });
+  nodes.forEach(n=>{
+    const v=nodeVisible(n);if(v)vis++;
+    const g=nEls[n.id];
+    g.classList.toggle('hide',!v);
+    g.classList.toggle('dim',v&&!!L&&!L.ns.has(n.id));
+    g.classList.toggle('sel',n.id===F.trace);
+    if(n.rxEl)n.rxEl.style.display=F.rx?'':'none';
+    g.setAttribute('tabindex',v?0:-1);
+    v?g.removeAttribute('aria-hidden'):g.setAttribute('aria-hidden','true');
+  });
+  setIfChanged($('#vis-count'),'textContent',`${vis} of ${nodes.length} states · ${edges.filter(e=>!e.defines&&!eEls[e.id].p.classList.contains('hide')).length} steps`);
+  if(F.trace){const t=lineage(F.trace);setIfChanged($('#trace-text'),'innerHTML',`Tracing <strong>${esc(byId[F.trace].label)}</strong> · ${t.up} upstream, ${t.down} downstream`);$('#trace-bar').classList.add('on')}
+  else $('#trace-bar').classList.remove('on');
+}
+const stepVisible=e=>edgeVisible(e)&&nodeVisible(byId[e.from])&&nodeVisible(byId[e.to]);
+function apply(){paint();renderList()}
+function setTrace(id,center){if(!id)$('#trace-text').dataset.last='';F.trace=id;paint();if(id&&center)focusNode(byId[id]);history.replaceState(null,'',id?'#trace='+encodeURIComponent(id):location.pathname+location.search)}
+$('#trace-clear').onclick=()=>setTrace(null);
+$('#trace-open').onclick=()=>F.trace&&open('node',F.trace);
+
+/* ---------- Pointer + keyboard ---------- */
+const tip=$('#tip'),canvas=$('#canvas');
+function showTip(ev,html){tip.innerHTML=html;tip.classList.add('on');const r=canvas.getBoundingClientRect();let x=ev.clientX-r.left+14,y=ev.clientY-r.top+14;if(x+tip.offsetWidth>r.width-8)x=ev.clientX-r.left-tip.offsetWidth-14;if(y+tip.offsetHeight>r.height-8)y=ev.clientY-r.top-tip.offsetHeight-14;tip.style.left=x+'px';tip.style.top=y+'px'}
+const hideTip=()=>tip.classList.remove('on');
+gN.addEventListener('pointerover',ev=>{const g=ev.target.closest('.nd');if(!g||ev.pointerType!=='mouse')return;hoverId=g.dataset.n;paint()});
+gN.addEventListener('pointermove',ev=>{const g=ev.target.closest('.nd');if(!g||ev.pointerType!=='mouse')return;const n=byId[g.dataset.n];
+  showTip(ev,`<strong>${esc(n.label)}</strong><div class="r">${SCALES[n.scale]}${n.hub?' · Hub':''} · ${n.causeCount} in · ${n.effectCount} out${n.therapies.length?` · ${n.therapies.length} therapies`:''}</div><div class="r" style="margin-top:4px">Click for evidence</div>`)});
+gN.addEventListener('pointerout',ev=>{if(!ev.relatedTarget||!ev.relatedTarget.closest||!ev.relatedTarget.closest('.nd')){hoverId=null;hideTip();paint()}});
+gN.addEventListener('click',ev=>{const g=ev.target.closest('.nd');if(!g)return;hideTip();const id=g.dataset.n;if(ev.pointerType!=='mouse'&&F.trace!==id){setTrace(id)}open('node',id)});
+gN.addEventListener('keydown',ev=>{const g=ev.target.closest('.nd');if(!g)return;if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();open('node',g.dataset.n)}if(ev.key.toLowerCase()==='t'){setTrace(g.dataset.n)}});
+gN.addEventListener('focusin',ev=>{const g=ev.target.closest('.nd');if(g){hoverId=g.dataset.n;paint();keepInView(byId[g.dataset.n])}});
+gN.addEventListener('focusout',()=>{hoverId=null;paint()});
+gH.addEventListener('pointermove',ev=>{const id=ev.target.dataset.e;if(!id)return;const e=edges.find(x=>x.id===id);
+  eEls[id].p.classList.add('focus-edge');
+  showTip(ev,`<strong>${esc(byId[e.from].label)} ${e.sign>0?'→':'⊣'} ${esc(byId[e.to].label)}</strong><div class="r"><span class="arm-dot" style="background:${armColor(e.arm)}"></span>${e.defines?'Defines the end of the map, not a causal claim':esc(armName(e.arm))+' · '+STATUS[e.status].label+' · '+e.ev.length+' quote'+(e.ev.length===1?'':'s')}</div>`)});
+gH.addEventListener('pointerout',ev=>{const id=ev.target.dataset.e;if(id&&!(F.trace&&lineage(F.trace).es.has(id)))eEls[id].p.classList.remove('focus-edge');hideTip()});
+gH.addEventListener('click',ev=>{const id=ev.target.dataset.e;if(id){hideTip();open('step',id)}});
+document.addEventListener('km:open',ev=>{if(ev.detail.kind==='node'&&window.innerWidth>900){F.trace=ev.detail.id;paint()}});
+
+/* ---------- Search ---------- */
+const q=$('#q'),sugg=$('#sugg');let si=-1,res=[];
+function renderSugg(){
+  const v=q.value.trim().toLowerCase();
+  const hits=v?nodes.filter(n=>n.label.toLowerCase().includes(v)||n.short.toLowerCase().includes(v)):[];res=hits.slice(0,8);
+  sugg.innerHTML=res.length?res.map((n,i)=>`<button role="option" id="sg-${i}" aria-selected="${i===si}" data-i="${i}" tabindex="-1"><span class="arm-dot" style="background:${n.hub?'var(--hub)':armColor(n.arm)}"></span><span>${esc(n.label)}</span><small>${SCALES[n.scale]}</small></button>`).join(''):(v?'<div class="muted" style="padding:10px;font-size:13.5px">No matching state</div>':'');
+  if(hits.length>res.length)sugg.insertAdjacentHTML('beforeend',`<div class="muted" style="padding:8px 12px;font-size:12.5px">Showing ${res.length} of ${hits.length}. Type more to narrow.</div>`);
+  sugg.classList.toggle('on',!!v);q.setAttribute('aria-expanded',!!v);
+  si>=0&&res[si]?q.setAttribute('aria-activedescendant','sg-'+si):q.removeAttribute('aria-activedescendant');
+  sugg.querySelectorAll('[data-i]').forEach(b=>b.onmousedown=e=>{e.preventDefault();choose(+b.dataset.i)});
+}
+function choose(i){const n=res[i];if(!n)return;q.value='';sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');setView('map');if(!nodeVisible(n))resetFilters();setTrace(n.id,true);q.blur()}
+function resetFilters(){F.arms=new Set(ARMS.map(a=>a.id));F.status=new Set(Object.keys(STATUS));F.types.clear();F.outside=true;$('#opt-out').checked=true;syncArms();syncTypes();$('#status').querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed','true'));apply()}
+q.addEventListener('input',()=>{si=-1;renderSugg()});
+q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){si=Math.min(res.length-1,si+1);renderSugg();e.preventDefault()}if(e.key==='ArrowUp'){si=Math.max(0,si-1);renderSugg();e.preventDefault()}if(e.key==='Enter'){choose(si<0?0:si)}if(e.key==='Escape'){q.value='';renderSugg()}});
+q.addEventListener('blur',()=>setTimeout(()=>{sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')},120));
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector('.drawer.on')&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
+
+/* ---------- List view ---------- */
+const listArm=e=>e.armIds.find(a=>F.arms.has(a))||e.armIds[0]||null; // a step shared by two arms is listed under the first one that is switched on
+function renderList(){
+  const groups=[...ARMS.map(a=>({id:a.id,name:a.name,desc:a.desc})),{id:null,name:'Shared hub steps',desc:'Convergent steps from hubs to dementia'}];
+  $('#listview').innerHTML=groups.map(g=>{
+    const es=edges.filter(e=>!e.defines&&listArm(e)===g.id&&stepVisible(e)).sort((a,b)=>byId[a.from].scale-byId[b.from].scale||byId[a.to].scale-byId[b.to].scale);
+    if(!es.length)return '';
+    return `<section class="card arm-sec" style="--c:${armColor(g.id)}"><header><span class="sw"></span><div><h2>${esc(g.name)}</h2><p>${esc(g.desc)}</p></div><span class="ct">${es.length} steps</span></header>
+    ${es.map(e=>{const a=byId[e.from],b=byId[e.to];return `<button class="lrow" data-step="${esc(e.id)}"><span class="s"><small>${SCALES[a.scale]}</small>${esc(a.label)}</span><span class="ar">${e.sign>0?'→':'⊣'}</span><span class="s"><small>${SCALES[b.scale]}</small>${esc(b.label)}</span><span class="b">${ui.statusBadge(e.status)}${e.sign<0?' <span class="tag" title="This step decreases the next state">inhibits</span>':''}${e.knopman?'':' <span class="tag" title="Not covered by Knopman et al. 2021">outside review</span>'}</span><span class="n">${e.ev.length} quote${e.ev.length>1?'s':''}</span></button>`}).join('')}</section>`;
+  }).join('')||'<div class="empty"><h3>No steps match these filters</h3>Turn an arm or status back on.</div>';
+  $('#listview').querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>open('step',b.dataset.step));
+}
+function setView(v){F.view=v;saveView(v);$('#stage').classList.toggle('is-list',v==='list');document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));if(v==='map')requestAnimationFrame(()=>typeof tryFit==='function'&&tryFit())}
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+
+/* ---------- Init ---------- */
+setView(F.view);apply();
+function fromHash(){
+  const hp=new URLSearchParams(location.hash.slice(1));
+  if(hp.get('trace')&&byId[hp.get('trace')]){ui.close();setView('map');setTimeout(()=>{if(!nodeVisible(byId[hp.get('trace')]))resetFilters();setTrace(hp.get('trace'),true)},60)}
+  if(hp.get('node')&&byId[hp.get('node')])open('node',hp.get('node'));
+  if(hp.get('step')&&edges.find(e=>e.id===hp.get('step')))open('step',hp.get('step'));
+}
+fromHash();
+addEventListener('hashchange',fromHash);
+}
