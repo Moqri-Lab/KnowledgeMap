@@ -65,9 +65,15 @@ export function createUI(KM) {
     const setMenu = (open) => { dMenu.classList.toggle("open", open); dBtn.setAttribute("aria-expanded", String(open)); };
     dBtn.onclick = (e) => { e.stopPropagation(); setMenu(!dMenu.classList.contains("open")); };
     document.addEventListener("click", (e) => { if (!dMenu.contains(e.target)) setMenu(false); });
-    dMenu.addEventListener("keydown", (e) => { if (e.key === "Escape") { setMenu(false); dBtn.focus(); } });
     const mb = h.querySelector("[data-menu]"), nv = h.querySelector("#site-nav");
-    mb.onclick = () => { const o = nv.classList.toggle("open"); mb.setAttribute("aria-expanded", String(o)); };
+    const setNav = (open) => { nv.classList.toggle("open", open); mb.setAttribute("aria-expanded", String(open)); };
+    mb.onclick = () => { const o = !nv.classList.contains("open"); setNav(o); if (o) nv.querySelector("a").focus(); };
+    h.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      if (nv.classList.contains("open")) { setNav(false); mb.focus(); }
+      if (dMenu.classList.contains("open")) { setMenu(false); dBtn.focus(); }
+    });
+    h.addEventListener("focusout", (e) => { if (nv.classList.contains("open") && !nv.contains(e.relatedTarget) && e.relatedTarget !== mb) setNav(false); });
     const tb = h.querySelector("[data-theme-toggle]");
     const sync = () => tb.setAttribute("aria-label", root.dataset.theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
     sync();

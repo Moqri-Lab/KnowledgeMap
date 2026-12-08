@@ -11,11 +11,14 @@ function run({ model: KM }) {
     a.classList.toggle("on", on);
     if (on && getComputedStyle(toc).overflowX === "auto") toc.scrollTo({ left: a.offsetLeft - 20, behavior: "smooth" });
   });
+  const atEnd = () => innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
   const io = new IntersectionObserver((es) => {
     const v = es.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-    if (v) set(v.target.id);
+    if (v && !atEnd()) set(v.target.id);
   }, { rootMargin: "-20% 0px -70% 0px" });
   links.forEach((a) => io.observe(document.querySelector(a.getAttribute("href"))));
+  // the last section can be too short to reach the observer's band, so the end of the page selects it
+  addEventListener("scroll", () => { if (atEnd()) set(links[links.length - 1].getAttribute("href").slice(1)); }, { passive: true });
   set("summary");
   document.getElementById("copy-cite").onclick = (e) => {
     const button = e.target;

@@ -24,9 +24,9 @@ function savedView(){try{const v=localStorage.getItem('km-view');return VIEWS.in
 function saveView(v){try{localStorage.setItem('km-view',v)}catch{/* private mode: the view is just not remembered */}}
 const F={arms:new Set(ARMS.map(a=>a.id)),status:new Set(Object.keys(STATUS)),types:new Set(),rx:true,outside:true,trace:null,view:savedView()};
 const edgeVisible=e=>e.defines||((!e.armIds.length||e.armIds.some(a=>F.arms.has(a)))&&F.status.has(e.status)&&(!F.types.size||e.types.some(t=>F.types.has(t)))&&(F.outside||e.knopman)); // the defining link is not a causal step and is never filtered out
-const nodeVisible=n=>(n.arm?n.arms.some(a=>F.arms.has(a)):true)&&(F.outside||n.knopman)&&(n.in.concat(n.out).some(edgeVisible)||(!n.in.length&&!n.out.length));
+const nodeVisible=n=>{const live=n.in.concat(n.out).some(edgeVisible);return (n.arm?n.arms.some(a=>F.arms.has(a)):true)&&(F.outside||n.knopman||live)&&(live||(!n.in.length&&!n.out.length))}; // an outside-review state stays when an in-review step touches it
 
-$('#arms').innerHTML=ARMS.map(a=>{const c=edges.filter(e=>e.armIds.includes(a.id)).length;return `<label class="arm-row" style="--c:${armColor(a.id)}" title="${esc(a.desc)}"><input type="checkbox" value="${a.id}" checked><span class="sw">${I.check}</span><span>${esc(a.name)}</span><button class="only" data-only="${a.id}" type="button">Only</button><span class="ct">${c}</span></label>`}).join('');
+$('#arms').innerHTML=ARMS.map(a=>{const c=edges.filter(e=>e.armIds.includes(a.id)).length;return `<div class="arm-row" style="--c:${armColor(a.id)}" title="${esc(a.desc)}"><label><input type="checkbox" value="${a.id}" checked><span class="sw">${I.check}</span><span>${esc(a.name)}</span><span class="ct">${c}</span></label><button class="only" data-only="${a.id}" type="button" aria-label="Show only ${esc(a.name)}">Only</button></div>`}).join('');
 $('#arms').querySelectorAll('input').forEach(i=>i.onchange=()=>{i.checked?F.arms.add(i.value):F.arms.delete(i.value);apply()});
 $('#arms').querySelectorAll('[data-only]').forEach(b=>b.onclick=e=>{e.preventDefault();F.arms=new Set([b.dataset.only]);syncArms();apply()});
 $('#arms-all').onclick=()=>{F.arms=new Set(ARMS.map(a=>a.id));syncArms();apply()};
@@ -248,4 +248,6 @@ function fromHash(){
 }
 fromHash();
 addEventListener('hashchange',fromHash);
+// a link to the hash the page already has fires no hashchange, so run it by hand
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="index.html#trace="]');if(a&&location.hash===a.getAttribute('href').slice('index.html'.length)){e.preventDefault();fromHash()}});
 }

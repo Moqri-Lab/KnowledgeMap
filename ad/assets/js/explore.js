@@ -65,7 +65,7 @@ const TABS={
     open:p=>open('quote',p.id),sort:'year',dir:-1},
   therapies:{label:'Therapies',rows:therapies,
     filters:sel('stage','Status',Object.entries(STAGE).map(([k,v])=>[k,v.label])),
-    match:(t,f)=>(!f.q||(t.name+t.mech+byId[t.target].label).toLowerCase().includes(f.q))&&(!f.stage||t.stage===f.stage),
+    match:(t,f)=>(!f.q||(t.name+t.mech+stateTxt(byId[t.target])).toLowerCase().includes(f.q))&&(!f.stage||t.stage===f.stage),
     cols:[
       {k:'name',l:'Therapy',s:t=>t.name,r:t=>`<strong>${esc(t.name)}</strong><div class="muted" style="font-size:12.5px">${esc(t.mech)}</div>`},
       {k:'target',l:'Acts on state',s:t=>byId[t.target].label,r:t=>esc(byId[t.target].label)},

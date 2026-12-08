@@ -308,12 +308,53 @@ await b.emulate(390, 844, true);
 await b.goto(B + "explore.html", 2000);
 ok("phone cards are announced as buttons", await b.eval(`document.querySelector('#cards .ecard').getAttribute('role')==='button'`));
 
+// --- round 8 of Opus
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+ok("the arm filter has no button inside its label", await b.eval(`document.querySelectorAll('#arms label button').length===0&&document.querySelectorAll('#arms [data-only]').length>0`));
+await b.eval(`location.hash='#trace=h_infl'`); await sleep(700);
+await b.eval(`document.querySelector('.nd[data-n="h_infl"]').dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))`); await sleep(500);
+await b.eval(`document.querySelector('.drawer.on a[href="index.html#trace=h_infl"]').click()`); await sleep(500);
+ok("Trace paths on map closes the drawer even when the hash is already the same", await b.eval(`!document.querySelector('.drawer.on')`));
+await b.goto(B + "about.html", 2000);
+await b.eval(`scrollTo(0, document.documentElement.scrollHeight)`); await sleep(500);
+ok("the About contents marks the last section at the end of the page", await b.eval(`(()=>{const on=document.querySelector('.toc a.on');return !!on&&on===[...document.querySelectorAll('.toc a')].pop()})()`));
+await b.emulate(390, 844, true);
+await b.goto(B + "index.html", 2000);
+await b.eval(`document.querySelector('[data-menu]').click()`); await sleep(300);
+ok("opening the phone menu puts focus on its first link", await b.eval(`document.getElementById('site-nav').contains(document.activeElement)`));
+await b.key(...ESC); await sleep(300);
+ok("Escape closes the phone menu and returns focus to its button", await b.eval(`!document.getElementById('site-nav').classList.contains('open')&&document.activeElement===document.querySelector('[data-menu]')`));
+await b.eval(`document.querySelector('[data-menu]').click()`); await sleep(200);
+await b.eval(`document.querySelector('.theme-btn').focus()`); await sleep(300);
+ok("the phone menu closes when focus leaves it", await b.eval(`!document.getElementById('site-nav').classList.contains('open')`));
+
 // quotes with < > & characters are shown as text, not markup
 const odd = kg.evidence.find((v) => /[<>&]/.test(v.quote) && kg.edges.some((e) => (e.evidence || []).includes(v.id)));
 const oddStep = kg.edges.find((e) => (e.evidence || []).includes(odd.id));
 await b.emulate(1440, 900);
 await b.goto(B + "index.html#step=" + oddStep.id, 2500);
 ok("a quote with < > & is shown as plain text", await b.eval(`(()=>{const q=[...document.querySelectorAll('.drawer.on blockquote')].find(x=>x.textContent===${JSON.stringify(odd.quote)});return !!q&&q.children.length===0})()`));
+
+// round-9 regressions
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+await b.eval(`const c=document.querySelector('#opt-out');c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}))`);
+await sleep(400);
+const inReview = kg.edges.filter((e) => e.relation !== "defines" && e.review_section !== "beyond_review").length;
+ok("excluding outside-review steps keeps every in-review step", await b.eval(`(document.querySelector('#vis-count').textContent.match(/(\\d+) steps/)||[])[1]==='${inReview}'`));
+await b.goto(B + "explore.html?tab=therapies&q=" + encodeURIComponent("Aβ"), 2000);
+ok("therapy search matches the target's short name", await b.eval(`!/^0 of/.test(document.body.innerText.match(/\\d+ of \\d+ therapies/)?.[0]||'0 of')`));
+for (const w of [360, 768]) {
+  await b.emulate(w, 800, true);
+  await b.goto(B + "gaps.html", 2000);
+  ok(`convergence headers are short and the arm column sticks at ${w}px`, await b.eval(`(()=>{const m=document.querySelector('#matrix'),h=m.querySelector('thead th:nth-child(2)').getBoundingClientRect().height,w=m.closest('.matrix-wrap');w.scrollLeft=220;const r=m.querySelector('th.row').getBoundingClientRect();return h<=170&&r.left>=w.getBoundingClientRect().left-1})()`));
+}
+await b.emulate(360, 800, true);
+await b.goto(B + "explore.html", 2000);
+ok("every tab fits in the viewport at 360px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=360)`));
+await b.emulate(1440, 900);
 
 await b.close();
 for (const [s, n, e] of results) console.log(s, n, e);

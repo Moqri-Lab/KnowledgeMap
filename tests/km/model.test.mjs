@@ -127,11 +127,11 @@ test("each study design is grouped into the evidence type a reader expects", () 
     human_genetics: "Human genetics", mendelian_randomization: "Human genetics", clinical_trial: "Clinical trial",
     human_observational: "Human cohort or biomarker", human_biomarker: "Human cohort or biomarker", patient_observation: "Human cohort or biomarker",
     human_postmortem: "Postmortem", model_genetic: "Genetic model (animal or cell)", cell_genetic: "Genetic model (animal or cell)", rescue: "Genetic model (animal or cell)",
-    pharmacological: "Pharmacology or biochemistry", biochemical: "Pharmacology or biochemistry",
+    pharmacological: "Pharmacology or biochemistry", biochemical: "Pharmacology or biochemistry", cell_biochemical: "Pharmacology or biochemistry",
   };
   const seen = new Set();
   for (const q of M.quotes) { assert.equal(q.type, expected[q.design], q.id); seen.add(q.design); }
-  assert.deepEqual([...seen].sort(), Object.keys(expected).sort());
+  for (const d of seen) assert.ok(d in expected, `${d} is not in the table above`); // a pull request may drop the last quote of a design
 });
 
 test("feedback loops exist in the data and a state never reaches itself", () => {
