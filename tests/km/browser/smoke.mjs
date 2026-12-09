@@ -462,6 +462,41 @@ await b.eval(`document.querySelector('#filters-btn').click()`); await sleep(500)
 ok("the sheet's count is filled the first time it opens", await b.eval(`/^\\d+ of \\d+ states/.test(document.querySelector('#side-count').textContent)`));
 await b.emulate(1440, 900); await clearPref();
 
+// the List view scrolls inside the window at every size, with every arm and with one
+for (const [w, h, mobile] of [[1440, 900, false], [390, 844, true]]) {
+  await b.emulate(w, h, mobile); await b.goto(B + "index.html", 2500);
+  await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(600);
+  ok(`List view at ${w}px shows all 8 arms and scrolls inside the window`, await b.eval(`(()=>{const l=document.querySelector('#listview');if(document.querySelectorAll('.arm-sec').length!==8)return false;if(!(l.scrollHeight>l.clientHeight+200&&l.clientHeight<=innerHeight))return false;l.scrollTop=600;return l.scrollTop>=590})()`));
+}
+await b.emulate(1440, 900); await b.goto(B + "index.html", 2500);
+await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(500);
+await b.eval(`document.querySelector('[data-only-arm]').click()`); await sleep(400);
+await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(500);
+ok("List view with one arm still scrolls at 1440px and the Filters badge says why only one arm shows", await b.eval(`(()=>{const l=document.querySelector('#listview');l.scrollTop=300;return document.querySelectorAll('.arm-sec').length===1&&l.scrollTop>=290&&document.querySelector('#filters-n').textContent==='1'})()`));
+await b.goto(B + "index.html", 2500);
+
+// wires: geometry checked for EVERY wire, so a data change cannot reintroduce a misaligned or hidden arrowhead
+await b.emulate(1440, 900); await b.goto(B + "index.html", 3000);
+const wires = JSON.parse(await b.eval(`JSON.stringify((()=>{
+  const LEAD=12,ARROW_H=7,out={n:0,bent:[],offNode:[],offPort:[],noArrow:[],ports:{}};
+  const nodes={};document.querySelectorAll('.nd').forEach(g=>{const m=g.transform.baseVal[0].matrix,r=g.querySelector('.box');nodes[g.dataset.n]={x:m.e,y:m.f,w:+r.getAttribute('width'),h:+r.getAttribute('height')}});
+  document.querySelectorAll('.edge').forEach(p=>{
+    out.n++;const len=p.getTotalLength(),e=p.getPointAtLength(len),a=p.getPointAtLength(len-0.5),m=Math.hypot(e.x-a.x,e.y-a.y)||1,ux=(e.x-a.x)/m,uy=(e.y-a.y)/m;
+    for(const back of [1,4,8,11]){const q=p.getPointAtLength(len-back);const off=Math.abs((q.x-e.x)*uy-(q.y-e.y)*ux);if(off>0.35){out.bent.push(p.dataset.from+'>'+p.dataset.to);break}}
+    if(!p.getAttribute('marker-end')||!document.querySelector(p.getAttribute('marker-end').slice(4,-1)))out.noArrow.push(p.dataset.to);
+    const t=nodes[p.dataset.to];if(!t){out.offNode.push('?');return}
+    const side=Math.abs(e.x-t.x)<=Math.abs(e.x-(t.x+t.w))?'L':'R',edgeX=side==='L'?t.x:t.x+t.w;
+    if(Math.abs(e.x-edgeX)>3.5)out.offNode.push(p.dataset.to);
+    if(e.y<t.y+ARROW_H/2||e.y>t.y+t.h-ARROW_H/2)out.offPort.push(p.dataset.to);
+    const k=p.dataset.to+side;(out.ports[k]=out.ports[k]||[]).push(e.y);
+  });
+  let overlap=0;for(const k in out.ports){const a=out.ports[k].sort((x,y)=>x-y);for(let i=1;i<a.length;i++)if(a[i]-a[i-1]<ARROW_H-0.01)overlap++}
+  out.overlap=overlap;delete out.ports;return out})())`));
+ok(`all ${wires.n} wires end in a straight run, so each arrowhead sits on its wire's axis`, wires.n > 150 && wires.bent.length === 0, wires.bent.slice(0, 5).join(" "));
+ok("every wire has an arrowhead marker that exists", wires.noArrow.length === 0);
+ok("every arrowhead tip lands on its node's edge, inside the node's height", wires.offNode.length === 0 && wires.offPort.length === 0, JSON.stringify([wires.offNode.slice(0, 3), wires.offPort.slice(0, 3)]));
+ok("no two arrowheads on the same node side overlap", wires.overlap === 0, String(wires.overlap));
+
 await b.close();
 for (const [s, n, e] of results) console.log(s, n, e);
 const failed = results.filter((r) => r[0] === "FAIL").length;

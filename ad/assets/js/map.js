@@ -81,8 +81,12 @@ syncBadge();
 
 /* ---------- Layout ---------- */
 const COLW=262,NW=196,GAP=14,TOP=78;
+/* Wires. Every wire ends in a straight run of LEAD px, so its arrowhead sits on the wire's own axis (orient=auto is unreliable on curves). Wires attach to a node side at slots PORT px apart, which is the arrowhead height plus 1 px, so two arrowheads never overlap; a node grows when it has more slots than its box holds. */
+const ARROW_L=9,ARROW_H=7,LEAD=12,PORT=8,PORT_PAD=10;
 const wrap=(s,n=25)=>{const w=s.split(' ');const L=[];let c='';w.forEach(x=>{if((c+' '+x).trim().length>n&&c){L.push(c);c=x}else c=(c+' '+x).trim()});L.push(c);return L};
-nodes.forEach(n=>{n.lines=wrap(n.label+(n.knopman?'':' *'));n.h=(n.kind==='p'||n.kind==='g'||n.kind==='n'?16:0)+n.lines.length*16+20});
+const sideOf=e=>{const a=byId[e.from],b=byId[e.to];return b.scale>a.scale?{out:'R',in:'L'}:b.scale===a.scale?{out:'R',in:'R'}:{out:'L',in:'R'}}; // the node side a wire leaves from and the side it arrives at
+const slots=n=>{const c={L:0,R:0};n.out.forEach(e=>c[sideOf(e).out]++);n.in.forEach(e=>c[sideOf(e).in]++);return c};
+nodes.forEach(n=>{n.lines=wrap(n.label+(n.knopman?'':' *'));n.h=(n.kind==='p'||n.kind==='g'||n.kind==='n'?16:0)+n.lines.length*16+20;const c=slots(n);n.h=Math.max(n.h,(Math.max(c.L,c.R)-1)*PORT+2*PORT_PAD)});
 const armIdx=Object.fromEntries(ARMS.map((a,i)=>[a.id,i]));
 nodes.forEach(n=>{const as=n.arm?[n.arm]:n.in.concat(n.out).map(e=>e.arm).filter(Boolean);n.key=as.length?as.reduce((s,a)=>s+armIdx[a],0)/as.length:3.5});
 const cols=SCALES.map((_,i)=>nodes.filter(n=>n.scale===i).sort((a,b)=>a.key-b.key));
@@ -104,7 +108,7 @@ const W=SCALES.length*COLW+20,H=maxH+TOP+40;
 /* ---------- Draw ---------- */
 const svg=$('#svg'),root=el('g',{},svg);
 const defs=el('defs',{},svg);
-['core',...ARMS.map(a=>a.id)].forEach(a=>{const m=el('marker',{id:'ah-'+a,viewBox:'0 0 10 10',refX:8.3,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);el('path',{d:'M0,1 L9,5 L0,9 z',style:`fill:var(--a-${a})`},m)});
+['core',...ARMS.map(a=>a.id)].forEach(a=>{const m=el('marker',{id:'ah-'+a,viewBox:`0 0 ${ARROW_L} ${ARROW_H}`,refX:ARROW_L-1,refY:ARROW_H/2,markerWidth:ARROW_L,markerHeight:ARROW_H,markerUnits:'userSpaceOnUse',orient:'auto'},defs);el('path',{d:`M0,0 L${ARROW_L},${ARROW_H/2} L0,${ARROW_H} z`,style:`fill:var(--a-${a})`},m)});
 const bg=el('g',{},root);
 SCALES.forEach((s,i)=>{
   if(i%2===0)el('rect',{class:'col-band',x:i*COLW+12,y:10,width:COLW-6,height:H-20,rx:14},bg);
@@ -112,23 +116,24 @@ SCALES.forEach((s,i)=>{
   const st=el('text',{class:'col-sub',x:i*COLW+30,y:57},bg);st.textContent=`${cols[i].length} states`;
 });
 const gE=el('g',{class:'g-edges'},root),gH=el('g',{},root),gN=el('g',{class:'g-nodes'},root);
-// port offsets so parallel edges don't stack
+// attachment slots: each node side lists the wires that leave or arrive there, ordered by the other end's height, PORT px apart and centred
 nodes.forEach(n=>{
-  const outs=n.out.slice().sort((a,b)=>byId[a.to].y-byId[b.to].y),ins=n.in.slice().sort((a,b)=>byId[a.from].y-byId[b.from].y);
-  outs.forEach((e,i)=>e.oy=(i-(outs.length-1)/2)*Math.min(6,(n.h-12)/Math.max(1,outs.length)));
-  ins.forEach((e,i)=>e.iy=(i-(ins.length-1)/2)*Math.min(6,(n.h-12)/Math.max(1,ins.length)));
+  const side={L:[],R:[]};
+  n.out.forEach(e=>side[sideOf(e).out].push({e,k:'oy',other:byId[e.to]}));
+  n.in.forEach(e=>side[sideOf(e).in].push({e,k:'iy',other:byId[e.from]}));
+  for(const list of Object.values(side)){list.sort((p,q)=>p.other.y-q.other.y);list.forEach((p,i)=>{p.e[p.k]=(i-(list.length-1)/2)*PORT})}
 });
 function edgePath(e){
   const a=byId[e.from],b=byId[e.to];
   const y1=a.y+a.h/2+e.oy,y2=b.y+b.h/2+e.iy;
-  if(b.scale>a.scale){const x1=a.x+NW,x2=b.x-2,dx=(x2-x1)*.5;return `M${x1},${y1} C${x1+dx},${y1} ${x2-dx},${y2} ${x2},${y2}`}
-  if(b.scale===a.scale){const x=a.x+NW,bul=44+Math.abs(y2-y1)*.12;return `M${x},${y1} C${x+bul},${y1} ${x+bul},${y2} ${x+2},${y2}`}
-  const x1=a.x,x2=b.x+NW+2,dx=Math.max(50,(x1-x2)*.35);return `M${x1},${y1} C${x1-dx},${y1} ${x2+dx},${y2} ${x2},${y2}`;
+  if(b.scale>a.scale){const x1=a.x+NW,x2=b.x-2,xe=x2-LEAD,dx=(xe-x1)*.5;return `M${x1},${y1} C${x1+dx},${y1} ${xe-dx},${y2} ${xe},${y2} L${x2},${y2}`}
+  if(b.scale===a.scale){const x=a.x+NW,bul=44+Math.abs(y2-y1)*.12;return `M${x},${y1} C${x+bul},${y1} ${x+bul},${y2} ${x+2+LEAD},${y2} L${x+2},${y2}`}
+  const x1=a.x,x2=b.x+NW+2,xe=x2+LEAD,dx=Math.max(50,(x1-xe)*.35);return `M${x1},${y1} C${x1-dx},${y1} ${xe+dx},${y2} ${xe},${y2} L${x2},${y2}`;
 }
 const eEls={},nEls={};
 edges.forEach(e=>{
   const d=edgePath(e);
-  const p=el('path',{d,class:`edge ${e.status}`,'marker-end':`url(#ah-${e.arm||'core'})`,style:`stroke:var(--a-${e.arm||'core'})`},gE);
+  const p=el('path',{d,class:`edge ${e.status}`,'data-from':e.from,'data-to':e.to,'marker-end':`url(#ah-${e.arm||'core'})`,style:`stroke:var(--a-${e.arm||'core'})`},gE);
   const h=el('path',{d,class:'hit','data-e':e.id},gH);
   eEls[e.id]={p,h};
 });
