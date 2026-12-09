@@ -54,19 +54,6 @@ p{margin:0}
 .kp a{color:var(--ink);font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px}
 .kp a:hover{text-decoration-color:var(--accent)}
 .kp .c{font-size:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
-.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:max-content 14px minmax(0,1fr);column-gap:12px}
-.tl li{display:contents}
-.tl .y{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums;padding-top:9px;text-align:right}
-.tl .y.rep{visibility:hidden}
-.tl .ax{position:relative;border-left:2px solid var(--line);margin-left:6px}
-.tl .ax i{position:absolute;left:-7px;top:13px;width:12px;height:12px;border-radius:50%;border:2px solid var(--surface);background:var(--c)}
-.tl .b{padding:8px 0 10px;font-size:14px;color:var(--muted);min-width:0}
-.tl a{color:var(--ink);font-weight:600;text-decoration-color:var(--line);text-underline-offset:3px}
-.tl .chips{display:inline-flex;flex-wrap:wrap;gap:4px 6px;margin-left:6px;vertical-align:middle}
-.tl .ch{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:0 8px;white-space:nowrap;color:var(--muted)}
-.tl .ch.rt{border-color:var(--c);color:var(--ink)}
-.tl .t{display:block;margin-top:2px;max-width:62ch}
-.s0{--c:var(--n1)}.s1{--c:#257de0}.s2{--c:#f47230}.s3{--c:#00b894}.s4{--c:#f2a600}.s5{--c:#ee7fac}.s6{--c:#008a17}
 .caveats{font-size:14px;color:var(--muted)}
 .caveats ul{margin:6px 0 0;padding-left:20px}
 .caveats li{margin:3px 0}
@@ -81,12 +68,6 @@ footer{font-size:13px;color:var(--muted)}
   <h1>Why APOE4 carriers have more amyloid: five claims from 416 papers</h1>
   <p class="lede">1,838 papers on apoE and amyloid were read; 416 bear on the question. Each was assigned to one of six proposed mechanisms and described by plain facts, from which the counts below follow. Results were then re-read from full text wherever a free copy exists.</p>
 </header>
-
-<section class="card" aria-labelledby="tl">
-  <div><div class="num">Timeline</div><h2 id="tl">The studies the field cites most, 1991 to 2023</h2></div>
-  <p class="read">Eighteen papers, chosen as the ones most often cited by the other relevant papers, with at least one per mechanism and two recent tests. The dot colour and first label give the mechanism; the second label gives the study type and, for tests, the result.</p>
-  <ol class="tl" id="tlist"></ol>
-</section>
 
 <section class="card" aria-labelledby="c1">
   <div><div class="num">Claim 1</div><h2 id="c1">Only 80 of 416 papers test a mechanism</h2></div>
@@ -139,14 +120,6 @@ footer{font-size:13px;color:var(--muted)}
 </main>
 <script>
 const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-/* timeline */
-const TL=[[1991,"2029618","Namba 1991, Brain Res","Seeding and deposition","s2","Human association","Human brain tissue: apoE protein sits inside plaques and vessel amyloid, the first link between the two.",38],[1993,"8415756","Schmechel 1993, Proc Natl Acad Sci U S A","No single route","s0","Human association","Autopsy: amyloid in plaques and vessels rises with each copy of APOE4.",47],[1993,"8367470","Strittmatter 1993, Proc Natl Acad Sci U S A","Seeding and deposition","s2","Test: mixed, abstract only","Test tube: apoE4 binds Aβ faster than apoE3, but the difference depends on pH.",35],[1994,"7969426","Ma 1994, Nature","Seeding and deposition","s2","Test: supports, abstract only","Test tube: apoE promotes Aβ filament formation, apoE4 most strongly.",31],[1994,"8089103","LaDu 1994, J Biol Chem","Seeding and deposition","s2","Test: supports, abstract only","Test tube: lipid-bearing apoE3 binds Aβ about 20 times more than apoE4, the reverse of the 1993 result.",25],[1997,"9354781","Bales 1997, Nat Genet","Seeding and deposition","s2","ApoE in general","Mice: removing apoE sharply reduces Aβ deposition, so apoE is needed for amyloid to form.",34],[2000,"10694577","Holtzman 2000, Proc Natl Acad Sci U S A","Seeding and deposition","s2","Proposed: supports","Mice: human apoE4 gives over 10 times more fibrillar amyloid than apoE3.",31],[2005,"15772340","Fryer 2005, J Neurosci","Vascular and peripheral","s5","Proposed: supports","Mice: apoE4 shifts amyloid into blood vessel walls (cerebral amyloid angiopathy).",17],[2008,"19033669","Deane 2008, J Clin Invest","Clearance and degradation","s1","Test: supports","Mice: apoE4 slows Aβ removal across the blood-brain barrier.",28],[2008,"18202749","Wahrle 2008, J Clin Invest","Astrocyte and lipid","s3","ApoE in general","Mice: raising apoE lipidation through ABCA1 markedly reduces amyloid.",16],[2011,"21715678","Castellano 2011, Sci Transl Med","Clearance and degradation","s1","Proposed: supports","Mice: Aβ in brain fluid is higher and cleared more slowly with apoE4; production is unchanged.",50],[2013,"23620513","Verghese 2013, Proc Natl Acad Sci U S A","Clearance and degradation","s1","Test: mixed","ApoE barely binds soluble Aβ in fluids; it competes with Aβ for the same clearance receptor instead.",18],[2017,"29216449","Liu 2017, Neuron","Seeding and deposition","s2","Test: supports","Mice: apoE4 raises amyloid only when present during the early seeding window.",30],[2017,"28930663","Krasemann 2017, Immunity","Microglia and immune","s4","ApoE in general","Mice: a TREM2-APOE pathway switches microglia around plaques into a disease state.",29],[2017,"29216448","Huynh 2017, Neuron","Seeding and deposition","s2","Test: no isoform difference","Mice: lowering apoE early cuts plaques for both apoE3 and apoE4, so the effect is not isoform-specific.",17],[2017,"28111074","Huang 2017, Cell","Aβ production","s6","Proposed: supports","Human neurons: apoE raises APP production and Aβ secretion, apoE4 most.",15],[2020,"32514169","Blanchard 2020, Nat Med","Vascular and peripheral","s5","Test: supports","Human cell model: APOE4 pericytes drive amyloid build-up at the blood-brain barrier.",3],[2023,"37749326","Yin 2023, Nat Immunol","Microglia and immune","s4","Test: supports","Mice: deleting APOE4 in microglia restores their response to plaques.",9]];
-{const ol=document.getElementById('tlist');let last=0;TL.forEach(([y,pmid,ref,route,k,tag,txt,n])=>{const li=h('li');
-  li.appendChild(h('div','y'+(y===last?' rep':''),String(y)));last=y;
-  const ax=h('div','ax '+k);ax.appendChild(h('i'));li.appendChild(ax);
-  const b=h('div','b'),a=h('a',null,ref);a.href='https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/';a.target='_blank';a.rel='noopener';b.appendChild(a);
-  const ch=h('span','chips');ch.appendChild(h('span','ch rt '+k,route));ch.appendChild(h('span','ch',tag));b.appendChild(ch);
-  b.appendChild(h('span','t',txt+' Cited by '+n+' of the relevant papers.'));li.appendChild(b);ol.appendChild(li)})}
 /* claim 1 */
 [['Human association',180,'g1'],['ApoE in general',104,'g2'],['Mechanism tested',80,'a'],['Proposed',41,'g2'],['Indirect',11,'g3']].forEach(([k,n,c])=>{
   const s=h('div','seg '+c);s.style.flex=n;s.title=k+': '+n+' of 416';document.getElementById('b1').appendChild(s);
