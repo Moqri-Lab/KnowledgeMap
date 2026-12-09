@@ -477,6 +477,7 @@ await b.goto(B + "index.html", 2500);
 
 // wires: geometry checked for EVERY wire, so a data change cannot reintroduce a misaligned or hidden arrowhead
 await b.emulate(1440, 900); await b.goto(B + "index.html", 3000);
+await b.eval(`document.querySelector('[data-view=map]').click()`); await sleep(700); // an earlier check may have left the List view saved, which hides the map
 const wires = JSON.parse(await b.eval(`JSON.stringify((()=>{
   const LEAD=12,ARROW_H=7,out={n:0,bent:[],offNode:[],offPort:[],noArrow:[],ports:{}};
   const nodes={};document.querySelectorAll('.nd').forEach(g=>{const m=g.transform.baseVal[0].matrix,r=g.querySelector('.box');nodes[g.dataset.n]={x:m.e,y:m.f,w:+r.getAttribute('width'),h:+r.getAttribute('height')}});
@@ -489,6 +490,7 @@ const wires = JSON.parse(await b.eval(`JSON.stringify((()=>{
     if(Math.abs(e.x-edgeX)>3.5)out.offNode.push(p.dataset.to);
     if(e.y<t.y+ARROW_H/2||e.y>t.y+t.h-ARROW_H/2)out.offPort.push(p.dataset.to);
     const k=p.dataset.to+side;(out.ports[k]=out.ports[k]||[]).push(e.y);
+    const rx=document.querySelector('.nd[data-n="'+p.dataset.to+'"] .rx');if(rx){const c=p.getScreenCTM(),pt=p.ownerSVGElement.createSVGPoint();pt.x=e.x;pt.y=e.y;const q=pt.matrixTransform(c),k=c.a,r=rx.getBoundingClientRect(),h=ARROW_H/2*k,w=9*k,x0=side==='L'?q.x-w:q.x,x1=side==='L'?q.x:q.x+w;if(x1>r.left&&x0<r.right&&q.y+h>r.top&&q.y-h<r.bottom)out.offPort.push('rx:'+p.dataset.to)}
   });
   let overlap=0;for(const k in out.ports){const a=out.ports[k].sort((x,y)=>x-y);for(let i=1;i<a.length;i++)if(a[i]-a[i-1]<ARROW_H-0.01)overlap++}
   out.overlap=overlap;delete out.ports;return out})())`));

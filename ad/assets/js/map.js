@@ -82,11 +82,11 @@ syncBadge();
 /* ---------- Layout ---------- */
 const COLW=262,NW=196,GAP=14,TOP=78;
 /* Wires. Every wire ends in a straight run of LEAD px, so its arrowhead sits on the wire's own axis (orient=auto is unreliable on curves). Wires attach to a node side at slots PORT px apart, which is the arrowhead height plus 1 px, so two arrowheads never overlap; a node grows when it has more slots than its box holds. */
-const ARROW_L=9,ARROW_H=7,LEAD=12,PORT=8,PORT_PAD=10;
+const ARROW_L=9,ARROW_H=7,LEAD=12,PORT=8,PORT_PAD=10,RX_RESERVE=14; // RX_RESERVE keeps the right-hand slots clear of the therapy badge that straddles a node's bottom-right corner
 const wrap=(s,n=25)=>{const w=s.split(' ');const L=[];let c='';w.forEach(x=>{if((c+' '+x).trim().length>n&&c){L.push(c);c=x}else c=(c+' '+x).trim()});L.push(c);return L};
 const sideOf=e=>{const a=byId[e.from],b=byId[e.to];return b.scale>a.scale?{out:'R',in:'L'}:b.scale===a.scale?{out:'R',in:'R'}:{out:'L',in:'R'}}; // the node side a wire leaves from and the side it arrives at
 const slots=n=>{const c={L:0,R:0};n.out.forEach(e=>c[sideOf(e).out]++);n.in.forEach(e=>c[sideOf(e).in]++);return c};
-nodes.forEach(n=>{n.lines=wrap(n.label+(n.knopman?'':' *'));n.h=(n.kind==='p'||n.kind==='g'||n.kind==='n'?16:0)+n.lines.length*16+20;const c=slots(n);n.h=Math.max(n.h,(Math.max(c.L,c.R)-1)*PORT+2*PORT_PAD)});
+nodes.forEach(n=>{n.lines=wrap(n.label+(n.knopman?'':' *'));n.h=(n.kind==='p'||n.kind==='g'||n.kind==='n'?16:0)+n.lines.length*16+20;const c=slots(n),rx=n.therapies.length?RX_RESERVE:0;n.h=Math.max(n.h,(c.L-1)*PORT+2*PORT_PAD,(c.R-1)*PORT+2*PORT_PAD+rx)});
 const armIdx=Object.fromEntries(ARMS.map((a,i)=>[a.id,i]));
 nodes.forEach(n=>{const as=n.arm?[n.arm]:n.in.concat(n.out).map(e=>e.arm).filter(Boolean);n.key=as.length?as.reduce((s,a)=>s+armIdx[a],0)/as.length:3.5});
 const cols=SCALES.map((_,i)=>nodes.filter(n=>n.scale===i).sort((a,b)=>a.key-b.key));
@@ -121,7 +121,7 @@ nodes.forEach(n=>{
   const side={L:[],R:[]};
   n.out.forEach(e=>side[sideOf(e).out].push({e,k:'oy',other:byId[e.to]}));
   n.in.forEach(e=>side[sideOf(e).in].push({e,k:'iy',other:byId[e.from]}));
-  for(const list of Object.values(side)){list.sort((p,q)=>p.other.y-q.other.y);list.forEach((p,i)=>{p.e[p.k]=(i-(list.length-1)/2)*PORT})}
+  for(const list of Object.values(side)){const lift=list===side.R&&n.therapies.length?RX_RESERVE/2:0;list.sort((p,q)=>p.other.y-q.other.y);list.forEach((p,i)=>{p.e[p.k]=(i-(list.length-1)/2)*PORT-lift})}
 });
 function edgePath(e){
   const a=byId[e.from],b=byId[e.to];
