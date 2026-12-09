@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500&display=swap" rel="stylesheet">
 <style>
-/* layout: one column; title, summary and filters, then the route map and the time chart sized to share one screen, then the paper list */
+/* layout: title, summary and filters; then the route map, time chart and timeline in a main column with the paper list beside them on wide screens (below them on narrow ones) */
 :root{
   --bg:#f5f6f9; --surface:#ffffff; --ink:#161b26; --muted:#5b6474; --line:#dfe3ea;
   --accent:#3b3fb6; --accent-soft:#e9eafb; --amyloid:#b94f35; --warn:#8a5a00; --ok:#17693a;
@@ -99,6 +99,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,g:focus-visible{outline
 .find{color:var(--muted);font-size:14px;margin-top:2px;max-width:70ch}
 label.cb{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
 footer{font-size:13px;color:var(--muted);max-width:72ch}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.left{display:flex;flex-direction:column;gap:14px;min-width:0}
+@media (min-width:1180px){
+  main{max-width:1480px}
+  .cols{grid-template-columns:minmax(0,1.5fr) minmax(360px,1fr);align-items:start}
+  .right{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;overscroll-behavior:contain}
+  .right .paper{grid-template-columns:1fr;gap:4px}
+}
 @media (max-width:520px){h1{font-size:25px}.card{padding:14px}.paper{grid-template-columns:1fr;gap:4px}}
 </style>
 </head>
@@ -123,6 +131,7 @@ footer{font-size:13px;color:var(--muted);max-width:72ch}
   <label class="sel">Result <select id="results"></select></label>
 </div>
 
+<div class="cols"><div class="left">
 <section class="card" aria-labelledby="h-map">
   <div class="row">
     <h2 id="h-map">Routes from APOE4 to amyloid, most tested first</h2>
@@ -155,12 +164,14 @@ footer{font-size:13px;color:var(--muted);max-width:72ch}
   <ol class="tl" id="tlist"></ol>
 </section>
 
-<section class="card" aria-labelledby="ptitle">
+</div>
+<section class="card right" aria-labelledby="ptitle">
   <div class="row">
     <h2><span id="ptitle"></span> <span id="pcount" class="hint" style="font-weight:400"></span></h2>
   </div>
   <div class="papers" id="panel"></div>
 </section>
+</div>
 
 <footer>
   Both graphs are drawn from the same papers, and each paper counts under one mechanism; pick a mechanism in the map or the chart and the other follows. 114 papers point to no particular mechanism and appear only in the list under All routes. Yearly numbers are small, so single-year swings mean little; the share view uses a 5-year average.
