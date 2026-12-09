@@ -1120,7 +1120,7 @@
    "perturbed_node": "n_v",
    "summary": "In isogenic human iPSC neurons, ApoE4 raised tau phosphorylation independently of its effect on Abeta, and editing E4 to E3 removed the phenotype.",
    "source_text": "abstract",
-   "quote": "ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-",
+   "quote": "ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration.",
    "figure_panel": null,
    "added": "2026-12-01 parallel-chain pass"
   },
@@ -1316,7 +1316,7 @@
    "effect": "corrects",
    "summary": "APOE4 and loss of Apoe, but not E2 or E3, broke the BBB by switching on a CypA-NFkB-MMP9 pathway in pericytes; blocking CypA prevented this.",
    "source_text": "abstract",
-   "quote": "expression of APOE4 and lack of murine Apoe, but not APOE2 and APOE3, leads to BBB breakdown by activating a proinflammatory CypA-nuclear factor-",
+   "quote": "expression of APOE4 and lack of murine Apoe, but not APOE2 and APOE3, leads to BBB breakdown by activating a proinflammatory CypA-nuclear factor-κB-matrix-metalloproteinase-9 pathway in pericytes.",
    "figure_panel": null,
    "added": "2026-12-01 parallel-chain pass"
   },
@@ -1389,7 +1389,7 @@
    "perturbed_node": "n_v",
    "summary": "High baseline pericyte injury predicted future cognitive decline only in APOE4 carriers, after controlling for amyloid and tau.",
    "source_text": "abstract",
-   "quote": "in the cerebrospinal fluid predicted future cognitive decline in APOE4 carriers but not in non-carriers, even after controlling for amyloid-",
+   "quote": "in the cerebrospinal fluid predicted future cognitive decline in APOE4 carriers but not in non-carriers, even after controlling for amyloid-β and tau status",
    "figure_panel": null,
    "added": "2026-12-01 parallel-chain pass"
   },
@@ -1439,7 +1439,7 @@
    "effect": "attenuates",
    "summary": "Blocking the CypA pathway restored barrier integrity and stopped further neuron loss and behavioural decline without touching amyloid.",
    "source_text": "abstract",
-   "quote": "Suppression of this pathway improved BBB integrity and prevented further neuronal loss and behavioral deficits in APOE4;5FAD mice while having no effect on amyloid-",
+   "quote": "Suppression of this pathway improved BBB integrity and prevented further neuronal loss and behavioral deficits in APOE4;5FAD mice while having no effect on amyloid-β pathology.",
    "figure_panel": null,
    "added": "2026-12-01 parallel-chain pass"
   },
@@ -1539,7 +1539,7 @@
    "perturbed_node": "none",
    "summary": "In people, hippocampal barrier breakdown appeared with the earliest cognitive dysfunction regardless of amyloid or tau status.",
    "source_text": "abstract",
-   "quote": "individuals with early cognitive dysfunction develop brain capillary damage and BBB breakdown in the hippocampus irrespective of Alzheimer's A",
+   "quote": "individuals with early cognitive dysfunction develop brain capillary damage and BBB breakdown in the hippocampus irrespective of Alzheimer's Aβ and/or tau biomarker changes, suggesting that BBB breakdown is an early biomarker of human cognitive dysfunction independent of Aβ and tau.",
    "figure_panel": null,
    "added": "2026-12-01 parallel-chain pass"
   },
