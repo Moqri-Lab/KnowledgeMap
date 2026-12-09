@@ -13,7 +13,7 @@ function run({ model: KM }) {
   });
   const atEnd = () => innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
   // at the end of the page, keep the section the reader just chose if it is on screen; otherwise the last one
-  const endId = () => { const t = document.getElementById(location.hash.slice(1)); return t && links.some((a) => a.hash === "#" + t.id) && t.getBoundingClientRect().top < innerHeight ? t.id : links[links.length - 1].hash.slice(1); };
+  const endId = () => { const t = document.getElementById(location.hash.slice(1)); return t && links.some((a) => a.hash === "#" + t.id) && t.getBoundingClientRect().top >= -2 && t.getBoundingClientRect().top < innerHeight ? t.id : links[links.length - 1].hash.slice(1); };
   const io = new IntersectionObserver((es) => {
     const v = es.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
     if (v && !atEnd()) set(v.target.id);

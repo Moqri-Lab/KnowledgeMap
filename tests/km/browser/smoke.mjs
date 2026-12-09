@@ -369,6 +369,12 @@ for (const id of ["cite", "limits"]) {
   await sleep(900);
   ok(`About: choosing "${id}" highlights it even at the end of the page`, await b.eval(`document.querySelector('.toc a.on')?.getAttribute('href')==='#${id}'`));
 }
+// a section the reader already scrolled past must not stay highlighted at the end of the page
+await b.eval(`document.querySelector('.toc a[href="#reading"]').click()`);
+await sleep(700);
+await b.eval(`scrollTo(0, document.documentElement.scrollHeight)`);
+await sleep(700);
+ok("About: a chosen section that has scrolled off screen is not kept at the page end", await b.eval(`document.querySelector('.toc a.on')?.getAttribute('href')!=='#reading'`));
 await b.emulate(500, 800, true);
 await b.goto(B + "explore.html", 2000);
 ok("every tab fits in the viewport at 500px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=500)`));
