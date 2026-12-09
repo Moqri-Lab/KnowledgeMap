@@ -466,12 +466,14 @@ await b.emulate(1440, 900); await clearPref();
 for (const [w, h, mobile] of [[1440, 900, false], [390, 844, true]]) {
   await b.emulate(w, h, mobile); await b.goto(B + "index.html", 2500);
   await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(600);
+  await b.eval(`document.querySelector('#arm-all').click()`); await sleep(300);
   ok(`List view at ${w}px shows all 8 arms and scrolls inside the window`, await b.eval(`(()=>{const l=document.querySelector('#listview');if(document.querySelectorAll('.arm-sec').length!==8)return false;if(!(l.scrollHeight>l.clientHeight+200&&l.clientHeight<=innerHeight))return false;l.scrollTop=600;return l.scrollTop>=590})()`));
 }
 await b.emulate(1440, 900); await b.goto(B + "index.html", 2500);
 await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(500);
 await b.eval(`document.querySelector('[data-only-arm]').click()`); await sleep(400);
 await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(500);
+await b.eval(`const a=document.querySelector('#arm-all');if(a&&a.textContent==='Expand all')a.click()`); await sleep(300);
 ok("List view with one arm still scrolls at 1440px and the Filters badge says why only one arm shows", await b.eval(`(()=>{const l=document.querySelector('#listview');l.scrollTop=300;return document.querySelectorAll('.arm-sec').length===1&&l.scrollTop>=290&&document.querySelector('#filters-n').textContent==='1'})()`));
 await b.goto(B + "index.html", 2500);
 
@@ -498,6 +500,69 @@ ok(`all ${wires.n} wires end in a straight run, so each arrowhead sits on its wi
 ok("every wire has an arrowhead marker that exists", wires.noArrow.length === 0);
 ok("every arrowhead tip lands on its node's edge, inside the node's height", wires.offNode.length === 0 && wires.offPort.length === 0, JSON.stringify([wires.offNode.slice(0, 3), wires.offPort.slice(0, 3)]));
 ok("no two arrowheads on the same node side overlap", wires.overlap === 0, String(wires.overlap));
+
+// applied filters, empty states and the List accordion
+const bar = () => b.eval(`JSON.stringify((()=>{const f=document.querySelector('#fbar'),c=[...f.querySelectorAll('.fchip')];return {hidden:f.hidden,chips:c.map(x=>x.textContent.trim()),labels:c.map(x=>x.getAttribute('aria-label')),focus:document.activeElement.className||document.activeElement.id,badge:document.querySelector('#filters-n').hidden?'':document.querySelector('#filters-n').textContent,armsOn:[...document.querySelectorAll('#arms input')].filter(i=>i.checked).length,count:document.querySelector('#vis-count').textContent,h:f.getBoundingClientRect().height,sw:f.scrollWidth,cw:f.clientWidth,emptyMap:!document.querySelector('#map-empty').hidden}})())`).then(JSON.parse);
+await b.emulate(1440, 900); await b.eval(`try{localStorage.clear()}catch{}`); await b.goto(B + "index.html", 3000);
+let f0 = await bar();
+await b.eval(`document.querySelectorAll('#arms input')[0].click()`); await b.eval(`document.querySelector('#status [data-s]').click()`); await sleep(500);
+let f1 = await bar();
+ok("the filter bar appears only while a filter is on, with one chip per active group", f0.hidden && !f1.hidden && f1.chips.length === 2 && /^Arms:/.test(f1.chips[0]) && /^Status:/.test(f1.chips[1]) && f1.labels.every((l) => /^Remove filter /.test(l)) && f1.badge === "2", JSON.stringify(f1));
+await b.eval(`document.querySelector('.fchip').click()`); await sleep(500);
+let f2 = await bar();
+ok("removing a chip resets its group, says so, and moves focus to the next chip", f2.chips.length === 1 && /^Status:/.test(f2.chips[0]) && f2.armsOn === 8 && /filter removed/.test(f2.count) && /fchip/.test(f2.focus) && f2.badge === "1", JSON.stringify(f2));
+await b.eval(`document.querySelector('.fchip').click()`); await sleep(500);
+let f3 = await bar();
+ok("removing the last chip hides the bar and returns focus to the Filters button", f3.hidden && f3.badge === "" && f3.focus === "btn sm filters-btn", JSON.stringify(f3));
+await b.eval(`document.querySelectorAll('#arms input')[0].click();document.querySelector('#status [data-s]').click()`); await sleep(400);
+await b.eval(`document.querySelector('#fclear').click()`); await sleep(500);
+let f4 = await bar();
+ok("Clear all resets every filter and returns focus to the Filters button", f4.hidden && f4.armsOn === 8 && f4.focus === "btn sm filters-btn" && /All filters cleared/.test(f4.count), JSON.stringify(f4));
+// empty states
+await b.eval(`document.querySelectorAll('#arms input').forEach(i=>i.click())`); await sleep(500);
+let e1 = await bar();
+await b.eval(`document.querySelector('#map-empty-clear').click()`); await sleep(500);
+let e2 = await bar();
+ok("with nothing left to show the map says so and Clear filters restores everything", e1.emptyMap && !e2.emptyMap && e2.hidden && e2.armsOn === 8);
+await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(400);
+await b.eval(`document.querySelectorAll('#arms input').forEach(i=>i.click())`); await sleep(500);
+ok("the List view empty state has a Clear filters button that works", await b.eval(`!!document.querySelector('#empty-clear')`));
+await b.eval(`document.querySelector('#empty-clear').click()`); await sleep(500);
+ok("Clear filters in the List view restores the arms and focus", await b.eval(`document.querySelectorAll('.arm-sec').length===8&&document.activeElement.id==='filters-btn'`));
+// a reset that happens by itself is announced
+await b.eval(`[...document.querySelectorAll('#arms [data-only]')].pop().click()`); await sleep(400);
+await b.eval(`document.querySelector('[data-view=map]').click()`); await sleep(300);
+await b.eval(`location.hash='#trace='+document.querySelector('.nd[aria-hidden="true"]').dataset.n`); await sleep(900);
+ok("a link that clears the filters says that the filters were cleared", /Filters cleared/.test((await bar()).count));
+// accordion
+await b.goto(B + "index.html", 2500); await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(600);
+const acc = () => b.eval(`JSON.stringify((()=>{const s=[...document.querySelectorAll('.arm-sec')];const b0=s[0].querySelector('.arm-btn'),p0=s[0].querySelector('.arm-panel');return {n:s.length,closed:s.filter(x=>x.querySelector('.arm-btn').getAttribute('aria-expanded')==='false').length,until:s.every(x=>x.querySelector('.arm-panel').getAttribute('hidden')==='until-found'),nameLen:b0.textContent.length,metaInside:b0.contains(s[0].querySelector('.meta')),rowsShown:p0.getBoundingClientRect().height>50,open0:b0.getAttribute('aria-expanded'),panelHidden:p0.hasAttribute('hidden'),focus:document.activeElement.id,all:document.querySelector('#arm-all').textContent,h:document.querySelector('#listview').scrollHeight,sw:document.querySelector('.hint').textContent}})())`).then(JSON.parse);
+let a0 = await acc();
+ok("every arm starts collapsed, the page is short, and a collapsed panel can still be found by the browser", a0.n === 8 && a0.closed === 8 && a0.until && a0.h < 2400 && !a0.rowsShown && a0.sw === "Show steps", JSON.stringify(a0));
+ok("the arm button holds only the name, count and hint, not the summary", a0.nameLen < 80 && !a0.metaInside, String(a0.nameLen));
+await b.eval(`document.querySelector('.arm-sec .meta').click()`); await sleep(300);
+let a1 = await acc();
+ok("clicking anywhere on the arm header opens it, keeps focus on the button and shows its steps", a1.open0 === "true" && !a1.panelHidden && a1.rowsShown && a1.focus === "ab-" + (await b.eval(`document.querySelector('.arm-sec').dataset.arm`)));
+await b.eval(`document.querySelector('.arm-sec .arm-btn').click()`); await sleep(300);
+ok("clicking the button again closes it", (await acc()).open0 === "false");
+await b.eval(`document.querySelector('.arm-sec .arm-panel').dispatchEvent(new Event('beforematch'))`); await sleep(300);
+ok("browser find opens a collapsed arm (beforematch)", (await acc()).open0 === "true");
+await b.eval(`document.querySelector('#arm-all').click()`); await sleep(300);
+let a2 = await acc();
+await b.eval(`document.querySelector('#arm-all').click()`); await sleep(300);
+let a3 = await acc();
+ok("Expand all and Collapse all work and the button label follows the state", a2.closed === 0 && a2.all === "Collapse all" && a3.closed === 8 && a3.all === "Expand all");
+await b.eval(`document.querySelector('.arm-sec .arm-btn').click()`); await sleep(200);
+await b.eval(`document.querySelector('#status [data-s]').click()`); await sleep(500);
+ok("an open arm stays open when a filter changes", (await acc()).open0 === "true");
+await b.eval(`document.querySelector('#fclear').click()`); await sleep(400);
+await b.eval(`document.querySelectorAll('#arms [data-only]')[2].click()`); await sleep(500);
+ok("a single arm left by the filters starts open", await b.eval(`(()=>{const s=document.querySelectorAll('.arm-sec');return s.length===1&&s[0].classList.contains('open')})()`));
+await b.emulate(390, 844, true); await b.goto(B + "index.html", 2500);
+await b.eval(`document.querySelectorAll('#arms input')[0].click()`); await sleep(500);
+let ph = await bar();
+ok("on a phone the filter bar is one row that scrolls sideways instead of wrapping", !ph.hidden && ph.h < 64 && ph.chips.length === 1);
+await b.emulate(1440, 900); await b.eval(`try{localStorage.clear()}catch{}`);
 
 await b.close();
 for (const [s, n, e] of results) console.log(s, n, e);

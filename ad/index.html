@@ -135,15 +135,41 @@ body{overflow:hidden}
 /* List view */
 .listview{flex:1;min-height:0;overflow:auto;padding:20px clamp(14px,2.4vw,28px) 40px;display:none}
 .km-stage.is-list .canvas{display:none}.km-stage.is-list .listview{display:block}
-.arm-sec{max-width:1040px;margin:0 auto 18px}
-.arm-sec>header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line-2)}
-.arm-sec>header h2{font:500 21px/1.2 var(--serif)}
-.arm-sec>header p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
-.arm-sec>header .meta{font:600 12.5px var(--font);color:var(--ink-2);margin-top:4px}
-.arm-sec>header .sum{max-width:78ch;line-height:1.55;color:var(--ink-2);margin:8px 0 10px}
-.arm-sec>header>div{min-width:0}
-.arm-sec>header .sw{width:6px;align-self:stretch;border-radius:9px;background:var(--c)}
-.arm-sec>header .ct{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
+/* applied filters */
+.fbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--surface)}
+.fbar[hidden]{display:none}
+.fchip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 8px 4px 12px;border:1px solid var(--line);border-radius:99px;background:var(--bg-2);color:var(--ink);font:600 13px var(--font);cursor:pointer;white-space:nowrap}
+.fchip svg{width:14px;height:14px;color:var(--muted)}
+.fchip:hover{border-color:var(--ink-2)}.fchip:hover svg{color:var(--ink)}
+.fchip:focus-visible,.fclear:focus-visible,.arm-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fclear{border:0;background:none;color:var(--accent-ink);font:600 13px var(--font);cursor:pointer;padding:6px 8px;min-height:32px;border-radius:6px;white-space:nowrap}
+@media (pointer:coarse){.fchip,.fclear{min-height:44px}}
+@media (max-width:600px){.fbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.fbar::-webkit-scrollbar{display:none}}
+.map-empty{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:8px;text-align:center;padding:24px;background:color-mix(in oklch,var(--bg) 88%,transparent);z-index:3}
+.map-empty[hidden]{display:none}
+.map-empty h3{font-size:17px}.map-empty p{margin:0;color:var(--muted)}
+/* List view arms as an accordion */
+.listbar{max-width:1040px;margin:0 auto 12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.listbar span{font-size:13.5px;color:var(--muted)}
+.arm-sec{max-width:1040px;margin:0 auto 14px;overflow:hidden}
+.arm-head{display:flex;gap:14px;padding:14px 18px;cursor:pointer}
+.arm-head:hover{background:var(--surface-2)}
+.arm-head .sw{flex:none;width:6px;align-self:stretch;border-radius:9px;background:var(--c)}
+.arm-main{flex:1;min-width:0}
+.arm-head h2{margin:0;font:500 21px/1.2 var(--serif)}
+.arm-btn{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;cursor:pointer;border-radius:6px}
+.arm-btn .nm{flex:1;min-width:0}
+.arm-btn .ct{font:500 13.5px var(--font);color:var(--muted);white-space:nowrap}
+.arm-btn .hint{font:600 12.5px var(--font);color:var(--accent-ink);white-space:nowrap}
+.arm-btn svg{width:18px;height:18px;flex:none;color:var(--ink-2);transition:rotate .15s}
+.arm-sec.open .arm-btn svg{rotate:90deg}
+.arm-head .meta{margin:4px 0 0;font:600 12.5px var(--font);color:var(--ink-2)}
+.arm-head .teaser{margin:6px 0 0;max-width:78ch;color:var(--muted);font-size:14px;line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+.arm-sec.open .teaser{display:none}
+.arm-panel{border-top:1px solid var(--line-2)}
+.arm-intro{padding:14px 18px 16px 38px}
+.arm-intro .sum{max-width:78ch;margin:0 0 10px;line-height:1.55;color:var(--ink-2)}
+@media (max-width:600px){.arm-btn .hint{display:none}}
 .lrow{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr) 110px 70px;gap:12px;align-items:center;width:100%;padding:11px 18px;border-bottom:1px solid var(--line-2);cursor:pointer;font-size:14px}
 .lrow:last-child{border-bottom:0}
 .lrow:hover{background:var(--surface-2)}
@@ -250,9 +276,11 @@ body{overflow:hidden}
       <span class="grow"></span>
       <span class="muted" style="font-size:13px" id="vis-count" aria-live="polite"></span>
     </div>
+    <div class="fbar" id="fbar" role="group" aria-label="Applied filters" hidden></div>
     <div class="canvas" id="canvas" tabindex="-1">
       <svg id="svg" aria-label="Causal map from causes to dementia"></svg>
       <div class="trace-bar" id="trace-bar" role="status"><span id="trace-text"></span><button id="trace-open">Evidence</button><button id="trace-clear">Clear</button></div>
+      <div class="map-empty" id="map-empty" hidden><h3>No states match these filters</h3><p>Turn an arm or status back on, or clear the filters.</p><button class="btn" id="map-empty-clear" type="button">Clear filters</button></div>
       <div class="tip" id="tip"></div>
       <div class="zoom" role="group" aria-label="Zoom">
         <button id="z-in" aria-label="Zoom in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>

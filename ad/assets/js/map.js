@@ -41,6 +41,7 @@ $('#types').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dat
 $('#types-all').onclick=()=>{F.types.clear();syncTypes();apply()};
 $('#opt-rx').onchange=e=>{F.rx=e.target.checked;apply()};
 $('#opt-out').onchange=e=>{F.outside=e.target.checked;apply()};
+$('#map-empty-clear').onclick=()=>{resetFilters('All filters cleared.');fbtn.focus()};
 /* ---------- Filters panel: docked column, left side sheet or bottom sheet (the media query is mirrored in index.html) ---------- */
 const DOCK=matchMedia('(min-width:901px) and (min-height:501px)');
 const side=$('#side'),fbtn=$('#filters-btn'),sscrim=$('#side-scrim'),mapapp=document.querySelector('.mapapp');
@@ -75,7 +76,28 @@ sscrim.onclick=()=>setSide(false,{focus:true});
 $('#side-reset').onclick=()=>{if(activeFilters())resetFilters()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&sideOpen&&!DOCK.matches&&!document.querySelector('.drawer.on'))setSide(false,{focus:true})});
 const activeFilters=()=>[F.arms.size<ARMS.length,F.status.size<Object.keys(STATUS).length,F.types.size>0,!F.outside].filter(Boolean).length; // the therapies switch only changes what is drawn, so it is not counted
-function syncBadge(){const n=activeFilters(),b=$('#filters-n');b.hidden=!n;b.textContent=n;fbtn.setAttribute('aria-label',n?`Filters, ${n} active`:'Filters');$('#side-reset').setAttribute('aria-disabled',String(!n))}
+function syncBadge(){const n=activeFilters(),b=$('#filters-n');b.hidden=!n;b.textContent=n;fbtn.setAttribute('aria-label',n?`Filters, ${n} active`:'Filters');$('#side-reset').setAttribute('aria-disabled',String(!n));renderBar()}
+/* Applied filters: one chip per active group, shown only while something differs from the default. A chip is a single button that removes its filter; the Filters button is the way to edit. */
+let announce='',announceTimer; // said by the existing live region (#vis-count) together with the count; kept for a few seconds because a second repaint often follows at once
+const say=m=>{announce=m;clearTimeout(announceTimer);announceTimer=setTimeout(()=>{announce=''},4000)};
+function setCountText(vc){const el=$('#vis-count'),html=(announce?`<span class="sr-only">${esc(announce)} </span>`:'')+esc(vc);if(el.dataset.last!==html){el.innerHTML=html;el.dataset.last=html}}
+const names=(all,on,label)=>{const sel=all.filter(x=>on.has(x.id)),off=all.filter(x=>!on.has(x.id));const list=(a,n=2)=>a.slice(0,n).map(label).join(' · ')+(a.length>n?` +${a.length-n}`:'');return !sel.length?'none':sel.length<=all.length/2?list(sel):`all except ${list(off)}`};
+const FGROUPS=[
+  {k:'arms',active:()=>F.arms.size<ARMS.length,text:()=>'Arms: '+names(ARMS,F.arms,a=>a.name),reset:()=>{F.arms=new Set(ARMS.map(a=>a.id));syncArms()}},
+  {k:'status',active:()=>F.status.size<Object.keys(STATUS).length,text:()=>{const all=Object.keys(STATUS).map(k=>({id:k})),sel=all.filter(x=>F.status.has(x.id));return 'Status: '+(!sel.length?'none':sel.length<=all.length/2?sel.map(x=>STATUS[x.id].label).join(' · '):'hiding '+all.filter(x=>!F.status.has(x.id)).map(x=>STATUS[x.id].label).join(' · '))},reset:()=>{F.status=new Set(Object.keys(STATUS));$('#status').querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed','true'))}},
+  {k:'types',active:()=>F.types.size>0,text:()=>{const t=[...F.types];return 'Evidence: '+t.slice(0,2).join(' · ')+(t.length>2?` +${t.length-2}`:'')},reset:()=>{F.types.clear();syncTypes()}},
+  {k:'outside',active:()=>!F.outside,text:()=>'Outside-review steps hidden',reset:()=>{F.outside=true;$('#opt-out').checked=true}}
+];
+function renderBar(){
+  const bar=$('#fbar'),on=FGROUPS.filter(g=>g.active());bar.hidden=!on.length;
+  bar.innerHTML=on.length?on.map(g=>`<button class="fchip" type="button" data-f="${g.k}" aria-label="Remove filter ${esc(g.text())}">${esc(g.text())}${I.x}</button>`).join('')+'<button class="fclear" type="button" id="fclear">Clear all</button>':'';
+}
+$('#fbar').addEventListener('click',e=>{
+  const chip=e.target.closest('.fchip');
+  if(chip){const chips=[...$('#fbar').querySelectorAll('.fchip')],i=chips.indexOf(chip),g=FGROUPS.find(x=>x.k===chip.dataset.f);say(`${g.text()} filter removed.`);g.reset();apply();const next=$('#fbar').querySelectorAll('.fchip');(next[Math.min(i,next.length-1)]||fbtn).focus();return}
+  if(e.target.closest('#fclear')){resetFilters('All filters cleared.');fbtn.focus()}
+});
+
 let sideCountTimer;const sideCount=t=>{clearTimeout(sideCountTimer);const c=$('#side-count');if(!c.textContent){c.textContent=t;return}sideCountTimer=setTimeout(()=>setIfChanged(c,'textContent',t),300)};
 syncBadge();
 
@@ -215,7 +237,7 @@ function paint(){
     g.setAttribute('tabindex',v?0:-1);
     v?g.removeAttribute('aria-hidden'):g.setAttribute('aria-hidden','true');
   });
-  const vc=`${vis} of ${nodes.length} states · ${edges.filter(e=>!e.defines&&!eEls[e.id].p.classList.contains('hide')).length} steps`;setIfChanged($('#vis-count'),'textContent',vc);sideCount(vc);
+  const shownSteps=edges.filter(e=>!e.defines&&!eEls[e.id].p.classList.contains('hide')).length,vc=`${vis} of ${nodes.length} states · ${shownSteps} steps`;setCountText(vc);sideCount(vc);$('#map-empty').hidden=shownSteps>0; // the definition link keeps two states on screen, so test for steps
   if(F.trace){const t=lineage(F.trace);setIfChanged($('#trace-text'),'innerHTML',`Tracing <strong>${esc(byId[F.trace].label)}</strong> · ${t.up} upstream, ${t.down} downstream`);$('#trace-bar').classList.add('on')}
   else $('#trace-bar').classList.remove('on');
 }
@@ -255,8 +277,8 @@ function renderSugg(){
   si>=0&&res[si]?q.setAttribute('aria-activedescendant','sg-'+si):q.removeAttribute('aria-activedescendant');
   sugg.querySelectorAll('[data-i]').forEach(b=>b.onmousedown=e=>{e.preventDefault();choose(+b.dataset.i)});
 }
-function choose(i){const n=res[i];if(!n)return;q.value='';sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');setView('map');if(!nodeVisible(n))resetFilters();setTrace(n.id,true);q.blur()}
-function resetFilters(){F.arms=new Set(ARMS.map(a=>a.id));F.status=new Set(Object.keys(STATUS));F.types.clear();F.outside=true;$('#opt-out').checked=true;syncArms();syncTypes();$('#status').querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed','true'));apply()}
+function choose(i){const n=res[i];if(!n)return;q.value='';sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');setView('map');if(!nodeVisible(n))resetFilters(`Filters cleared to show ${n.label}.`);setTrace(n.id,true);q.blur()}
+function resetFilters(msg=''){say(msg);F.arms=new Set(ARMS.map(a=>a.id));F.status=new Set(Object.keys(STATUS));F.types.clear();F.outside=true;$('#opt-out').checked=true;syncArms();syncTypes();$('#status').querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed','true'));apply()}
 q.addEventListener('input',()=>{si=-1;renderSugg()});
 q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){si=Math.min(res.length-1,si+1);renderSugg();e.preventDefault()}if(e.key==='ArrowUp'){si=Math.max(0,si-1);renderSugg();e.preventDefault()}if(e.key==='Enter'){choose(si<0?0:si)}if(e.key==='Escape'){q.value='';renderSugg();e.stopPropagation()}});
 q.addEventListener('blur',()=>setTimeout(()=>{sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')},120));
@@ -264,16 +286,35 @@ document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||docum
 
 /* ---------- List view ---------- */
 const listArm=e=>e.armIds.find(a=>F.arms.has(a))||e.armIds[0]||null; // a step shared by two arms is listed under the first one that is switched on
+const openArms=new Set();let lastShown=-1;
+function setArm(id,open){
+  open?openArms.add(id):openArms.delete(id);
+  const sec=$('#listview').querySelector(`[data-arm="${id}"]`);if(!sec)return;
+  sec.classList.toggle('open',open);
+  const btn=sec.querySelector('.arm-btn'),panel=sec.querySelector('.arm-panel');
+  btn.setAttribute('aria-expanded',String(open));open?panel.removeAttribute('hidden'):panel.setAttribute('hidden','until-found'); // until-found lets the browser's find open it
+  sec.querySelector('.hint').textContent=open?'Hide steps':'Show steps';sec.querySelector('.teaser')?.setAttribute('aria-hidden',String(open));
+  syncAllArms();
+}
+function syncAllArms(){const b=$('#arm-all');if(!b)return;const secs=[...$('#listview').querySelectorAll('.arm-sec')];b.textContent=secs.every(x=>x.classList.contains('open'))?'Collapse all':'Expand all'}
 function renderList(){
   const groups=[...ARMS.map(a=>({id:a.id,name:a.name,desc:a.desc,arm:a})),{id:null,name:'Shared hub steps',desc:'Convergent steps from hubs to dementia'}];
-  $('#listview').innerHTML=groups.map(g=>{
-    const es=edges.filter(e=>!e.defines&&listArm(e)===g.id&&stepVisible(e)).sort((a,b)=>byId[a.from].scale-byId[b.from].scale||byId[a.to].scale-byId[b.to].scale);
-    if(!es.length)return '';
-    return `<section class="card arm-sec" style="--c:${armColor(g.id)}"><header><span class="sw"></span><div><h2>${esc(g.name)}</h2>${g.arm?`<p class="meta">${g.arm.steps} steps, ${g.arm.papers} papers, ${g.arm.fromReview} of ${g.arm.steps} steps from the review</p><p class="sum">${esc(g.arm.summary)}</p><button class="btn sm" type="button" data-only-arm="${g.id}">Show only this arm on the map</button>`:`<p>${esc(g.desc)}</p>`}</div><span class="ct">${es.length} steps</span></header>
-    ${es.map(e=>{const a=byId[e.from],b=byId[e.to];return `<button class="lrow" data-step="${esc(e.id)}"><span class="s"><small>${SCALES[a.scale]}</small>${esc(a.label)}</span><span class="ar">${e.sign>0?I.to:I.inh}</span><span class="s"><small>${SCALES[b.scale]}</small>${esc(b.label)}</span><span class="b">${ui.statusBadge(e.status)}${e.sign<0?' <span class="tag" title="This step decreases the next state">inhibits</span>':''}${e.knopman?'':' <span class="tag" title="Not covered by Knopman et al. 2021">outside review</span>'}</span><span class="n">${e.ev.length} quote${e.ev.length>1?'s':''}</span></button>`}).join('')}</section>`;
-  }).join('')||'<div class="empty"><h3>No steps match these filters</h3>Turn an arm or status back on.</div>';
-  $('#listview').querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>open('step',b.dataset.step));
-  $('#listview').querySelectorAll('[data-only-arm]').forEach(b=>b.onclick=()=>{F.arms=new Set([b.dataset.onlyArm]);syncArms();setView('map');apply();$('#v-map').focus()});
+  const rows=groups.map(g=>({g,es:edges.filter(e=>!e.defines&&listArm(e)===g.id&&stepVisible(e)).sort((a,b)=>byId[a.from].scale-byId[b.from].scale||byId[a.to].scale-byId[b.to].scale)})).filter(r=>r.es.length);
+  if(rows.length===1&&lastShown!==1)openArms.add(String(rows[0].g.id)); // a single arm left by the filters starts open, once
+  lastShown=rows.length;
+  const lv=$('#listview'),key=g=>String(g.id);
+  lv.innerHTML=rows.length?`<div class="listbar"><span>${rows.length===ARMS.length?`${rows.length} arms`:`${rows.length} of ${ARMS.length} arms`}</span><button class="btn sm" id="arm-all" type="button"></button></div>`+rows.map(({g,es})=>{
+    const open=openArms.has(key(g)),n=es.length,tot=g.arm?g.arm.steps:n,shown=n===tot?`${n} steps`:`${n} of ${tot} steps shown`;
+    return `<section class="card arm-sec${open?' open':''}" data-arm="${key(g)}" style="--c:${armColor(g.id)}"><div class="arm-head"><span class="sw"></span><div class="arm-main"><h2><button class="arm-btn" id="ab-${key(g)}" type="button" aria-expanded="${open}" aria-controls="ap-${key(g)}"><span class="nm">${esc(g.name)}</span><span class="ct">${shown}</span><span class="hint" aria-hidden="true">${open?'Hide steps':'Show steps'}</span><span aria-hidden="true">${I.chevR}</span></button></h2>${g.arm?`<p class="meta">${g.arm.steps} steps, ${g.arm.papers} papers, ${g.arm.fromReview} of ${g.arm.steps} steps from the review</p><p class="teaser" aria-hidden="${open}">${esc(g.arm.summary)}</p>`:`<p class="meta">${esc(g.desc)}</p>`}</div></div>
+    <div class="arm-panel" id="ap-${key(g)}" role="region" aria-labelledby="ab-${key(g)}" ${open?'':'hidden="until-found"'}>${g.arm?`<div class="arm-intro"><p class="sum">${esc(g.arm.summary)}</p><button class="btn sm" type="button" data-only-arm="${g.id}">Show only this arm on the map</button></div>`:''}
+    ${es.map(e=>{const a=byId[e.from],b=byId[e.to];return `<button class="lrow" data-step="${esc(e.id)}"><span class="s"><small>${SCALES[a.scale]}</small>${esc(a.label)}</span><span class="ar">${e.sign>0?I.to:I.inh}</span><span class="s"><small>${SCALES[b.scale]}</small>${esc(b.label)}</span><span class="b">${ui.statusBadge(e.status)}${e.sign<0?' <span class="tag" title="This step decreases the next state">inhibits</span>':''}</span><span class="n">${e.ev.length} quote${e.ev.length===1?'':'s'}</span></button>`}).join('')}</div></section>`}).join('')
+    :'<div class="empty"><h3>No steps match these filters</h3><p>Turn an arm or status back on, or clear the filters.</p><button class="btn" id="empty-clear" type="button">Clear filters</button></div>';
+  lv.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>open('step',b.dataset.step));
+  lv.querySelectorAll('[data-only-arm]').forEach(b=>b.onclick=()=>{F.arms=new Set([b.dataset.onlyArm]);syncArms();setView('map');apply();$('#v-map').focus()});
+  lv.querySelectorAll('.arm-head').forEach(h=>h.onclick=()=>{const sec=h.closest('.arm-sec');setArm(sec.dataset.arm,!sec.classList.contains('open'));sec.querySelector('.arm-btn').focus()});
+  lv.querySelectorAll('.arm-panel').forEach(p=>p.addEventListener('beforematch',()=>setArm(p.closest('.arm-sec').dataset.arm,true)));
+  const all=$('#arm-all');if(all){all.onclick=()=>{const open=all.textContent==='Expand all';lv.querySelectorAll('.arm-sec').forEach(x=>setArm(x.dataset.arm,open))};syncAllArms()}
+  const ec=$('#empty-clear');if(ec)ec.onclick=()=>{resetFilters('All filters cleared.');fbtn.focus()};
 }
 function setView(v){F.view=v;saveView(v);$('#stage').classList.toggle('is-list',v==='list');document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));if(v==='map')requestAnimationFrame(()=>typeof tryFit==='function'&&tryFit())}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
@@ -282,7 +323,7 @@ document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.data
 setView(F.view);apply();
 function fromHash(){
   const hp=new URLSearchParams(location.hash.slice(1));
-  if(hp.get('trace')&&byId[hp.get('trace')]){ui.close();setView('map');setTimeout(()=>{if(!nodeVisible(byId[hp.get('trace')]))resetFilters();setTrace(hp.get('trace'),true)},60)}
+  if(hp.get('trace')&&byId[hp.get('trace')]){ui.close();setView('map');setTimeout(()=>{if(!nodeVisible(byId[hp.get('trace')]))resetFilters('Filters cleared to show the linked state.');setTrace(hp.get('trace'),true)},60)}
   if(hp.get('node')&&byId[hp.get('node')])open('node',hp.get('node'));
   if(hp.get('step')&&edges.find(e=>e.id===hp.get('step')))open('step',hp.get('step'));
 }
