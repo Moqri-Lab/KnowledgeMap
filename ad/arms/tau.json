@@ -651,7 +651,7 @@
    "agrees": true,
    "summary": "Soluble tau silences cortical neurons, dominating over Abeta hyperactivity",
    "source_text": "abstract",
-   "quote": "a dramatic tau-dependent suppression of activity and silencing of many neurons, which dominates over A",
+   "quote": "a dramatic tau-dependent suppression of activity and silencing of many neurons, which dominates over Aβ-dependent neuronal hyperactivity.",
    "quote_verified": true,
    "cited_by_review": true
   },
@@ -693,7 +693,7 @@
    "agrees": true,
    "summary": "Tau spreads through connected neurons in humans, accelerated by Abeta",
    "source_text": "abstract",
-   "quote": "regions with greater A",
+   "quote": "regions with greater Aβ burden show greater tau than predicted by connectivity patterns, suggesting a role of Aβ in accelerating tau spread.",
    "quote_verified": true,
    "cited_by_review": true
   },
@@ -798,7 +798,7 @@
    "agrees": true,
    "summary": "Tau PET maps onto clinical and neurodegeneration patterns, unlike diffuse amyloid",
    "source_text": "abstract",
-   "quote": "tau imaging-contrary to amyloid-",
+   "quote": "tau imaging-contrary to amyloid-β imaging-shows a strong regional association with clinical and anatomical heterogeneity in Alzheimer's disease.",
    "quote_verified": true,
    "cited_by_review": true
   },
@@ -861,7 +861,7 @@
    "agrees": true,
    "summary": "Abeta deposition precedes hippocampal atrophy and memory decline by years",
    "source_text": "abstract",
-   "quote": "hippocampal atrophy at 4",
+   "quote": "hippocampal atrophy at 4·2 (3·6-5·1) years, and memory impairment at 3·3 (2·5-4·5) years before the onset of dementia (clinical dementia rating score 1).",
    "quote_verified": true,
    "cited_by_review": true
   },
@@ -907,7 +907,7 @@
    "agrees": true,
    "summary": "ApoE4 exacerbates and ApoE absence protects against tau-mediated neurodegeneration",
    "source_text": "abstract",
-   "quote": "ApoE affects tau pathogenesis, neuroinflammation, and tau-mediated neurodegeneration independently of amyloid-",
+   "quote": "ApoE affects tau pathogenesis, neuroinflammation, and tau-mediated neurodegeneration independently of amyloid-β pathology.",
    "quote_verified": true,
    "cited_by_review": true
   },
@@ -1125,7 +1125,7 @@
    "agrees": true,
    "summary": "Lowering tau prevents tau pathology and neuronal death even with amyloid present",
    "source_text": "abstract",
-   "quote": "lowering total tau levels is still an effective strategy for the treatment of tau pathology and neuronal loss even in the presence of amyloid-",
+   "quote": "lowering total tau levels is still an effective strategy for the treatment of tau pathology and neuronal loss even in the presence of amyloid-β deposition.",
    "quote_verified": true,
    "cited_by_review": true
   }
