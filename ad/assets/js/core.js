@@ -18,6 +18,9 @@ export const I = {
   chevR: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>',
   search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="6" height="5" rx="1.5"/><rect x="15" y="4" width="6" height="5" rx="1.5"/><rect x="9" y="15" width="6" height="5" rx="1.5"/><path d="M9 6.5h6M6 9v3.5a2.5 2.5 0 0 0 2.5 2.5H9M18 9v3.5a2.5 2.5 0 0 1-2.5 2.5H15"/></svg>',
+  to: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-5-5 5 5-5 5"/></svg>',
+  inh: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h13M18 6v12"/></svg>',
+  dash: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M7 12h10"/></svg>',
   list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>',
 };
 
@@ -171,18 +174,18 @@ export function createUI(KM) {
     return head(`Quote · <span class="mono">${esc(q.id)}</span>`, esc(q.cite)) +
       `<div class="dr-body">
     <section class="dr-sec">${quoteHTML(q)}</section>
-    ${steps.length ? `<section class="dr-sec"><h3>Steps that cite it <span>${steps.length}</span></h3><ul class="step-list">${steps.map((e) => `<li><button data-step="${esc(e.id)}"><span class="arm-dot" style="background:${armColor(e.arm)}"></span><span>${esc(N(e.from).label)} ${e.sign > 0 ? "→" : "⊣"} <strong>${esc(N(e.to).label)}</strong></span>${statusBadge(e.status)}</button></li>`).join("")}</ul></section>` : ""}
+    ${steps.length ? `<section class="dr-sec"><h3>Steps that cite it <span>${steps.length}</span></h3><ul class="step-list">${steps.map((e) => `<li><button data-step="${esc(e.id)}"><span class="arm-dot" style="background:${armColor(e.arm)}"></span><span>${esc(N(e.from).label)} ${e.sign > 0 ? I.to : I.inh} <strong>${esc(N(e.to).label)}</strong></span>${statusBadge(e.status)}</button></li>`).join("")}</ul></section>` : ""}
     ${therapies.length ? `<section class="dr-sec"><h3>Therapies it backs <span>${therapies.length}</span></h3>${therapies.map((t) => `<div class="ther"><div class="t1"><span>${esc(t.name)}</span><span class="stage ${KM.STAGE[t.stage].cls}">${KM.STAGE[t.stage].label}</span></div><small>${esc(t.mech)}</small><div><button class="btn sm" data-node="${esc(t.target)}">Show the state it acts on</button></div></div>`).join("")}</section>` : ""}
   </div>`;
   }
   function stepHTML(e) {
     const a = N(e.from), b = N(e.to);
     const sup = e.ev.filter((p) => p.stance === "supports"), con = e.ev.filter((p) => p.stance !== "supports");
-    return head(`${e.defines ? "Defining link" : "Causal step"} · <span class="mono">${esc(e.id)}</span>`, `${esc(a.label)} <span class="muted">${e.sign > 0 ? "→" : "⊣"}</span> ${esc(b.label)}`,
+    return head(`${e.defines ? "Defining link" : "Causal step"} · <span class="mono">${esc(e.id)}</span>`, `${esc(a.label)} <span class="muted">${e.sign > 0 ? I.to : I.inh}</span> ${esc(b.label)}`,
       `<div style="display:flex;gap:6px;flex-wrap:wrap">${e.defines ? "" : statusBadge(e.status)}${e.defines ? "" : armTag(e.arm)}${e.singleSource ? '<span class="badge flag">Single source</span>' : ""}${e.knopman ? "" : '<span class="badge flag">Outside the anchor review</span>'}</div>`) +
       `<div class="dr-body">
     <section class="dr-sec"><div class="step-flow"><button class="nd" data-node="${esc(a.id)}"><small>${KM.SCALES[a.scale]}</small>${esc(a.label)}</button>
-      <span class="ar"><svg viewBox="0 0 28 16" fill="none" stroke="${armColor(e.arm)}" stroke-width="2" stroke-linecap="round" ${e.status === "P" || e.status === "C" ? 'stroke-dasharray="4 3"' : ""}><path d="M2 8h22m-5-5 5 5-5 5"/></svg>${e.sign > 0 ? "+" : "−"}</span>
+      <span class="ar"><svg viewBox="0 0 28 16" fill="none" stroke="${armColor(e.arm)}" stroke-width="2" stroke-linecap="round" ${e.status === "P" || e.status === "C" ? 'stroke-dasharray="4 3"' : ""}><path d="M2 8h22m-5-5 5 5-5 5"/></svg><span class="sg">${e.sign > 0 ? "+" : "−"}</span></span>
       <button class="nd" data-node="${esc(b.id)}"><small>${KM.SCALES[b.scale]}</small>${esc(b.label)}</button></div>
       ${e.note ? `<p class="muted" style="margin:12px 0 0;font-size:13.5px">${esc(e.note)}</p>` : ""}</section>
     ${e.defines ? '<section class="dr-sec"><p class="muted" style="margin:0">This link defines the end of the map. It is not a causal claim, so it has no quotes.</p></section>' : ""}

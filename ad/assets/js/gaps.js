@@ -1,5 +1,6 @@
 import { boot, showLoadError } from "./boot.js";
 import { convergence } from "./model.js";
+import { I } from "./core.js";
 
 boot().then(run).catch(showLoadError);
 
@@ -18,7 +19,7 @@ function run({ model: KM, ui }) {
   // convergence: a hub is reached by an arm when one of the arm's steps ends at the hub or leads on to it
   const rows = convergence(KM).map(({ arm, reached }) => ({ a: arm, reached }));
   document.getElementById("matrix").innerHTML = `<thead><tr><th></th>${hubs.map((h) => `<th scope="col">${esc(h.label)}</th>`).join("")}</tr></thead>
-<tbody>${rows.map(({ a, reached }) => `<tr style="--c:${armColor(a.id)}"><th class="row" scope="row"><span><i class="arm-dot" style="background:var(--c)"></i>${esc(a.name)}</span></th>${hubs.map((h) => (reached.has(h.id) ? `<td class="y" title="${esc(a.name)} reaches ${esc(h.label)}">✓<span class="sr-only"> reaches</span></td>` : `<td class="n" title="No path">–<span class="sr-only"> no path</span></td>`)).join("")}</tr>`).join("")}</tbody>
+<tbody>${rows.map(({ a, reached }) => `<tr style="--c:${armColor(a.id)}"><th class="row" scope="row"><span><i class="arm-dot" style="background:var(--c)"></i>${esc(a.name)}</span></th>${hubs.map((h) => (reached.has(h.id) ? `<td class="y" title="${esc(a.name)} reaches ${esc(h.label)}">${I.check}<span class="sr-only"> reaches</span></td>` : `<td class="n" title="No path">${I.dash}<span class="sr-only"> no path</span></td>`)).join("")}</tr>`).join("")}</tbody>
 <tfoot><tr><th>Arms reaching</th>${hubs.map((h) => `<td>${rows.filter((x) => x.reached.has(h.id)).length} of ${ARMS.length}</td>`).join("")}</tr></tfoot>`;
 
   // how many cause states can reach the step

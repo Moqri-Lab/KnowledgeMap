@@ -1,5 +1,6 @@
 import { select, zoom as d3zoom, zoomIdentity, zoomTransform } from "./vendor/d3-zoom.js";
 import { boot, showLoadError } from "./boot.js";
+import { I } from "./core.js";
 
 boot().then(run).catch(showLoadError);
 
@@ -200,7 +201,7 @@ gN.addEventListener('focusin',ev=>{const g=ev.target.closest('.nd');if(g){hoverI
 gN.addEventListener('focusout',()=>{hoverId=null;paint()});
 gH.addEventListener('pointermove',ev=>{const id=ev.target.dataset.e;if(!id)return;const e=edges.find(x=>x.id===id);
   eEls[id].p.classList.add('focus-edge');
-  showTip(ev,`<strong>${esc(byId[e.from].label)} ${e.sign>0?'→':'⊣'} ${esc(byId[e.to].label)}</strong><div class="r"><span class="arm-dot" style="background:${armColor(e.arm)}"></span>${e.defines?'Defines the end of the map, not a causal claim':esc(armName(e.arm))+' · '+STATUS[e.status].label+' · '+e.ev.length+' quote'+(e.ev.length===1?'':'s')}</div>`)});
+  showTip(ev,`<strong>${esc(byId[e.from].label)} ${e.sign>0?I.to:I.inh} ${esc(byId[e.to].label)}</strong><div class="r"><span class="arm-dot" style="background:${armColor(e.arm)}"></span>${e.defines?'Defines the end of the map, not a causal claim':esc(armName(e.arm))+' · '+STATUS[e.status].label+' · '+e.ev.length+' quote'+(e.ev.length===1?'':'s')}</div>`)});
 gH.addEventListener('pointerout',ev=>{const id=ev.target.dataset.e;if(id&&!(F.trace&&lineage(F.trace).es.has(id)))eEls[id].p.classList.remove('focus-edge');hideTip()});
 gH.addEventListener('click',ev=>{const id=ev.target.dataset.e;if(id){hideTip();open('step',id)}});
 document.addEventListener('km:open',ev=>{if(ev.detail.kind==='node'&&window.innerWidth>900){F.trace=ev.detail.id;paint()}});
@@ -231,7 +232,7 @@ function renderList(){
     const es=edges.filter(e=>!e.defines&&listArm(e)===g.id&&stepVisible(e)).sort((a,b)=>byId[a.from].scale-byId[b.from].scale||byId[a.to].scale-byId[b.to].scale);
     if(!es.length)return '';
     return `<section class="card arm-sec" style="--c:${armColor(g.id)}"><header><span class="sw"></span><div><h2>${esc(g.name)}</h2><p>${esc(g.desc)}</p></div><span class="ct">${es.length} steps</span></header>
-    ${es.map(e=>{const a=byId[e.from],b=byId[e.to];return `<button class="lrow" data-step="${esc(e.id)}"><span class="s"><small>${SCALES[a.scale]}</small>${esc(a.label)}</span><span class="ar">${e.sign>0?'→':'⊣'}</span><span class="s"><small>${SCALES[b.scale]}</small>${esc(b.label)}</span><span class="b">${ui.statusBadge(e.status)}${e.sign<0?' <span class="tag" title="This step decreases the next state">inhibits</span>':''}${e.knopman?'':' <span class="tag" title="Not covered by Knopman et al. 2021">outside review</span>'}</span><span class="n">${e.ev.length} quote${e.ev.length>1?'s':''}</span></button>`}).join('')}</section>`;
+    ${es.map(e=>{const a=byId[e.from],b=byId[e.to];return `<button class="lrow" data-step="${esc(e.id)}"><span class="s"><small>${SCALES[a.scale]}</small>${esc(a.label)}</span><span class="ar">${e.sign>0?I.to:I.inh}</span><span class="s"><small>${SCALES[b.scale]}</small>${esc(b.label)}</span><span class="b">${ui.statusBadge(e.status)}${e.sign<0?' <span class="tag" title="This step decreases the next state">inhibits</span>':''}${e.knopman?'':' <span class="tag" title="Not covered by Knopman et al. 2021">outside review</span>'}</span><span class="n">${e.ev.length} quote${e.ev.length>1?'s':''}</span></button>`}).join('')}</section>`;
   }).join('')||'<div class="empty"><h3>No steps match these filters</h3>Turn an arm or status back on.</div>';
   $('#listview').querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>open('step',b.dataset.step));
 }

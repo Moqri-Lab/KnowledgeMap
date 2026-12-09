@@ -58,6 +58,8 @@
   color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
+/* inline icon that replaces a text arrow: its centre sits on the x-height centre of IBM Plex Sans (0.258em above the baseline) */
+.ic{display:inline-block;width:1em;height:1em;vertical-align:-.242em;flex:none}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--header-h) + 16px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--font);-webkit-font-smoothing:antialiased}
 a{color:var(--accent-ink);text-decoration:underline;text-decoration-color:color-mix(in oklch,currentColor 35%,transparent);text-underline-offset:3px}
@@ -182,8 +184,9 @@ button{font:inherit;color:inherit}
 .step-flow .nd{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-weight:600;font-size:14px;line-height:1.3;background:var(--surface-2);cursor:pointer;text-align:left}
 .step-flow .nd:hover{border-color:var(--ink-2)}
 .step-flow .nd small{display:block;font-weight:500;color:var(--muted);font-size:11.5px;margin-bottom:2px;text-transform:uppercase;letter-spacing:.05em}
-.step-flow .ar{display:grid;justify-items:center;font:600 11px var(--mono);color:var(--muted)}
+.step-flow .ar{position:relative;display:grid;place-items:center;color:var(--muted)}
 .step-flow .ar svg{width:28px;height:16px}
+.step-flow .sg{position:absolute;top:calc(100% + 1px);left:50%;translate:-50% 0;font:600 11px/1 var(--mono)}
 .quote{border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:10px;background:var(--surface)}
 .quote+.quote{margin-top:10px}
 .quote blockquote{margin:0;font:400 17px/1.5 var(--serif);color:var(--ink)}
@@ -207,7 +210,7 @@ button{font:inherit;color:inherit}
   .drawer{top:auto;height:90vh;width:100%;border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;transform:translateY(102%)}
   .drawer::before{content:"";width:40px;height:4px;border-radius:9px;background:var(--line);margin:8px auto 0;flex:none}
   .kv{grid-template-columns:110px minmax(0,1fr)}
-  .step-flow{grid-template-columns:1fr}.step-flow .ar{rotate:90deg;justify-self:center}
+  .step-flow{grid-template-columns:1fr}.step-flow .ar{width:28px;height:28px;justify-self:center}.step-flow .ar svg{rotate:90deg}.step-flow .sg{top:50%;left:calc(100% + 6px);translate:0 -50%}
 }
 
 /* Data tables */

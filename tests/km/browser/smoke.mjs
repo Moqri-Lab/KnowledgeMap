@@ -380,6 +380,18 @@ await b.goto(B + "explore.html", 2000);
 ok("every tab fits in the viewport at 500px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=500)`));
 await b.emulate(1440, 900);
 
+// arrows and lines are drawn as SVG and sit on the centre line, not on a fallback font's baseline
+for (const [w, h, mobile] of [[1440, 900, false], [390, 844, true]]) {
+  await b.emulate(w, h, mobile);
+  await b.goto(B + "index.html#step=ta_e1", 3000);
+  ok(`step drawer arrow is centred between the two state cards at ${w}px`, await b.eval(`(()=>{const f=document.querySelector('.drawer.on .step-flow');const sv=f.querySelector('.ar svg').getBoundingClientRect(),c=[...f.querySelectorAll('.nd')].map(x=>x.getBoundingClientRect()),fr=f.getBoundingClientRect();const cx=sv.left+sv.width/2,cy=sv.top+sv.height/2;return ${mobile}?Math.abs(cx-(fr.left+fr.width/2))<=1&&cy>c[0].bottom&&cy<c[1].top:Math.abs(cy-(c[0].top+c[0].height/2))<=1&&cx>c[0].right&&cx<c[1].left})()`));
+}
+await b.emulate(1440, 900);
+await b.goto(B + "explore.html", 2000);
+ok("Evidence table has no text arrow characters, and an inline arrow sits on the x-height centre", await b.eval(`(()=>{const t=document.querySelector('table, [role=table]')||document.body;if(/[\u2192\u22A3]/.test(t.innerText))return false;const ic=document.querySelector('td svg.ic');if(!ic)return false;const p=ic.parentElement,fs=parseFloat(getComputedStyle(p).fontSize);const m=document.createElement('span');m.style.cssText='display:inline-block;width:0;height:0';p.appendChild(m);const base=m.getBoundingClientRect().bottom;m.remove();const r=ic.getBoundingClientRect();return Math.abs((r.top+r.height/2)-(base-0.258*fs))<=1.2})()`));
+await b.goto(B + "gaps.html", 2000);
+ok("convergence cells use SVG marks centred in their cells", await b.eval(`(()=>{if(/[\u2713]/.test(document.querySelector('#matrix').innerText))return false;const cells=[...document.querySelectorAll('#matrix tbody td')];return cells.length>0&&cells.every(td=>{const sv=td.querySelector('svg');if(!sv)return false;const a=sv.getBoundingClientRect(),c=td.getBoundingClientRect();return Math.abs(a.left+a.width/2-(c.left+c.width/2))<=1&&Math.abs(a.top+a.height/2-(c.top+c.height/2))<=1})})()`));
+
 await b.close();
 for (const [s, n, e] of results) console.log(s, n, e);
 const failed = results.filter((r) => r[0] === "FAIL").length;

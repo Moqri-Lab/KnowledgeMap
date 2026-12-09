@@ -1,4 +1,5 @@
 import { boot, showLoadError } from "./boot.js";
+import { I } from "./core.js";
 
 boot().then(run).catch(showLoadError);
 
@@ -22,7 +23,7 @@ const TABS={
       {k:'step',l:'Causal step',s:e=>byId[e.from].label,r:e=>`<div class="cell-step"><strong>${esc(byId[e.from].label)}</strong><span class="to ${e.sign<0?'neg':''}">${esc(byId[e.to].label)}</span></div>`},
       {k:'arm',l:'Arm',s:e=>e.arm?KM.armById[e.arm].name:'~',r:e=>armTag(e.arm)},
       {k:'status',l:'Status',s:e=>'ESPC'.indexOf(e.status),r:e=>statusBadge(e.status)+(e.knopman?'':' <span class="badge flag">Outside review</span>')},
-      {k:'scale',l:'Scale',s:e=>byId[e.from].scale,r:e=>`<span class="muted" style="white-space:nowrap">${SCALES[byId[e.from].scale]} → ${SCALES[byId[e.to].scale]}</span>`},
+      {k:'scale',l:'Scale',s:e=>byId[e.from].scale,r:e=>`<span class="muted" style="white-space:nowrap">${SCALES[byId[e.from].scale]} ${I.to} ${SCALES[byId[e.to].scale]}</span>`},
       {k:'types',l:'Evidence types',s:e=>e.types.length,r:e=>`<div class="types">${e.types.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>`},
       {k:'quotes',l:'Quotes',num:1,s:e=>e.ev.length,r:e=>`<span class="qbar" title="${e.ev.filter(p=>p.stance==='supports').length} supporting, ${e.ev.filter(p=>p.stance!=='supports').length} contradicting"><i>${e.ev.map(p=>`<b class="${p.stance==='supports'?'':'c'}"></b>`).join('')}</i>${e.ev.length}</span>`},
       {k:'flags',l:'Flags',num:1,s:e=>e.flags.length,r:e=>e.defines?'<span class="muted">n/a</span>':`<span class="flags" title="${esc(e.flags.join('; ')||'No flags')}">${e.flags.length}</span>`},
