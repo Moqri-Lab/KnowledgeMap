@@ -109,7 +109,7 @@ PMID,First author,Year,Journal,Previous study type,Added by check,Full text read
 7977635,Wisniewski T,1994,Am J Pathol,Mechanism tested,,no,0,,,,Supports,,,,
 8089103,LaDu MJ,1994,J Biol Chem,Mechanism tested,,no,0,,,,Supports,,,,
 8040342,Sanan DA,1994,J Clin Invest,Mechanism tested,,no,0,,,,Supports,,,,
-7969426,Ma,1994,Nature,Mechanism tested,,no,0,,,,Supports,,,,
+7969426,Ma,1994,Nature,Mechanism tested,,yes,1,yes,manipulated,Seeding and deposition,Supports,Supports,,same,"Fig. 4: filament counts with Abeta1-42 rank apoE4 > apoE3 > apoE2, all above Abeta alone, and apoE2 blocks apoE4. One experiment shown (four micrographs), three reported as similar; weaker effect noted for Abeta1-40. Read by one reader from the publisher PDF, 9 Dec 2026."
 8367470,Strittmatter WJ,1993,Proc Natl Acad Sci U S A,Mechanism tested,,no,0,,,,Mixed,,,,
 27567858,Boehm-Cagan A,2016,J Alzheimers Dis,ApoE in general,yes,no,0,,,,,,,,
 29216448,Huynh,2017,Neuron,ApoE in general,yes,yes,3,yes,manipulated,Seeding and deposition,,No isoform difference,yes,same,"ApoE-lowering ASO from P0 cut plaque load ~50% in APPE4 (Fig 2C-E) and reduced X-34 plaques and insoluble Abeta40/42 in APPE3 (Fig S2E,G,I); 6wk dosing shifted plaques to larger size in both. Effects were isoform-independent."
