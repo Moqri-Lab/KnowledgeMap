@@ -98,7 +98,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,g:focus-visible{outline
 .tag.warn{color:var(--warn);border-color:var(--warn)}
 .find{color:var(--muted);font-size:14px;margin-top:2px;max-width:70ch}
 label.cb{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
-footer{font-size:13px;color:var(--muted);max-width:72ch}
+footer{font-size:13px;line-height:1.55;color:var(--muted);columns:3 380px;column-gap:36px;margin-top:6px}
+footer>*{break-inside:avoid;margin:0 0 10px}
+footer b,footer dt{color:var(--ink);font-weight:600}
+footer ul{margin:-6px 0 10px;padding-left:18px;display:flex;flex-direction:column;gap:2px}
+footer dl{margin:-6px 0 10px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px}
+footer dd{margin:0}
+@media (max-width:520px){footer dl{grid-template-columns:1fr;gap:0}footer dd{margin-bottom:6px}}
 .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .left{display:flex;flex-direction:column;gap:14px;min-width:0}
 @media (min-width:1180px){
@@ -174,8 +180,29 @@ footer{font-size:13px;color:var(--muted);max-width:72ch}
 </div>
 
 <footer>
-  Both graphs are drawn from the same papers, and each paper counts under one mechanism; pick a mechanism in the map or the chart and the other follows. 114 papers point to no particular mechanism and appear only in the list under All routes. Yearly numbers are small, so single-year swings mean little; the share view uses a 5-year average.
-  Each paper was described by plain facts read from its abstract: whether it is an experiment or an observation in people; the system (test tube, cells, animal, human tissue, living people); what is compared (APOE4 against another isoform, apoE present against absent or more against less, another APOE variant, or nothing); whether the proposed cause was manipulated, measured alongside, or not examined; whether amyloid was measured; and, where a cause was manipulated, whether that changed an amyloid outcome. Study types follow from those facts. Mechanism tested: an experiment comparing APOE4 with another isoform, in which manipulating the proposed cause changed an amyloid outcome. Mechanism proposed: the same comparison with amyloid measured, where the cause was only measured alongside or the manipulation changed something other than amyloid. Indirect: APOE4 compared, but amyloid not measured or no mechanism examined. ApoE in general: an experiment with no APOE4 comparison. Human association: an observation in people. For tested and proposed papers, the result records whether the paper's own finding supports the claim that APOE4 raises amyloid through that mechanism, contradicts it, shows no isoform difference, or is mixed, by majority of three readers. Of the 121 result calls, 95 were made from the paper's full text and 26 from the abstract alone, where no free full text could be obtained; each paper's tag says which. Reading full text moved 20 of 84 comparable calls, mostly from supports to mixed; choosing a result in the filter hides the other study types. A paper is in if its journal averages at least 10 citations per paper over two years (OpenAlex), or its own field- and year-adjusted citation score is 3 or more (NIH Relative Citation Ratio), or at least 3 of the relevant papers cite it and it has apoE in its title or abstract. The timeline lists the 18 studies most often cited by the other relevant papers, with at least one per route and two recent tests; its one-line findings are paraphrases. Facts were recorded by two independent AI readers with a third settling disagreements; 36 papers were also checked against full text at that stage. Results re-read from full text by three AI readers on 9 December 2026, after a check of the reading list that added 11 papers with a result and 3 human association papers. Classified 8 December 2026.
+  <p><b>Reading the page.</b> Both graphs are drawn from the same papers, and each paper counts under one mechanism; pick a mechanism in the map or the chart and the other follows. 114 papers point to no particular mechanism and appear only in the list under All routes. Yearly numbers are small, so single-year swings mean little; the share view uses a 5-year average.</p>
+  <p><b>Facts per paper.</b> Each paper was described by plain facts read from its abstract:</p>
+  <ul>
+    <li>whether it is an experiment or an observation in people;</li>
+    <li>the system (test tube, cells, animal, human tissue, living people);</li>
+    <li>what is compared (APOE4 against another isoform, apoE present against absent or more against less, another APOE variant, or nothing);</li>
+    <li>whether the proposed cause was manipulated, measured alongside, or not examined;</li>
+    <li>whether amyloid was measured;</li>
+    <li>where a cause was manipulated, whether that changed an amyloid outcome.</li>
+  </ul>
+  <p><b>Study types</b> follow from those facts.</p>
+  <dl>
+    <dt>Mechanism tested</dt><dd>An experiment comparing APOE4 with another isoform, in which manipulating the proposed cause changed an amyloid outcome.</dd>
+    <dt>Mechanism proposed</dt><dd>The same comparison with amyloid measured, where the cause was only measured alongside or the manipulation changed something other than amyloid.</dd>
+    <dt>Indirect</dt><dd>APOE4 compared, but amyloid not measured or no mechanism examined.</dd>
+    <dt>ApoE in general</dt><dd>An experiment with no APOE4 comparison.</dd>
+    <dt>Human association</dt><dd>An observation in people.</dd>
+  </dl>
+  <p><b>Results.</b> For tested and proposed papers, the result records whether the paper's own finding supports the claim that APOE4 raises amyloid through that mechanism, contradicts it, shows no isoform difference, or is mixed, by majority of three readers. Choosing a result in the filter hides the other study types.</p>
+  <p><b>Full text or abstract.</b> Of the 121 result calls, 95 were made from the paper's full text and 26 from the abstract alone, where no free full text could be obtained; each paper's tag says which. Reading full text moved 20 of 84 comparable calls, mostly from supports to mixed.</p>
+  <p><b>Which papers are in.</b> A paper is in if its journal averages at least 10 citations per paper over two years (OpenAlex), or its own field- and year-adjusted citation score is 3 or more (NIH Relative Citation Ratio), or at least 3 of the relevant papers cite it and it has apoE in its title or abstract.</p>
+  <p><b>Timeline.</b> The timeline lists the 18 studies most often cited by the other relevant papers, with at least one per route and two recent tests; its one-line findings are paraphrases.</p>
+  <p><b>Who read them.</b> Facts were recorded by two independent AI readers with a third settling disagreements; 36 papers were also checked against full text at that stage. Results were re-read from full text by three AI readers on 9 December 2026, after a check of the reading list that added 11 papers with a result and 3 human association papers. Classified 8 December 2026.</p>
 </footer>
 </main>
 
