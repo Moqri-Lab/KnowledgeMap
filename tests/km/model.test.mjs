@@ -228,3 +228,17 @@ test("the designs the open pull requests use are mapped to an evidence type", ()
   bad.evidence[0].design = "cell_biochemical";
   assert.equal(buildModel(bad).quotes[0].type, "Pharmacology or biochemistry");
 });
+
+test("each arm reports its steps, papers and steps from the review, as the review page does", () => {
+  const live = { amyloid: [12, 23, 12], apoe: [32, 62, 14], clearance_vascular: [22, 23, 12], endolysosome: [26, 21, 16], metabolic_infection: [23, 19, 7], microglia: [29, 22, 23], synapse: [18, 28, 10], tau: [21, 28, 20] };
+  for (const a of M.ARMS) {
+    assert.deepEqual([a.steps, a.papers, a.fromReview], live[a.key], a.key);
+    assert.equal(a.summary, kg.arms.find((x) => x.key === a.key).summary);
+  }
+});
+
+test("the build facts the About page prints come from the data", () => {
+  assert.equal(M.meta.disease.codes.MONDO, "MONDO:0004975");
+  assert.equal(M.meta.anchor.pmid, "33986301");
+  assert.equal(M.meta.built, kg.built);
+});

@@ -82,3 +82,9 @@ test("the stylesheet has no selector left without a rule", () => {
   for (const ch of css) { if (ch === "{") depth++; if (ch === "}") depth--; assert.ok(depth >= 0); }
   assert.equal(depth, 0);
 });
+
+test("no trailing // comment in map.js swallows code that follows it on the same line", () => {
+  const src = readFileSync(new URL("../../ad/assets/js/map.js", import.meta.url), "utf8");
+  assert.ok(!/\/\/[^\n]*(addEventListener|setTimeout)\(/.test(src.replace(/https?:\/\/[^\s'"`]+/g, "")), "a // comment hides a call");
+  assert.ok(/addEventListener\('load',tryFit\)/.test(src));
+});

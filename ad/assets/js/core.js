@@ -27,6 +27,10 @@ export const I = {
 const KIND_LABEL = { g: "Genetic cause", n: "Non-genetic cause", p: "Modifier variant (protective)", s: "Biological state" };
 const NAV = [["map", "index.html", "Map"], ["explore", "explore.html", "Evidence"], ["gaps", "gaps.html", "Gaps"], ["about", "about.html", "About"]];
 
+let scrollLocks = 0; // overlays share one lock, so closing one does not release the page under another
+export function lockScroll() { if (scrollLocks++ === 0) document.body.style.overflow = "hidden"; }
+export function unlockScroll() { if (scrollLocks > 0 && --scrollLocks === 0) document.body.style.overflow = ""; }
+
 export function readTheme(storage = localStorage) {
   try { return storage.getItem(THEME_KEY); } catch { return null; }
 }
@@ -77,6 +81,7 @@ export function createUI(KM) {
       if (dMenu.classList.contains("open")) { setMenu(false); dBtn.focus(); }
     });
     h.addEventListener("focusout", (e) => { if (nv.classList.contains("open") && !nv.contains(e.relatedTarget) && e.relatedTarget !== mb) setNav(false); });
+    document.addEventListener("km-close-menus", () => { setMenu(false); setNav(false); });
     const tb = h.querySelector("[data-theme-toggle]");
     const sync = () => tb.setAttribute("aria-label", root.dataset.theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
     sync();
@@ -124,7 +129,7 @@ export function createUI(KM) {
     if (push) stack.push([kind, id]);
     drawer.innerHTML = kind === "node" ? nodeHTML(subject) : kind === "quote" ? quoteDrawerHTML(subject) : stepHTML(subject);
     drawer.inert = false; drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden", "false");
-    document.body.style.overflow = "hidden";
+    lockScroll();
     drawer.querySelector(".dr-body").scrollTop = 0;
     drawer.querySelector("[data-close]").onclick = close;
     const b = drawer.querySelector("[data-back]");
@@ -141,7 +146,7 @@ export function createUI(KM) {
   function close() {
     if (!drawer || !drawer.classList.contains("on")) return;
     drawer.classList.remove("on"); scrim.classList.remove("on"); drawer.setAttribute("aria-hidden", "true"); drawer.inert = true;
-    document.body.style.overflow = "";
+    unlockScroll();
     lastFocus?.focus?.();
     document.dispatchEvent(new Event("km:close"));
   }

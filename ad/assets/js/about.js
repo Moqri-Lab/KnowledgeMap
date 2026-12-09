@@ -4,6 +4,8 @@ boot().then(run).catch(showLoadError);
 
 function run({ model: KM }) {
   const s = KM.stats;
+  const m = KM.meta, c = m.disease.codes;
+  document.getElementById("build-meta").textContent = `Built ${m.built}. Anchor review: ${m.anchor.cite} (PMID ${m.anchor.pmid}). Disease codes: ${c.MONDO}, ICD10 ${c.ICD10}, OMIM ${c.OMIM}, Orphanet ${c.Orphanet}.`;
   document.querySelectorAll("[data-stat]").forEach((el) => { el.textContent = String(s[el.dataset.stat]); });
   const links = [...document.querySelectorAll(".toc a")], toc = document.querySelector(".toc");
   const set = (id) => links.forEach((a) => {

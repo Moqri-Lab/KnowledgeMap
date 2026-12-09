@@ -95,7 +95,7 @@ export function buildModel(kg) {
   const arms = kg.arms.map((a) => {
     const id = ARM_IDS[a.key];
     if (!id) throw new Error(`arm "${a.key}" has no short id`);
-    return { id, key: a.key, name: a.label, desc: ARM_BLURBS[id] };
+    return { id, key: a.key, name: a.label, desc: ARM_BLURBS[id], summary: a.summary };
   });
   const armById = Object.assign(Object.create(null), Object.fromEntries(arms.map((a) => [a.id, a])));
   const armIdOf = (key) => {
@@ -147,6 +147,13 @@ export function buildModel(kg) {
     n.effectCount = n.out.filter((e) => !e.defines).length;
   });
 
+  for (const a of arms) { // what the review page shows under each arm: steps, papers and how many steps come from the anchor review
+    const own = edges.filter((e) => !e.defines && e.armIds.includes(a.id));
+    a.steps = own.length;
+    a.papers = new Set(own.flatMap((e) => e.ev.map((p) => p.pmid))).size;
+    a.fromReview = own.filter((e) => e.knopman).length;
+  }
+
   const therapies = kg.interventions.map((t) => {
     const target = byId[t.acts_on];
     if (!target) throw new Error(`therapy ${t.id}: unknown state ${t.acts_on}`);
@@ -174,6 +181,7 @@ export function buildModel(kg) {
       singleSource: edges.filter((e) => e.singleSource).length,
     },
     version: `built ${kg.built}`, schema: kg.schema_version,
+    meta: { built: kg.built, anchor: kg.anchor_review, disease: kg.disease },
   };
 }
 

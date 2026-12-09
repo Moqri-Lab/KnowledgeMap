@@ -1,6 +1,6 @@
 import { select, zoom as d3zoom, zoomIdentity, zoomTransform } from "./vendor/d3-zoom.js";
 import { boot, showLoadError } from "./boot.js";
-import { I } from "./core.js";
+import { I, lockScroll, unlockScroll } from "./core.js";
 
 boot().then(run).catch(showLoadError);
 
@@ -41,13 +41,43 @@ $('#types').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=b.dat
 $('#types-all').onclick=()=>{F.types.clear();syncTypes();apply()};
 $('#opt-rx').onchange=e=>{F.rx=e.target.checked;apply()};
 $('#opt-out').onchange=e=>{F.outside=e.target.checked;apply()};
-const narrow=matchMedia('(max-width:900px)');
-const syncSide=()=>{const open=$('#side').classList.contains('open');$('#side').inert=narrow.matches&&!open;['#stage','[data-km-header]','.mobile-intro','.skip'].forEach(s=>{const el=document.querySelector(s);if(el)el.inert=narrow.matches&&open})};
-$('#side-close').onclick=()=>{$('#side').classList.remove('open');$('#filters-btn').setAttribute('aria-expanded','false');syncSide();$('#filters-btn').focus()};
-narrow.addEventListener('change',syncSide);syncSide();
-$('#filters-btn').onclick=()=>{const o=$('#side').classList.toggle('open');$('#filters-btn').setAttribute('aria-expanded',o);syncSide();if(o&&narrow.matches)$('#side-close').focus()};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#side').classList.contains('open')&&!document.querySelector('.drawer.on')){$('#side').classList.remove('open');$('#filters-btn').setAttribute('aria-expanded','false');syncSide();$('#filters-btn').focus()}});
-document.addEventListener('click',e=>{const s=$('#side');if(s.classList.contains('open')&&!s.contains(e.target)&&!$('#filters-btn').contains(e.target)){s.classList.remove('open');$('#filters-btn').setAttribute('aria-expanded','false');syncSide()}});
+/* ---------- Filters panel: docked column, left side sheet or bottom sheet (the media query is mirrored in index.html) ---------- */
+const DOCK=matchMedia('(min-width:901px) and (min-height:501px)');
+const side=$('#side'),fbtn=$('#filters-btn'),sscrim=$('#side-scrim'),mapapp=document.querySelector('.mapapp');
+const readPref=()=>{try{return localStorage.getItem('km-filters')!=='closed'}catch{return true}};
+const writePref=o=>{try{localStorage.setItem('km-filters',o?'open':'closed')}catch{/* private mode: the choice is just not remembered */}};
+let sideOpen=false,sideLocked=false;
+function paintSide(){
+  const dock=DOCK.matches,modal=!dock&&sideOpen;
+  mapapp.classList.toggle('is-collapsed',dock&&!sideOpen);
+  side.classList.toggle('open',modal);
+  side.inert=!sideOpen;
+  if(dock)['role','aria-modal','aria-labelledby'].forEach(a=>side.removeAttribute(a));
+  else{side.setAttribute('role','dialog');side.setAttribute('aria-modal','true');side.setAttribute('aria-labelledby','side-title')}
+  sscrim.classList.toggle('on',modal);
+  ['#stage','[data-km-header]','.skip'].forEach(q=>{const el=document.querySelector(q);if(el)el.inert=modal});
+  fbtn.setAttribute('aria-expanded',String(sideOpen));
+  $('#side-close').setAttribute('aria-label',dock?'Collapse filters':'Close filters');
+  if(modal!==sideLocked){sideLocked=modal;modal?lockScroll():unlockScroll()}
+}
+// the saved choice (open or collapsed) belongs to the docked layout only; sheets always start closed and never write it
+function setSide(open,{user=false,focus=false}={}){
+  sideOpen=open;if(open&&!DOCK.matches)document.dispatchEvent(new Event('km-close-menus'));paintSide();
+  if(user&&DOCK.matches)writePref(open);
+  if(focus)(open?(DOCK.matches?fbtn:$('#side-title')):fbtn).focus();
+}
+DOCK.addEventListener('change',()=>{const had=side.contains(document.activeElement);sideOpen=DOCK.matches?readPref():false;paintSide();if(had&&!(sideOpen&&DOCK.matches))fbtn.focus()});
+sideOpen=DOCK.matches?readPref():false;paintSide();
+fbtn.onclick=()=>setSide(!sideOpen,{user:true,focus:true});
+$('#side-close').onclick=()=>setSide(false,{user:true,focus:true});
+$('#side-done').onclick=()=>setSide(false,{focus:true});
+sscrim.onclick=()=>setSide(false,{focus:true});
+$('#side-reset').onclick=()=>{if(activeFilters())resetFilters()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&sideOpen&&!DOCK.matches&&!document.querySelector('.drawer.on'))setSide(false,{focus:true})});
+const activeFilters=()=>[F.arms.size<ARMS.length,F.status.size<Object.keys(STATUS).length,F.types.size>0,!F.outside].filter(Boolean).length; // the therapies switch only changes what is drawn, so it is not counted
+function syncBadge(){const n=activeFilters(),b=$('#filters-n');b.hidden=!n;b.textContent=n;fbtn.setAttribute('aria-label',n?`Filters, ${n} active`:'Filters');$('#side-reset').setAttribute('aria-disabled',String(!n))}
+let sideCountTimer;const sideCount=t=>{clearTimeout(sideCountTimer);const c=$('#side-count');if(!c.textContent){c.textContent=t;return}sideCountTimer=setTimeout(()=>setIfChanged(c,'textContent',t),300)};
+syncBadge();
 
 /* ---------- Layout ---------- */
 const COLW=262,NW=196,GAP=14,TOP=78;
@@ -74,7 +104,7 @@ const W=SCALES.length*COLW+20,H=maxH+TOP+40;
 /* ---------- Draw ---------- */
 const svg=$('#svg'),root=el('g',{},svg);
 const defs=el('defs',{},svg);
-['core',...ARMS.map(a=>a.id)].forEach(a=>{const m=el('marker',{id:'ah-'+a,viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);el('path',{d:'M0,1 L9,5 L0,9 z',style:`fill:var(--a-${a})`},m)});
+['core',...ARMS.map(a=>a.id)].forEach(a=>{const m=el('marker',{id:'ah-'+a,viewBox:'0 0 10 10',refX:8.3,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);el('path',{d:'M0,1 L9,5 L0,9 z',style:`fill:var(--a-${a})`},m)});
 const bg=el('g',{},root);
 SCALES.forEach((s,i)=>{
   if(i%2===0)el('rect',{class:'col-band',x:i*COLW+12,y:10,width:COLW-6,height:H-20,rx:14},bg);
@@ -104,8 +134,9 @@ edges.forEach(e=>{
 });
 cols.flat().forEach(n=>{
   const g=el('g',{class:`nd${n.hub?' hub':''}${n.kind==='n'?' ng':''}${n.kind==='p'?' pr':''}`,transform:`translate(${n.x},${n.y})`,tabindex:0,role:'button','aria-label':`${n.label}${n.knopman?'':' (outside the anchor review)'}, ${SCALES[n.scale]}${n.hub?', hub':''}. ${n.causeCount} causes, ${n.effectCount} effects.`,'data-n':n.id,style:`--c:${armColor(n.arm)}`},gN);
+  el('rect',{class:'bg',width:NW,height:n.h,rx:9},g);
+  if(!n.hub){el('rect',{width:NW,height:n.h,rx:9},el('clipPath',{id:'nb-'+n.id},defs));el('rect',{class:'bar',x:0,y:0,width:4,height:n.h,'clip-path':`url(#nb-${n.id})`},g)} // the stripe follows the rounded corners, and the outline is drawn over it
   el('rect',{class:'box',width:NW,height:n.h,rx:9},g);
-  if(!n.hub)el('rect',{class:'bar',x:0,y:0,width:4,height:n.h,rx:2},g);
   let y=17;
   if(n.kind!=='s'){const k=el('text',{class:'kind',x:13,y:y},g);k.textContent=n.kind==='g'?'Genetic':n.kind==='n'?'Non-genetic':'Protective variant';y+=16}
   n.lines.forEach((l,i)=>{const t=el('text',{x:13,y:y+i*16},g);t.textContent=l});
@@ -144,7 +175,9 @@ $('#z-in').onclick=()=>sel.transition().duration(ms(200)).call(zoom.scaleBy,1.3)
 $('#z-out').onclick=()=>sel.transition().duration(ms(200)).call(zoom.scaleBy,1/1.3);
 $('#z-fit').onclick=()=>fit(350);
 let fitted=false;const tryFit=()=>{if(fitted||F.view!=='map')return;const r=svg.getBoundingClientRect();if(r.width>40&&r.height>40){fit(0,false);fitted=true}};
-new ResizeObserver(tryFit).observe(svg);addEventListener('load',tryFit);setTimeout(tryFit,300);
+let lastW=0;new ResizeObserver(()=>{const w=svg.getBoundingClientRect().width;if(fitted&&lastW&&w&&Math.abs(w-lastW)>1)sel.call(zoom.translateBy,(w-lastW)/2/zoomTransform(svg).k,0);if(w)lastW=w;tryFit()}).observe(svg);
+// collapsing the panel widens the map, so it is shifted by half the change to keep what the reader was looking at in the middle
+addEventListener('load',tryFit);setTimeout(tryFit,300);
 
 /* ---------- Highlight ---------- */
 function lineage(id){
@@ -177,12 +210,12 @@ function paint(){
     g.setAttribute('tabindex',v?0:-1);
     v?g.removeAttribute('aria-hidden'):g.setAttribute('aria-hidden','true');
   });
-  setIfChanged($('#vis-count'),'textContent',`${vis} of ${nodes.length} states · ${edges.filter(e=>!e.defines&&!eEls[e.id].p.classList.contains('hide')).length} steps`);
+  const vc=`${vis} of ${nodes.length} states · ${edges.filter(e=>!e.defines&&!eEls[e.id].p.classList.contains('hide')).length} steps`;setIfChanged($('#vis-count'),'textContent',vc);sideCount(vc);
   if(F.trace){const t=lineage(F.trace);setIfChanged($('#trace-text'),'innerHTML',`Tracing <strong>${esc(byId[F.trace].label)}</strong> · ${t.up} upstream, ${t.down} downstream`);$('#trace-bar').classList.add('on')}
   else $('#trace-bar').classList.remove('on');
 }
 const stepVisible=e=>edgeVisible(e)&&nodeVisible(byId[e.from])&&nodeVisible(byId[e.to]);
-function apply(){paint();renderList()}
+function apply(){paint();renderList();syncBadge()}
 function setTrace(id,center){if(!id)$('#trace-text').dataset.last='';F.trace=id;paint();if(id&&center)focusNode(byId[id]);history.replaceState(null,'',id?'#trace='+encodeURIComponent(id):location.pathname+location.search)}
 $('#trace-clear').onclick=()=>setTrace(null);
 $('#trace-open').onclick=()=>F.trace&&open('node',F.trace);
@@ -220,21 +253,22 @@ function renderSugg(){
 function choose(i){const n=res[i];if(!n)return;q.value='';sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');setView('map');if(!nodeVisible(n))resetFilters();setTrace(n.id,true);q.blur()}
 function resetFilters(){F.arms=new Set(ARMS.map(a=>a.id));F.status=new Set(Object.keys(STATUS));F.types.clear();F.outside=true;$('#opt-out').checked=true;syncArms();syncTypes();$('#status').querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed','true'));apply()}
 q.addEventListener('input',()=>{si=-1;renderSugg()});
-q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){si=Math.min(res.length-1,si+1);renderSugg();e.preventDefault()}if(e.key==='ArrowUp'){si=Math.max(0,si-1);renderSugg();e.preventDefault()}if(e.key==='Enter'){choose(si<0?0:si)}if(e.key==='Escape'){q.value='';renderSugg()}});
+q.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){si=Math.min(res.length-1,si+1);renderSugg();e.preventDefault()}if(e.key==='ArrowUp'){si=Math.max(0,si-1);renderSugg();e.preventDefault()}if(e.key==='Enter'){choose(si<0?0:si)}if(e.key==='Escape'){q.value='';renderSugg();e.stopPropagation()}});
 q.addEventListener('blur',()=>setTimeout(()=>{sugg.classList.remove('on');q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant')},120));
-document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!document.querySelector('.drawer.on')&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||document.querySelector('.drawer.on')||/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==='/'){e.preventDefault();q.focus()}});
 
 /* ---------- List view ---------- */
 const listArm=e=>e.armIds.find(a=>F.arms.has(a))||e.armIds[0]||null; // a step shared by two arms is listed under the first one that is switched on
 function renderList(){
-  const groups=[...ARMS.map(a=>({id:a.id,name:a.name,desc:a.desc})),{id:null,name:'Shared hub steps',desc:'Convergent steps from hubs to dementia'}];
+  const groups=[...ARMS.map(a=>({id:a.id,name:a.name,desc:a.desc,arm:a})),{id:null,name:'Shared hub steps',desc:'Convergent steps from hubs to dementia'}];
   $('#listview').innerHTML=groups.map(g=>{
     const es=edges.filter(e=>!e.defines&&listArm(e)===g.id&&stepVisible(e)).sort((a,b)=>byId[a.from].scale-byId[b.from].scale||byId[a.to].scale-byId[b.to].scale);
     if(!es.length)return '';
-    return `<section class="card arm-sec" style="--c:${armColor(g.id)}"><header><span class="sw"></span><div><h2>${esc(g.name)}</h2><p>${esc(g.desc)}</p></div><span class="ct">${es.length} steps</span></header>
+    return `<section class="card arm-sec" style="--c:${armColor(g.id)}"><header><span class="sw"></span><div><h2>${esc(g.name)}</h2>${g.arm?`<p class="meta">${g.arm.steps} steps, ${g.arm.papers} papers, ${g.arm.fromReview} of ${g.arm.steps} steps from the review</p><p class="sum">${esc(g.arm.summary)}</p><button class="btn sm" type="button" data-only-arm="${g.id}">Show only this arm on the map</button>`:`<p>${esc(g.desc)}</p>`}</div><span class="ct">${es.length} steps</span></header>
     ${es.map(e=>{const a=byId[e.from],b=byId[e.to];return `<button class="lrow" data-step="${esc(e.id)}"><span class="s"><small>${SCALES[a.scale]}</small>${esc(a.label)}</span><span class="ar">${e.sign>0?I.to:I.inh}</span><span class="s"><small>${SCALES[b.scale]}</small>${esc(b.label)}</span><span class="b">${ui.statusBadge(e.status)}${e.sign<0?' <span class="tag" title="This step decreases the next state">inhibits</span>':''}${e.knopman?'':' <span class="tag" title="Not covered by Knopman et al. 2021">outside review</span>'}</span><span class="n">${e.ev.length} quote${e.ev.length>1?'s':''}</span></button>`}).join('')}</section>`;
   }).join('')||'<div class="empty"><h3>No steps match these filters</h3>Turn an arm or status back on.</div>';
   $('#listview').querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>open('step',b.dataset.step));
+  $('#listview').querySelectorAll('[data-only-arm]').forEach(b=>b.onclick=()=>{F.arms=new Set([b.dataset.onlyArm]);syncArms();setView('map');apply();$('#v-map').focus()});
 }
 function setView(v){F.view=v;saveView(v);$('#stage').classList.toggle('is-list',v==='list');document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));if(v==='map')requestAnimationFrame(()=>typeof tryFit==='function'&&tryFit())}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));

@@ -392,6 +392,76 @@ ok("Evidence table has no text arrow characters, and an inline arrow sits on the
 await b.goto(B + "gaps.html", 2000);
 ok("convergence cells use SVG marks centred in their cells", await b.eval(`(()=>{if(/[\u2713]/.test(document.querySelector('#matrix').innerText))return false;const cells=[...document.querySelectorAll('#matrix tbody td')];return cells.length>0&&cells.every(td=>{const sv=td.querySelector('svg');if(!sv)return false;const a=sv.getBoundingClientRect(),c=td.getBoundingClientRect();return Math.abs(a.left+a.width/2-(c.left+c.width/2))<=1&&Math.abs(a.top+a.height/2-(c.top+c.height/2))<=1})})()`));
 
+// the tooltip arrow stays icon sized (a rule meant for the map svg once stretched it to fill the tooltip)
+await b.emulate(1440, 900);
+await b.goto(B + "index.html", 2500);
+ok("hovering a wire shows a small arrow in the tooltip", await b.eval(`(()=>{const h=document.querySelector('[data-e]');const r=h.getBoundingClientRect();h.dispatchEvent(new PointerEvent('pointermove',{bubbles:true,pointerType:'mouse',clientX:r.left+r.width/2,clientY:r.top+r.height/2}));const sv=document.querySelector('#tip svg');if(!sv)return false;const a=sv.getBoundingClientRect();return a.width<=24&&a.height<=24})()`));
+
+// filters panel: docked column, left side sheet, bottom sheet
+const side = () => b.eval(`(()=>{const s=document.querySelector('#side'),f=document.querySelector('#filters-btn'),r=s.getBoundingClientRect();return JSON.stringify({inert:s.inert,role:s.getAttribute('role'),modal:s.getAttribute('aria-modal'),expanded:f.getAttribute('aria-expanded'),focus:document.activeElement.id,stageInert:document.querySelector('#stage').inert,headerInert:document.querySelector('[data-km-header]').inert,overflow:document.body.style.overflow,left:r.left,bottom:r.bottom,w:innerWidth,h:innerHeight,svgW:document.querySelector('#svg').getBoundingClientRect().width,badge:document.querySelector('#filters-n').hidden?'':document.querySelector('#filters-n').textContent,name:f.getAttribute('aria-label'),pref:(()=>{try{return localStorage.getItem('km-filters')}catch{return null}})(),h1:document.querySelectorAll('h1').length,reset:document.querySelector('#side-reset').getAttribute('aria-disabled')==='true',count:document.querySelector('#side-count').textContent})})()`).then(JSON.parse);
+const clearPref = () => b.eval(`try{localStorage.removeItem('km-filters')}catch{}`);
+// docked: collapse, the map keeps its centre, focus lands on the toggle, the choice is remembered
+await b.emulate(1440, 900); await b.goto(B + "index.html", 600); await clearPref(); await b.goto(B + "index.html", 3000);
+let d0 = await side();
+const mid = () => b.eval(`(()=>{const n=document.querySelector('.nd[data-n="h_tau"]').getBoundingClientRect(),v=document.querySelector('#svg').getBoundingClientRect();return n.left+n.width/2-(v.left+v.width/2)})()`);
+const m0 = await mid();
+await b.eval(`document.querySelector('#side-close').click()`); await sleep(500);
+const d1 = await side(), m1 = await mid();
+ok("docked: the chevron collapses the panel, the map gets the width and keeps its centre, focus moves to Filters", d0.expanded === "true" && !d0.inert && d0.role === null && d1.expanded === "false" && d1.inert && d1.svgW > d0.svgW + 200 && Math.abs(m1 - m0) < 3 && d1.focus === "filters-btn" && d1.h1 === 1 && d1.pref === "closed", JSON.stringify({ m0, m1, d1 }));
+await b.goto(B + "index.html", 3000);
+ok("docked: a collapsed panel stays collapsed after a reload", (await side()).expanded === "false");
+// tablet: closed by default whatever the saved choice, opens as a dialog, Escape returns focus, nothing is saved
+await b.emulate(768, 1024, true); await b.goto(B + "index.html", 3000);
+let t0 = await side();
+await b.eval(`document.querySelector('#filters-btn').click()`); await sleep(500);
+let t1 = await side();
+ok("tablet: starts closed, opens as a modal dialog, locks the page and focuses the title", t0.expanded === "false" && t0.inert && t1.role === "dialog" && t1.modal === "true" && !t1.inert && t1.focus === "side-title" && t1.stageInert && t1.headerInert && t1.overflow === "hidden" && t1.left === 0);
+await b.key(...ESC); await sleep(400);
+let t2 = await side();
+ok("tablet: Escape closes the sheet, releases the page and returns focus to Filters; the saved choice is untouched", t2.expanded === "false" && t2.inert && !t2.stageInert && t2.overflow === "" && t2.focus === "filters-btn" && t2.pref === "closed");
+// resizing across the breakpoint while a sheet is open
+await b.eval(`document.querySelector('#filters-btn').click()`); await sleep(400);
+await b.emulate(1440, 900); await sleep(500);
+let r1 = await side();
+ok("resizing to a wide window turns the open sheet into the docked panel and frees the page", r1.role === null && !r1.stageInert && !r1.headerInert && r1.overflow === "" && r1.left === 0);
+// phone: bottom sheet with a count, a badge and a working Reset
+await b.emulate(390, 844, true); await b.goto(B + "index.html", 3000);
+await b.eval(`document.querySelector('#filters-btn').click()`); await sleep(500);
+let p1 = await side();
+await b.eval(`document.querySelector('#arms input').click()`); await sleep(700);
+let p2 = await side();
+ok("phone: the panel is a bottom sheet with a count and a disabled Reset until a filter changes", p1.role === "dialog" && Math.abs(p1.bottom - p1.h) < 2 && /^\d+ of \d+ states/.test(p1.count) && p1.reset);
+ok("phone: one changed filter shows a badge of 1 with an accessible name, enables Reset and updates the count", p2.badge === "1" && p2.name === "Filters, 1 active" && !p2.reset && p2.count !== p1.count);
+await b.eval(`document.querySelector('#side-reset').click()`); await sleep(700);
+let p3 = await side();
+ok("phone: Reset restores every filter and clears the badge", p3.badge === "" && p3.reset && p3.name === "Filters" && p3.count === p1.count);
+await b.eval(`document.querySelector('#side-done').click()`); await sleep(500);
+ok("phone: Done closes the sheet and returns focus to Filters", (await side()).focus === "filters-btn");
+await b.emulate(1440, 900); await clearPref();
+
+// review round 10: focus is never dropped, menus close behind a sheet, the About line is right
+await b.emulate(768, 1024, true); await b.goto(B + "index.html", 3000);
+await b.eval(`document.querySelector('.disease>button').click()`); await sleep(200);
+await b.eval(`document.querySelector('#filters-btn').click()`); await sleep(500);
+ok("opening a sheet closes the disease menu and stacks the sheet over the dimmed header", await b.eval(`!document.querySelector('.disease .menu.open')&&+getComputedStyle(document.querySelector('#side')).zIndex>+getComputedStyle(document.querySelector('#side-scrim')).zIndex&&+getComputedStyle(document.querySelector('#side-scrim')).zIndex>+getComputedStyle(document.querySelector('[data-km-header]')).zIndex`));
+await b.eval(`document.querySelector('#status [data-s]').click()`); await sleep(500);
+await b.eval(`const r=document.querySelector('#side-reset');r.focus();r.click()`); await sleep(500);
+ok("Reset keeps keyboard focus inside the sheet", await b.eval(`document.activeElement.id==='side-reset'`));
+await b.emulate(1440, 900); await b.goto(B + "index.html", 3000);
+await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(500);
+await b.eval(`const o=document.querySelector('[data-only-arm]');o.focus();o.click()`); await sleep(600);
+ok("Show only this arm on the map moves focus to the Map button", await b.eval(`document.activeElement.id==='v-map'`));
+await b.goto(B + "index.html", 3000); await clearPref();
+await b.eval(`document.querySelector('#arms-all').focus()`);
+await b.emulate(768, 1024, true); await sleep(600);
+ok("docked to sheet while focus is inside the panel moves focus to Filters", await b.eval(`document.activeElement.id==='filters-btn'`));
+await b.emulate(1440, 900); await b.goto(B + "about.html", 2000);
+ok("About prints the disease codes once, without a doubled prefix", await b.eval(`/Disease codes: MONDO:0004975, ICD10 G30/.test(document.querySelector('#build-meta').textContent)&&!/MONDO MONDO/.test(document.body.innerText)`));
+await b.emulate(390, 844, true); await b.goto(B + "index.html", 3000);
+await b.eval(`document.querySelector('#filters-btn').click()`); await sleep(500);
+ok("the sheet's count is filled the first time it opens", await b.eval(`/^\\d+ of \\d+ states/.test(document.querySelector('#side-count').textContent)`));
+await b.emulate(1440, 900); await clearPref();
+
 await b.close();
 for (const [s, n, e] of results) console.log(s, n, e);
 const failed = results.filter((r) => r[0] === "FAIL").length;
