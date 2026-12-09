@@ -193,12 +193,6 @@ def main():
           'anchor_review': {'pmid': '33986301', 'pmcid': 'PMC8574196', 'cite': 'Knopman DS, Amieva H, Petersen RC, Chetelat G, Holtzman DM, et al. Alzheimer disease. Nat Rev Dis Primers 2021;7:33'},
           'arms': arms, 'nodes': list(nodes.values()), 'edges': edges, 'interventions': tx, 'evidence': evidence}
     (D / 'kg.json').write_text(json.dumps(kg, indent=1, ensure_ascii=False))
-    # embed the data in the viewer so it works as a single file (published page, file://, GitHub download)
-    page = (D / 'index.html').read_text()
-    blob = json.dumps(kg, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    page = re.sub(r'<script id="kgdata" type="application/json">.*?</script>',
-                  lambda m: '<script id="kgdata" type="application/json">' + blob + '</script>', page, count=1, flags=re.S)
-    (D / 'index.html').write_text(page)
     lines = ['# Quote check', '', f"Built {kg['built']}. Every evidence quote was matched (case and whitespace insensitive, HTML stripped) "
              'against the Europe PMC title and abstract of its PMID.', '',
              f"- evidence items checked: {len(evidence)}", f"- verified: {sum(v['quote_check'] == 'ok' for v in evidence)}",

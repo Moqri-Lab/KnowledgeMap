@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fty/jDALhrHW8MCwfgtfCpv5DVtDtEfHX+cpOv3WqLs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>About · Alzheimer disease · KnowledgeMap</title>
+<meta name="description" content="How the Alzheimer disease mechanism map is built, how to read it, and how to cite or correct it.">
+<script>(function(){var t=null;try{t=localStorage.getItem('km-theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})();</script>
+<link rel="stylesheet" href="assets/km.css">
+<style>
+.doc{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(24px,5vw,72px);padding-top:8px}
+.toc{position:sticky;top:calc(var(--header-h) + 24px);align-self:start}
+.toc h2{font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.toc a{display:block;padding:6px 0 6px 14px;margin-left:-1px;border-left:2px solid transparent;color:var(--ink-2);text-decoration:none;font-size:14px}
+.toc a:hover{color:var(--ink)}
+.toc a.on{color:var(--ink);font-weight:600;border-left-color:var(--accent)}
+article{max-width:800px;min-width:0}
+article>section{padding:8px 0 40px;margin-bottom:32px;border-bottom:1px solid var(--line-2)}
+article>section:last-child{border-bottom:0}
+article h2{font:500 clamp(24px,2.3vw,30px)/1.15 var(--serif);letter-spacing:-.01em;margin-bottom:16px}
+article h3{font-size:16px;font-weight:600;margin:0 0 6px}
+article p,article li{font-size:16px;line-height:1.7;color:var(--ink-2)}
+article strong{color:var(--ink)}
+article ul{padding-left:20px}
+.by{font-size:14px;color:var(--muted);margin-bottom:18px}
+.lede{font:400 clamp(19px,1.6vw,22px)/1.55 var(--serif)!important;color:var(--ink)!important}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:24px 0}
+.figs div{background:var(--surface);padding:16px}
+.figs dt{font-size:12.5px;color:var(--muted)}
+.figs dd{margin:4px 0 0;font:500 30px/1 var(--serif)}
+.aims{display:grid;gap:12px;counter-reset:a}
+.aim{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:18px 20px}
+.aim::before{counter-increment:a;content:counter(a);width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:500 18px var(--serif)}
+.aim p{margin:0;font-size:15px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:18px 0}
+.rule{padding:16px 18px}
+.rule p{margin:0;font-size:14.5px;line-height:1.6}
+.deliv{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.deliv li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:15px}
+.deliv svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--accent-ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:16px 0}
+.fact{padding:16px 18px}
+.fact dt{font-size:12.5px;color:var(--muted);font-weight:600}
+.fact dd{margin:6px 0 0;font-size:16px;color:var(--ink)}
+.cite{position:relative;border:1px solid var(--line);border-radius:var(--radius);padding:18px 96px 18px 20px;background:var(--surface);font:400 17px/1.6 var(--serif)}
+.cite .btn{position:absolute;top:12px;right:12px}
+@media (max-width:960px){
+  .doc{grid-template-columns:1fr}
+  .toc{position:sticky;top:var(--header-h);z-index:10;margin:0 calc(-1*clamp(16px,3vw,40px));padding:10px clamp(16px,3vw,40px);background:color-mix(in oklch,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  .toc h2{display:none}.toc ol{display:flex;gap:6px;border:0;width:max-content}
+  .toc a{border:1px solid var(--line);border-radius:99px;padding:6px 12px;margin:0;white-space:nowrap;font-size:13px;background:var(--surface)}
+  .toc a.on{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+  html{scroll-padding-top:calc(var(--header-h) + 70px)}
+}
+@media (max-width:620px){
+  .figs{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body data-page="about">
+<a class="skip" href="#main">Skip to content</a>
+<header data-km-header></header>
+<main class="wrap" id="main">
+  <div class="page-hero">
+    <span class="eyebrow">About</span>
+    <h1>The Alzheimer disease mechanism map</h1>
+    <p>A causal map from genetic and non-genetic causes to dementia. Every step is backed by short title or abstract quotes cited to PubMed.</p>
+  </div>
+  <div class="doc">
+    <nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>
+      <li><a href="#summary">Summary</a></li><li><a href="#reading">Reading the map</a></li><li><a href="#rules">Curation rules</a></li>
+      <li><a href="#limits">Limits</a></li><li><a href="#cite">How to cite</a></li><li><a href="#contribute">Contribute</a></li></ol></nav>
+    <article>
+      <section id="summary">
+        <h2>Summary</h2>
+        <p class="lede">The map covers the leading mechanisms of Alzheimer disease (AD), not only the genetic forms. It runs from upstream causes (variants and exposures such as sleep loss or hypertension) through molecular, organelle, cell and tissue states to cognitive decline and AD.</p>
+        <dl class="figs">
+          <div><dt>Mechanism arms</dt><dd data-stat="arms">8</dd></div><div><dt>Biological states</dt><dd data-stat="states">96</dd></div>
+          <div><dt>Causal steps</dt><dd data-stat="steps">181</dd></div><div><dt>Quotes</dt><dd data-stat="quotes">293</dd></div>
+          <div><dt>Papers</dt><dd data-stat="papers">229</dd></div><div><dt>Therapies</dt><dd data-stat="therapies">31</dd></div>
+          <div><dt>Proposed or contested steps</dt><dd data-stat="thin">29</dd></div><div><dt>Steps resting on one quote</dt><dd data-stat="singleSource">66</dd></div>
+        </dl>
+        <p>The numbers above are counted from <a href="kg.json">kg.json</a> when the page loads. The map has one more link, the one that defines the end of the map, which is not a causal claim. The scope follows the review by <a href="https://pubmed.ncbi.nlm.nih.gov/33986301/" target="_blank" rel="noopener noreferrer">Knopman et al. 2021</a> (Nat Rev Dis Primers). Mechanisms that the review leaves out, such as infection, senescent glia and pericyte degeneration, are included and marked as outside the anchor review.</p>
+      </section>
+      <section id="reading">
+        <h2>Reading the map</h2>
+        <p>Each box is a biological state, such as "Soluble Abeta oligomers, increased", and each arrow is a causal step: a change in the first state causes a change in the second. A plus sign means the step increases the next state and a minus sign means it decreases it. Colour shows the arm a step belongs to, and the boxes in the inverted colour (dark in the light theme, light in the dark theme) are hubs where arms meet.</p>
+        <p>Each step has one of four statuses set by the curators: established, supported, proposed or contested. The repository does not yet write down the criteria for each, so read a status as the curators' judgement and check the quotes behind it.</p>
+        <p>Evidence is grouped into six types: human genetics, clinical trial, human cohort or biomarker, postmortem, genetic model (animal or cell), and pharmacology or biochemistry. The <a href="gaps.html">Gaps</a> page lists the steps with the most flags on their evidence. A flag is a plain fact, such as resting on one quote, and the count of flags is not a score.</p>
+      </section>
+      <section id="rules">
+        <h2>Curation rules</h2>
+        <dl class="rules">
+          <div><dt>Causal paths only</dt><dd>Every step is a cause-to-effect link between two biological states. Direct cause-to-AD arrows are dropped by the build.</dd></div>
+          <div><dt>Verbatim quotes</dt><dd>Each step cites short title or abstract quotes with their PubMed ID. The build checks that each quote appears in the title or abstract of the paper's Europe PMC record.</dd></div>
+          <div><dt>Typed evidence</dt><dd>The design of each study is recorded, so the kind of evidence behind a step is visible.</dd></div>
+          <div><dt>Keep what disagrees</dt><dd>Contradicting studies and failed trials stay in the map, next to the step they contradict.</dd></div>
+        </dl>
+      </section>
+      <section id="limits">
+        <h2>Limits</h2>
+        <p>A verified quote is a quote that exists in the paper's title or abstract. The build does not check that the quote supports the step it is attached to, so a reader should judge that. Evidence comes from titles and abstracts only, not full text. The map does not yet cover TDP-43 and Lewy co-pathology, sex and hormonal effects, or the gut microbiome, which the repository lists as next steps. The curation was done by AI curator agents following written rules (<a href="https://github.com/Moqri-Lab/KnowledgeMap/blob/main/ad/sources/ARM_SPEC.md">ARM_SPEC.md</a>), and the repository lists human verification of the 23 proposed steps as an open next step. The map carries no scores.</p>
+      </section>
+      <section id="cite">
+        <h2>How to cite</h2>
+        <div class="cite"><span id="cite-text">Moqri Lab. Alzheimer disease mechanism map (KnowledgeMap). https://moqri-lab.org/KnowledgeMap/ad/</span><button class="btn sm" id="copy-cite" type="button">Copy</button></div>
+        <p>Please also cite <a href="https://pubmed.ncbi.nlm.nih.gov/33986301/" target="_blank" rel="noopener noreferrer">Knopman et al. 2021</a>, which anchors the arms, and the primary papers behind any step you use.</p>
+        <p class="muted" id="build-meta"></p>
+      </section>
+      <section id="contribute">
+        <h2>Contribute</h2>
+        <p>Found a quote that does not support its step, or a missing mechanism? Open an issue with the step ID (for example <span class="mono">am_e1</span>), the PMID and what should change.</p>
+        <p><a class="btn" href="https://github.com/Moqri-Lab/KnowledgeMap/issues/new?template=report-issue.yml" target="_blank" rel="noopener noreferrer">Report an issue</a> <a class="btn ghost" href="https://github.com/Moqri-Lab/KnowledgeMap" target="_blank" rel="noopener noreferrer">View the repository</a></p>
+      </section>
+    </article>
+  </div>
+</main>
+<footer data-km-footer></footer>
+<script type="module" src="assets/js/about.js"></script>
+</body>
+</html>
