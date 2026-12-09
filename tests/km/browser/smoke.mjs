@@ -356,6 +356,24 @@ await b.goto(B + "explore.html", 2000);
 ok("every tab fits in the viewport at 360px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=360)`));
 await b.emulate(1440, 900);
 
+// round-9 review fixes
+for (const w of [360, 768]) {
+  await b.emulate(w, 800, true);
+  await b.goto(B + "gaps.html", 2000);
+  ok(`arm names stay inside the sticky column and the header and footer stick with it at ${w}px`, await b.eval(`(()=>{const c=document.querySelector('#matrix th.row').getBoundingClientRect().right;const names=[...document.querySelectorAll('#matrix th.row span')].every(x=>x.getBoundingClientRect().right<=c+1);const m=document.querySelector('#matrix');return names&&['thead th:first-child','tfoot th'].every(q=>getComputedStyle(m.querySelector(q)).position==='sticky')&&[...m.querySelectorAll('thead th:not(:first-child)')].every(h=>h.scrollWidth<=h.clientWidth+1)})()`));
+}
+await b.emulate(1440, 900);
+await b.goto(B + "about.html", 1500);
+for (const id of ["cite", "limits"]) {
+  await b.eval(`document.querySelector('.toc a[href="#${id}"]').click()`);
+  await sleep(900);
+  ok(`About: choosing "${id}" highlights it even at the end of the page`, await b.eval(`document.querySelector('.toc a.on')?.getAttribute('href')==='#${id}'`));
+}
+await b.emulate(500, 800, true);
+await b.goto(B + "explore.html", 2000);
+ok("every tab fits in the viewport at 500px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=500)`));
+await b.emulate(1440, 900);
+
 await b.close();
 for (const [s, n, e] of results) console.log(s, n, e);
 const failed = results.filter((r) => r[0] === "FAIL").length;

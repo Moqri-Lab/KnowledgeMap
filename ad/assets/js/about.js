@@ -12,13 +12,15 @@ function run({ model: KM }) {
     if (on && getComputedStyle(toc).overflowX === "auto") toc.scrollTo({ left: a.offsetLeft - 20, behavior: "smooth" });
   });
   const atEnd = () => innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+  // at the end of the page, keep the section the reader just chose if it is on screen; otherwise the last one
+  const endId = () => { const t = document.getElementById(location.hash.slice(1)); return t && links.some((a) => a.hash === "#" + t.id) && t.getBoundingClientRect().top < innerHeight ? t.id : links[links.length - 1].hash.slice(1); };
   const io = new IntersectionObserver((es) => {
     const v = es.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
     if (v && !atEnd()) set(v.target.id);
   }, { rootMargin: "-20% 0px -70% 0px" });
   links.forEach((a) => io.observe(document.querySelector(a.getAttribute("href"))));
   // the last section can be too short to reach the observer's band, so the end of the page selects it
-  addEventListener("scroll", () => { if (atEnd()) set(links[links.length - 1].getAttribute("href").slice(1)); }, { passive: true });
+  addEventListener("scroll", () => { if (atEnd()) set(endId()); }, { passive: true });
   set("summary");
   document.getElementById("copy-cite").onclick = (e) => {
     const button = e.target;
