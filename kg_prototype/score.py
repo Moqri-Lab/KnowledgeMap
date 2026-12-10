@@ -161,7 +161,7 @@ def score(kg, rule):
             if definitional(ed): s = 1.0
         sup[ed['id']] = round(max(0, s), 2)
         info[ed['id']] = dict(blackbox=g >= 2 and not definitional(ed), human_rescue=human_rescue, gap=g, definitional=definitional(ed),
-                              papers=len({e.get('pmid') or e['id'] for e in ag}), via_therapy=[i for i in direct_tx if i not in own],
+                              papers=len({e.get('pmid') or e['id'] for e in ag}), via_therapy=sorted(i for i in direct_tx if i not in own),
                               items={e['id']: dict(w=round(w(e), 3), rel=(rel(e) if rule == 'v05' else None)) for e in ag + ds})
     out = collections.defaultdict(list)
     for ed in kg['edges']: out[ed['source']].append(ed)
