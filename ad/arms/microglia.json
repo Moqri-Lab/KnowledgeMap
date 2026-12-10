@@ -407,7 +407,8 @@
    "relation": "causes",
    "status": "supported",
    "evidence": [
-    "mg_ev17"
+    "mg_ev17",
+    "mg_ev_eskandari"
    ],
    "note": "Protective minor allele lowers CD33 expression in AD brain (post-mortem)",
    "review_section": "Dysfunctional proteostasis"
@@ -1738,6 +1739,29 @@
    "summary": "TREM2 agonism with Ab-T1 reduces tau pathology and attenuates neurodegeneration, opposite direction from Jain 2023",
    "source_text": "abstract",
    "quote": "TREM2 engagement with an agonistic antibody result in reduced Tau burden concomitant with attenuated neurodegeneration ascribed to the education of resident microglia",
+   "quote_verified": true,
+   "cited_by_review": false
+  },
+  {
+   "id": "mg_ev_eskandari",
+   "pmid": "38802940",
+   "cite": "Eskandari-Sedighi G 2024, Mol Neurodegener",
+   "year": "2024",
+   "design": "model_genetic",
+   "perturbation": "CD33 isoform (CD33M vs CD33m) expression",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial response, isoform balance",
+   "agrees": true,
+   "summary": "The AD-risk CD33 SNP shifts splicing from the long isoform (CD33M) toward the short isoform (CD33m), with opposing effects on microglia",
+   "source_text": "abstract",
+   "quote": "CD33 is an immunomodulatory receptor associated with AD susceptibility through a single nucleotide polymorphism that modulates mRNA splicing, skewing protein expression from a long protein isoform (CD33M) to a short isoform (CD33m)",
    "quote_verified": true,
    "cited_by_review": false
   }
