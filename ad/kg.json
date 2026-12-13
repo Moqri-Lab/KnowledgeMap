@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-09",
+ "built": "2026-12-12",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -50,6 +50,11 @@
    "key": "microglia",
    "label": "Microglia and inflammation",
    "summary": "Microglial risk genes (TREM2 R47H, ABI3 S209F, CD33; protective PLCG2 P522R) point to a deficient plaque-directed microglial response: weaker TREM2-dependent DAM clustering, poorer plaque compaction and Abeta clearance, and more neuritic dystrophy that seeds peri-plaque tau. In parallel, phagocytosed Abeta and tau damage microglial lysosomes, releasing cathepsin B and activating the NLRP3 inflammasome, which yields IL-1beta, ASC specks that cross-seed Abeta, and tau hyperphosphorylation; impaired autophagy removes a brake on this. The strongest human evidence is genetic (TREM2 R47H OR ~2.9; PLCG2/ABI3 exome array) plus post-mortem caspase-1 activation; most mechanistic steps rest on mouse knockouts. The main gap is stage dependence: TREM2 loss is harmful around amyloid but protective in pure tauopathy, where microglia drive neurodegeneration, and both NSAID prevention (ADAPT) and TREM2 agonism (AL002, INVOKE-2) failed clinically."
+  },
+  {
+   "key": "noradrenergic",
+   "label": "Locus coeruleus and noradrenergic",
+   "summary": "Human post-mortem staging places tau pathology in the locus coeruleus (LC) before any abnormal cortical tau, and stereology, tau-PET and MRI studies tie early LC integrity to cortical tau burden beyond the medial temporal lobe. Lesion experiments in amyloid model mice (DSP4) show the LC modulates microglial function and amyloid pathology through norepinephrine, and human clinicopathologic cohorts link LC neuronal density and brainstem tangles to the rate of cognitive decline. The arm connects the existing ageing exposure (cv_age) to the tau, neuroinflammation and amyloid hubs; no direct arrow to h_cog or h_ad is drawn. Main open gap: whether noradrenergic depletion is causal for cortical tau spread or an early parallel marker, and the lack of any therapy aimed at the LC."
   },
   {
    "key": "synapse",
@@ -1557,6 +1562,40 @@
    "review_section": "Dysfunctional proteostasis",
    "arm": "microglia",
    "short": "Complement engulfment"
+  },
+  {
+   "id": "lc_tau",
+   "kind": "process",
+   "label": "Locus coeruleus hyperphosphorylated tau, increased",
+   "scale": "cell",
+   "state": {
+    "property": "tau phosphorylation / PTMs",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "review_section": "beyond_review",
+   "arm": "noradrenergic",
+   "short": "Locus coeruleus hyperphosphorylated tau, increased"
+  },
+  {
+   "id": "lc_loss",
+   "kind": "process",
+   "label": "Locus coeruleus neuron loss, increased",
+   "scale": "tissue",
+   "state": {
+    "property": "neuron survival",
+    "change": "decreased"
+   },
+   "context": {
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "review_section": "beyond_review",
+   "arm": "noradrenergic",
+   "short": "Locus coeruleus neuron loss, increased"
   },
   {
    "id": "sy_hyper",
@@ -4107,6 +4146,95 @@
    "note": "Tau pathology elicits microglial activation that then damages neurons",
    "review_section": "The critical molecules",
    "arm": "microglia"
+  },
+  {
+   "id": "lc_e1",
+   "source": "cv_age",
+   "target": "lc_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "lc_ev1"
+   ],
+   "note": "Subcortical tau stages a-c start in the locus coeruleus with no abnormal cortical tau",
+   "review_section": "beyond_review",
+   "arm": "noradrenergic"
+  },
+  {
+   "id": "lc_e2",
+   "source": "lc_tau",
+   "target": "h_tau",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "lc_ev1",
+    "lc_ev3",
+    "lc_ev4"
+   ],
+   "note": "LC tau precedes and accompanies cortical tau; lower LC integrity ties to cortical tangle density beyond the MTL",
+   "review_section": "beyond_review",
+   "arm": "noradrenergic"
+  },
+  {
+   "id": "lc_e3",
+   "source": "lc_tau",
+   "target": "lc_loss",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "lc_ev5"
+   ],
+   "note": "LC volume loss tracks Braak stage; tau-bearing LC neurons degenerate",
+   "review_section": "beyond_review",
+   "arm": "noradrenergic"
+  },
+  {
+   "id": "lc_e4",
+   "source": "lc_loss",
+   "target": "h_infl",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "lc_ev6",
+    "lc_ev7"
+   ],
+   "note": "LC lesion in APP23 mice raises glial inflammation; LC controls microglial function via norepinephrine",
+   "review_section": "beyond_review",
+   "arm": "noradrenergic"
+  },
+  {
+   "id": "lc_e5",
+   "source": "lc_loss",
+   "target": "h_ab",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "lc_ev6",
+    "lc_ev7"
+   ],
+   "note": "DSP4 LC degeneration in APP23 mice worsens amyloid pathology and impairs microglial Abeta clearance",
+   "review_section": "beyond_review",
+   "arm": "noradrenergic"
+  },
+  {
+   "id": "lc_e6",
+   "source": "lc_loss",
+   "target": "h_neur",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "lc_ev6",
+    "lc_ev8"
+   ],
+   "note": "LC neuronal density and brainstem tangles associate independently with rate of cognitive decline (no direct cognition arrow; h_neur -> h_cog exists)",
+   "review_section": "beyond_review",
+   "arm": "noradrenergic"
   },
   {
    "id": "sy_e1",
@@ -8911,6 +9039,160 @@
    "quote": "deletion of ptl-1 suppressed defects in multiple behaviors, suggesting broad protective effects across the nervous system including the HSN neurons",
    "figure_panel": null,
    "added": "2026-12-01 parallel-chain pass",
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev1",
+   "pmid": "22002422",
+   "cite": "Braak 2011, J Neuropathol Exp Neurol",
+   "year": "2011",
+   "design": "human_postmortem",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "post-mortem brain staging, n=2332",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "tau Braak staging of LC and cortex",
+   "agrees": true,
+   "summary": "Subcortical tau stages a-c place tau in the locus coeruleus before any abnormal cortical tau",
+   "source_text": "abstract",
+   "quote": "Fifty-eight cases had subcortical tau predominantly in the locus coeruleus, but there was no abnormal cortical tau (subcortical Stages a-c)",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev3",
+   "pmid": "28117917",
+   "cite": "Ehrenberg 2017, Neuropathol Appl Neurobiol",
+   "year": "2017",
+   "design": "human_postmortem",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "stereology of LC and DRN",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "LC and DRN neuron numbers along AD progression",
+   "agrees": true,
+   "summary": "Quantitative LC changes precede DRN changes along AD progression",
+   "source_text": "abstract",
+   "quote": "The ht-NCI increases along AD progression on both nuclei, but quantitative changes in LC precede DRN changes",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev4",
+   "pmid": "34550726",
+   "cite": "Jacobs 2021, Sci Transl Med",
+   "year": "2021",
+   "design": "human_biomarker",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "MRI + tau PET + autopsy",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "LC integrity vs cortical tau burden and memory",
+   "agrees": true,
+   "summary": "With elevated amyloid, lower LC integrity and greater cortical tangle density associate with TAU burden beyond the MTL and memory decline",
+   "source_text": "abstract",
+   "quote": "In the context of elevated β-amyloid, lower LC integrity and greater cortical tangle density were associated with greater TAU burden beyond the medial temporal lobe and retrospective memory decline.",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev5",
+   "pmid": "27513978",
+   "cite": "Theofilas 2017, Alzheimers Dement",
+   "year": "2017",
+   "design": "human_postmortem",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "in vivo LC volumetry + stereology",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "LC volume by Braak stage",
+   "agrees": true,
+   "summary": "LC volume decreases ~8.4% per Braak stage unit",
+   "source_text": "abstract",
+   "quote": "As the Braak stage increases by 1 unit, the LC volume decreases by 8.4%. Neuronal loss started only midway through AD progression",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev6",
+   "pmid": "16452658",
+   "cite": "Heneka 2006, J Neurosci",
+   "year": "2006",
+   "design": "model_genetic",
+   "perturbation": "DSP4 chemical lesion of LC neurons in APP23 mice",
+   "system": {
+    "species": "mouse",
+    "model": "APP23 transgenic",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "microglial response and amyloid load after LC lesion",
+   "agrees": true,
+   "summary": "LC degeneration in APP23 mice with low amyloid load alters glial and amyloid pathology",
+   "source_text": "abstract",
+   "quote": "We induced LC degeneration with N-(2-chloroethyl)-N-ethyl-bromo-benzylamine (dsp4) in amyloid precursor protein 23 (APP23) transgenic mice with a low amyloid load",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev7",
+   "pmid": "20231476",
+   "cite": "Heneka 2010, PNAS",
+   "year": "2010",
+   "design": "model_genetic",
+   "perturbation": "DSP4 LC lesion",
+   "system": {
+    "species": "mouse",
+    "model": "AD mouse model",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "microglial function via norepinephrine",
+   "agrees": true,
+   "summary": "Locus coeruleus controls AD pathology by modulating microglial functions through norepinephrine (title)",
+   "source_text": "title",
+   "quote": "Locus ceruleus controls Alzheimer's disease pathology by modulating microglial functions through norepinephrine",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "lc_ev8",
+   "pmid": "23486878",
+   "cite": "Wilson 2013, Neurology",
+   "year": "2013",
+   "design": "human_observational",
+   "perturbation": "none",
+   "system": {
+    "species": "human",
+    "model": "clinicopathologic cohort, n=165",
+    "cell_type": "locus coeruleus noradrenergic neuron",
+    "cell_type_ids": []
+   },
+   "readout": "LC neuronal density vs rate of cognitive decline",
+   "agrees": true,
+   "summary": "LC neuronal density, brainstem tangles and Lewy bodies associate independently with rate of cognitive decline",
+   "source_text": "abstract",
+   "quote": "higher neuronal density in brainstem aminergic nuclei contributes to neural reserve",
+   "quote_verified": true,
    "cited_by_review": false,
    "quote_check": "ok"
   },
