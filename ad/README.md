@@ -43,8 +43,10 @@ lipids, BBB, mitochondria, synapses, neuronal loss, cognitive decline and AD. Th
 - `build_ad.py`: merges the arms with the APOE4 lipid/H5, tau, BBB and myelin arms of `kg_prototype/apoe4`,
   re-verifies every quote (cache in `sources/abstracts.json`), applies the integration decisions below and the
   curation rules, and writes `kg.json` and `QUOTE_CHECK.md`. Run `python3 ad/build_ad.py`, or add `--offline` to use only the cache.
-- `index.html`: the viewer. Columns are biological scales, wires are coloured by arm, dark boxes are hubs, and tags show therapies.
-  Click a box to see its evidence or an arm to trace it. It must be served next to `kg.json` (`python3 -m http.server`).
+- `index.html`, `explore.html`, `gaps.html`, `about.html`, `assets/`: the viewer. The map page has columns for biological scales, wires coloured
+  by arm, dark boxes for hubs and tags for therapies; click a box to see its evidence or trace its paths. The other pages list steps, states,
+  quotes and therapies, the steps with the most evidence flags, and how to read and cite the map. The pages read `kg.json` when they load, so
+  they must be served next to it (`python3 -m http.server`); the build no longer rewrites them.
 
 ## Curation rules (same as kg_prototype, plus two)
 
