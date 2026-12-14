@@ -1,6 +1,6 @@
 // A small Chrome DevTools Protocol driver (Node 22+: built-in WebSocket and fetch). Used by smoke.mjs.
 import { spawn } from "node:child_process";
-import { writeFileSync, mkdtempSync } from "node:fs";
+import { writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { existsSync } from "node:fs";
@@ -12,7 +12,10 @@ const CDP_TIMEOUT_MS = 10000;
 export async function launch({ width = 1440, height = 900, port = 9333 + Math.floor(Math.random() * 500) } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "brave-"));
   const proc = spawn(BRAVE, [`--remote-debugging-port=${port}`, `--user-data-dir=${dir}`, "--headless=new", "--disable-gpu", "--no-first-run", `--window-size=${width},${height}`, "about:blank"], { stdio: "ignore" });
-  process.on("exit", () => proc.kill());
+  // Node skips "exit" handlers when a signal kills the process, so a parent that times this run out would orphan the browser.
+  const cleanup = () => { proc.kill("SIGKILL"); rmSync(dir, { recursive: true, force: true }); };
+  process.on("exit", cleanup);
+  for (const [sig, code] of [["SIGTERM", 143], ["SIGINT", 130]]) process.once(sig, () => { cleanup(); process.exit(code); });
   let targets;
   for (let i = 0; i < 50; i++) { try { targets = await (await fetch(`http://127.0.0.1:${port}/json`)).json(); if (targets.length) break; } catch {} await new Promise((r) => setTimeout(r, 200)); }
   const page = targets.find((t) => t.type === "page");
@@ -53,7 +56,7 @@ export async function launch({ width = 1440, height = 900, port = 9333 + Math.fl
       const r = await send("Page.captureScreenshot", { format: "png", clip, captureBeyondViewport: full });
       writeFileSync(path, Buffer.from(r.result.data, "base64"));
     },
-    async close() { try { ws.close(); } catch {} proc.kill(); },
+    async close() { try { ws.close(); } catch {} cleanup(); },
   };
   return api;
 }

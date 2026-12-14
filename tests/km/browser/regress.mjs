@@ -53,23 +53,23 @@ check("closing the drawer with Escape returns focus to the row that opened it", 
   if (id !== "opener-probe") fail(`focus is on ${id} after Escape, expected the row that opened the drawer`);
 }, "explore.html");
 
-check("filter panel CSS mode matches the JS dock query at 900, 901 and 1000 px", async (b) => {
+check("filter panel CSS mode matches the JS dock query at the 901 x 501 px edges", async (b) => {
   // JS mode: map.js sets aria-modal on #side only when it is not docked. CSS mode: the panel is fixed only as a sheet.
   const modes = () => b.eval(`(()=>{const s=document.getElementById('side');return {js:s.getAttribute('aria-modal')==='true'?'sheet':'dock',css:getComputedStyle(s).position==='fixed'?'sheet':'dock'}})()`);
   const seen = [];
-  for (const w of [900, 901, 1000]) {
-    await b.emulate(w, 700);
-    await b.waitFor(`document.documentElement.clientWidth===${w}`);
+  for (const [w, h] of [[900, 700], [901, 700], [1000, 700], [1000, 500], [1000, 501]]) {
+    await b.emulate(w, h);
+    await b.waitFor(`innerWidth===${w}&&innerHeight===${h}`);
     await b.eval(`new Promise((r)=>requestAnimationFrame(()=>requestAnimationFrame(r)))`); // let media-query listeners run
     const m = await modes();
-    seen.push(`${w}px js=${m.js} css=${m.css}`);
+    seen.push(`${w}x${h} js=${m.js} css=${m.css}`);
     if (m.js !== m.css) fail(`CSS and JS disagree: ${seen.join("; ")}`);
   }
 }, "index.html", `document.querySelectorAll('.nd').length>0`);
 
 check("the HTML escaper turns citation markup into text", async (b) => {
-  const out = await b.eval(`import(new URL('assets/js/core.js', location.href).href).then(m=>{const d=document.createElement('div');d.innerHTML=m.esc('<b>x</b> & "q"');return {tag:!!d.querySelector('b'),text:d.textContent}})`);
-  if (out.tag || out.text !== `<b>x</b> & "q"`) fail(`escaped text rendered as ${JSON.stringify(out)}`);
+  const out = await b.eval(`import(new URL('assets/js/core.js', location.href).href).then(m=>{const raw='<b>x</b> & "q" \\'s';const e=m.esc(raw);const d=document.createElement('div');d.innerHTML=e;return {e,tag:!!d.querySelector('b'),text:d.textContent===raw}})`);
+  if (/[<"']/.test(out.e) || !out.e.includes("&amp;") || out.tag || !out.text) fail(`escaper output ${JSON.stringify(out)}`);
 });
 
 const MAP_READY = `document.querySelectorAll('.nd').length>0`;
@@ -94,8 +94,10 @@ check("the / key moves focus to the state search box", async (b) => {
 check("list view accordion buttons are keyboard focusable", async (b) => {
   await b.eval(`document.getElementById('v-list').click()`);
   await b.waitFor(`document.querySelectorAll('.arm-btn').length>0`);
-  const r = await b.eval(`(()=>{const x=document.querySelector('.arm-btn');x.focus();return {tabIndex:x.tabIndex,disabled:x.disabled,focused:document.activeElement===x}})()`);
-  if (r.tabIndex < 0 || r.disabled || !r.focused) fail(`accordion button not keyboard focusable: ${JSON.stringify(r)}`);
+  const r = await b.eval(`(()=>{const x=document.querySelector('.arm-btn');x.focus();return {tabIndex:x.tabIndex,disabled:x.disabled,focused:document.activeElement===x,tag:document.activeElement?.tagName,before:x.getAttribute('aria-expanded')}})()`);
+  if (r.tabIndex < 0 || r.disabled || !r.focused || r.tag !== "BUTTON") fail(`accordion button not keyboard focusable: ${JSON.stringify(r)}`);
+  await b.key("Enter", "Enter", 13);
+  await b.waitFor(`document.querySelector('.arm-btn').getAttribute('aria-expanded')!==${JSON.stringify(r.before)}`);
 }, "index.html", MAP_READY);
 
 const selected = cases.filter((c) => !only || c.name === only);

@@ -9,17 +9,18 @@ import { fileURLToPath } from "node:url";
 const ROOT = resolve(fileURLToPath(new URL("../../../ad", import.meta.url)));
 const REGRESS = fileURLToPath(new URL("./regress.mjs", import.meta.url));
 const RUN_TIMEOUT_MS = 120000;
-const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png" };
+const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".json": "application/json", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2", ".ico": "image/x-icon" };
 
 const MUTANTS = [
   { id: "drawer unlock removed", file: "assets/js/core.js", find: "    unlockScroll();\n", replace: "", check: "drawer scroll lock released after moving inside the drawer" },
   { id: "Shift+Tab wrap removed", file: "assets/js/core.js", find: "e.shiftKey && document.activeElement === first", replace: "false", check: "Shift+Tab on the first drawer control wraps to the last" },
   { id: "focus restored to the wrong element", file: "assets/js/core.js", find: "lastFocus?.focus?.();", replace: 'document.querySelector("a")?.focus?.();', check: "closing the drawer with Escape returns focus to the row that opened it" },
-  { id: "breakpoint mismatch", file: "index.html", find: "@media not all and (min-width:901px)", replace: "@media not all and (min-width:1001px)", check: "filter panel CSS mode matches the JS dock query at 900, 901 and 1000 px" },
+  { id: "breakpoint mismatch", file: "index.html", find: "@media not all and (min-width:901px)", replace: "@media not all and (min-width:1001px)", check: "filter panel CSS mode matches the JS dock query at the 901 x 501 px edges" },
   { id: "citation text unescaped", file: "assets/js/core.js", find: '.replace(/[&<>"\']/g, (c) => ESC[c])', replace: "", check: "the HTML escaper turns citation markup into text" },
   { id: "Escape on the filter sheet removed", file: "assets/js/map.js", find: "e.key==='Escape'&&!e.defaultPrevented", replace: "false", check: "Escape closes the filter sheet and returns focus to the Filters button" },
   { id: "/ shortcut removed", file: "assets/js/map.js", find: "if(e.key==='/'){e.preventDefault();q.focus()}", replace: "", check: "the / key moves focus to the state search box" },
   { id: "accordion button made unfocusable", file: "assets/js/map.js", find: '<button class="arm-btn" id=', replace: '<button class="arm-btn" tabindex="-1" id=', check: "list view accordion buttons are keyboard focusable" },
+  { id: "JS dock height mismatch", file: "assets/js/map.js", find: "(min-width:901px) and (min-height:501px)", replace: "(min-width:901px) and (min-height:601px)", check: "filter panel CSS mode matches the JS dock query at the 901 x 501 px edges" },
 ];
 
 let override = null; // { path, body } for the current mutant
@@ -38,6 +39,7 @@ const runRegress = (url, only) => new Promise((done) => {
   const args = only ? [REGRESS, "--only", only] : [REGRESS];
   const p = spawn(process.execPath, args, { env: { ...process.env, KM_URL: url }, stdio: ["ignore", "pipe", "pipe"] });
   let out = "";
+  p.on("error", (e) => done({ code: null, out: `spawn failed: ${e.message}` }));
   p.stdout.on("data", (d) => (out += d)); p.stderr.on("data", (d) => (out += d));
   const timer = setTimeout(() => { p.kill(); out += `\nTIMEOUT after ${RUN_TIMEOUT_MS} ms`; }, RUN_TIMEOUT_MS);
   p.on("close", (code) => { clearTimeout(timer); done({ code, out }); });
