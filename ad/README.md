@@ -64,6 +64,20 @@ lipids, BBB, mitochondria, synapses, neuronal loss, cognitive decline and AD. Th
 - The FAD arm of `kg_prototype/apoe4` was not imported because the amyloid curator owns those variants.
   Two items whose PMIDs failed lookup there were re-fetched and verified.
 
+## Issue #8: making `am_syn_act` reachable
+
+The amyloid-arm node `am_syn_act` ("Activity-dependent Abeta release") was silently dropped on every
+build: no edge fed into it, so it was not forward-reachable from a root (roots are only
+variant/exposure nodes). Fix (issue #8): added a minimal upstream exposure node `am_syn_up`
+("Synaptic/neural activity, increased") and edge `am_e10` (`am_syn_up -> am_syn_act`, sign "+",
+relation "causes") in `ad/arms/amyloid.json`, with evidence item `am_ev_synact` (Cirrito 2005,
+Neuron, PMID 16364896; abstract quote verified against the Europe PMC cache in
+`ad/sources/abstracts.json` — the abstract states the synaptic-activity -> interstitial-Abeta link
+directly). The pre-existing edge `am_syn_act -> h_abo` was renumbered `am_e14` so `am_e10` is free
+for the new edge; it keeps its verified evidence (`am_ev_cirrito`). No direct variant/exposure ->
+AD or cognition arrow was created, and the `el_e23`/`el_e28` direct-arrow drops remain listed in
+`QUOTE_CHECK.md` unchanged.
+
 ## Weakest links (29 steps marked proposed or contested)
 
 - Brain cholesterol and lipid dysregulation -> Endolysosomal and autophagy dysfunction (proposed, 2 items)

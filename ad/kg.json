@@ -518,6 +518,44 @@
    "short": "Aβ42/40 ratio ↑"
   },
   {
+   "id": "am_syn_act",
+   "kind": "process",
+   "label": "Activity-dependent Abeta release",
+   "scale": "cell",
+   "state": {
+    "property": "synaptic-activity-driven Abeta secretion",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "The critical molecules",
+   "arm": "amyloid",
+   "short": "Activity-dependent Abeta release"
+  },
+  {
+   "id": "am_syn_up",
+   "kind": "exposure",
+   "label": "Synaptic/neural activity, increased",
+   "scale": "cell",
+   "state": {
+    "property": "synaptic and neuronal activity",
+    "change": "increased"
+   },
+   "context": {
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "review_section": "The critical molecules",
+   "arm": "amyloid",
+   "short": "Synaptic/neural activity, increased"
+  },
+  {
    "id": "am_mglur5",
    "kind": "molecular",
    "label": "Abeta oligomer binding to mGluR5/NMDAR",
@@ -2300,6 +2338,34 @@
     "am_ev_jarrett"
    ],
    "note": "Abeta42 deposits as parenchymal plaques",
+   "review_section": "The critical molecules",
+   "arm": "amyloid"
+  },
+  {
+   "id": "am_e14",
+   "source": "am_syn_act",
+   "target": "h_abo",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "am_ev_cirrito"
+   ],
+   "note": "synaptic activity raises interstitial Abeta feeding aggregation",
+   "review_section": "The critical molecules",
+   "arm": "amyloid"
+  },
+  {
+   "id": "am_e10",
+   "source": "am_syn_up",
+   "target": "am_syn_act",
+   "sign": "+",
+   "relation": "causes",
+   "status": "supported",
+   "evidence": [
+    "am_ev_synact"
+   ],
+   "note": "synaptic activity drives activity-dependent Abeta release (Cirrito 2005)",
    "review_section": "The critical molecules",
    "arm": "amyloid"
   },
@@ -5216,6 +5282,31 @@
    "quote_check": "ok"
   },
   {
+   "id": "am_ev_cirrito",
+   "pmid": "16364896",
+   "cite": "Cirrito 2005, Neuron",
+   "year": "2005",
+   "design": "model_genetic",
+   "perturbation": "in vivo synaptic stimulation",
+   "system": {
+    "species": "mouse",
+    "model": "in vivo microdialysis",
+    "cell_type": "CL:0000540",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "interstitial Abeta",
+   "agrees": true,
+   "summary": "Synaptic activity dynamically drives interstitial-fluid Abeta levels",
+   "source_text": "abstract",
+   "quote": "levels in the brain interstitial fluid are dynamically and directly influenced by synaptic activity on a timescale of minutes to hours",
+   "quote_verified": true,
+   "review_section": "The critical molecules",
+   "cited_by_review": true,
+   "quote_check": "ok"
+  },
+  {
    "id": "am_ev_dona2",
    "pmid": "33720637",
    "cite": "Mintun 2021, N Engl J Med",
@@ -5679,6 +5770,31 @@
    "quote_verified": true,
    "review_section": "Pharmacological approaches for AD",
    "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "am_ev_synact",
+   "pmid": "16364896",
+   "cite": "Cirrito 2005, Neuron",
+   "year": "2005",
+   "design": "model_genetic",
+   "perturbation": "in vivo synaptic stimulation (field potential recordings during microdialysis)",
+   "system": {
+    "species": "mouse",
+    "model": "in vivo microdialysis",
+    "cell_type": "CL:0000540",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "interstitial fluid Abeta",
+   "agrees": true,
+   "summary": "Synaptic activity directly and dynamically drives interstitial-fluid Abeta levels",
+   "source_text": "abstract",
+   "quote": "Utilizing in vivo microdialysis concurrently with field potential recordings, we demonstrate that Abeta levels in the brain interstitial fluid are dynamically and directly influenced by synaptic activity on a timescale of minutes to hours",
+   "quote_verified": true,
+   "review_section": "The critical molecules",
+   "cited_by_review": true,
    "quote_check": "ok"
   },
   {
