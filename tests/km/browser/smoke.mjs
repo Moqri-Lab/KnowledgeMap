@@ -561,7 +561,7 @@ ok("every arrowhead tip lands on its node's edge, inside the node's height", wir
 ok("no two arrowheads on the same node side overlap", wires.overlap === 0, String(wires.overlap));
 
 // applied filters, empty states and the List accordion
-const bar = () => b.eval(`JSON.stringify((()=>{const f=document.querySelector('#fbar'),c=[...f.querySelectorAll('.fchip')];return {hidden:f.hidden,chips:c.map(x=>x.textContent.trim()),labels:c.map(x=>x.getAttribute('aria-label')),focus:document.activeElement.className||document.activeElement.id,badge:document.querySelector('#filters-n').hidden?'':document.querySelector('#filters-n').textContent,armsOn:[...document.querySelectorAll('#arms input')].filter(i=>i.checked).length,count:document.querySelector('#vis-count').textContent,h:f.getBoundingClientRect().height,sw:f.scrollWidth,cw:f.clientWidth,emptyMap:!document.querySelector('#map-empty').hidden}})())`).then(JSON.parse);
+const bar = () => b.eval(`JSON.stringify((()=>{const f=document.querySelector('#fbar'),c=[...f.querySelectorAll('.fchip')];return {hidden:f.hidden,chips:c.map(x=>x.textContent.trim()),labels:c.map(x=>x.getAttribute('aria-label')),focus:document.activeElement.className||document.activeElement.id,badge:document.querySelector('#filters-n').hidden?'':document.querySelector('#filters-n').textContent,armsOn:[...document.querySelectorAll('#arms input')].filter(i=>i.checked).length,count:document.querySelector('#vis-count').textContent,h:f.getBoundingClientRect().height,sw:f.scrollWidth,cw:f.clientWidth,ox:getComputedStyle(f).overflowX,emptyMap:!document.querySelector('#map-empty').hidden}})())`).then(JSON.parse);
 await b.emulate(1440, 900); await b.eval(`try{localStorage.clear()}catch{}`); await b.goto(B + "index.html", 3000);
 let f0 = await bar();
 await b.eval(`document.querySelectorAll('#arms input')[0].click()`); await b.eval(`document.querySelector('#status [data-s]').click()`); await sleep(500);
@@ -621,7 +621,7 @@ ok("a single arm left by the filters starts open", await b.eval(`(()=>{const s=d
 await b.emulate(390, 844, true); await b.goto(B + "index.html", 2500);
 await b.eval(`document.querySelectorAll('#arms input')[0].click();document.querySelector('#status [data-s]').click();document.getElementById('opt-out').click()`); await sleep(500);
 let ph = await bar();
-ok("on a phone the filter bar is one row that scrolls sideways instead of wrapping", !ph.hidden && ph.h < 64 && ph.chips.length >= 3 && ph.sw > ph.cw, JSON.stringify({ chips: ph.chips.length, h: ph.h, sw: ph.sw, cw: ph.cw }));
+ok("on a phone the filter bar is one row that scrolls sideways instead of wrapping", !ph.hidden && ph.h < 64 && ph.chips.length >= 3 && ph.sw > ph.cw && /^(auto|scroll)$/.test(ph.ox), JSON.stringify({ chips: ph.chips.length, h: ph.h, sw: ph.sw, cw: ph.cw, ox: ph.ox }));
 await b.emulate(1440, 900); await b.eval(`try{localStorage.clear()}catch{}`);
 
 await b.close();

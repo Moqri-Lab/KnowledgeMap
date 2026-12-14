@@ -22,8 +22,8 @@ body{overflow:hidden}
 .side-head .ic-x{display:block}.side-head .ic-chev{display:none}
 @media (min-width:901px) and (min-height:501px){.side-head .ic-x{display:none}.side-head .ic-chev{display:block}}
 .side-head .icon-btn{flex:none;min-width:32px;min-height:32px}
-.arm-row .only{min-height:24px;min-width:40px}.switch{min-height:24px}
-@media (pointer:coarse){.side-head .icon-btn,.filters-btn,.side-reset,.side-actions .btn,.side-h button,.arm-row .only,.switch,.arm-row .sw+span{min-width:44px;min-height:44px}.side-actions .btn{padding-inline:20px}}
+.arm-row .only{min-height:24px;min-width:40px}.switch,.side-h button{min-height:24px}
+@media (pointer:coarse){.side-head .icon-btn,.filters-btn,.side-reset,.side-actions .btn,.side-h button,.arm-row .only,.switch,.arm-row .sw+span{min-width:44px;min-height:44px}.arm-row .sw+span{display:flex;align-items:center}.side-actions .btn{padding-inline:20px}}
 .side-body{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;overscroll-behavior:contain}
 .side-actions{display:none;align-items:center;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--surface);flex:none}
 .side-actions span{flex:1;font-size:13px;color:var(--ink-2)}
@@ -36,7 +36,6 @@ body{overflow:hidden}
 .fbadge[hidden]{display:none}
 [data-theme="dark"] .fbadge{color:oklch(0.18 0.02 275)}
 .fbadge{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:99px;background:var(--accent);color:#fff;font:600 11px var(--font);margin-left:6px}
-.side-h button{min-height:24px}
 .filters-btn[aria-expanded="true"]{background:var(--bg-2)}
 .side-sec{padding:18px 20px;border-bottom:1px solid var(--line-2)}
 .side-sec:last-child{border-bottom:0}

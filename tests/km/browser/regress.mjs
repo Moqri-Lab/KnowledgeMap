@@ -163,6 +163,7 @@ check("an old bare #<id> link opens that node or step, and an unknown hash opens
   await b.eval(`location.hash='#g_e2'`);
   await b.waitFor(`document.querySelector('.drawer.on #dr-title')?.textContent!==${JSON.stringify(want.node)}`);
   const step = await b.eval(`({title:document.querySelector('.drawer.on #dr-title').textContent.replace(/\\s+/g,' ').trim(),eyebrow:document.querySelector('.drawer.on .eyebrow').textContent})`);
+  if (!/Causal step/.test(step.eyebrow)) fail(`#g_e2 eyebrow is "${step.eyebrow}", expected a causal step`);
   if (!step.title.startsWith(want.from) || !step.title.endsWith(want.to) || !step.eyebrow.includes("g_e2")) fail(`#g_e2 opened "${step.title}" (${step.eyebrow}), expected ${want.from} to ${want.to}`);
   await b.key("Escape", "Escape", 27);
   await b.waitFor(`!document.querySelector('.drawer').classList.contains('on')`);
@@ -184,18 +185,28 @@ check("the theme toggle still updates label, theme and the themechange event whe
 }, "index.html", MAP_READY, `Object.defineProperty(window,'localStorage',{get(){throw new DOMException('blocked','SecurityError')}})`);
 
 check("the Quotes table shows a dash, not the word null, for a quote without a year", async (b) => {
-  const cell = await b.eval(`[...document.querySelectorAll('#tbl tbody tr')].map((r)=>r.querySelector('td:nth-child(6)').textContent)`);
-  if (cell.length !== 1 || cell[0] !== "-") fail(`year cells of the year-less quote: ${JSON.stringify(cell)}`);
+  const cell = await b.eval(`[...document.querySelectorAll('#tbl tbody tr')].map((r)=>{const c=r.querySelector('td:nth-child(6)');return {dash:c.querySelector('[aria-hidden]')?.textContent,alt:c.querySelector('.sr-only')?.textContent,text:c.textContent}})`);
+  if (cell.length !== 1 || cell[0].dash !== "-" || cell[0].alt !== "no year") fail(`year cell of the year-less quote: ${JSON.stringify(cell)}, expected a dash with the hidden text "no year"`);
 }, "explore.html?tab=papers&q=zzyear", `document.querySelectorAll('#tbl tbody tr').length>0`,
 `const f=window.fetch;window.fetch=async(u,o)=>{const r=await f(u,o);if(!String(u).endsWith('kg.json'))return r;const k=await r.json();k.evidence[0].year='Research';k.evidence[0].cite='Zzyear none';return new Response(JSON.stringify(k))}`);
 
-check("arm filter rows are 44 px touch targets on a touch screen", async (b) => {
+check("arm filter rows and the Show all and Any buttons are 44 px touch targets, with the name centred on its swatch", async (b) => {
   await b.emulate(390, 844, true);
   await b.send("Emulation.setTouchEmulationEnabled", { enabled: true });
   await b.waitFor(`matchMedia('(pointer:coarse)').matches`);
   await b.eval(`document.getElementById('filters-btn').click()`);
-  const h = await b.eval(`Math.min(...[...document.querySelectorAll('.arm-row label *')].filter((x)=>x.matches('.sw+span')).map((x)=>x.getBoundingClientRect().height))`);
-  if (!(h >= 44)) fail(`the arm name inside the label is ${h} px high, expected at least 44`);
+  const m = await b.eval(`(()=>{
+    const rows=[...document.querySelectorAll('.arm-row')];
+    const text=(el)=>{const r=document.createRange();r.selectNodeContents(el);const x=r.getBoundingClientRect();return x.top+x.height/2};
+    const mid=(el)=>{const x=el.getBoundingClientRect();return x.top+x.height/2};
+    return {rows:rows.length,
+      names:rows.map((r)=>r.querySelector('.sw+*').getBoundingClientRect().height),
+      offset:rows.map((r)=>Math.abs(text(r.querySelector('.sw+*'))-mid(r.querySelector('.sw')))),
+      buttons:['arms-all','types-all'].map((id)=>document.getElementById(id)?.getBoundingClientRect().height)}})()`);
+  if (!m.rows) fail("no arm rows found");
+  if (!m.names.every((h) => h >= 44)) fail(`arm name heights ${JSON.stringify(m.names)}, expected at least 44 each`);
+  if (!m.offset.every((d) => d <= 1)) fail(`arm name text is off its swatch centre by ${JSON.stringify(m.offset)} px`);
+  if (!m.buttons.every((h) => h >= 44)) fail(`Show all and Any buttons are ${JSON.stringify(m.buttons)} px high, expected at least 44`);
 }, "index.html", MAP_READY);
 
 const selected = cases.filter((c) => !only || c.name === only);
