@@ -242,3 +242,14 @@ test("the build facts the About page prints come from the data", () => {
   assert.equal(M.meta.anchor.pmid, "33986301");
   assert.equal(M.meta.built, kg.built);
 });
+
+test("a step with a deep dive carries its title, link and summary, and a link off the site fails loudly", () => {
+  const deep = kg.edges.filter((e) => e.deep_dive);
+  assert.ok(deep.length > 0, "main added the APOE4 to amyloid deep dive");
+  for (const e of kg.edges) {
+    const d = e.deep_dive;
+    assert.deepEqual(M.edges.find((x) => x.id === e.id).deep, d ? { title: d.title, href: d.href, summary: d.summary } : null, e.id);
+  }
+  const bad = (href) => () => { const k = clone(); k.edges.find((e) => e.deep_dive).deep_dive.href = href; return buildModel(k); };
+  for (const href of ["javascript:alert(1)", "https://example.org/x.html", "../x.html", "a/../../x.html", ""]) assert.throws(bad(href), /deep dive/, href);
+});

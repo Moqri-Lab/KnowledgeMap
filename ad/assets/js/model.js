@@ -91,6 +91,14 @@ function signOf(e) {
   return e.sign === "-" ? -1 : 1;
 }
 
+// a deep dive is a report page in this folder that the pages embed, so its link must stay inside the site
+function deepOf(e) {
+  const d = e.deep_dive;
+  if (!d) return null;
+  if (!d.title || !d.summary || !/^(?:[\w-]+\/)*[\w-]+\.html$/.test(d.href || "")) throw new Error(`step ${e.id}: a deep dive needs a title, a summary and a link to an .html page in this folder`);
+  return { title: d.title, href: d.href, summary: d.summary };
+}
+
 export function buildModel(kg) {
   const arms = kg.arms.map((a) => {
     const id = ARM_IDS[a.key];
@@ -131,7 +139,7 @@ export function buildModel(kg) {
       id: e.id, from: e.source, to: e.target, arm: armIdOf(e.arm), armIds, status: STATUS_KEYS[e.status],
       sign: signOf(e), defines: e.relation === "defines", note: e.note || "",
       types: [...new Set(ev.map((p) => p.type))].sort((x, y) => ETYPES.indexOf(x) - ETYPES.indexOf(y)), ev,
-      knopman: e.review_section !== "beyond_review", singleSource: ev.length === 1,
+      knopman: e.review_section !== "beyond_review", singleSource: ev.length === 1, deep: deepOf(e),
     };
     if (!step.status) throw new Error(`step ${e.id}: unknown status "${e.status}"`);
     step.flags = flagsOf(step);

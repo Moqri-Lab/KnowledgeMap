@@ -17,6 +17,11 @@ $('#ver').textContent=KM.version;
 $('#v-map').innerHTML=I.map+'<span class="tg-label">Map</span>';$('#v-list').innerHTML=I.list+'<span class="tg-label">List</span>';
 $('#v-map').setAttribute('aria-label','Map');$('#v-list').setAttribute('aria-label','List');
 $('#s-ic').outerHTML=I.search;
+const deeps=edges.filter(e=>e.deep); // steps with a report of their own (deep_dive in kg.json), listed in the panel and opened in the drawer
+$('#deep-sec').hidden=$('#deep-go').hidden=!deeps.length;
+$('#deep-go').textContent=`${deeps.length} deep dive${deeps.length===1?'':'s'}`;
+$('#deeps').innerHTML=deeps.map(e=>`<article class="deep" style="--c:${armColor(e.arm)}"><h3>${esc(e.deep.title)}</h3><p>One step in depth: ${esc(byId[e.from].short)} ${e.sign>0?I.to:I.inh}<span class="sr-only">to</span> ${esc(byId[e.to].short)}</p><p>${esc(e.deep.summary)}</p><div class="dd-act"><button class="btn sm" type="button" data-deep="${esc(e.id)}">Read the deep dive</button><a class="btn sm" href="${esc(e.deep.href)}">Open as a full page</a></div></article>`).join('');
+$('#deeps').querySelectorAll('[data-deep]').forEach(b=>b.onclick=()=>open('deep',b.dataset.deep));
 $('#stats').innerHTML=[['Arms',stats.arms],['States',stats.states],['Causal steps',stats.steps],['Quotes',stats.quotes],['Papers',stats.papers],['Therapies',stats.therapies]].map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
 
 /* ---------- Filter state ---------- */
@@ -71,6 +76,7 @@ DOCK.addEventListener('change',()=>{const had=side.contains(document.activeEleme
 sideOpen=DOCK.matches?readPref():false;paintSide();
 fbtn.onclick=()=>setSide(!sideOpen,{user:true,focus:true});
 $('#side-close').onclick=()=>setSide(false,{user:true,focus:true});
+$('#deep-go').onclick=()=>{setSide(true);$('#deep-h').focus()};
 $('#side-done').onclick=()=>setSide(false,{focus:true});
 sscrim.onclick=()=>setSide(false,{focus:true});
 $('#side-reset').onclick=()=>{if(activeFilters())resetFilters()};

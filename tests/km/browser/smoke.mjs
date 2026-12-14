@@ -59,6 +59,32 @@ ok("DOM order starts with the Cause column", firstCol);
 await b.eval(`document.querySelector('[data-theme-toggle]').click()`); await sleep(300);
 ok("theme toggle sets dark", await b.eval(`document.documentElement.dataset.theme==='dark'`));
 await b.eval(`document.querySelector('[data-theme-toggle]').click()`);
+// deep dives (deep_dive on a step in kg.json)
+const deeps = kg.edges.filter((e) => e.deep_dive);
+const deepOpen = () => b.eval(`JSON.stringify((()=>{const d=document.querySelector('.drawer.on');const f=d?.querySelector('iframe');const doc=f?.contentDocument;return {title:d?.querySelector('#dr-title').textContent,wide:!!d?.classList.contains('wide'),ft:f?.title,h1:!!doc?.querySelector('h1'),theme:doc?.documentElement.dataset.theme,sw:doc?.documentElement.scrollWidth,vw:doc?.documentElement.clientWidth,pageSw:document.documentElement.scrollWidth,pageVw:document.documentElement.clientWidth}})())`).then(JSON.parse);
+ok("the map page lists every deep dive with its title, step, summary and a full-page link", await b.eval(`(()=>{const d=${JSON.stringify(deeps.map((e) => [e.id, e.deep_dive]))};const cards=[...document.querySelectorAll('#deeps .deep')];return cards.length===d.length&&d.every(([id,x],i)=>{const c=cards[i];return c.querySelector('h3').textContent===x.title&&c.textContent.includes(x.summary)&&c.textContent.includes('One step in depth')&&c.querySelector('a').getAttribute('href')===x.href&&c.querySelector('[data-deep]').dataset.deep===id})})()`));
+await b.eval(`document.getElementById('deep-go').click()`); await sleep(400);
+ok("the deep-dive link under the title opens the panel at the Deep dives section", await b.eval(`document.activeElement.id==='deep-h'&&!document.getElementById('side').inert`));
+await b.eval(`document.querySelector('#deeps [data-deep]').click()`); await sleep(1500);
+let dd = await deepOpen();
+ok("Read the deep dive opens the report in a wide drawer, in a titled iframe that loads", dd.title === deeps[0].deep_dive.title && dd.wide && dd.ft === deeps[0].deep_dive.title && dd.h1 && dd.theme === "light", JSON.stringify(dd));
+await b.eval(`document.querySelector('[data-theme-toggle]').click()`); await sleep(200);
+ok("the embedded report follows the theme toggle", (await deepOpen()).theme === "dark");
+await b.eval(`document.querySelector('[data-theme-toggle]').click()`);
+await b.key(...ESC); await sleep(400);
+await b.eval(`location.hash='#step=${deeps[0].id}'`); await sleep(600);
+await b.eval(`document.querySelector('.drawer.on [data-deep]').click()`); await sleep(1200);
+const fromStep = (await deepOpen()).title;
+await b.eval(`document.querySelector('.drawer.on [data-back]').click()`); await sleep(400);
+ok("a step's evidence drawer links to its deep dive, and Back returns to the step", fromStep === deeps[0].deep_dive.title && await b.eval(`document.querySelector('.drawer.on .dd-title')?.textContent===${JSON.stringify(deeps[0].deep_dive.title)}&&!document.querySelector('.drawer.on').classList.contains('wide')`));
+await b.key(...ESC); await sleep(300);
+await b.emulate(375, 812, true); await b.goto(B + "index.html", 2500);
+await b.eval(`document.getElementById('deep-go').click()`); await sleep(500);
+await b.eval(`document.querySelector('#deeps [data-deep]').click()`); await sleep(1500);
+dd = await deepOpen();
+ok("at 375px the deep dive opens from the title row with no sideways scroll on the page or in the report", dd.h1 && dd.pageSw <= dd.pageVw + 1 && dd.sw <= dd.vw + 1, JSON.stringify(dd));
+await b.key(...ESC); await sleep(300);
+await b.emulate(1440, 900);
 
 // explore
 await b.goto(B + "explore.html", 2000);

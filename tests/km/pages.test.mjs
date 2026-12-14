@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
 
 const AD = new URL("../../ad/", import.meta.url);
@@ -87,4 +87,12 @@ test("no trailing // comment in map.js swallows code that follows it on the same
   const src = readFileSync(new URL("../../ad/assets/js/map.js", import.meta.url), "utf8");
   assert.ok(!/\/\/[^\n]*(addEventListener|setTimeout)\(/.test(src.replace(/https?:\/\/[^\s'"`]+/g, "")), "a // comment hides a call");
   assert.ok(/addEventListener\('load',tryFit\)/.test(src));
+});
+
+test("the map page has a deep-dives section and every deep dive links to a page that ships with the site", () => {
+  const kg = JSON.parse(read("kg.json"));
+  const deep = kg.edges.filter((e) => e.deep_dive);
+  assert.ok(deep.length > 0);
+  for (const e of deep) assert.ok(existsSync(new URL(e.deep_dive.href, AD)), e.deep_dive.href);
+  assert.ok(read("index.html").includes('id="deeps"'), "index.html lists the deep dives");
 });

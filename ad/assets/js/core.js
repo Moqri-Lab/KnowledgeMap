@@ -109,6 +109,7 @@ export function createUI(KM) {
     drawer.setAttribute("aria-labelledby", "dr-title"); drawer.setAttribute("aria-hidden", "true"); drawer.inert = true;
     document.body.append(drawer);
     scrim.onclick = close;
+    document.addEventListener("themechange", frameTheme);
     document.addEventListener("keydown", (e) => {
       if (!drawer.classList.contains("on")) return;
       if (e.key === "Escape") close();
@@ -124,10 +125,12 @@ export function createUI(KM) {
   function open(kind, id, push = true) {
     ensure();
     const subject = kind === "node" ? N(id) : kind === "quote" ? KM.quotes.find((q) => q.id === id) : KM.edges.find((e) => e.id === id);
-    if (!subject) return;
+    if (!subject || (kind === "deep" && !subject.deep)) return;
     if (!drawer.classList.contains("on")) { lastFocus = document.activeElement; stack = []; }
     if (push) stack.push([kind, id]);
-    drawer.innerHTML = kind === "node" ? nodeHTML(subject) : kind === "quote" ? quoteDrawerHTML(subject) : stepHTML(subject);
+    drawer.innerHTML = kind === "node" ? nodeHTML(subject) : kind === "quote" ? quoteDrawerHTML(subject) : kind === "deep" ? deepHTML(subject) : stepHTML(subject);
+    drawer.classList.toggle("wide", kind === "deep");
+    drawer.querySelectorAll("iframe").forEach((f) => (f.onload = frameTheme));
     drawer.inert = false; drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden", "false");
     lockScroll();
     drawer.querySelector(".dr-body").scrollTop = 0;
@@ -136,12 +139,17 @@ export function createUI(KM) {
     if (b) b.onclick = () => { stack.pop(); const p = stack[stack.length - 1]; open(p[0], p[1], false); };
     drawer.querySelectorAll("[data-node]").forEach((el) => (el.onclick = () => open("node", el.dataset.node)));
     drawer.querySelectorAll("[data-step]").forEach((el) => (el.onclick = () => open("step", el.dataset.step)));
+    drawer.querySelectorAll("[data-deep]").forEach((el) => (el.onclick = () => open("deep", el.dataset.deep)));
     drawer.querySelectorAll("[data-copy]").forEach((el) => (el.onclick = () => {
       if (!navigator.clipboard) return toast("Copy is not available here");
       navigator.clipboard.writeText(el.dataset.copy).then(() => toast("Copied"), () => toast("Copy failed"));
     }));
     drawer.querySelector("[data-close]").focus();
     document.dispatchEvent(new CustomEvent("km:open", { detail: { kind, id } }));
+  }
+  // a deep-dive report is a page of its own in an iframe; it reads data-theme like these pages do, so it follows the toggle
+  function frameTheme() {
+    drawer.querySelectorAll("iframe").forEach((f) => { const d = f.contentDocument; if (d?.documentElement) d.documentElement.dataset.theme = root.dataset.theme; });
   }
   function close() {
     if (!drawer || !drawer.classList.contains("on")) return;
@@ -193,12 +201,21 @@ export function createUI(KM) {
       <span class="ar"><svg viewBox="0 0 28 16" fill="none" stroke="${armColor(e.arm)}" stroke-width="2" stroke-linecap="round" ${e.status === "P" || e.status === "C" ? 'stroke-dasharray="4 3"' : ""}><path d="M2 8h22m-5-5 5 5-5 5"/></svg><span class="sg">${e.sign > 0 ? "+" : "−"}</span></span>
       <button class="nd" data-node="${esc(b.id)}"><small>${KM.SCALES[b.scale]}</small>${esc(b.label)}</button></div>
       ${e.note ? `<p class="muted" style="margin:12px 0 0;font-size:13.5px">${esc(e.note)}</p>` : ""}</section>
+    ${e.deep ? `<section class="dr-sec"><h3>Deep dive</h3><p class="dd-title">${esc(e.deep.title)}</p><p class="dd-sum">${esc(e.deep.summary)}</p><div class="dd-act"><button class="btn sm" data-deep="${esc(e.id)}">Read the deep dive</button><a class="btn sm" href="${esc(e.deep.href)}">Open as a full page</a></div></section>` : ""}
     ${e.defines ? '<section class="dr-sec"><p class="muted" style="margin:0">This link defines the end of the map. It is not a causal claim, so it has no quotes.</p></section>' : ""}
     ${e.types.length ? `<section class="dr-sec"><h3>Evidence types</h3><div style="display:flex;gap:6px;flex-wrap:wrap">${e.types.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div></section>` : ""}
     ${e.defines ? "" : `<section class="dr-sec"><h3>Supporting quotes <span>${sup.length}</span></h3>${sup.map(quoteHTML).join("") || '<p class="muted" style="margin:0">None yet.</p>'}</section>`}
     ${con.length ? `<section class="dr-sec"><h3>Contradicting evidence <span>${con.length}</span></h3>${con.map(quoteHTML).join("")}<p class="muted" style="font-size:13px;margin:10px 0 0">Contradicting studies and failed trials are kept on purpose.</p></section>` : ""}
     ${b.therapies.length ? `<section class="dr-sec"><h3>Therapies acting on the target state</h3>${b.therapies.map(therapyHTML).join("")}</section>` : ""}
     <section class="dr-sec"><h3>Cite or report</h3><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" data-copy="${esc(location.origin + location.pathname.replace(/[^/]*$/, ""))}index.html#step=${esc(e.id)}">Copy link to step</button><a class="btn sm" href="${esc(issueUrl("Step " + e.id + ": "))}" target="_blank" rel="noopener noreferrer">Report an issue ${I.ext}</a></div></section>
+  </div>`;
+  }
+  function deepHTML(e) {
+    const d = e.deep;
+    return head("Deep dive", esc(d.title), `<p class="dd-step">One step in depth: ${esc(N(e.from).short)} ${e.sign > 0 ? I.to : I.inh}<span class="sr-only">to</span> ${esc(N(e.to).short)}</p>`) +
+      `<div class="dr-body">
+    <section class="dr-sec"><p class="dd-sum">${esc(d.summary)}</p><div class="dd-act"><a class="btn sm" href="${esc(d.href)}">Open as a full page</a><button class="btn sm" data-step="${esc(e.id)}">Evidence for this step</button></div></section>
+    <section class="dr-sec"><iframe class="dd-frame" src="${esc(d.href)}" title="${esc(d.title)}"></iframe></section>
   </div>`;
   }
   function toast(m) {

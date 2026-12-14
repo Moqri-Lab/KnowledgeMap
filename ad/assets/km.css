@@ -206,10 +206,18 @@ button{font:inherit;color:inherit}
 .ther+.ther{margin-top:8px}
 .ther .t1{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:600}
 .ther small{color:var(--muted);font-size:13px}
+/* deep dive: a report page shown in the drawer, made wider so the report reads as it does on its own */
+.drawer.wide{width:min(880px,100%)}
+.dd-step{margin:0;font-size:13.5px;color:var(--ink-2)}
+.dd-title{margin:0 0 4px;font-weight:600}
+.dd-sum{margin:0 0 12px;max-width:72ch;line-height:1.55;color:var(--ink-2)}
+.dd-act{display:flex;gap:8px;flex-wrap:wrap}
+.dd-frame{display:block;width:100%;height:min(72vh,860px);min-height:360px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--bg)}
 @media (max-width:620px){
   .drawer{top:auto;height:90vh;width:100%;border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;transform:translateY(102%)}
   .drawer::before{content:"";width:40px;height:4px;border-radius:9px;background:var(--line);margin:8px auto 0;flex:none}
   .kv{grid-template-columns:110px minmax(0,1fr)}
+  .dd-frame{width:calc(100% + 44px);margin-inline:-22px;border-inline:0;border-radius:0} /* the report needs the phone's full width */
   .step-flow{grid-template-columns:1fr}.step-flow .ar{width:28px;height:28px;justify-self:center}.step-flow .ar svg{rotate:90deg}.step-flow .sg{top:50%;left:calc(100% + 6px);translate:0 -50%}
 }
 
