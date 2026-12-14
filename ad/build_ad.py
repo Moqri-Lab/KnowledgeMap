@@ -25,7 +25,8 @@ HUBS = [
 ARM_LABELS = {'amyloid': 'Amyloid', 'tau': 'Tau and networks', 'apoe': 'APOE and lipids',
   'synapse': 'Synapse, circuits, cholinergic', 'endolysosome': 'Endolysosome and autophagy',
   'microglia': 'Microglia and inflammation', 'clearance_vascular': 'Sleep, clearance, vascular',
-  'metabolic_infection': 'Metabolism, infection, ageing'}
+  'metabolic_infection': 'Metabolism, infection, ageing',
+  'noradrenergic': 'Locus coeruleus and noradrenergic'}
 
 # ---- integration decisions, applied to every arm (kept here so they are reviewable)
 # Same entity curated by two arms -> one node. Edges are rewired; evidence is kept.
