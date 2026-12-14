@@ -28,14 +28,58 @@ check("drawer scroll lock released after moving inside the drawer", async (b) =>
   if (o !== "") fail(`overflow is "${o}" after the drawer closed, expected ""`);
 });
 
+const FOCUSABLES = `[...document.querySelectorAll('.drawer.on a[href],.drawer.on button:not([disabled]),.drawer.on [tabindex]:not([tabindex="-1"])')]`;
+const openDrawerFromRow = async (b) => {
+  await b.eval(`document.querySelector('#tbl tbody tr').click()`);
+  await b.waitFor(`document.querySelector('.drawer')?.classList.contains('on')`);
+};
+
+check("Shift+Tab on the first drawer control wraps to the last", async (b) => {
+  await openDrawerFromRow(b);
+  const n = await b.eval(`(()=>{const f=${FOCUSABLES};f[0]?.focus();return f.length})()`);
+  if (!(n > 1)) fail(`drawer has ${n} focusable controls, need at least 2`);
+  await b.key("Tab", "Tab", 9, 8);
+  const where = await b.eval(`(()=>{const f=${FOCUSABLES};return document.activeElement===f[f.length-1]?"last":document.querySelector('.drawer').contains(document.activeElement)?"inside":"outside"})()`);
+  if (where !== "last") fail(`Shift+Tab from the first control left focus ${where === "inside" ? "on a middle control" : "outside the drawer"}, expected the last control`);
+});
+
+check("closing the drawer with Escape returns focus to the row that opened it", async (b) => {
+  await b.eval(`(()=>{const r=document.querySelector('#tbl tbody tr');r.id='opener-probe';r.focus()})()`);
+  await b.key("Enter", "Enter", 13);
+  await b.waitFor(`document.querySelector('.drawer')?.classList.contains('on')`);
+  await b.key("Escape", "Escape", 27);
+  await b.waitFor(`!document.querySelector('.drawer').classList.contains('on')`);
+  const id = await b.eval(`document.activeElement?.id || document.activeElement?.tagName`);
+  if (id !== "opener-probe") fail(`focus is on ${id} after Escape, expected the row that opened the drawer`);
+}, "explore.html");
+
+check("filter panel CSS mode matches the JS dock query at 900, 901 and 1000 px", async (b) => {
+  // JS mode: map.js sets aria-modal on #side only when it is not docked. CSS mode: the panel is fixed only as a sheet.
+  const modes = () => b.eval(`(()=>{const s=document.getElementById('side');return {js:s.getAttribute('aria-modal')==='true'?'sheet':'dock',css:getComputedStyle(s).position==='fixed'?'sheet':'dock'}})()`);
+  const seen = [];
+  for (const w of [900, 901, 1000]) {
+    await b.emulate(w, 700);
+    await b.waitFor(`document.documentElement.clientWidth===${w}`);
+    await b.eval(`new Promise((r)=>requestAnimationFrame(()=>requestAnimationFrame(r)))`); // let media-query listeners run
+    const m = await modes();
+    seen.push(`${w}px js=${m.js} css=${m.css}`);
+    if (m.js !== m.css) fail(`CSS and JS disagree: ${seen.join("; ")}`);
+  }
+}, "index.html", `document.querySelectorAll('.nd').length>0`);
+
+check("the HTML escaper turns citation markup into text", async (b) => {
+  const out = await b.eval(`import(new URL('assets/js/core.js', location.href).href).then(m=>{const d=document.createElement('div');d.innerHTML=m.esc('<b>x</b> & "q"');return {tag:!!d.querySelector('b'),text:d.textContent}})`);
+  if (out.tag || out.text !== `<b>x</b> & "q"`) fail(`escaped text rendered as ${JSON.stringify(out)}`);
+});
+
 const selected = cases.filter((c) => !only || c.name === only);
 if (!selected.length) { console.error(`no check matches --only ${JSON.stringify(only)}`); process.exit(2); }
 let failed = 0, errored = 0, b;
 try {
   b = await launch();
-  await b.emulate(1440, 900);
   for (const c of selected) {
     try {
+      await b.emulate(1440, 900);
       await b.goto(KM_URL + c.page, 600);
       await b.waitFor(c.ready, 8000).catch((e) => { throw new Error(`page not ready: ${e.message}`); });
       await c.fn(b);
