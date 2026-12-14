@@ -17,6 +17,9 @@ const MUTANTS = [
   { id: "focus restored to the wrong element", file: "assets/js/core.js", find: "lastFocus?.focus?.();", replace: 'document.querySelector("a")?.focus?.();', check: "closing the drawer with Escape returns focus to the row that opened it" },
   { id: "breakpoint mismatch", file: "index.html", find: "@media not all and (min-width:901px)", replace: "@media not all and (min-width:1001px)", check: "filter panel CSS mode matches the JS dock query at 900, 901 and 1000 px" },
   { id: "citation text unescaped", file: "assets/js/core.js", find: '.replace(/[&<>"\']/g, (c) => ESC[c])', replace: "", check: "the HTML escaper turns citation markup into text" },
+  { id: "Escape on the filter sheet removed", file: "assets/js/map.js", find: "e.key==='Escape'&&!e.defaultPrevented", replace: "false", check: "Escape closes the filter sheet and returns focus to the Filters button" },
+  { id: "/ shortcut removed", file: "assets/js/map.js", find: "if(e.key==='/'){e.preventDefault();q.focus()}", replace: "", check: "the / key moves focus to the state search box" },
+  { id: "accordion button made unfocusable", file: "assets/js/map.js", find: '<button class="arm-btn" id=', replace: '<button class="arm-btn" tabindex="-1" id=', check: "list view accordion buttons are keyboard focusable" },
 ];
 
 let override = null; // { path, body } for the current mutant

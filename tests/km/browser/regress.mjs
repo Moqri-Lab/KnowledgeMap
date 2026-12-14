@@ -72,6 +72,32 @@ check("the HTML escaper turns citation markup into text", async (b) => {
   if (out.tag || out.text !== `<b>x</b> & "q"`) fail(`escaped text rendered as ${JSON.stringify(out)}`);
 });
 
+const MAP_READY = `document.querySelectorAll('.nd').length>0`;
+
+check("Escape closes the filter sheet and returns focus to the Filters button", async (b) => {
+  await b.emulate(800, 700);
+  await b.waitFor(`matchMedia('(max-width:900px)').matches`);
+  await b.eval(`document.getElementById('filters-btn').click()`);
+  await b.waitFor(`document.getElementById('side').classList.contains('open')`);
+  await b.key("Escape", "Escape", 27);
+  await b.waitFor(`!document.getElementById('side').classList.contains('open')`);
+  const id = await b.eval(`document.activeElement?.id`);
+  if (id !== "filters-btn") fail(`focus is on "${id}" after Escape, expected the Filters button`);
+}, "index.html", MAP_READY);
+
+check("the / key moves focus to the state search box", async (b) => {
+  await b.eval(`document.activeElement?.blur()`);
+  await b.key("/", "Slash", 191);
+  await b.waitFor(`document.activeElement?.id==='q'`);
+}, "index.html", MAP_READY);
+
+check("list view accordion buttons are keyboard focusable", async (b) => {
+  await b.eval(`document.getElementById('v-list').click()`);
+  await b.waitFor(`document.querySelectorAll('.arm-btn').length>0`);
+  const r = await b.eval(`(()=>{const x=document.querySelector('.arm-btn');x.focus();return {tabIndex:x.tabIndex,disabled:x.disabled,focused:document.activeElement===x}})()`);
+  if (r.tabIndex < 0 || r.disabled || !r.focused) fail(`accordion button not keyboard focusable: ${JSON.stringify(r)}`);
+}, "index.html", MAP_READY);
+
 const selected = cases.filter((c) => !only || c.name === only);
 if (!selected.length) { console.error(`no check matches --only ${JSON.stringify(only)}`); process.exit(2); }
 let failed = 0, errored = 0, b;
