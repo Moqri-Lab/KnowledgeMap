@@ -29,7 +29,7 @@ ok("focus returns to the node that opened the drawer", await b.eval(`document.ac
 // open a step from a hub and check quotes render, escaped
 await b.eval(`document.querySelector('.hit[data-e="g_e2"]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}))`);
 await sleep(400);
-ok("step drawer shows quotes with PMID links", await b.eval(`document.querySelectorAll('.drawer.on .quote').length>0&&[...document.querySelectorAll('.drawer.on .quote a')].every(a=>/^https:\\/\\/pubmed\\.ncbi\\.nlm\\.nih\\.gov\\/\\d+\\/$/.test(a.href)&&a.rel.includes('noopener'))`));
+ok("step drawer shows quotes with PMID links", await b.eval(`(()=>{const qs=[...document.querySelectorAll('.drawer.on .quote')],as=[...document.querySelectorAll('.drawer.on .quote a')];return qs.length>0&&as.length>0&&qs.every(q=>q.querySelector('a'))&&as.every(a=>/^https:\\/\\/pubmed\\.ncbi\\.nlm\\.nih\\.gov\\/\\d+\\/$/.test(a.href)&&a.rel.includes('noopener'))})()`));
 ok("quotes keep their verified mark", await b.eval(`document.querySelectorAll('.drawer.on .ok-mark').length>0`));
 await b.key(...ESC); await sleep(300);
 // same-page hash link traces
@@ -47,6 +47,7 @@ await b.eval(`document.getElementById('arms-all').click();document.getElementByI
 // status chips: all four present
 ok("four status chips", await b.eval(`document.querySelectorAll('#status [data-s]').length===4`));
 await b.eval(`document.querySelector('#status [data-s="S"]').click()`); await sleep(200);
+ok("the map draws Supported edges to hide", await b.eval(`document.querySelectorAll('.edge.S').length>0`));
 ok("hiding Supported hides its edges", await b.eval(`document.querySelectorAll('.edge.S.hide').length===document.querySelectorAll('.edge.S').length&&document.querySelectorAll('.edge.E.hide').length===0`));
 await b.eval(`document.querySelector('#status [data-s="S"]').click()`);
 // search combobox
@@ -55,7 +56,7 @@ await b.key(...DOWN); await sleep(100);
 ok("search options have ids and the input names the active one", await b.eval(`(()=>{const q=document.getElementById('q');const id=q.getAttribute('aria-activedescendant');return !!id&&!!document.getElementById(id)&&document.querySelectorAll('#sugg [role=option]').length>0})()`));
 await b.key(...ESC);
 // keyboard: tab order follows columns (the first nodes are Cause-column nodes)
-const firstCol = await b.eval(`(()=>{const xs=[...document.querySelectorAll('.nd')].slice(0,5).map(g=>g.getAttribute('transform'));return xs.every(t=>t.startsWith('translate(30,'))})()`);
+const firstCol = await b.eval(`(()=>{const xs=[...document.querySelectorAll('.nd')].slice(0,5).map(g=>g.getAttribute('transform'));return xs.length===5&&xs.every(t=>t.startsWith('translate(30,'))})()`);
 ok("DOM order starts with the Cause column", firstCol);
 // dark theme and phone width screenshots
 await b.eval(`document.querySelector('[data-theme-toggle]').click()`); await sleep(300);
@@ -105,6 +106,9 @@ await b.key(...ESC);
 // gaps
 await b.goto(B + "gaps.html", 2000);
 ok("the unfiltered gaps list has steps", await b.eval(`document.querySelectorAll('#gaps .card .tag.mono').length>0`));
+const gapN = await b.eval(`+(/of (\\d+) steps/.exec(document.getElementById('gap-note').textContent)||[])[1]`);
+const nonDefining = kg.edges.filter((e) => e.relation !== "defines").length;
+ok("the gaps list counts every step except the defining link", gapN === nonDefining && gapN !== kg.edges.length, `note ${gapN}, expected ${nonDefining}, all ${kg.edges.length}`);
 ok("no definitional link in the gaps list", await b.eval(`![...document.querySelectorAll('#gaps .card .tag.mono')].some(t=>t.textContent==='h_def1')`));
 await b.eval(`document.querySelector('#gfilter [data-g="contested"]').click()`); await sleep(300);
 ok("contested filter lists only contested steps", await b.eval(`[...document.querySelectorAll('#gaps .card')].every(c=>c.textContent.includes('Contested'))&&document.querySelectorAll('#gaps .card').length>0`));
@@ -365,6 +369,7 @@ ok("opening the phone menu puts focus on its first link", await b.eval(`document
 await b.key(...ESC); await sleep(300);
 ok("Escape closes the phone menu and returns focus to its button", await b.eval(`!document.getElementById('site-nav').classList.contains('open')&&document.activeElement===document.querySelector('[data-menu]')`));
 await b.eval(`document.querySelector('[data-menu]').click()`); await sleep(200);
+ok("the phone menu is open before focus leaves it", await b.eval(`document.getElementById('site-nav').classList.contains('open')`));
 await b.eval(`document.querySelector('.theme-btn').focus()`); await sleep(300);
 ok("the phone menu closes when focus leaves it", await b.eval(`!document.getElementById('site-nav').classList.contains('open')`));
 
@@ -398,7 +403,7 @@ await b.emulate(1440, 900);
 for (const w of [360, 768]) {
   await b.emulate(w, 800, true);
   await b.goto(B + "gaps.html", 2000);
-  ok(`arm names stay inside the sticky column and the header and footer stick with it at ${w}px`, await b.eval(`(()=>{const c=document.querySelector('#matrix th.row').getBoundingClientRect().right;const names=[...document.querySelectorAll('#matrix th.row span')].every(x=>x.getBoundingClientRect().right<=c+1);const m=document.querySelector('#matrix');return names&&['thead th:first-child','tfoot th'].every(q=>getComputedStyle(m.querySelector(q)).position==='sticky')&&[...m.querySelectorAll('thead th:not(:first-child)')].every(h=>h.scrollWidth<=h.clientWidth+1)})()`));
+  ok(`arm names stay inside the sticky column and the header and footer stick with it at ${w}px`, await b.eval(`(()=>{const c=document.querySelector('#matrix th.row').getBoundingClientRect().right;const ns=[...document.querySelectorAll('#matrix th.row span')],names=ns.length>0&&ns.every(x=>x.getBoundingClientRect().right<=c+1);const m=document.querySelector('#matrix'),hs=[...m.querySelectorAll('thead th:not(:first-child)')];return names&&hs.length>0&&['thead th:first-child','tfoot th'].every(q=>getComputedStyle(m.querySelector(q)).position==='sticky')&&hs.every(h=>h.scrollWidth<=h.clientWidth+1)})()`));
 }
 await b.emulate(1440, 900);
 await b.goto(B + "about.html", 1500);
@@ -412,7 +417,7 @@ await b.eval(`document.querySelector('.toc a[href="#reading"]').click()`);
 await sleep(700);
 await b.eval(`scrollTo(0, document.documentElement.scrollHeight)`);
 await sleep(700);
-ok("About: a chosen section that has scrolled off screen is not kept at the page end", await b.eval(`document.querySelector('.toc a.on')?.getAttribute('href')!=='#reading'`));
+ok("About: a chosen section that has scrolled off screen is not kept at the page end", await b.eval(`(()=>{const on=document.querySelector('.toc a.on');return !!on&&on.getAttribute('href')!=='#reading'&&on===[...document.querySelectorAll('.toc a')].pop()})()`));
 await b.emulate(500, 800, true);
 await b.goto(B + "explore.html", 2000);
 ok("every tab fits in the viewport at 500px", await b.eval(`(()=>{const t=[...document.querySelectorAll('#tabs button')];return t.length>0&&t.every(x=>x.getBoundingClientRect().right<=500)})()`));
@@ -567,6 +572,7 @@ await b.eval(`document.querySelector('[data-view=list]').click()`); await sleep(
 await b.eval(`document.querySelectorAll('#arms input').forEach(i=>i.click())`); await sleep(500);
 ok("the List view empty state has a Clear filters button that works", await b.eval(`!!document.querySelector('#empty-clear')`));
 await b.eval(`document.querySelector('#empty-clear').click()`); await sleep(500);
+ok("Clear filters in the List view removes the empty state and lists steps", await b.eval(`!document.querySelector('#empty-clear')&&document.querySelectorAll('#listview .lrow').length>0`));
 ok("Clear filters in the List view restores the arms and focus", await b.eval(`document.querySelectorAll('.arm-sec').length===8&&document.activeElement.id==='filters-btn'`));
 // a reset that happens by itself is announced
 await b.eval(`[...document.querySelectorAll('#arms [data-only]')].pop().click()`); await sleep(400);
