@@ -23,6 +23,7 @@ const MUTANTS = [
   { id: "JS dock height mismatch", file: "assets/js/map.js", find: "(min-width:901px) and (min-height:501px)", replace: "(min-width:901px) and (min-height:601px)", check: "filter panel CSS mode matches the JS dock query at the 901 x 501 px edges" },
 ];
 
+let child = null; // the running regress process, killed if this runner is signalled
 let override = null; // { path, body } for the current mutant
 const server = createServer(async (req, res) => {
   try {
@@ -41,9 +42,12 @@ const runRegress = (url, only) => new Promise((done) => {
   let out = "";
   p.on("error", (e) => done({ code: null, out: `spawn failed: ${e.message}` }));
   p.stdout.on("data", (d) => (out += d)); p.stderr.on("data", (d) => (out += d));
+  child = p;
   const timer = setTimeout(() => { p.kill(); out += `\nTIMEOUT after ${RUN_TIMEOUT_MS} ms`; }, RUN_TIMEOUT_MS);
   p.on("close", (code) => { clearTimeout(timer); done({ code, out }); });
 });
+
+for (const [sig, code] of [["SIGTERM", 143], ["SIGINT", 130]]) process.once(sig, () => { child?.kill("SIGTERM"); server.close(); process.exit(code); });
 
 const started = Date.now();
 let allKilled = false;

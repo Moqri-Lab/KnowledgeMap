@@ -11,9 +11,16 @@ if (!BRAVE) throw new Error("No Chrome or Chromium found. Set CHROME_BIN to its 
 const CDP_TIMEOUT_MS = 10000;
 export async function launch({ width = 1440, height = 900, port = 9333 + Math.floor(Math.random() * 500) } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "brave-"));
-  const proc = spawn(BRAVE, [`--remote-debugging-port=${port}`, `--user-data-dir=${dir}`, "--headless=new", "--disable-gpu", "--no-first-run", `--window-size=${width},${height}`, "about:blank"], { stdio: "ignore" });
+  const proc = spawn(BRAVE, [`--remote-debugging-port=${port}`, `--user-data-dir=${dir}`, "--headless=new", "--disable-gpu", "--no-first-run", `--window-size=${width},${height}`, "about:blank"], { stdio: "ignore", detached: true });
   // Node skips "exit" handlers when a signal kills the process, so a parent that times this run out would orphan the browser.
-  const cleanup = () => { proc.kill("SIGKILL"); rmSync(dir, { recursive: true, force: true }); };
+  // The browser runs in its own process group so its renderer and helper processes die with it; cleanup never throws.
+  const killBrowser = () => { try { process.kill(-proc.pid, "SIGKILL"); } catch { try { proc.kill("SIGKILL"); } catch {} } };
+  let cleaned = false;
+  const cleanup = () => {
+    if (cleaned) return;
+    cleaned = true; killBrowser();
+    try { rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 }); } catch {}
+  };
   process.on("exit", cleanup);
   for (const [sig, code] of [["SIGTERM", 143], ["SIGINT", 130]]) process.once(sig, () => { cleanup(); process.exit(code); });
   let targets;
@@ -56,7 +63,12 @@ export async function launch({ width = 1440, height = 900, port = 9333 + Math.fl
       const r = await send("Page.captureScreenshot", { format: "png", clip, captureBeyondViewport: full });
       writeFileSync(path, Buffer.from(r.result.data, "base64"));
     },
-    async close() { try { ws.close(); } catch {} cleanup(); },
+    async close() {
+      try { ws.close(); } catch {}
+      killBrowser();
+      if (proc.exitCode === null && proc.signalCode === null) await Promise.race([new Promise((r) => proc.once("exit", r)), new Promise((r) => setTimeout(r, 3000))]);
+      cleanup();
+    },
   };
   return api;
 }
