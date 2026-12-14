@@ -20,6 +20,12 @@ const MUTANTS = [
   { id: "Escape on the filter sheet removed", file: "assets/js/map.js", find: "e.key==='Escape'&&!e.defaultPrevented", replace: "false", check: "Escape closes the filter sheet and returns focus to the Filters button" },
   { id: "/ shortcut removed", file: "assets/js/map.js", find: "if(e.key==='/'){e.preventDefault();q.focus()}", replace: "", check: "the / key moves focus to the state search box" },
   { id: "accordion button made unfocusable", file: "assets/js/map.js", find: '<button class="arm-btn" id=', replace: '<button class="arm-btn" tabindex="-1" id=', check: "list view accordion buttons are keyboard focusable" },
+  { id: "iframe left out of the focus stops", file: "assets/js/core.js", find: "button:not([disabled]),iframe,[tabindex]", replace: "button:not([disabled]),[tabindex]", check: "Tab and Shift+Tab reach the embedded deep-dive report from the drawer controls" },
+  { id: "focus not pulled back into the drawer", file: "assets/js/core.js", find: 'if (drawer.classList.contains("on") && !drawer.contains(e.target))', replace: "if (false)", check: "Tab inside the deep-dive report stays in the drawer and comes back to Close" },
+  { id: "Escape inside the report not forwarded", file: "assets/js/core.js", find: 'f.contentDocument?.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });', replace: "", check: "Escape pressed inside the deep-dive report closes the drawer and returns focus to its opener" },
+  { id: "bare node id hash ignored", file: "assets/js/map.js", find: "if(byId[bare])open('node',bare);", replace: "if(false)open('node',bare);", check: "an old bare #<id> link opens the node or step, and an unknown hash opens nothing" },
+  { id: "bare step id hash ignored", file: "assets/js/map.js", find: "else if(edges.find(e=>e.id===bare))open('step',bare);", replace: "", check: "an old bare #<id> link opens the node or step, and an unknown hash opens nothing" },
+  { id: "theme storage read outside the try", file: "assets/js/core.js", find: "export function saveTheme(value) {\n  try { localStorage.setItem", replace: "export function saveTheme(value, storage = localStorage) {\n  try { storage.setItem", check: "the theme toggle still updates label, theme and the themechange event when localStorage throws" },
   { id: "JS dock height mismatch", file: "assets/js/map.js", find: "(min-width:901px) and (min-height:501px)", replace: "(min-width:901px) and (min-height:601px)", check: "filter panel CSS mode matches the JS dock query at the 901 x 501 px edges" },
 ];
 

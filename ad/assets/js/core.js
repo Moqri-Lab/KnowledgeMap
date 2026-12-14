@@ -34,8 +34,8 @@ export function unlockScroll() { if (scrollLocks > 0 && --scrollLocks === 0) doc
 export function readTheme(storage = localStorage) {
   try { return storage.getItem(THEME_KEY); } catch { return null; }
 }
-export function saveTheme(value, storage = localStorage) {
-  try { storage.setItem(THEME_KEY, value); } catch { /* private mode: the theme just is not remembered */ }
+export function saveTheme(value) {
+  try { localStorage.setItem(THEME_KEY, value); } catch { /* private mode: the theme just is not remembered */ }
 }
 
 export function createUI(KM) {
@@ -100,7 +100,7 @@ export function createUI(KM) {
 
   /* evidence drawer, with history so a reader can walk from a state to a step and back */
   let drawer, scrim, stack = [], lastFocus;
-  const focusables = () => [...drawer.querySelectorAll('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])')];
+  const focusables = () => [...drawer.querySelectorAll('a[href],button:not([disabled]),iframe,[tabindex]:not([tabindex="-1"])')];
   function ensure() {
     if (drawer) return;
     scrim = document.createElement("div"); scrim.className = "scrim"; document.body.append(scrim);
@@ -110,6 +110,8 @@ export function createUI(KM) {
     document.body.append(drawer);
     scrim.onclick = close;
     document.addEventListener("themechange", frameTheme);
+    // keys pressed inside a deep-dive iframe never reach this document, so tabbing out of the report lands on the page behind it
+    document.addEventListener("focusin", (e) => { if (drawer.classList.contains("on") && !drawer.contains(e.target)) drawer.querySelector("[data-close]").focus(); });
     document.addEventListener("keydown", (e) => {
       if (!drawer.classList.contains("on")) return;
       if (e.key === "Escape") close();
@@ -131,7 +133,10 @@ export function createUI(KM) {
     if (push) stack.push([kind, id]);
     drawer.innerHTML = kind === "node" ? nodeHTML(subject) : kind === "quote" ? quoteDrawerHTML(subject) : kind === "deep" ? deepHTML(subject) : stepHTML(subject);
     drawer.classList.toggle("wide", kind === "deep");
-    drawer.querySelectorAll("iframe").forEach((f) => (f.onload = frameTheme));
+    drawer.querySelectorAll("iframe").forEach((f) => (f.onload = () => { // Escape pressed inside the report closes the drawer; a cross-origin report has no contentDocument
+      f.contentDocument?.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+      frameTheme();
+    }));
     drawer.inert = false; drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden", "false");
     if (wasClosed) lockScroll();
     drawer.querySelector(".dr-body").scrollTop = 0;

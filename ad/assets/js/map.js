@@ -332,6 +332,8 @@ function fromHash(){
   if(hp.get('trace')&&byId[hp.get('trace')]){ui.close();setView('map');setTimeout(()=>{if(!nodeVisible(byId[hp.get('trace')]))resetFilters('Filters cleared to show the linked state.');setTrace(hp.get('trace'),true)},60)}
   if(hp.get('node')&&byId[hp.get('node')])open('node',hp.get('node'));
   if(hp.get('step')&&edges.find(e=>e.id===hp.get('step')))open('step',hp.get('step'));
+  const bare=location.hash.slice(1); // links from the old viewer: #<node id>
+  if(byId[bare])open('node',bare);else if(edges.find(e=>e.id===bare))open('step',bare);
 }
 fromHash();
 addEventListener('hashchange',fromHash);
