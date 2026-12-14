@@ -59,7 +59,7 @@ const TABS={
       {k:'pmid',l:'PMID',num:1,s:p=>+p.pmid,r:p=>`<a class="mono" href="https://pubmed.ncbi.nlm.nih.gov/${encodeURIComponent(p.pmid)}/" target="_blank" rel="noopener noreferrer" data-stop>${esc(p.pmid)}</a>`},
       {k:'type',l:'Type',s:p=>p.type,r:p=>`<span class="tag">${esc(p.type)}</span>`},
       {k:'stance',l:'Stance',s:p=>p.stance,r:p=>p.stance==='supports'?'<span class="badge est">Supports</span>':'<span class="badge cont">Contradicts</span>'},
-      {k:'year',l:'Year',num:1,s:p=>p.year,r:p=>p.year},
+      {k:'year',l:'Year',num:1,s:p=>p.year,r:p=>p.year??'<span class="muted">-</span>'},
       {k:'steps',l:'Steps',num:1,s:p=>p.steps.length,r:p=>p.steps.length||'<span class="muted">therapy</span>'}
     ],
     card:p=>`<div class="qt" style="min-width:0">“${esc(p.quote)}”</div><div class="meta">${p.stance==='contradicts'?'<span class="badge cont">Contradicts</span>':''}<span>${esc(p.cite)} · PMID ${esc(p.pmid)}</span></div>`,

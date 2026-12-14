@@ -31,9 +31,6 @@ let scrollLocks = 0; // overlays share one lock, so closing one does not release
 export function lockScroll() { if (scrollLocks++ === 0) document.body.style.overflow = "hidden"; }
 export function unlockScroll() { if (scrollLocks > 0 && --scrollLocks === 0) document.body.style.overflow = ""; }
 
-export function readTheme(storage = localStorage) {
-  try { return storage.getItem(THEME_KEY); } catch { return null; }
-}
 export function saveTheme(value) {
   try { localStorage.setItem(THEME_KEY, value); } catch { /* private mode: the theme just is not remembered */ }
 }
@@ -111,7 +108,7 @@ export function createUI(KM) {
     scrim.onclick = close;
     document.addEventListener("themechange", frameTheme);
     // keys pressed inside a deep-dive iframe never reach this document, so tabbing out of the report lands on the page behind it
-    document.addEventListener("focusin", (e) => { if (drawer.classList.contains("on") && !drawer.contains(e.target)) drawer.querySelector("[data-close]").focus(); });
+    document.addEventListener("focusin", (e) => { if (drawer.classList.contains("on") && !drawer.contains(e.target)) focusables()[0].focus(); });
     document.addEventListener("keydown", (e) => {
       if (!drawer.classList.contains("on")) return;
       if (e.key === "Escape") close();

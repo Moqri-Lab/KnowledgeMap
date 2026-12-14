@@ -7,6 +7,7 @@ class CheckFailure extends Error {}
 const fail = (reason) => { throw new CheckFailure(reason); };
 const cases = [];
 const check = (name, fn, page = "explore.html", ready = `document.querySelectorAll('#tbl tbody tr').length>0`, init = null) => cases.push({ name, fn, page, ready, init });
+const READY_TIMEOUT_MS = 20000; // a loaded machine can take longer than 8 s to draw the map
 const only = process.argv.includes("--only") ? process.argv[process.argv.indexOf("--only") + 1] : null;
 
 check("drawer scroll lock released after moving inside the drawer", async (b) => {
@@ -104,7 +105,7 @@ const openDeepDive = async (b) => {
   await b.eval(`(()=>{const o=document.querySelector('#deeps [data-deep]');o.id='deep-opener';o.focus();o.click()})()`);
   await b.waitFor(`document.querySelector('.drawer.on iframe')?.contentDocument?.documentElement?.dataset.theme`); // set by the drawer's onload handler
 };
-const focusIs = (b) => b.eval(`(()=>{const a=document.activeElement;return a.tagName==='IFRAME'?'the report':a.matches('.drawer [data-close]')?'Close':a.closest('.drawer.on')?'another drawer control':'outside the drawer'})()`);
+const focusIs = (b) => b.eval(`(()=>{const a=document.activeElement;return a.tagName==='IFRAME'?'the report':a.matches('.drawer [data-close]')?'Close':a.matches('.drawer [data-back]')?'Back':a.closest('.drawer.on')?'another drawer control':'outside the drawer'})()`);
 
 check("Tab and Shift+Tab reach the embedded deep-dive report from the drawer controls", async (b) => {
   await openDeepDive(b);
@@ -118,18 +119,29 @@ check("Tab and Shift+Tab reach the embedded deep-dive report from the drawer con
   if (at !== "the report") fail(`Shift+Tab from Close put focus on ${at}, expected the report`);
 }, "index.html", MAP_READY);
 
-check("Tab inside the deep-dive report stays in the drawer and comes back to Close", async (b) => {
-  await openDeepDive(b);
+// Tab through the whole report: focus must never leave the drawer and must come back to the drawer's first control
+const tabOutOfReport = async (b, first) => {
   await b.eval(`document.querySelector('.drawer.on iframe').focus()`);
-  const seen = [];
+  let at;
   for (let i = 0; i < 300; i++) {
     await b.key("Tab", "Tab", 9);
-    const at = await focusIs(b);
+    at = await focusIs(b);
     if (at === "outside the drawer") fail(`Tab ${i + 1} inside the report moved focus outside the drawer`);
-    if (at === "Close") return;
-    seen.push(at);
+    if (at !== "the report" && at !== "another drawer control") break;
   }
-  fail(`300 Tab presses never came back to Close (last ${seen.at(-1)})`);
+  if (at !== first) fail(`leaving the report put focus on ${at}, expected ${first}`);
+};
+check("Tab inside the deep-dive report stays in the drawer and comes back to Close", async (b) => {
+  await openDeepDive(b);
+  await tabOutOfReport(b, "Close");
+}, "index.html", MAP_READY);
+
+check("Tab out of the deep-dive report lands on Back when the drawer has a Back button", async (b) => {
+  await b.eval(`location.hash='#step=ap_edg5'`);
+  await b.waitFor(`document.querySelector('.drawer.on [data-deep]')`);
+  await b.eval(`document.querySelector('.drawer.on [data-deep]').click()`);
+  await b.waitFor(`document.querySelector('.drawer.on iframe')?.contentDocument?.documentElement?.dataset.theme`);
+  await tabOutOfReport(b, "Back");
 }, "index.html", MAP_READY);
 
 check("Escape pressed inside the deep-dive report closes the drawer and returns focus to its opener", async (b) => {
@@ -142,13 +154,16 @@ check("Escape pressed inside the deep-dive report closes the drawer and returns 
   if (id !== "deep-opener") fail(`focus is on "${id}" after Escape, expected the deep dive opener`);
 }, "index.html", MAP_READY);
 
-check("an old bare #<id> link opens the node or step, and an unknown hash opens nothing", async (b) => {
-  const title = () => b.eval(`document.querySelector('.drawer.on #dr-title')?.textContent ?? null`);
+check("an old bare #<id> link opens that node or step, and an unknown hash opens nothing", async (b) => {
+  const title = () => b.eval(`document.querySelector('.drawer.on #dr-title')?.textContent.replace(/\\s+/g,' ').trim() ?? null`);
+  const want = await b.eval(`fetch('kg.json').then((r)=>r.json()).then((k)=>{const l=(id)=>k.nodes.find((n)=>n.id===id).label;const e=k.edges.find((x)=>x.id==='g_e2');return {node:l('h_tau'),from:l(e.source),to:l(e.target)}})`);
   await b.waitFor(`!!document.querySelector('.drawer.on')`, 1500).catch(() => fail("#h_tau opened no drawer"));
   const node = await title();
+  if (node !== want.node) fail(`#h_tau opened "${node}", expected "${want.node}"`);
   await b.eval(`location.hash='#g_e2'`);
-  await b.waitFor(`document.querySelector('.drawer.on #dr-title')?.textContent!==${JSON.stringify(node)}`);
-  if (!/Causal step/.test(await b.eval(`document.querySelector('.drawer.on .eyebrow').textContent`))) fail("#g_e2 did not open a step");
+  await b.waitFor(`document.querySelector('.drawer.on #dr-title')?.textContent!==${JSON.stringify(want.node)}`);
+  const step = await b.eval(`({title:document.querySelector('.drawer.on #dr-title').textContent.replace(/\\s+/g,' ').trim(),eyebrow:document.querySelector('.drawer.on .eyebrow').textContent})`);
+  if (!step.title.startsWith(want.from) || !step.title.endsWith(want.to) || !step.eyebrow.includes("g_e2")) fail(`#g_e2 opened "${step.title}" (${step.eyebrow}), expected ${want.from} to ${want.to}`);
   await b.key("Escape", "Escape", 27);
   await b.waitFor(`!document.querySelector('.drawer').classList.contains('on')`);
   await b.eval(`location.hash='#no_such_id'`);
@@ -168,6 +183,21 @@ check("the theme toggle still updates label, theme and the themechange event whe
   if (after.events !== 1) fail(`themechange fired ${after.events} times, expected 1`);
 }, "index.html", MAP_READY, `Object.defineProperty(window,'localStorage',{get(){throw new DOMException('blocked','SecurityError')}})`);
 
+check("the Quotes table shows a dash, not the word null, for a quote without a year", async (b) => {
+  const cell = await b.eval(`[...document.querySelectorAll('#tbl tbody tr')].map((r)=>r.querySelector('td:nth-child(6)').textContent)`);
+  if (cell.length !== 1 || cell[0] !== "-") fail(`year cells of the year-less quote: ${JSON.stringify(cell)}`);
+}, "explore.html?tab=papers&q=zzyear", `document.querySelectorAll('#tbl tbody tr').length>0`,
+`const f=window.fetch;window.fetch=async(u,o)=>{const r=await f(u,o);if(!String(u).endsWith('kg.json'))return r;const k=await r.json();k.evidence[0].year='Research';k.evidence[0].cite='Zzyear none';return new Response(JSON.stringify(k))}`);
+
+check("arm filter rows are 44 px touch targets on a touch screen", async (b) => {
+  await b.emulate(390, 844, true);
+  await b.send("Emulation.setTouchEmulationEnabled", { enabled: true });
+  await b.waitFor(`matchMedia('(pointer:coarse)').matches`);
+  await b.eval(`document.getElementById('filters-btn').click()`);
+  const h = await b.eval(`Math.min(...[...document.querySelectorAll('.arm-row label *')].filter((x)=>x.matches('.sw+span')).map((x)=>x.getBoundingClientRect().height))`);
+  if (!(h >= 44)) fail(`the arm name inside the label is ${h} px high, expected at least 44`);
+}, "index.html", MAP_READY);
+
 const selected = cases.filter((c) => !only || c.name === only);
 if (!selected.length) { console.error(`no check matches --only ${JSON.stringify(only)}`); process.exit(2); }
 let failed = 0, errored = 0, b;
@@ -180,7 +210,7 @@ try {
       await b.goto("about:blank", 50); // a link that differs only by hash would not reload the page
       if (c.init) initId = (await b.send("Page.addScriptToEvaluateOnNewDocument", { source: c.init })).result.identifier;
       await b.goto(KM_URL + c.page, 600);
-      await b.waitFor(c.ready, 8000).catch((e) => { throw new Error(`page not ready: ${e.message}`); });
+      await b.waitFor(c.ready, READY_TIMEOUT_MS).catch((e) => { throw new Error(`page not ready: ${e.message}`); });
       await c.fn(b);
       console.log(`PASS ${c.name}`);
     } catch (e) {

@@ -214,8 +214,9 @@ await b.eval(`document.getElementById('v-map').click()`); await sleep(300);
 ok("the Map view is on before the Shift+T check", await viewIs("map"));
 await b.waitFor(`!!document.querySelector('.nd[data-n="h_tau"]')`, 8000);
 await b.eval(`document.querySelector('.nd[data-n="h_tau"]').focus()`);
-await b.key("T", "KeyT", 84); await sleep(500);
-ok("Shift+T traces as well as t", await b.eval(`document.getElementById('trace-bar').classList.contains('on')`));
+await b.eval(`window.__shiftT=null;addEventListener('keydown',(e)=>{if(e.key==='T')window.__shiftT=e.shiftKey},{once:true})`);
+await b.key("T", "KeyT", 84, 8); await sleep(500);
+ok("Shift+T traces as well as t", await b.eval(`window.__shiftT===true&&document.getElementById('trace-bar').classList.contains('on')`));
 await b.goto(B + "index.html#step=h_def1", 2500);
 ok("the defining link is described as one, with no status badge", await b.eval(`(()=>{const d=document.querySelector('.drawer.on');return !!d&&/Defining link/.test(d.textContent)&&!d.querySelector('.dr-head .badge')})()`));
 
@@ -618,9 +619,9 @@ await b.eval(`document.querySelector('#fclear').click()`); await sleep(400);
 await b.eval(`document.querySelectorAll('#arms [data-only]')[2].click()`); await sleep(500);
 ok("a single arm left by the filters starts open", await b.eval(`(()=>{const s=document.querySelectorAll('.arm-sec');return s.length===1&&s[0].classList.contains('open')})()`));
 await b.emulate(390, 844, true); await b.goto(B + "index.html", 2500);
-await b.eval(`document.querySelectorAll('#arms input')[0].click()`); await sleep(500);
+await b.eval(`document.querySelectorAll('#arms input')[0].click();document.querySelector('#status [data-s]').click();document.getElementById('opt-out').click()`); await sleep(500);
 let ph = await bar();
-ok("on a phone the filter bar is one row that scrolls sideways instead of wrapping", !ph.hidden && ph.h < 64 && ph.chips.length === 1);
+ok("on a phone the filter bar is one row that scrolls sideways instead of wrapping", !ph.hidden && ph.h < 64 && ph.chips.length >= 3 && ph.sw > ph.cw, JSON.stringify({ chips: ph.chips.length, h: ph.h, sw: ph.sw, cw: ph.cw }));
 await b.emulate(1440, 900); await b.eval(`try{localStorage.clear()}catch{}`);
 
 await b.close();

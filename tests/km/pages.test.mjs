@@ -47,7 +47,6 @@ test("every id a page script looks up exists in that page", () => {
     const html = read(page), code = read(`assets/js/${js}`);
     const ids = new Set([...code.matchAll(/\$\('#([\w-]+)'\)|getElementById\("([\w-]+)"\)|getElementById\('([\w-]+)'\)/g)].map((m) => m[1] || m[2] || m[3]));
     for (const id of ids) {
-      if (id === "s-ic") continue; // replaced by outerHTML on load, still present in the page
       assert.ok(html.includes(`id="${id}"`) || code.includes(`id="${id}"`), `${page}: #${id}`); // ids the script writes itself count too
     }
   }
