@@ -64,15 +64,23 @@ ok("theme toggle sets dark", await b.eval(`document.documentElement.dataset.them
 await b.eval(`document.querySelector('[data-theme-toggle]').click()`);
 // deep dives (deep_dive on a step in kg.json)
 const deeps = kg.edges.filter((e) => e.deep_dive);
-const deepOpen = () => b.eval(`JSON.stringify((()=>{const d=document.querySelector('.drawer.on');const f=d?.querySelector('iframe');const doc=f?.contentDocument;return {title:d?.querySelector('#dr-title').textContent,wide:!!d?.classList.contains('wide'),ft:f?.title,h1:!!doc?.querySelector('h1'),theme:doc?.documentElement.dataset.theme,sw:doc?.documentElement.scrollWidth,vw:doc?.documentElement.clientWidth,pageSw:document.documentElement.scrollWidth,pageVw:document.documentElement.clientWidth}})())`).then(JSON.parse);
-ok("the map page lists every deep dive with its title, step, summary and a full-page link", await b.eval(`(()=>{const d=${JSON.stringify(deeps.map((e) => [e.id, e.deep_dive]))};const cards=[...document.querySelectorAll('#deeps .deep')];return cards.length===d.length&&d.every(([id,x],i)=>{const c=cards[i];return c.querySelector('h3').textContent===x.title&&c.textContent.includes(x.summary)&&c.textContent.includes('One step in depth')&&c.querySelector('a').getAttribute('href')===x.href&&c.querySelector('[data-deep]').dataset.deep===id})})()`));
+const nodeShort = (id) => { const n = kg.nodes.find((x) => x.id === id); return n.short || n.label; };
+// what the report itself says it is, read from its file, so an error page or the wrong page in the frame fails
+const reportFile = readFileSync(new URL("../../../ad/" + deeps[0].deep_dive.href, import.meta.url), "utf8");
+const reportTitle = /<title>(.*?)<\/title>/.exec(reportFile)[1], reportH1 = /<h1>(.*?)<\/h1>/.exec(reportFile)[1];
+const deepOpen = () => b.eval(`JSON.stringify((()=>{const d=document.querySelector('.drawer.on');const f=d?.querySelector('iframe');const doc=f?.contentDocument;const r=f?.getBoundingClientRect();return {title:d?.querySelector('#dr-title').textContent,wide:!!d?.classList.contains('wide'),ft:f?.title,h1:doc?.querySelector('h1')?.textContent,dtitle:doc?.title,fw:r?.width,fh:r?.height,bg:doc?.body&&getComputedStyle(doc.body).backgroundColor,theme:doc?.documentElement.dataset.theme,sw:doc?.documentElement.scrollWidth,vw:doc?.documentElement.clientWidth,pageSw:document.documentElement.scrollWidth,pageVw:document.documentElement.clientWidth}})())`).then(JSON.parse);
+ok("the map page lists every deep dive with its title, step, summary and a full-page link", await b.eval(`(()=>{const d=${JSON.stringify(deeps.map((e) => [e.id, { ...e.deep_dive, from: nodeShort(e.source), to: nodeShort(e.target) }]))};const cards=[...document.querySelectorAll('#deeps .deep')];return cards.length===d.length&&d.every(([id,x],i)=>{const c=cards[i];return c.querySelector('h3').textContent===x.title&&c.textContent.includes(x.summary)&&c.querySelector('p').textContent.startsWith('One step in depth: '+x.from)&&c.querySelector('p').textContent.endsWith(x.to)&&c.querySelector('a').getAttribute('href')===x.href&&c.querySelector('[data-deep]').dataset.deep===id})})()`));
 await b.eval(`document.getElementById('deep-go').click()`); await sleep(400);
 ok("the deep-dive link under the title opens the panel at the Deep dives section", await b.eval(`document.activeElement.id==='deep-h'&&!document.getElementById('side').inert`));
-await b.eval(`document.querySelector('#deeps [data-deep]').click()`); await sleep(1500);
+const deepLoaded = () => b.waitFor(`document.querySelector('.drawer.on iframe')?.contentDocument?.documentElement?.dataset.theme`, 5000);
+await b.eval(`document.querySelector('#deeps [data-deep]').click()`); await deepLoaded();
 let dd = await deepOpen();
-ok("Read the deep dive opens the report in a wide drawer, in a titled iframe that loads", dd.title === deeps[0].deep_dive.title && dd.wide && dd.ft === deeps[0].deep_dive.title && dd.h1 && dd.theme === "light", JSON.stringify(dd));
+ok("Read the deep dive opens the report in a wide drawer, in a titled iframe that loads", dd.title === deeps[0].deep_dive.title && dd.wide && dd.ft === deeps[0].deep_dive.title && dd.theme === "light", JSON.stringify(dd));
+ok("the iframe shows the real report, not an error page", dd.dtitle === reportTitle && dd.h1 === reportH1, JSON.stringify(dd));
+const lightBg = dd.bg;
 await b.eval(`document.querySelector('[data-theme-toggle]').click()`); await sleep(200);
-ok("the embedded report follows the theme toggle", (await deepOpen()).theme === "dark");
+dd = await deepOpen();
+ok("the embedded report follows the theme toggle and repaints", dd.theme === "dark" && dd.bg !== lightBg, `${lightBg} -> ${dd.bg}`);
 await b.eval(`document.querySelector('[data-theme-toggle]').click()`);
 await b.key(...ESC); await sleep(400);
 await b.eval(`location.hash='#step=${deeps[0].id}'`); await sleep(600);
@@ -83,9 +91,9 @@ ok("a step's evidence drawer links to its deep dive, and Back returns to the ste
 await b.key(...ESC); await sleep(300);
 await b.emulate(375, 812, true); await b.goto(B + "index.html", 2500);
 await b.eval(`document.getElementById('deep-go').click()`); await sleep(500);
-await b.eval(`document.querySelector('#deeps [data-deep]').click()`); await sleep(1500);
+await b.eval(`document.querySelector('#deeps [data-deep]').click()`); await deepLoaded();
 dd = await deepOpen();
-ok("at 375px the deep dive opens from the title row with no sideways scroll on the page or in the report", dd.h1 && dd.pageSw <= dd.pageVw + 1 && dd.sw <= dd.vw + 1, JSON.stringify(dd));
+ok("at 375px the deep dive opens from the title row with no sideways scroll on the page or in the report", dd.h1 === reportH1 && dd.fw > 200 && dd.fh > 200 && dd.pageSw <= dd.pageVw + 1 && dd.sw <= dd.vw + 1, JSON.stringify(dd));
 await b.key(...ESC); await sleep(300);
 await b.emulate(1440, 900);
 
@@ -94,11 +102,14 @@ await b.goto(B + "explore.html", 2000);
 ok("tabs show 181, 96, 293, 31", (await b.eval(`[...document.querySelectorAll('#tabs .n')].map(e=>e.textContent).join(',')`)) === "181,96,293,31");
 await b.eval(`document.querySelector('[data-tab="papers"]').click()`); await sleep(300);
 await b.eval(`document.querySelector('#tbl [data-sort="pmid"]').click()`); await sleep(200);
-const pm = await b.eval(`[...document.querySelectorAll('#tbl tbody tr td:nth-child(3)')].map(e=>+e.textContent.replace(/\\D/g,''))`);
-ok("PMID sorts as a number", pm.length>1 && (pm.every((v,i)=>i===0||v>=pm[i-1])||pm.every((v,i)=>i===0||v<=pm[i-1])), pm.slice(0,4).join(','));
+const pmids = () => b.eval(`[...document.querySelectorAll('#tbl tbody tr td:nth-child(3)')].map(e=>+e.textContent.replace(/\\D/g,''))`);
+const direction = (a) => a.every((v, i) => i === 0 || v >= a[i - 1]) ? "ascending" : a.every((v, i) => i === 0 || v <= a[i - 1]) ? "descending" : "unsorted";
+const pm = await pmids();
+ok("PMID sorts as a number", pm.length>1 && direction(pm) !== "unsorted", pm.slice(0,4).join(','));
 await b.eval(`document.querySelector('#tbl [data-sort="pmid"]').focus()`);
 await b.key(...ENTER); await sleep(300);
-ok("a real Enter on a sort button sorts and keeps the focus on it", await b.eval(`document.activeElement?.dataset?.sort==='pmid'`));
+const pm2 = await pmids();
+ok("a real Enter on a sort button reverses the sort and keeps the focus on it", direction(pm2) !== "unsorted" && direction(pm2) !== direction(pm) && await b.eval(`document.activeElement?.dataset?.sort==='pmid'`), `${direction(pm)} then ${direction(pm2)}`);
 await b.eval(`document.querySelector('[data-tab="steps"]').click()`); await sleep(300);
 await b.eval(`document.querySelector('#tbl tbody tr').click()`); await sleep(400);
 ok("clicking a row opens the step drawer", await b.eval(`document.querySelector('.drawer.on')!==null`));
@@ -201,6 +212,7 @@ ok("the evidence sections are buttons, not a half-built tab widget", await b.eva
 await b.goto(B + "index.html", 2500);
 await b.eval(`document.getElementById('v-map').click()`); await sleep(300);
 ok("the Map view is on before the Shift+T check", await viewIs("map"));
+await b.waitFor(`!!document.querySelector('.nd[data-n="h_tau"]')`, 8000);
 await b.eval(`document.querySelector('.nd[data-n="h_tau"]').focus()`);
 await b.key("T", "KeyT", 84); await sleep(500);
 ok("Shift+T traces as well as t", await b.eval(`document.getElementById('trace-bar').classList.contains('on')`));
@@ -211,6 +223,7 @@ ok("the defining link is described as one, with no status badge", await b.eval(`
 await b.emulate(1440, 900);
 await b.goto(B + "index.html", 2500);
 await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
+await b.waitFor(`!!document.querySelector('[data-only="mi"]')`, 8000);
 await b.eval(`document.querySelector('[data-only="mi"]').click();document.getElementById('v-list').click()`); await sleep(400);
 ok("the List view is on before counting the Metabolism rows", await viewIs("list"));
 const chip = await b.eval(`+[...document.querySelectorAll('#arms .arm-row')].find(r=>r.textContent.includes('Metabolism')).querySelector('.ct').textContent`);
@@ -257,7 +270,8 @@ const therapyOnly = kg.evidence.find((v) => !kg.edges.some((e) => (e.evidence ||
 await b.eval(`[...document.querySelectorAll('#tbl tbody tr')].length`);
 await b.goto(B + "explore.html?tab=papers&q=" + therapyOnly.pmid, 2000);
 await b.eval(`document.querySelector('#tbl tbody tr').click()`); await sleep(500);
-ok("a quote that backs only a therapy is shown in the drawer of that therapy's state", await b.eval(`document.querySelector('.drawer.on')?.textContent.includes(${JSON.stringify(therapyOnly.pmid)})`));
+await b.eval(`document.querySelector('.drawer.on [data-node]')?.click()`); await sleep(500);
+ok("a quote that backs only a therapy leads to that therapy's state, which lists the quote under the therapy", await b.eval(`[...document.querySelectorAll('.drawer.on .ther-ev')].some((d)=>d.textContent.includes('PMID '+${JSON.stringify(therapyOnly.pmid)}))`));
 ok("the table says that a row can be opened", await b.eval(`/press Enter on it/.test(document.getElementById('row-hint').textContent)&&document.getElementById('tbl').getAttribute('aria-describedby')==='row-hint'`));
 
 // --- last review of the redesign
