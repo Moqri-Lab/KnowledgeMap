@@ -6,7 +6,8 @@ const B = process.env.KM_URL || "http://127.0.0.1:8791/";
 const kg = JSON.parse(readFileSync(new URL("../../../ad/kg.json", import.meta.url), "utf8"));
 const b = await launch();
 const results = [];
-const ok = (name, cond, extra = "") => { results.push([cond ? "PASS" : "FAIL", name, extra]); };
+const ok = (name, cond, extra = "") => { const s = cond ? "PASS" : "FAIL"; results.push([s, name, extra]); console.log(s, name, !cond && extra ? extra : ""); };
+const viewIs = (v) => b.eval(`document.getElementById('v-${v}').getAttribute('aria-pressed')==='true'`);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const TAB = ["Tab", "Tab", 9], ENTER = ["Enter", "Enter", 13], ESC = ["Escape", "Escape", 27], DOWN = ["ArrowDown", "ArrowDown", 40];
 
@@ -24,7 +25,7 @@ for (let i = 0; i < 45; i++) { await b.key(...TAB); if (!(await b.eval(`document
 ok("Tab stays inside the open drawer for 45 presses", trapped);
 await b.key(...ESC); await sleep(400);
 ok("Escape closes the drawer and makes it inert", await b.eval(`!document.querySelector('.drawer').classList.contains('on')&&document.querySelector('.drawer').inert===true`));
-ok("focus returns to the page, not the body", await b.eval(`document.activeElement!==document.body`));
+ok("focus returns to the node that opened the drawer", await b.eval(`document.activeElement===document.querySelector('.nd[data-n="h_tau"]')`));
 // open a step from a hub and check quotes render, escaped
 await b.eval(`document.querySelector('.hit[data-e="g_e2"]')?.dispatchEvent(new MouseEvent('click',{bubbles:true}))`);
 await sleep(400);
@@ -39,6 +40,7 @@ await b.eval(`document.getElementById('trace-clear').click()`);
 await b.eval(`document.querySelector('[data-only="el"]').click()`); await sleep(300);
 const mapCount = await b.eval(`+/(\\d+) steps/.exec(document.getElementById('vis-count').textContent)[1]`);
 await b.eval(`document.getElementById('v-list').click()`); await sleep(300);
+ok("the List view is on before counting its rows", await viewIs("list"));
 const listCount = await b.eval(`document.querySelectorAll('#listview .lrow').length`);
 ok("map and list show the same steps after filtering to one arm", mapCount === listCount, `map ${mapCount}, list ${listCount}`);
 await b.eval(`document.getElementById('arms-all').click();document.getElementById('v-map').click()`); await sleep(300);
@@ -102,9 +104,10 @@ ok("clicking a row opens the step drawer", await b.eval(`document.querySelector(
 await b.key(...ESC);
 // gaps
 await b.goto(B + "gaps.html", 2000);
+ok("the unfiltered gaps list has steps", await b.eval(`document.querySelectorAll('#gaps .card .tag.mono').length>0`));
+ok("no definitional link in the gaps list", await b.eval(`![...document.querySelectorAll('#gaps .card .tag.mono')].some(t=>t.textContent==='h_def1')`));
 await b.eval(`document.querySelector('#gfilter [data-g="contested"]').click()`); await sleep(300);
 ok("contested filter lists only contested steps", await b.eval(`[...document.querySelectorAll('#gaps .card')].every(c=>c.textContent.includes('Contested'))&&document.querySelectorAll('#gaps .card').length>0`));
-ok("no definitional link in the gaps list", await b.eval(`!document.getElementById('gaps').textContent.includes('h_def1')`));
 ok("matrix cells have text alternatives", await b.eval(`document.querySelectorAll('#matrix td .sr-only').length>0`));
 // phone widths
 for (const w of [360, 390]) {
@@ -154,6 +157,7 @@ await b.key(...ENTER); await sleep(300);
 ok("removing the Scale chip with Enter shows all 96 states", await b.eval(`/96 of 96/.test(document.getElementById('active').textContent)&&document.querySelector('[data-f="scale"]').value===''`));
 ok("focus moves to the filter whose chip was removed, not to the page", await b.eval(`document.activeElement?.dataset?.f==='scale'`));
 await b.goto(B + "explore.html", 2000);
+ok("the Steps arm filter lists its arms", await b.eval(`document.querySelectorAll('[data-f="arm"] option').length>1`));
 ok("the Steps arm filter has no empty Shared option", await b.eval(`![...document.querySelectorAll('[data-f="arm"] option')].some(o=>/shared/i.test(o.textContent))`));
 
 await b.emulate(1440, 900);
@@ -163,6 +167,7 @@ await b.eval(`const g=document.querySelector('.nd[data-n="h_tau"]');g.focus();g.
 ok("the backdrop covers the page in the light theme", await b.eval(`(()=>{const s=document.querySelector('.scrim');const c=getComputedStyle(s);return c.position==='fixed'&&s.getBoundingClientRect().height>=window.innerHeight-1})()`));
 await b.key(...ESC); await sleep(300);
 await b.eval(`document.querySelector('[data-only="ta"]').click();document.getElementById('v-list').click()`); await sleep(300);
+ok("the List view is on before checking the Tau list", await viewIs("list"));
 ok("with only Tau on, the list has only the Tau heading and 21 steps", await b.eval(`(()=>{const h=[...document.querySelectorAll('#listview .arm-sec h2')].map(x=>x.textContent);return h.length===1&&h[0].includes('Tau')&&document.querySelectorAll('#listview .lrow').length===21})()`));
 await b.eval(`document.getElementById('arms-all').click();document.getElementById('v-map').click()`);
 await b.goto(B + "explore.html?tab=therapies", 2000);
@@ -173,6 +178,7 @@ ok("?q= survives a reload and filters", await b.eval(`document.querySelector('[d
 await b.emulate(360, 800, true);
 await b.goto(B + "index.html", 2000);
 await b.eval(`document.getElementById('v-list').click()`); await sleep(300);
+ok("the List view is on in the phone list", await viewIs("list"));
 ok("inhibiting steps are labelled in the phone list", await b.eval(`[...document.querySelectorAll('#listview .lrow')].some(r=>r.textContent.includes('inhibits'))`));
 await b.emulate(1440, 900);
 await b.goto(B + "gaps.html", 2000);
@@ -189,7 +195,8 @@ await b.eval(`const q=document.querySelector('[data-f="q"]');q.value='tau';q.dis
 ok("a live region announces the filtered count and the page range", await b.eval(`(()=>{const t=document.getElementById('live').textContent;const m=/^(\\d+) of 181 steps, showing 1 to (\\d+)$/.exec(t);return !!m&&+m[1]<181&&+m[2]===Math.min(25,+m[1])&&document.getElementById('live').getAttribute('role')==='status'})()`));
 ok("the evidence sections are buttons, not a half-built tab widget", await b.eval(`!document.querySelector('[role="tab"]')&&document.querySelectorAll('#tabs [aria-pressed]').length===4`));
 await b.goto(B + "index.html", 2500);
-await b.eval(`document.getElementById('v-map').click()`); await sleep(300); // an earlier check left the list view saved
+await b.eval(`document.getElementById('v-map').click()`); await sleep(300);
+ok("the Map view is on before the Shift+T check", await viewIs("map"));
 await b.eval(`document.querySelector('.nd[data-n="h_tau"]').focus()`);
 await b.key("T", "KeyT", 84); await sleep(500);
 ok("Shift+T traces as well as t", await b.eval(`document.getElementById('trace-bar').classList.contains('on')`));
@@ -201,6 +208,7 @@ await b.emulate(1440, 900);
 await b.goto(B + "index.html", 2500);
 await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
 await b.eval(`document.querySelector('[data-only="mi"]').click();document.getElementById('v-list').click()`); await sleep(400);
+ok("the List view is on before counting the Metabolism rows", await viewIs("list"));
 const chip = await b.eval(`+[...document.querySelectorAll('#arms .arm-row')].find(r=>r.textContent.includes('Metabolism')).querySelector('.ct').textContent`);
 const listed = await b.eval(`document.querySelectorAll('#listview .lrow').length`);
 ok("with only Metabolism on, the list shows as many steps as the arm chip counts", chip === listed, `chip ${chip}, list ${listed}`);
@@ -310,7 +318,9 @@ await b.eval(`(()=>{const q=document.getElementById('q');q.focus();q.value='BBB'
 ok("search also finds the short name of a state", await b.eval(`document.querySelectorAll('#sugg [role=option]').length>0`));
 await b.eval(`(()=>{const q=document.getElementById('q');q.value='tau';q.dispatchEvent(new Event('input'))})()`); await sleep(200);
 ok("search says when more states match than it lists", await b.eval(`/Showing 8 of \\d+/.test(document.getElementById('sugg').textContent)`));
+const expandedBefore = await b.eval(`document.getElementById('q').getAttribute('aria-expanded')`);
 await b.key(...DOWN); await b.key(...ENTER); await sleep(500);
+ok("the search box is marked expanded while suggestions show", expandedBefore === "true", String(expandedBefore));
 ok("after choosing a suggestion the search box is not marked expanded", await b.eval(`document.getElementById('q').getAttribute('aria-expanded')==='false'`));
 await b.goto(B + "explore.html?q=g_eT1", 2000);
 ok("a step outside the anchor review says so in the table", await b.eval(`/Outside review/.test(document.querySelector('#tbl tbody').textContent)`));
@@ -328,7 +338,9 @@ await b.goto(B + "index.html", 2500);
 await b.eval(`document.getElementById('v-map').click()`); await sleep(200);
 ok("the Map and List buttons have a name when their text is hidden", await b.eval(`document.getElementById('v-map').getAttribute('aria-label')==='Map'&&document.getElementById('v-list').getAttribute('aria-label')==='List'`));
 await b.eval(`const q=document.getElementById('q');q.focus();q.value='tau';q.dispatchEvent(new Event('input'))`.replace("const q=","(()=>{const q=")+"})()"); await sleep(150);
+const expandedOpen = await b.eval(`document.getElementById('q').getAttribute('aria-expanded')`);
 await b.key(...TAB); await sleep(400);
+ok("the search box is marked expanded before leaving it", expandedOpen === "true", String(expandedOpen));
 ok("leaving the search box marks it as not expanded", await b.eval(`document.getElementById('q').getAttribute('aria-expanded')==='false'`));
 await b.emulate(390, 844, true);
 await b.goto(B + "explore.html", 2000);
@@ -379,7 +391,7 @@ for (const w of [360, 768]) {
 }
 await b.emulate(360, 800, true);
 await b.goto(B + "explore.html", 2000);
-ok("every tab fits in the viewport at 360px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=360)`));
+ok("every tab fits in the viewport at 360px", await b.eval(`(()=>{const t=[...document.querySelectorAll('#tabs button')];return t.length>0&&t.every(x=>x.getBoundingClientRect().right<=360)})()`));
 await b.emulate(1440, 900);
 
 // round-9 review fixes
@@ -403,7 +415,7 @@ await sleep(700);
 ok("About: a chosen section that has scrolled off screen is not kept at the page end", await b.eval(`document.querySelector('.toc a.on')?.getAttribute('href')!=='#reading'`));
 await b.emulate(500, 800, true);
 await b.goto(B + "explore.html", 2000);
-ok("every tab fits in the viewport at 500px", await b.eval(`[...document.querySelectorAll('#tabs button')].every(x=>x.getBoundingClientRect().right<=500)`));
+ok("every tab fits in the viewport at 500px", await b.eval(`(()=>{const t=[...document.querySelectorAll('#tabs button')];return t.length>0&&t.every(x=>x.getBoundingClientRect().right<=500)})()`));
 await b.emulate(1440, 900);
 
 // arrows and lines are drawn as SVG and sit on the centre line, not on a fallback font's baseline
@@ -505,7 +517,8 @@ await b.goto(B + "index.html", 2500);
 
 // wires: geometry checked for EVERY wire, so a data change cannot reintroduce a misaligned or hidden arrowhead
 await b.emulate(1440, 900); await b.goto(B + "index.html", 3000);
-await b.eval(`document.querySelector('[data-view=map]').click()`); await sleep(700); // an earlier check may have left the List view saved, which hides the map
+await b.eval(`document.querySelector('[data-view=map]').click()`); await sleep(700);
+ok("the Map view is on before the wire geometry is measured", await viewIs("map"));
 const wires = JSON.parse(await b.eval(`JSON.stringify((()=>{
   const LEAD=12,ARROW_H=7,out={n:0,bent:[],offNode:[],offPort:[],noArrow:[],ports:{}};
   const nodes={};document.querySelectorAll('.nd').forEach(g=>{const m=g.transform.baseVal[0].matrix,r=g.querySelector('.box');nodes[g.dataset.n]={x:m.e,y:m.f,w:+r.getAttribute('width'),h:+r.getAttribute('height')}});
@@ -591,7 +604,6 @@ ok("on a phone the filter bar is one row that scrolls sideways instead of wrappi
 await b.emulate(1440, 900); await b.eval(`try{localStorage.clear()}catch{}`);
 
 await b.close();
-for (const [s, n, e] of results) console.log(s, n, e);
 const failed = results.filter((r) => r[0] === "FAIL").length;
 console.log(failed, "failed of", results.length);
 process.exit(failed ? 1 : 0);
