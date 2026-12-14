@@ -8,9 +8,11 @@ const CANDIDATES = [process.env.CHROME_BIN, "/Applications/Google Chrome.app/Con
   "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium", "/usr/bin/chromium-browser"].filter(Boolean);
 const BRAVE = CANDIDATES.find((p) => existsSync(p));
 if (!BRAVE) throw new Error("No Chrome or Chromium found. Set CHROME_BIN to its path.");
+const CDP_TIMEOUT_MS = 10000;
 export async function launch({ width = 1440, height = 900, port = 9333 + Math.floor(Math.random() * 500) } = {}) {
   const dir = mkdtempSync(join(tmpdir(), "brave-"));
   const proc = spawn(BRAVE, [`--remote-debugging-port=${port}`, `--user-data-dir=${dir}`, "--headless=new", "--disable-gpu", "--no-first-run", `--window-size=${width},${height}`, "about:blank"], { stdio: "ignore" });
+  process.on("exit", () => proc.kill());
   let targets;
   for (let i = 0; i < 50; i++) { try { targets = await (await fetch(`http://127.0.0.1:${port}/json`)).json(); if (targets.length) break; } catch {} await new Promise((r) => setTimeout(r, 200)); }
   const page = targets.find((t) => t.type === "page");
@@ -24,10 +26,13 @@ export async function launch({ width = 1440, height = 900, port = 9333 + Math.fl
     else if (d.method === "Runtime.exceptionThrown") logs.push("EXCEPTION: " + (d.params.exceptionDetails.exception?.description || d.params.exceptionDetails.text));
     else if (d.method === "Log.entryAdded") logs.push(`log.${d.params.entry.level}: ${d.params.entry.text} ${d.params.entry.url || ""}`);
   };
-  const send = (method, params = {}) => new Promise((res) => { const i = ++id; pending.set(i, res); ws.send(JSON.stringify({ id: i, method, params })); });
+  const send = (method, params = {}) => new Promise((res, rej) => {
+    const i = ++id; const t = setTimeout(() => { pending.delete(i); rej(new Error(`CDP timeout after ${CDP_TIMEOUT_MS} ms: ${method}`)); }, CDP_TIMEOUT_MS);
+    pending.set(i, (d) => { clearTimeout(t); res(d); }); ws.send(JSON.stringify({ id: i, method, params }));
+  });
   await send("Runtime.enable"); await send("Page.enable"); await send("Log.enable");
   await send("Emulation.setFocusEmulationEnabled", { enabled: true }); // the page counts as focused, so blur events fire
-  const key = async (k, code, vk) => { const text = k === "Enter" ? "\r" : k === " " ? " " : undefined; await send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code: code || k, windowsVirtualKeyCode: vk || 0, ...(text ? { text } : {}) }); await send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code: code || k, windowsVirtualKeyCode: vk || 0 }); };
+  const key = async (k, code, vk, modifiers = 0) => { const text = k === "Enter" ? "\r" : k === " " ? " " : undefined; await send("Input.dispatchKeyEvent", { type: "keyDown", key: k, code: code || k, windowsVirtualKeyCode: vk || 0, modifiers, ...(text ? { text } : {}) }); await send("Input.dispatchKeyEvent", { type: "keyUp", key: k, code: code || k, windowsVirtualKeyCode: vk || 0, modifiers }); };
   const api = {
     send, key,
     logs,
@@ -37,6 +42,11 @@ export async function launch({ width = 1440, height = 900, port = 9333 + Math.fl
     },
     async goto(url, wait = 2500) { await send("Page.navigate", { url }); await new Promise((r) => setTimeout(r, wait)); },
     async eval(expression) { const r = await send("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true }); if (r.result.exceptionDetails) throw new Error(r.result.exceptionDetails.exception?.description || "eval failed"); return r.result.result.value; },
+    async waitFor(expression, ms = 3000) {
+      const end = Date.now() + ms;
+      while (Date.now() < end) { if (await api.eval(expression)) return; await new Promise((r) => setTimeout(r, 50)); }
+      throw new Error("timeout: " + expression);
+    },
     async shot(path, full = false) {
       let clip;
       if (full) { const m = await send("Page.getLayoutMetrics"); const c = m.result.cssContentSize; clip = { x: 0, y: 0, width: c.width, height: Math.min(c.height, 9000), scale: 1 }; }

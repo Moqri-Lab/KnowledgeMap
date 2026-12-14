@@ -126,13 +126,14 @@ export function createUI(KM) {
     ensure();
     const subject = kind === "node" ? N(id) : kind === "quote" ? KM.quotes.find((q) => q.id === id) : KM.edges.find((e) => e.id === id);
     if (!subject || (kind === "deep" && !subject.deep)) return;
-    if (!drawer.classList.contains("on")) { lastFocus = document.activeElement; stack = []; }
+    const wasClosed = !drawer.classList.contains("on");
+    if (wasClosed) { lastFocus = document.activeElement; stack = []; }
     if (push) stack.push([kind, id]);
     drawer.innerHTML = kind === "node" ? nodeHTML(subject) : kind === "quote" ? quoteDrawerHTML(subject) : kind === "deep" ? deepHTML(subject) : stepHTML(subject);
     drawer.classList.toggle("wide", kind === "deep");
     drawer.querySelectorAll("iframe").forEach((f) => (f.onload = frameTheme));
     drawer.inert = false; drawer.classList.add("on"); scrim.classList.add("on"); drawer.setAttribute("aria-hidden", "false");
-    lockScroll();
+    if (wasClosed) lockScroll();
     drawer.querySelector(".dr-body").scrollTop = 0;
     drawer.querySelector("[data-close]").onclick = close;
     const b = drawer.querySelector("[data-back]");
