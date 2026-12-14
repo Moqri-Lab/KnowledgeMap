@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-06",
+ "built": "2026-12-09",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -2441,7 +2441,12 @@
    ],
    "merged_ids": [
     "ap_edg6"
-   ]
+   ],
+   "deep_dive": {
+    "title": "Why APOE4 carriers have more amyloid",
+    "href": "apoe4-amyloid/index.html",
+    "summary": "The primary literature on this one step, read paper by paper: which of six proposed mechanisms were tested, and whether the tests support them."
+   }
   },
   {
    "id": "ap_edg7",

@@ -71,7 +71,7 @@ test("fonts and licences ship with the site", () => {
 });
 
 test("the build no longer rewrites the viewer", () => {
-  assert.ok(!/kgdata|index\.html/.test(readFileSync(new URL("build_ad.py", AD), "utf8")));
+  assert.ok(!/kgdata|D \/ ['"]index\.html/.test(readFileSync(new URL("build_ad.py", AD), "utf8"))); // a deep dive may link to its own index.html
 });
 
 test("the stylesheet has no selector left without a rule", () => {
