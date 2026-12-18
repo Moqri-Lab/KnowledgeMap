@@ -40,7 +40,7 @@ for e in v1['entities']:
     ls=[l for l in v1['links'] if l['s']==e['id']]
     for i,l in enumerate(ls):
         ints.append(dict(id=f"t_{e['id']}"+(f"_{i+1}" if len(ls)>1 else ''),label=e['label'],sub=e['sub'],modality=MOD[e['id']],acts_on='n_'+l['o'],
-          sign='-',status=ST[e['id']],approval_ref=REF[e['id']],evidence=['ev'+x[1:] for x in l['ev']]))
+          sign='+' if l['dir']=='up' else '-',status=ST[e['id']],approval_ref=REF[e['id']],evidence=['ev'+x[1:] for x in l['ev']]))
 DES={1:'human_genetics',2:'human_genetics',3:'biochemical',4:'review',5:'review',6:'cell_genetic',7:'patient_observation',8:'rescue',9:'rescue',
  10:'biochemical',11:'cell_genetic',12:'biochemical',13:'biochemical',14:'human_genetics',15:'cell_genetic',16:'rescue',17:'rescue',18:'model_genetic',
  19:'patient_observation',20:'cell_genetic',21:'model_genetic',22:'model_genetic',23:'model_genetic',24:'model_genetic',25:'human_genetics',26:'human_genetics',
