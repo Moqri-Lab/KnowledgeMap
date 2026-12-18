@@ -2191,7 +2191,8 @@
    "status": "established",
    "evidence": [
     "am_ev_sher",
-    "am_ev_wolfe"
+    "am_ev_wolfe",
+    "am_ev_scheu"
    ],
    "note": "PSEN1 mutations alter gamma-secretase",
    "review_section": "Risk factors",
@@ -2430,8 +2431,7 @@
     "ap_ev5",
     "ap_ev6",
     "ap_ev7",
-    "ap_ev17",
-    "ap_ev1"
+    "ap_ev17"
    ],
    "note": "gene-dose increase in amyloid-PET; e4 carriers amyloid-positive ~15-20 yr earlier",
    "review_section": "Mechanisms / pathophysiology",
@@ -2572,12 +2572,11 @@
    "target": "ap_seed",
    "sign": "-",
    "relation": "causes",
-   "status": "supported",
+   "status": "contested",
    "evidence": [
-    "ap_ev18",
-    "ap_ev20"
+    "ap_ev18"
    ],
-   "note": "R136S weakens apoE-HSPG binding; limits tau despite high amyloid",
+   "note": "The Christchurch case report shows unusually high amyloid despite limited tau; the cited evidence supports a tau effect (see ap_edg18), not a reduction in amyloid seeding itself",
    "review_section": "beyond_review",
    "arm": "apoe"
   },
@@ -3221,7 +3220,9 @@
    "status": "supported",
    "evidence": [
     "el_ev_rogaeva",
-    "el_ev_knupp"
+    "el_ev_knupp",
+    "el_ev_fjorback",
+    "el_ev_schramm"
    ],
    "note": "SORL1 is a retromer-related endosomal sorting receptor",
    "review_section": "beyond_review",
@@ -3805,7 +3806,8 @@
    "relation": "causes",
    "status": "supported",
    "evidence": [
-    "mg_ev17"
+    "mg_ev17",
+    "mg_ev_eskandari"
    ],
    "note": "Protective minor allele lowers CD33 expression in AD brain (post-mortem)",
    "review_section": "Dysfunctional proteostasis",
@@ -5140,7 +5142,7 @@
    "agrees": true,
    "summary": "APP A673T lowers amyloidogenic peptides and protects against AD",
    "source_text": "abstract",
-   "quote": "We found a coding mutation (A673T) in the APP gene that protects against Alzheimer's disease and cognitive decline in the elderly",
+   "quote": "This substitution is adjacent to the aspartyl protease β-site in APP, and results in an approximately 40% reduction in the formation of amyloidogenic peptides in vitro",
    "quote_verified": true,
    "review_section": "Risk factors",
    "cited_by_review": false,
@@ -5799,29 +5801,6 @@
    "quote_check": "ok"
   },
   {
-   "id": "ap_ev1",
-   "pmid": "29555425",
-   "cite": "Rasmussen 2018, Lancet Neurol",
-   "year": "2018",
-   "design": "human_genetics",
-   "perturbation": "APOE genotype stratification",
-   "system": {
-    "species": "human",
-    "model": "Rotterdam community cohort",
-    "cell_type": "",
-    "cell_type_ids": ""
-   },
-   "readout": "AD risk/age at onset",
-   "agrees": true,
-   "summary": "APOE4 homozygotes have highest AD risk, modified by polygenic score",
-   "source_text": "abstract",
-   "quote": "the risk for carriers homozygous for APOE ε4 was modified most by the GRS",
-   "quote_verified": true,
-   "cited_by_review": true,
-   "review_section": "Risk factors",
-   "quote_check": "ok"
-  },
-  {
    "id": "ap_ev10",
    "pmid": "37018391",
    "cite": "Lussier 2023, Sci Adv",
@@ -5999,7 +5978,7 @@
    "agrees": true,
    "summary": "APOE4 homozygotes are a near-fully-penetrant genetic form of AD",
    "source_text": "abstract",
-   "quote": "APOE4 homozygotes represent a genetic form of AD",
+   "quote": "By age 65, nearly all had abnormal amyloid levels in cerebrospinal fluid, and 75% had positive amyloid scans",
    "quote_verified": true,
    "cited_by_review": false,
    "review_section": "Risk factors",
@@ -6275,7 +6254,7 @@
    "agrees": true,
    "summary": "Age of amyloid positivity is ~25 yr earlier in e4e4 than e3e3",
    "source_text": "abstract",
-   "quote": "approximately 40 years for APOE ε4ε4 carriers, 50 years for ε2ε4 carriers, 55 years for ε3ε4 carriers, 65 years for ε3ε3 carriers",
+   "quote": "approximately 40 years for APOE ε4ε4 carriers, 50 years for ε2ε4 carriers, 55 years for ε3ε4 carriers, 65 years for ε3ε3 carriers, and 95 years for ε2ε3 carriers",
    "quote_verified": true,
    "cited_by_review": true,
    "review_section": "Mechanisms / pathophysiology",
@@ -7147,6 +7126,30 @@
    "quote_check": "ok"
   },
   {
+   "id": "el_ev_fjorback",
+   "pmid": "22279231",
+   "cite": "Fjorback AW 2012, J Neurosci",
+   "year": "2012",
+   "design": "cell_biochemical",
+   "perturbation": "SorLA FANSHY motif, retromer binding",
+   "system": {
+    "species": "human",
+    "model": "cell lines, primary neurons",
+    "cell_type": "neuron",
+    "cell_type_ids": [
+     "CL:0000540"
+    ]
+   },
+   "readout": "APP sorting and processing",
+   "agrees": true,
+   "summary": "SorLA and retromer physically and functionally interact to control APP trafficking and processing",
+   "source_text": "abstract",
+   "quote": "sorLA and retromer functionally interact in neurons to control trafficking and amyloidogenic processing of APP",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
    "id": "el_ev_harold",
    "pmid": "19734902",
    "cite": "Harold D 2009, Nat Genet",
@@ -7616,6 +7619,28 @@
    "summary": "SORL1 variants associate with late-onset AD; low SORL1 sorts APP into Abeta-generating compartments",
    "source_text": "abstract",
    "quote": "when SORL1 is underexpressed, APP is sorted into Abeta-generating compartments",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "el_ev_schramm",
+   "pmid": "35761418",
+   "cite": "Schramm C 2022, Genome Med",
+   "year": "2022",
+   "design": "human_genetics",
+   "perturbation": "family-based penetrance estimation of SORL1-LoF variants",
+   "system": {
+    "species": "human",
+    "model": "pedigrees + case-control consortia",
+    "cell_type": "",
+    "cell_type_ids": []
+   },
+   "readout": "age-related penetrance stratified by APOE",
+   "agrees": true,
+   "summary": "SORL1-LoF variants are among the strongest AD genetic risk factors with high APOE-dependent penetrance",
+   "source_text": "abstract",
+   "quote": "Loss-of-function (LoF) SORL1 variants are one of the strongest AD genetic risk factors.",
    "quote_verified": true,
    "cited_by_review": false,
    "quote_check": "ok"
@@ -9978,6 +10003,30 @@
    "summary": "TREM2 haplodeficiency/R47H reduces microglial envelopment of plaques",
    "source_text": "abstract",
    "quote": "In Trem2- or DAP12-haplodeficient mice and in humans with R47H TREM2 mutations, microglia had a markedly reduced ability to envelop amyloid deposits.",
+   "quote_verified": true,
+   "cited_by_review": false,
+   "quote_check": "ok"
+  },
+  {
+   "id": "mg_ev_eskandari",
+   "pmid": "38802940",
+   "cite": "Eskandari-Sedighi G 2024, Mol Neurodegener",
+   "year": "2024",
+   "design": "model_genetic",
+   "perturbation": "CD33 isoform (CD33M vs CD33m) expression",
+   "system": {
+    "species": "mouse",
+    "model": "5XFAD",
+    "cell_type": "microglial cell",
+    "cell_type_ids": [
+     "CL:0000129"
+    ]
+   },
+   "readout": "microglial response, isoform balance",
+   "agrees": true,
+   "summary": "The AD-risk CD33 SNP shifts splicing from the long isoform (CD33M) toward the short isoform (CD33m), with opposing effects on microglia",
+   "source_text": "abstract",
+   "quote": "CD33 is an immunomodulatory receptor associated with AD susceptibility through a single nucleotide polymorphism that modulates mRNA splicing, skewing protein expression from a long protein isoform (CD33M) to a short isoform (CD33m)",
    "quote_verified": true,
    "cited_by_review": false,
    "quote_check": "ok"
