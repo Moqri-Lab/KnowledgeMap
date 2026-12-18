@@ -68,7 +68,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <div class="grid">
  <section class="card">
   <h2>Routes from APOE4 to amyloid</h2>
-  <p class="sub">Each route is named for the claim it makes; papers under it test that claim and may contradict it. Line thickness: papers with direct evidence on the route. Click a box to select it; click again to clear.</p>
+  <p class="sub">Each route is named for the claim it makes; papers under it test that claim and may contradict it. Line thickness: papers with direct evidence on the route. Routes are listed by number of papers, the order their lines end on the chart. Click a box to select it; click again to clear.</p>
   <div id="routes"></div>
   <p class="sub" id="routeNote"></p>
   <p class="sub" style="margin-top:12px">Not on a route: papers that show apoE changes amyloid without testing how.</p>
@@ -111,6 +111,9 @@ const esc = s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;
 const pm = p=>`https://pubmed.ncbi.nlm.nih.gov/${p}/`;
 const pass = p=>(S.ev<0||p[5]==S.ev)&&(S.sys<0||p[6]==S.sys)&&(S.cmp<0||p[7]==S.cmp)&&(S.cau<0||p[8]==S.cau);
 const filtered = ()=>D.P.filter(pass);
+// Routes are drawn in the order their lines end on the time chart: most papers first. Colours stay with the route.
+const ALLTOT = Array(NT+1).fill(0); D.P.forEach(p=>ALLTOT[p[10]]++);
+const ORD = [...Array(NT).keys()].sort((a,b)=>ALLTOT[b]-ALLTOT[a]||a-b), POS = []; ORD.forEach((r,k)=>POS[r]=k);
 const nDirect = D.P.filter(p=>p[5]).length, nRel = D.P.length, nGroup = D.P.filter(p=>p[10]==G).length;
 
 function stats(){
@@ -133,7 +136,7 @@ function routes(F){
   const dir=Array(NT+1).fill(0), par=Array(NT+1).fill(0);
   F.forEach(p=>p[5]?dir[p[10]]++:par[p[10]]++);
   const W=660,rowH=46,top=8,H=top*2+NT*rowH,bx=160,bw=340,mx=Math.max(1,...dir.slice(0,NT)),cy=H/2;
-  const sw=n=>n?Math.max(1.5,n/mx*24):0, y=i=>top+i*rowH+rowH/2;
+  const sw=n=>n?Math.max(1.5,n/mx*24):0, y=i=>top+POS[i]*rowH+rowH/2;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Routes from APOE4 to amyloid with paper counts">`;
   for(let i=0;i<NT;i++){
     const d=S.th>=0&&S.th!=i?' class="dim"':'';
@@ -176,7 +179,7 @@ function chart(F){
   }
   s+=`<line id="cross" y1="${T}" y2="${H-B}" stroke="var(--axis)" style="display:none"/><rect id="hit" x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent"/></svg>`;
   $("chart").innerHTML=s;
-  $("legend").innerHTML=TH.slice(0,NT).map((t,i)=>`<span data-t="${i}"${S.th>=0&&S.th!=i?' class="dim"':''}><i class="sw" style="background:${col(i)}"></i>${esc(t)} ${tot[i]}</span>`).join("");
+  $("legend").innerHTML=ORD.map(i=>[TH[i],i]).map(([t,i])=>`<span data-t="${i}"${S.th>=0&&S.th!=i?' class="dim"':''}><i class="sw" style="background:${col(i)}"></i>${esc(t)} ${tot[i]}</span>`).join("");
   $("legend").onclick=e=>{const g=e.target.closest("span");if(g)pick(+g.dataset.t)};
   const svg=$("chart").firstChild, hit=$("hit"), cross=$("cross"), tip=$("tip");
   hit.onmousemove=e=>{
