@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-09",
+ "built": "2026-12-21",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -2444,8 +2444,8 @@
    ],
    "deep_dive": {
     "title": "Why APOE4 carriers have more amyloid",
-    "href": "apoe4-amyloid/index.html",
-    "summary": "The primary literature on this one step, read paper by paper: which of six proposed mechanisms were tested, and whether the tests support them."
+    "href": "apoe4-amyloid-theory-map/index.html",
+    "summary": "The experimental literature on this one step, sorted by the route each paper points to: 461 relevant papers, 340 of them on one of eight routes, with the most cited studies on each."
    }
   },
   {
