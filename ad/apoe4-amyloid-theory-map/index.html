@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>APOE4 to Amyloid Theory Map</title>
-<meta name="claude:search" content="An evidence map of the research literature on why APOE4 carriers have more amyloid-beta in the brain. It shows the competing routes from APOE4 to amyloid, how many papers bear on each, how the literature grew over time, a timeline of the most cited studies, and what reviews say. Filters narrow the papers by evidence strength, study system and comparison. A literature map or knowledge map for Alzheimer's disease research.">
+<meta name="claude:search" content="An evidence map of the research literature on why APOE4 carriers have more amyloid-beta in the brain. It shows the competing routes from APOE4 to amyloid, how many papers bear on each, how the literature grew over time, a timeline of key studies, and what reviews say. Filters narrow the papers by evidence strength, study system and comparison. A literature map or knowledge map for Alzheimer's disease research.">
 <style>
 :root{--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--border:#e3e3e3;--accent:#1757ac;--chip:#f1f1f1;
 --t0:#257de0;--t1:#ec4647;--t2:#f47230;--t3:#00b894;--t4:#f2a600;--t5:#ee7fac;--t6:#008a17;--t7:#6a4ce2;--t8:#8a8a8a;--t9:#5f6b7a;--t10:#8a8a8a;--t11:#8a8a8a}
@@ -200,7 +200,7 @@ function timeline(F){
   const byId=Object.fromEntries(D.P.map(p=>[p[0],p]));
   if(S.view=="key"){
     const K=D.key.map(k=>byId[k]).filter(p=>p&&(S.th<0||p[10]==S.th)).sort((a,b)=>a[2]-b[2]||a[14]-b[14]||a[0]-b[0]);
-    $("tlTitle").textContent=`Timeline of the most cited studies`;
+    $("tlTitle").textContent=`Timeline of key studies`;
     $("tlSub").textContent=`${K.length} studies: the two direct papers on each route that the other relevant papers cite most, every paper cited by ${D.landmark} or more of them, the most cited recent paper on each route, and its newest (${D.newest} on). Follows the selected route.`;
     let h=`<div class="tl"><div></div><div class="hd"><b>THE STORY</b>For everyone, read top to bottom</div><div class="hd e"><b>THE EVIDENCE</b>For researchers: paper, labels and finding</div>`, last=0;
     K.forEach(p=>{
@@ -239,7 +239,7 @@ function method(){
   <p><b>Routes.</b> ${D.theories.slice(0,NT).map(t=>`<i>${esc(t[0])}</i>: ${esc(t[1])}.`).join(" ")} Each paper has one tag, so a paper that bears on two routes is counted under one. The first two routes were one tag in the first reading; two further readers split it, and also noted which way the APOE4 comparison went (shown in the paper list).</p>
   <p><b>${esc(TH[G])}.</b> ${nGroup} relevant papers show that apoE or APOE4 changes amyloid but do not test a route, or fit none of the routes; they are kept apart from the routes, left out of the diagram and the time chart, and listed under All relevant papers.</p>
   <p><b>Comparison:</b> whether APOE4 was compared with another variant, another variant was studied, or the amount of apoE was changed. <b>Proposed cause:</b> whether a step between apoE and amyloid was manipulated, only measured alongside, or not examined.</p>
-  <p><b>Most cited studies.</b> For each route, and for the papers not on a route, the two direct papers cited by the most other papers on this map, plus any relevant paper cited by ${D.landmark} or more of them. Because recent papers have had little time to be cited, each route also gets its direct paper from ${D.recent} onward with the most citations per year overall, if it has at least ten a year, and its most cited direct paper from ${D.newest} onward, or the latest one if none is cited yet (citation links from NIH iCite, ${esc(D.icite)}). The story lines were written from the abstracts.</p>
+  <p><b>Key studies.</b> For each route, and for the papers not on a route, the two direct papers cited by the most other papers on this map, plus any relevant paper cited by ${D.landmark} or more of them. Because recent papers have had little time to be cited, each route also gets its direct paper from ${D.recent} onward with the most citations per year overall, if it has at least ten a year, and its most cited direct paper from ${D.newest} onward, or the latest one if none is cited yet (citation links from NIH iCite, ${esc(D.icite)}). The story lines were written from the abstracts.</p>
   <p><b>Limits.</b> Papers that do not name apoE in the title are missing, as are studies of people only, papers whose first author is in China, low-rated journals and items that were not peer reviewed. Calls near a boundary are soft, and papers judged not relevant had one reader.</p>`;
 }
 
