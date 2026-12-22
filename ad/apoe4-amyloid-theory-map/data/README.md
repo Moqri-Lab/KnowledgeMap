@@ -13,3 +13,12 @@ Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-the
 A paper is left out if its first or last author lists an affiliation in one of the eight countries with the highest retraction rates among large research-producing nations: Saudi Arabia, Pakistan, Russia, China, Egypt, Malaysia, Iran and India. `high_retraction_countries.csv` gives the rates and their source (Van Noorden, *Nature* 624, 479–481, 2023, with figures as quoted by Ioannidis et al., *PLoS Biology* 2025). Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author.
 
 The rule first covered first authors in China only. Widening it removed 37 papers from the three lists (28 APOE4, 1 SORL1, 8 TREM2). `excluded_by_country_rule.csv` lists them with the affiliation that counted and the call each had before removal. Papers removed under the first form of the rule were never read and are not listed.
+
+## Full-text check
+
+`fulltext_check.csv` has one row for each of the 33 papers on the APOE4 map. On 22 December 2026, 17 of them were read in full by Claude readers, each paper by one reader, against the verdict that had been set from its abstract. The table gives the verdict from the full text, the figure that decides it, what the abstract leaves out, and results the paper has on other steps. The other 16 could not be read: 13 are in subscription journals with no free copy found, and 3 are in PubMed Central only as scanned pages.
+
+`fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The other 10 that were read are free to read but not free to redistribute, so their text is not copied here.
+
+The map itself has not been changed by this check.
+
