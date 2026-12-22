@@ -6,7 +6,7 @@ Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-the
 
 `sorl1_candidates_screened.csv` is the same kind of list for SORL1: 58 papers that passed the same entry rules, each with two readers' call, system, route, verdict on the route's claim (reduced, absent or faulty SORL1 against normal) and one-line result.
 
-`trem2_candidates_screened.csv` is the same kind of list for TREM2: 111 papers, with an extra column marking papers whose main result is how microglia respond to plaques.
+`trem2_candidates_screened.csv` is the same kind of list for TREM2: 110 papers, with an extra column marking papers whose main result is how microglia respond to plaques.
 
 ## Country rule
 
