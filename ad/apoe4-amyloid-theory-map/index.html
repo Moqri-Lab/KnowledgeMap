@@ -138,7 +138,7 @@ function routes(F){
   const gmax=Math.max(...D.groups.map(g=>g[1].reduce((x,r)=>x+sc[r],0))), rmax=Math.max(...sc.slice(0,NT));
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(D.gene.routes)}, in three groups, with scores">`;
   D.groups.forEach((g,k)=>{const [a,b]=GB[k], n=g[1].reduce((x,r)=>x+sc[r],0);
-    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:${n==gmax?"var(--ink)":"var(--axis)"};stroke-width:${n==gmax?2:1}"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)${n==gmax?";font-weight:650;fill:var(--ink)":""}">${n==gmax?"highest net support · ":""}score ${n>0?"+":""}${n}</text></g>`});
+    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:${n==gmax?"var(--ink)":"var(--axis)"};stroke-width:${n==gmax?2.5:1}"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)${n==gmax?";font-weight:650;fill:var(--ink)":""}">${n==gmax?"★ highest group · ":""}score ${n>0?"+":""}${n}</text></g>`});
   for(let i=0;i<NT;i++){
     const d=S.th>=0&&S.th!=i?' class="dim"':'';
     if(dir[i]) s+=`<g${d} fill="none" stroke="${col(i)}" stroke-width="${sw(sc[i])}"${sc[i]>0?"":' stroke-dasharray="3 3"'} stroke-linecap="butt" opacity=".8"><path d="M104 ${cy} C${cx-10} ${cy} 120 ${y(i)} ${bx} ${y(i)}"/><path d="M${bx+bw} ${y(i)} C${W-120} ${y(i)} ${cx+cw+10} ${cy} ${W-104} ${cy}"/></g>`;
@@ -150,7 +150,7 @@ function routes(F){
     s+=`<g class="${cls}" data-t="${i}" tabindex="0" role="button" aria-label="${esc(TH[i])}: ${dir[i]} papers; ${vt[i][0]} support, ${vt[i][1]} contradict, ${vt[i][2]} no difference, ${vt[i][3]} mixed, ${vt[i][4]} not compared"><title>${esc(D.gene.desc?D.theories[i][1]:D.claims[D.tkeys[i]])}</title>
       <rect class="bg" x="${bx}" y="${yy}" width="${bw}" height="36" rx="5"/><rect x="${bx}" y="${yy}" width="5" height="36" rx="2" fill="${col(i)}"/>
       <text x="${bx+14}" y="${yy+15}" font-size="13" font-weight="650">${esc(TH[i])}</text>
-      <text x="${bx+14}" y="${yy+29}" font-size="11" style="fill:var(--ink2)">✓ ${vt[i][0]} support   ✕ ${vt[i][1]} contradict${sc[i]==rmax&&rmax>0?"   ·   highest net support":""}</text>${sc[i]==rmax&&rmax>0?`<rect x="${bx}" y="${yy}" width="${bw}" height="36" rx="5" fill="none" stroke="${col(i)}" stroke-width="2.5" pointer-events="none"/>`:""}
+      <text x="${bx+14}" y="${yy+29}" font-size="11" style="fill:var(--ink2)">✓ ${vt[i][0]} support   ✕ ${vt[i][1]} contradict</text>${sc[i]==rmax&&rmax>0?`<rect x="${bx}" y="${yy}" width="${bw}" height="36" rx="5" fill="${col(i)}" fill-opacity=".18" stroke="${col(i)}" stroke-width="3" pointer-events="none"/><g pointer-events="none"><rect x="${bx+bw-216}" y="${yy+9}" width="160" height="18" rx="9" fill="${col(i)}"/><text x="${bx+bw-136}" y="${yy+22}" text-anchor="middle" font-size="10.5" font-weight="700" style="fill:#fff">★ HIGHEST NET SUPPORT</text></g>`:""}
       <text x="${bx+bw-10}" y="${yy+22}" font-size="14" font-weight="650" text-anchor="end">${sc[i]>0?"+":""}${sc[i]}</text></g>`;
   }
   $("routes").innerHTML=s+"</svg>";
@@ -253,7 +253,7 @@ function setGene(g){
   $("geneSeg").innerHTML=names.length>1?names.map(n=>`<button data-v="${n}" aria-pressed="${n==g}">${n}</button>`).join(""):"";
   $("geneSeg").onclick=e=>{const b=e.target.closest("button");if(b)setGene(b.dataset.v)};
   $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
-  $("routesSub").textContent=`Each route is named for what would happen to Aβ; the claim tested is that ${D.gene.claim}, and papers under it may contradict it. Line thickness is the route's score: papers that support its claim minus papers that contradict it (the number on the right of each box). The route and the group with the highest score are outlined. Only papers that compare ${D.gene.compare} on the step and find a difference are shown: for the claim (✓) or against it (✕). Each route is one step in the life of Aβ, and sits in the box for what happens to it: more is made, more aggregates, or less is removed. Click a box to select it; click again to clear.`;
+  $("routesSub").textContent=`Each route is named for what would happen to Aβ; the claim tested is that ${D.gene.claim}, and papers under it may contradict it. Line thickness is the route's score: papers that support its claim minus papers that contradict it (the number on the right of each box). The route with the highest score is filled and marked ★, and its group is outlined. Only papers that compare ${D.gene.compare} on the step and find a difference are shown: for the claim (✓) or against it (✕). Each route is one step in the life of Aβ, and sits in the box for what happens to it: more is made, more aggregates, or less is removed. Click a box to select it; click again to clear.`;
   stats();filters();method();render();
 }
 setGene(Object.keys(GENES)[0]);
