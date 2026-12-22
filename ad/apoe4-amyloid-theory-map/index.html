@@ -186,7 +186,7 @@ function chart(F){
   }
   s+=`<line id="cross" y1="${T}" y2="${H-B}" stroke="var(--axis)" style="display:none"/><rect id="hit" x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent"/></svg>`;
   $("chart").innerHTML=s;
-  $("legend").innerHTML=ORD.filter(i=>D.groups.every(g=>!g[2]||!g[1].includes(i))).map(i=>[TH[i],i]).map(([t,i])=>`<span data-t="${i}"${S.th>=0&&S.th!=i?' class="dim"':''}><i class="sw" style="background:${col(i)}"></i>${esc(t)} ${tot[i]}</span>`).join("");
+  $("legend").innerHTML=ORD.filter(i=>D.groups.every(g=>!g[2]||!g[1].includes(i))).map(i=>[TH[i],i]).map(([t,i])=>`<span data-t="${i}"${S.th>=0&&S.th!=i?' class="dim"':''}><i class="sw" style="background:${col(i)}"></i>${esc(t)}</span>`).join("");
   $("legend").onclick=e=>{const g=e.target.closest("span");if(g)pick(+g.dataset.t)};
   const svg=$("chart").firstChild, hit=$("hit"), cross=$("cross"), tip=$("tip");
   hit.onmousemove=e=>{
