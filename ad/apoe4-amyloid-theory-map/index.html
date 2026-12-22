@@ -145,7 +145,7 @@ function routes(F){
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(D.gene.routes)}, in three groups, with scores">`;
   D.groups.forEach((g,k)=>{if(g[2])return; const [a,b]=GB[k], n=g[1].reduce((x,r)=>x+sc[r],0);
     if(g[2]){s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:none;stroke:var(--axis);stroke-dasharray:5 4"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)">${NAR?"":"what every route predicts · not scored"}</text></g>`;return}
-    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:var(--axis);stroke-width:1"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text></g>`});
+    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:var(--axis);stroke-width:1"/><text x="${cx+cw/2}" y="${a+17}" text-anchor="middle" font-size="12.5" font-weight="650">${esc(g[0])}</text></g>`});
   for(let i=0;i<NT;i++){
     const d=S.th>=0&&S.th!=i?' class="dim"':'';
     if(dir[i]&&!OUT.has(i)&&!NAR) s+=`<g${d} fill="none" stroke="${col(i)}" stroke-width="${sw(sc[i])}"${sc[i]>0?"":' stroke-dasharray="3 3"'} stroke-linecap="butt" opacity=".8"><path d="M94 ${cy} C${cx-8} ${cy} 106 ${y(i)} ${bx} ${y(i)}"/><path d="M${bx+bw} ${y(i)} C${W-106} ${y(i)} ${cx+cw+8} ${cy} ${W-94} ${cy}"/></g>`;
@@ -157,8 +157,8 @@ function routes(F){
     const yy=y(i)-BH/2, cls="node"+(S.th==i?" sel":"")+(S.th>=0&&S.th!=i?" dim":"");
     s+=`<g class="${cls}" data-t="${i}" tabindex="0" role="button" aria-label="${esc(TH[i])}: ${dir[i]} papers; ${vt[i][0]} support, ${vt[i][1]} contradict, ${vt[i][2]} no difference, ${vt[i][3]} mixed, ${vt[i][4]} not compared"><title>${esc(D.gene.desc?D.theories[i][1]:D.claims[D.tkeys[i]])}</title>
       <rect class="bg" x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5"/><rect x="${bx}" y="${yy}" width="5" height="${BH}" rx="2" fill="${col(i)}"/>
-      <text x="${bx+14}" y="${yy+15}" font-size="13" font-weight="650">${esc(TH[i])}</text>
-      <text x="${bx+14}" y="${yy+29}" font-size="11" style="fill:var(--ink2)">✓ ${vt[i][0]} support   ✕ ${vt[i][1]} contradict</text>${sc[i]==rmax&&rmax>0&&!OUT.has(i)?`<rect x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5" fill="${col(i)}" fill-opacity=".18" stroke="${col(i)}" stroke-width="3" pointer-events="none"/><g pointer-events="none"><rect x="${bx+bw-(NAR?126:166)}" y="${yy+3}" width="${NAR?70:110}" height="15" rx="7.5" fill="${col(i)}"/><text x="${bx+bw-(NAR?91:111)}" y="${yy+14}" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:#fff">${NAR?"★ HIGHEST":"★ HIGHEST SCORE"}</text></g>`:""}
+      <text x="${bx+bw/2}" y="${yy+15}" text-anchor="middle" font-size="13" font-weight="650">${esc(TH[i])}</text>
+      <text x="${bx+bw/2}" y="${yy+29}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">✓ ${vt[i][0]} support   ✕ ${vt[i][1]} contradict</text>
       ${OUT.has(i)?`<text x="${bx+bw-10}" y="${yy+BH/2+4}" font-size="11" text-anchor="end" style="fill:var(--ink2)">not scored</text>`:`<text x="${bx+bw-10}" y="${yy+BH/2+5}" font-size="14" font-weight="650" text-anchor="end">${sc[i]>0?"+":""}${sc[i]}</text>`}</g>`;
   }
   $("routes").innerHTML=s+"</svg>";
@@ -263,7 +263,7 @@ function setGene(g){
   $("geneSeg").innerHTML=names.length>1?names.map(n=>`<button data-v="${n}" aria-pressed="${n==g}">${n}</button>`).join(""):"";
   $("geneSeg").onclick=e=>{const b=e.target.closest("button");if(b)setGene(b.dataset.v)};
   $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
-  $("routesSub").textContent=`Each route is one way ${D.gene.source} could lead to more Aβ. A route's score is the papers that support it (✓) minus those that contradict it (✕). ★ marks the highest score. Click a box to see its papers.`;
+  $("routesSub").textContent=`Each route is one way ${D.gene.source} could lead to more Aβ. A route's score is the papers that support it (✓) minus those that contradict it (✕). Click a box to see its papers.`;
   filters();method();render();
   const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv"}[g];
   $("dataLinks").innerHTML=`Every screened paper, shown or not, with each reader's call: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
