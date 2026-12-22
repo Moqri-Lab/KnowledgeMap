@@ -16,9 +16,9 @@ The rule first covered first authors in China only. Widening it removed 37 paper
 
 ## Full-text check
 
-`fulltext_check.csv` has one row for each of the 33 papers on the APOE4 map. On 22 December 2026, 17 of them were read in full by Claude readers, each paper by one reader, against the verdict that had been set from its abstract. The table gives the verdict from the full text, the figure that decides it, what the abstract leaves out, and results the paper has on other steps. The other 16 could not be read: 13 are in subscription journals with no free copy found, and 3 are in PubMed Central only as scanned pages.
+`fulltext_check.csv` has one row for each of the 33 papers on the APOE4 map. On 22 December 2026, 18 of them were read in full by Claude readers, each paper by one reader, against the verdict that had been set from its abstract. The table gives the verdict from the full text, the figure that decides it, what the abstract leaves out, and results the paper has on other steps. The other 15 could not be read: 12 are in subscription journals with no free copy found, and 3 are in PubMed Central only as scanned pages.
 
-`fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The other 10 that were read are free to read but not free to redistribute, so their text is not copied here.
+`fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The others that were read are free to read, or were supplied as PDFs, but are not free to redistribute, so their text is not copied here.
 
 Two papers that turned out not to compare apoE4 with another variant on the step have left the map. Two others, where the difference was seen only with lipid-free or lipid-poor apoE, stay on it as support: a difference seen with lipid-free apoE counts, and the form of apoE used is recorded in the last column of `candidates_screened.csv` for every paper read in full. Three smaller corrections from the reading were also made there (one result line, two system tags).
 
