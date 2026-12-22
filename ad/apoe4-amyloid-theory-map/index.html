@@ -145,7 +145,7 @@ function routes(F){
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(D.gene.routes)}, in three groups, with scores">`;
   D.groups.forEach((g,k)=>{if(g[2])return; const [a,b]=GB[k], n=g[1].reduce((x,r)=>x+sc[r],0);
     if(g[2]){s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:none;stroke:var(--axis);stroke-dasharray:5 4"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)">${NAR?"":"what every route predicts · not scored"}</text></g>`;return}
-    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:var(--axis);stroke-width:1"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)">score ${n>0?"+":""}${n}</text></g>`});
+    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:var(--axis);stroke-width:1"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text></g>`});
   for(let i=0;i<NT;i++){
     const d=S.th>=0&&S.th!=i?' class="dim"':'';
     if(dir[i]&&!OUT.has(i)&&!NAR) s+=`<g${d} fill="none" stroke="${col(i)}" stroke-width="${sw(sc[i])}"${sc[i]>0?"":' stroke-dasharray="3 3"'} stroke-linecap="butt" opacity=".8"><path d="M94 ${cy} C${cx-8} ${cy} 106 ${y(i)} ${bx} ${y(i)}"/><path d="M${bx+bw} ${y(i)} C${W-106} ${y(i)} ${cx+cw+8} ${cy} ${W-94} ${cy}"/></g>`;
