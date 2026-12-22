@@ -16,7 +16,7 @@ The rule first covered first authors in China only. Widening it removed 37 paper
 
 ## Full-text check
 
-`fulltext_check.csv` has one row for each of the 33 papers on the APOE4 map. On 22 December 2026, 28 of them were read in full by Claude readers, each paper by one reader, against the verdict that had been set from its abstract. The table gives the verdict from the full text, the figure that decides it, what the abstract leaves out, and results the paper has on other steps. The other 5 have not been read: they are in subscription journals with no free copy found.
+`fulltext_check.csv` has one row for each of the 33 papers on the APOE4 map. On 22 December 2026, 29 of them were read in full by Claude readers, each paper by one reader, against the verdict that had been set from its abstract. The table gives the verdict from the full text, the figure that decides it, what the abstract leaves out, and results the paper has on other steps. The other 4 have not been read: they are in subscription journals with no free copy found.
 
 `fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The others that were read are free to read, or were supplied as PDFs, but are not free to redistribute, so their text is not copied here.
 
