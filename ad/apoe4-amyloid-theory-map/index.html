@@ -23,7 +23,7 @@ a{color:var(--accent)}
 .filters label{color:var(--ink2);font-size:14px}
 select,button{font:inherit;color:var(--ink)}
 select{margin-left:6px;padding:5px 8px;border:1px solid var(--axis);border-radius:8px;background:var(--surface)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid{display:grid;grid-template-columns:3fr 2fr;gap:16px}
 @media (max-width:900px){.grid{grid-template-columns:1fr}}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px;min-width:0}
 .card+.card,.grid+.card,.card+.grid{margin-top:16px}.grid .card{margin-top:0}
@@ -31,7 +31,7 @@ select{margin-left:6px;padding:5px 8px;border:1px solid var(--axis);border-radiu
 .seg button{padding:5px 12px;border:1px solid var(--axis);border-radius:999px;background:var(--surface);cursor:pointer}
 .seg button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface));font-weight:600}
 .head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
-svg{display:block;width:100%;height:auto}#routes svg{max-width:770px;margin:0 auto}svg text{fill:var(--ink);font-family:inherit}
+svg{display:block;width:100%;height:auto}#routes svg{max-width:820px;margin:0 auto}svg text{fill:var(--ink);font-family:inherit}
 .node{cursor:pointer}.node rect.bg{fill:var(--surface);stroke:var(--border)}
 .node.sel rect.bg{stroke:var(--ink);stroke-width:1.5}.dim{opacity:.22}
 .legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px;font-size:13.5px}
@@ -137,7 +137,7 @@ function routes(F){
   const OUT=new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])), scored=[...Array(NT).keys()].filter(i=>!OUT.has(i));
   const sysmix=i=>{const m={};F.forEach(p=>{if(p[10]==i)m[p[6]]=(m[p[6]]||0)+1});return Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${n} ${D.sys[k].toLowerCase()}`).join(" · ")};
   const NAR=$("routes").clientWidth<440;
-  const W=NAR?390:770,BH=50,rowH=58,top=6,gap=12,hd=26,pad=8,cx=NAR?5:150,cw=NAR?380:470,bx=cx+10,bw=cw-20,mx=Math.max(1,...scored.map(i=>sc[i]));
+  const W=NAR?390:660,BH=50,rowH=58,top=6,gap=12,hd=26,pad=8,cx=NAR?5:115,cw=NAR?380:430,bx=cx+10,bw=cw-20,mx=Math.max(1,...scored.map(i=>sc[i]));
   const Y=[], GB=[]; let o=top;
   D.groups.forEach(g=>{if(g[2]){GB.push(null);return} const a=o; o+=hd; g[1].forEach(r=>{Y[r]=o+rowH/2; o+=rowH}); o+=pad-(rowH-BH); GB.push([a,o]); o+=gap});
   const H=o-gap+top, cy=H/2, sw=n=>n>0?Math.max(1.5,n/mx*24):1, y=i=>Y[i];
@@ -148,10 +148,10 @@ function routes(F){
     s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:${n==gmax&&gmax>0?"var(--ink)":"var(--axis)"};stroke-width:${n==gmax&&gmax>0?2.5:1}"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)${n==gmax&&gmax>0?";font-weight:650;fill:var(--ink)":""}">${n==gmax&&gmax>0?"★ highest group · ":""}score ${n>0?"+":""}${n}</text></g>`});
   for(let i=0;i<NT;i++){
     const d=S.th>=0&&S.th!=i?' class="dim"':'';
-    if(dir[i]&&!OUT.has(i)&&!NAR) s+=`<g${d} fill="none" stroke="${col(i)}" stroke-width="${sw(sc[i])}"${sc[i]>0?"":' stroke-dasharray="3 3"'} stroke-linecap="butt" opacity=".8"><path d="M104 ${cy} C${cx-10} ${cy} 120 ${y(i)} ${bx} ${y(i)}"/><path d="M${bx+bw} ${y(i)} C${W-120} ${y(i)} ${cx+cw+10} ${cy} ${W-104} ${cy}"/></g>`;
+    if(dir[i]&&!OUT.has(i)&&!NAR) s+=`<g${d} fill="none" stroke="${col(i)}" stroke-width="${sw(sc[i])}"${sc[i]>0?"":' stroke-dasharray="3 3"'} stroke-linecap="butt" opacity=".8"><path d="M94 ${cy} C${cx-8} ${cy} 106 ${y(i)} ${bx} ${y(i)}"/><path d="M${bx+bw} ${y(i)} C${W-106} ${y(i)} ${cx+cw+8} ${cy} ${W-94} ${cy}"/></g>`;
   }
-  if(!NAR) s+=`<g><rect x="4" y="${cy-24}" width="100" height="48" rx="6" fill="var(--surface)" stroke="var(--ink2)" stroke-width="1.5"/><text x="54" y="${cy-2}" text-anchor="middle" font-size="${D.gene.source.length>7?12:14}" font-weight="650">${esc(D.gene.source)}</text><text x="54" y="${cy+14}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">${S.th<0?"all routes":"selected route"}</text></g>`;
-  if(!NAR) s+=`<g><rect x="${W-104}" y="${cy-24}" width="100" height="48" rx="6" fill="var(--surface)" stroke="var(--ink2)" stroke-width="1.5"/><text x="${W-54}" y="${cy-2}" text-anchor="middle" font-size="14" font-weight="650">More amyloid</text><text x="${W-54}" y="${cy+14}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">plaques and CAA</text></g>`;
+  if(!NAR) s+=`<g><rect x="4" y="${cy-24}" width="90" height="48" rx="6" fill="var(--surface)" stroke="var(--ink2)" stroke-width="1.5"/><text x="49" y="${cy-2}" text-anchor="middle" font-size="${D.gene.source.length>7?12:14}" font-weight="650">${esc(D.gene.source)}</text><text x="49" y="${cy+14}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">${S.th<0?"all routes":"selected route"}</text></g>`;
+  if(!NAR) s+=`<g><rect x="${W-94}" y="${cy-24}" width="90" height="48" rx="6" fill="var(--surface)" stroke="var(--ink2)" stroke-width="1.5"/><text x="${W-49}" y="${cy-2}" text-anchor="middle" font-size="12.5" font-weight="650">More amyloid</text><text x="${W-49}" y="${cy+14}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">plaques, CAA</text></g>`;
   for(let i=0;i<NT;i++){
     if(OUT.has(i)) continue;
     const yy=y(i)-BH/2, cls="node"+(S.th==i?" sel":"")+(S.th>=0&&S.th!=i?" dim":"");
@@ -159,7 +159,7 @@ function routes(F){
       <rect class="bg" x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5"/><rect x="${bx}" y="${yy}" width="5" height="${BH}" rx="2" fill="${col(i)}"/>
       <text x="${bx+14}" y="${yy+15}" font-size="13" font-weight="650">${esc(TH[i])}</text>
       <text x="${bx+14}" y="${yy+29}" font-size="11" style="fill:var(--ink2)">✓ ${vt[i][0]} support   ✕ ${vt[i][1]} contradict   = ${vt[i][2]} no difference${vt[i][3]?`   ± ${vt[i][3]} mixed`:""}</text>
-      <text x="${bx+14}" y="${yy+43}" font-size="11" style="fill:var(--ink2)">${dir[i]?"In: "+sysmix(i):"No paper"}</text>${sc[i]==rmax&&rmax>0&&!OUT.has(i)?`<rect x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5" fill="${col(i)}" fill-opacity=".18" stroke="${col(i)}" stroke-width="3" pointer-events="none"/><g pointer-events="none"><rect x="${bx+bw-(NAR?126:206)}" y="${yy+3}" width="${NAR?70:150}" height="15" rx="7.5" fill="${col(i)}"/><text x="${bx+bw-(NAR?91:131)}" y="${yy+14}" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:#fff">${NAR?"★ HIGHEST":"★ HIGHEST NET SUPPORT"}</text></g>`:""}
+      <text x="${bx+14}" y="${yy+43}" font-size="11" style="fill:var(--ink2)">${dir[i]?"In: "+sysmix(i):"No paper"}</text>${sc[i]==rmax&&rmax>0&&!OUT.has(i)?`<rect x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5" fill="${col(i)}" fill-opacity=".18" stroke="${col(i)}" stroke-width="3" pointer-events="none"/><g pointer-events="none"><rect x="${bx+bw-(NAR?126:166)}" y="${yy+3}" width="${NAR?70:110}" height="15" rx="7.5" fill="${col(i)}"/><text x="${bx+bw-(NAR?91:111)}" y="${yy+14}" text-anchor="middle" font-size="9.5" font-weight="700" style="fill:#fff">${NAR?"★ HIGHEST":"★ HIGHEST SCORE"}</text></g>`:""}
       ${OUT.has(i)?`<text x="${bx+bw-10}" y="${yy+BH/2+4}" font-size="11" text-anchor="end" style="fill:var(--ink2)">not scored</text>`:`<text x="${bx+bw-10}" y="${yy+BH/2+5}" font-size="14" font-weight="650" text-anchor="end">${sc[i]>0?"+":""}${sc[i]}</text>`}</g>`;
   }
   $("routes").innerHTML=s+"</svg>";
