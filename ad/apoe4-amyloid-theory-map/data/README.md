@@ -8,6 +8,8 @@ Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-the
 
 `trem2_candidates_screened.csv` is the same kind of list for TREM2: 110 papers, with an extra column marking papers whose main result is how microglia respond to plaques.
 
+`psen2_candidates_screened.csv` is the same kind of list for PSEN2 (mutant against normal PSEN2): 65 papers, read from abstracts only by two readers on 22 December 2026, with the mutation each paper studied. The journal-rating rule could not be reproduced for this list and was not applied; studies of people only were identified by the readers.
+
 ## Country rule
 
 A paper is left out if its first or last author lists an affiliation in one of the eight countries with the highest retraction rates among large research-producing nations: Saudi Arabia, Pakistan, Russia, China, Egypt, Malaysia, Iran and India. `high_retraction_countries.csv` gives the rates and their source (Van Noorden, *Nature* 624, 479–481, 2023, with figures as quoted by Ioannidis et al., *PLoS Biology* 2025). Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author.
