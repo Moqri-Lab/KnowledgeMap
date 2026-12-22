@@ -20,5 +20,5 @@ The rule first covered first authors in China only. Widening it removed 37 paper
 
 `fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The other 10 that were read are free to read but not free to redistribute, so their text is not copied here.
 
-The map itself has not been changed by this check.
+The four papers whose verdict changed have left the map; their rows in `candidates_screened.csv` carry the new verdict and a note. Three smaller corrections from the reading were also made there (one result line, two system tags).
 
