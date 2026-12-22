@@ -20,5 +20,5 @@ The rule first covered first authors in China only. Widening it removed 37 paper
 
 `fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The other 10 that were read are free to read but not free to redistribute, so their text is not copied here.
 
-The four papers whose verdict changed have left the map; their rows in `candidates_screened.csv` carry the new verdict and a note. Three smaller corrections from the reading were also made there (one result line, two system tags).
+Two papers that turned out not to compare apoE4 with another variant on the step have left the map. Two others, where the difference was seen only with lipid-free or lipid-poor apoE, stay on it as support: a difference seen with lipid-free apoE counts, and the form of apoE used is recorded in the last column of `candidates_screened.csv` for every paper read in full. Three smaller corrections from the reading were also made there (one result line, two system tags).
 
