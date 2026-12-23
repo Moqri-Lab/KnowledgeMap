@@ -66,18 +66,16 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 </head>
 <body>
 <main>
-<div class="seg" id="geneSeg" style="margin-bottom:10px"></div>
+<section class="card" id="cmpCard" style="margin:0 0 22px">
+ <h2>All genes, side by side</h2>
+ <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it, with the two counts underneath. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below.</p>
+ <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
+</section>
 <h1 id="h1"></h1>
 <p class="sub" id="lede"></p>
 <div class="stats" id="stats"></div>
 <p class="sub" id="dataLinks"></p>
 <div class="filters" id="filters"></div>
-
-<section class="card" id="cmpCard" style="margin:14px 0 16px">
- <h2>All genes, side by side</h2>
- <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it, with the two counts underneath. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to open its map.</p>
- <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
-</section>
 
 <div class="grid">
  <section class="card">
@@ -294,8 +292,6 @@ function compare(cur){
 function setGene(g){
   D=GENES[g]; Object.assign(S,{ev:-1,sys:-1,cmp:-1,cau:-1,av:-1,vd:-1,th:-1});
   const names=Object.keys(GENES);
-  $("geneSeg").innerHTML=names.length>1?names.map(n=>`<button data-v="${n}" aria-pressed="${n==g}">${n}</button>`).join(""):"";
-  $("geneSeg").onclick=e=>{const b=e.target.closest("button");if(b)setGene(b.dataset.v)};
   $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
   $("routesSub").textContent=`Each route is one way ${D.gene.subject||D.gene.source} could lead to more Aβ. A route's score is the papers that support it (✓) minus those that contradict it (✕). The highest score is highlighted. Click a box to see its papers.`;
   $("lede").textContent="A map of the experimental literature, sorted by the step in the life of amyloid-β that each paper tests. "+(D.fulltext?"Papers were found and sorted from their abstracts; every paper shown here was then read in full.":"Built from titles and abstracts, which have not been checked against the full papers; a reader's tag is a starting point, not a verdict.");
@@ -303,7 +299,7 @@ function setGene(g){
   const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv"}[g];
   $("dataLinks").innerHTML=`Every screened paper, shown or not, with each reader's call: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
 }
-setGene(Object.keys(GENES)[0]);
+setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
 let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
 addEventListener("claude:export",e=>e.detail.setRows("#timeline",filtered().map(p=>({Year:p[2],Paper:`${p[1]}, ${p[3]}`,Title:p[4],Link:pm(p[0]),System:D.sys[p[6]],Route:TH[p[10]],"Step measured":p[16],"ApoE studied":D.av[p[15]],Finding:p[11],"Verdict on the claim":D.vds[p[17]],"ApoE effect where variants are not compared":p[18],"Result on this step":p[19]}))));
 </script>
