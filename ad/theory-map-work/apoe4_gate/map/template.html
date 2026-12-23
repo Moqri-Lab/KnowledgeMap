@@ -70,7 +70,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <p class="sub" style="margin-bottom:14px">Five genes: PSEN1 and PSEN2, where a mutation causes the disease, and SORL1, APOE4 and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
- <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it, with the two counts underneath. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below.</p>
+ <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below.</p>
  <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
 </section>
 <h2 id="h1" style="font-size:22px;margin-top:4px"></h2>
@@ -284,7 +284,7 @@ function compare(cur){
   names.forEach(n=>{
     h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0">${n}</button></td>`
       +R.map(([r])=>{const [a,c]=V[n][r], s=a-c, w=s>0?Math.round(10+s/mx*62):0, hi=s==top[n]&&s>0;
-        return `<td style="text-align:center;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b>${a+c?`<div style="font-size:11px;color:var(--ink2)">✓ ${a}  ✕ ${c}</div>`:""}</td>`}).join("")+"</tr>"});
+        return `<td style="text-align:center;vertical-align:middle;padding:12px 8px;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b></td>`}).join("")+"</tr>"});
   h+="</tbody>";
   $("cmpTable").innerHTML=h; $("cmpCard").style.display=names.length>1?"":"none";
   $("cmpTable").onclick=e=>{const b=e.target.closest("button.cg");if(b)setGene(b.dataset.v)};
