@@ -1,6 +1,6 @@
 # APP to amyloid: entry rules and screen
 
-One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2015 (first run to 2000; extended on 23 December 2026 to 2005, 2010 and then 2015; the earlier lists are kept in `to2000/`, `to2005/` and `to2010/`).
+One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2020 (first run to 2000; extended on 23 December 2026 to 2005, 2010, 2015 and then 2020; the earlier lists are kept in `to2000/`, `to2005/`, `to2010/` and `to2015/`).
 
 ## Steps
 
@@ -11,6 +11,7 @@ One gene of the gene-to-amyloid map. The comparison judged is mutant APP against
    The extension to 2005 added 285 papers (806 found, 713 after the entry rules, 709 after the journal rule, 424 already read): batches 8 to 13, six first readers and six second readers, who changed 44 calls. No brief was changed for them.
    The extension to 2010 added 291 papers (1,151 found, 1,012 after the entry rules, 1,000 after the journal rule, 709 already read): batches 14 to 20, seven first readers and seven second readers, who changed 52 calls. No brief was changed for them. The second readers of batches 15 and 16 set a computer-simulation result to Not compared; the brief does not say whether a simulation counts as data.
    The extension to 2015 added 291 papers (1,520 found, 1,310 after the entry rules, 1,291 after the journal rule, 1,000 already read): batches 21 to 27, seven first readers and seven second readers, who changed 48 calls. No brief was changed for them.
+   The extension to 2020 added 217 papers (1,842 found, 1,529 after the entry rules, 1,508 after the journal rule, 1,291 already read): batches 28 to 32, five first readers and five second readers, who changed 29 calls. No brief was changed for them.
 5. `python3 ../gate/build_layer.py APP` — writes the gene's layer and screened list into `../apoe4_gate/map/`. Gene wording, claims, timeline headings and the prologue are in `cfg.json`, written by hand.
 6. `python3 ../apoe4_gate/build_map.py` — rebuilds the page.
 

@@ -1,7 +1,7 @@
 {
 "gene": {
 "name": "APP",
-"title": "How do APP mutations lead to more amyloid? (papers to 2015)",
+"title": "How do APP mutations lead to more amyloid? (papers to 2020)",
 "routes": "Routes from APP mutations to amyloid",
 "source": "APP mutation",
 "subject": "an APP mutation",
@@ -47,7 +47,7 @@
 1,
 3,
 "Cultured cells expressing APP with the Swedish double mutation produced about 6-8-fold more Aβ than cells expressing normal APP.",
-182,
+196,
 "",
 12,
 0,
@@ -69,7 +69,7 @@
 1,
 3,
 "Neuroblastoma cells expressing Swedish mutant APP release six times more Aβ than cells expressing wild-type APP.",
-109,
+113,
 "",
 1,
 0,
@@ -91,7 +91,7 @@
 1,
 3,
 "Cultured cells normally release Aβ, and neuroblastoma cells expressing Swedish mutant APP release six-fold more of it than cells expressing wild-type APP.",
-4,
+5,
 "",
 9,
 0,
@@ -113,7 +113,7 @@
 1,
 3,
 "In a recombinant reporter system, Swedish APP is cleaved near the Aβ N-terminus in the secretory pathway rather than within Aβ.",
-19,
+20,
 "",
 3,
 0,
@@ -135,7 +135,7 @@
 1,
 3,
 "Neuroblastoma cells expressing familial APP717 mutants secrete a higher proportion of long Aβ than cells expressing wild-type APP.",
-117,
+122,
 "",
 5,
 0,
@@ -157,7 +157,7 @@
 1,
 3,
 "The disease-linked A692G mutation and similar glycine or proline substitutions nearby increase Aβ secretion relative to p3 and produce truncated Aβ peptides.",
-50,
+53,
 "",
 7,
 0,
@@ -179,7 +179,7 @@
 1,
 3,
 "Fibroblasts carrying the Swedish APP670/671 mutation release about three times more Aβ than controls, with unchanged APP mRNA.",
-13,
+19,
 "",
 11,
 0,
@@ -245,7 +245,7 @@
 1,
 3,
 "In rat hippocampal neurons, clinical APP mutants increase and mouse APP decreases amyloid-containing fragments, and humanising rodent APP restores Aβ production.",
-25,
+29,
 "",
 10,
 0,
@@ -267,7 +267,7 @@
 1,
 3,
 "Swedish APP yields intracellular Aβ made in the Golgi and secreted Aβ made post-Golgi, through distinct processing pathways.",
-14,
+15,
 "",
 11,
 0,
@@ -289,7 +289,7 @@
 1,
 3,
 "Aβ is cut directly at both ends from a 103-residue APP fragment inside COS-7 cells, and the Swedish substitution enhances this.",
-4,
+6,
 "",
 1,
 0,
@@ -333,7 +333,7 @@
 1,
 3,
 "In N2a cells, beta-secretase cleavage of Swedish APP occurs within the Golgi apparatus and reduces alpha-secretase-generated soluble APP.",
-45,
+48,
 "",
 4,
 0,
@@ -355,7 +355,7 @@
 1,
 3,
 "Gene-targeted mice with Swedish mutations and humanized Aβ express APP at normal levels yet show enhanced amyloidogenic and depressed non-amyloidogenic processing.",
-16,
+20,
 "",
 9,
 0,
@@ -377,7 +377,7 @@
 1,
 3,
 "Only the familial-disease substitutions at Val717 specifically increased Aβ42(43) secretion, pointing to a role of this residue in γ-cleavage.",
-11,
+12,
 "",
 10,
 0,
@@ -421,7 +421,7 @@
 1,
 3,
 "Neuronal expression of familial APP mutations caused intracellular accumulation of an Aβ-containing C-terminal fragment and increased Aβ secretion.",
-15,
+16,
 "",
 10,
 0,
@@ -443,7 +443,7 @@
 1,
 3,
 "A new familial APP mutation, I716V, increases Aβ42(43) production in transfected cells.",
-24,
+26,
 "",
 11,
 0,
@@ -597,7 +597,7 @@
 1,
 3,
 "A novel L723P APP mutation from an early-onset family increases Aβ42(43) production in CHO cells and can cause apoptosis.",
-11,
+13,
 "",
 2,
 0,
@@ -619,7 +619,7 @@
 1,
 2,
 "In expression-matched mice, FAD-mutant hAPP raised Aβ1-42 and gave plaques while wild-type hAPP did not, yet both lost presynaptic terminals in proportion to Aβ levels.",
-49,
+59,
 "",
 6,
 0,
@@ -1397,6 +1397,138 @@
 1,
 "",
 "Flemish A21G Aβ40 peptide showed impaired nucleation of fibril formation compared with normal Aβ40 in thioflavin T kinetics."
+],
+[
+"27687728",
+"Kimura",
+2016,
+"J Biol Chem",
+"Alternative Selection of β-Site APP-Cleaving Enzyme 1 (BACE1) Cleavage Sites in Amyloid β-Protein Precursor (APP) Harboring Protective and Pathogenic Mutations within the Aβ Sequence.",
+1,
+5,
+0,
+0,
+1,
+3,
+"Substitutions within Aβ shift BACE1 between β- and β'-site cleavage, with pathogenic APP mutations decreasing and A673T increasing amyloidolytic β' cleavage.",
+0,
+"",
+1,
+0,
+"Production",
+0,
+"",
+"Swedish, Leuven and A673V APP gave less Aβ(11-40) from β'-site cleavage; protective A673T gave more."
+],
+[
+"28760161",
+"Umeda",
+2017,
+"Acta Neuropathol Commun",
+"Mutation-induced loss of APP function causes GABAergic depletion in recessive familial Alzheimer's disease: analysis of Osaka mutation-knockin mice.",
+1,
+2,
+0,
+0,
+1,
+2,
+"Osaka mutation knock-in causes recessive loss of APP function with GABAergic depletion, memory impairment and later Aβ oligomer accumulation, which diazepam prevented.",
+0,
+"",
+1,
+0,
+"Deposit formation",
+0,
+"",
+"Homozygous Osaka knock-in mice accumulated intraneuronal Aβ oligomers at 8 months; heterozygous and non-knock-in littermates did not."
+],
+[
+"29425039",
+"Yoo",
+2018,
+"J Am Chem Soc",
+"E22G Pathogenic Mutation of β-Amyloid (Aβ) Enhances Misfolding of Aβ40 by Unexpected Prion-like Cross Talk between Aβ42 and Aβ40.",
+1,
+0,
+0,
+0,
+1,
+0,
+"Arctic E22G Aβ40, unlike normal Aβ40, is cross-seeded by Aβ42 fibrils and forms fibrils structurally mimicking the Aβ42 seed.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"Arctic E22G Aβ40 misfolding was enhanced by normal Aβ42 fibril seed; normal Aβ40 was unaffected."
+],
+[
+"29560429",
+"Ohshima",
+2018,
+"Heliyon",
+"Mutations in the β-amyloid precursor protein in familial Alzheimer's disease increase Aβ oligomer production in cellular models.",
+1,
+1,
+0,
+0,
+1,
+0,
+"Single-copy mutant APP cells shared raised extracellular Aβ oligomers as a common phenotype, without a common change in Aβ monomers or Aβ42/40 ratio.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"Dutch, London and Swedish APP cells released more extracellular Aβ oligomers than normal-APP cells; monomer levels showed no common change."
+],
+[
+"30504224",
+"Lu",
+2019,
+"J Biol Chem",
+"Structural progression of amyloid-β Arctic mutant aggregation in cells revealed by multiparametric imaging.",
+1,
+1,
+0,
+0,
+1,
+0,
+"Arctic mutant Aβ42 expressed in cells aggregated faster than normal Aβ42 through five aggregate types and was more resistant to degradation.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"Arctic E22G Aβ42 formed fibrils much faster than normal Aβ42 in cells and resisted intracellular degradation more."
+],
+[
+"32022689",
+"Tambini",
+2020,
+"Elife",
+"Opposite changes in APP processing and human Aβ levels in rats carrying either a protective or a pathogenic APP mutation.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Knock-in rats showed the Icelandic mutation favours α-cleavage and lowers amyloidogenic metabolites, while the Swedish mutation produces the reverse shift.",
+0,
+"",
+1,
+0,
+"Production",
+0,
+"",
+"Swedish knock-in rats shifted APP processing toward β-cleavage with more Aβ; protective Icelandic mutation did the opposite."
 ]
 ],
 "LM": [],
@@ -1463,7 +1595,13 @@
 "24524897",
 "25376379",
 "25377128",
-"26424029"
+"26424029",
+"27687728",
+"28760161",
+"29425039",
+"29560429",
+"30504224",
+"32022689"
 ],
 "stories": {},
 "verdicts": {
@@ -1529,7 +1667,13 @@
 "24524897": "Supports",
 "25376379": "Supports",
 "25377128": "Supports",
-"26424029": "Contradicts"
+"26424029": "Contradicts",
+"27687728": "Supports",
+"28760161": "Supports",
+"29425039": "Supports",
+"29560429": "Supports",
+"30504224": "Supports",
+"32022689": "Supports"
 },
 "links": {},
 "basis": {
@@ -1784,6 +1928,30 @@
 "26424029": [
 "abstract",
 ""
+],
+"27687728": [
+"abstract",
+"PMC5104930"
+],
+"28760161": [
+"abstract",
+"PMC5537936"
+],
+"29425039": [
+"abstract",
+"PMC6408951"
+],
+"29560429": [
+"abstract",
+"PMC5857613"
+],
+"30504224": [
+"abstract",
+"PMC6364760"
+],
+"32022689": [
+"abstract",
+"PMC7018507"
 ]
 },
 "phases": [
@@ -1828,9 +1996,15 @@
 1,
 "Patient neurons and more mutations",
 "Swedish and codon 716–717 mutations again raise Aβ or the Aβ42 share, now also in neurons grown from patients' cells. Arctic and Osaka peptides aggregate faster; Flemish peptide does not."
+],
+[
+2016,
+1,
+"Knock-in animals and cells",
+"Swedish knock-in rats make more Aβ. Arctic peptide again aggregates faster, and Osaka knock-in mice build up Aβ oligomers inside neurons."
 ]
 ],
-"now": 2015,
+"now": 2020,
 "landmark": 100,
 "sys": [
 "Test tube",
@@ -1859,28 +2033,28 @@
 "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant APP."
 },
 "counts": {
-"ontopic": 125,
+"ontopic": 138,
 "vd": {
-"Supports": 59,
+"Supports": 65,
 "Contradicts": 4,
 "No difference": 5,
 "Mixed": 24,
-"Not compared": 33
+"Not compared": 40
 },
-"base": 971,
-"screened": 1131,
-"partial": 713,
-"reviews": 98
+"base": 1133,
+"screened": 1316,
+"partial": 839,
+"reviews": 116
 },
 "log": {
-"1-2a. Published up to 2015 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 1520,
-"2b. amyloid in title or three times in abstract": 1388,
-"4. English, not a preprint": 1367,
-"5. not comment, editorial, news or erratum": 1353,
-"6. not retracted": 1353,
-"12. neither first nor last author lists an affiliation in a country on the list": 1310,
-"10. journal not low-rated": 1291,
-"13. not a study of people only (judged by the readers)": 1131
+"1-2a. Published up to 2020 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 1842,
+"2b. amyloid in title or three times in abstract": 1659,
+"4. English, not a preprint": 1638,
+"5. not comment, editorial, news or erratum": 1621,
+"6. not retracted": 1619,
+"12. neither first nor last author lists an affiliation in a country on the list": 1529,
+"10. journal not low-rated": 1508,
+"13. not a study of people only (judged by the readers)": 1316
 },
 "icite": "2026-12-23",
 "theories": [
@@ -2008,7 +2182,7 @@
 "end": "The papers below ask what a disease mutation in APP does to Aβ compared with normal APP."
 },
 "countryrule": {
-"removed": 43
+"removed": 90
 },
-"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, published up to 2015, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP: 1520 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (1388 left); English and not a preprint (1367); not a comment, editorial, news item or erratum (1353); not retracted (1353); neither first nor last author lists an affiliation in a country on the list (1310; the country rule is explained under APOE4); journal not low-rated (1291; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (1131). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 173 of 1291 calls; its call stands. Result for the 1131 papers listed: 160 direct, 713 partly relevant, 98 reviews, 160 not relevant; 160 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 125 direct papers on a route, the map shows the 60 on a route other than deposits whose verdict is supports or contradicts. Not shown: 5 that found no difference, 24 mixed and 33 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Only papers published up to 2015 were searched. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.</p>"
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, published up to 2020, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP: 1842 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (1659 left); English and not a preprint (1638); not a comment, editorial, news item or erratum (1621); not retracted (1619); neither first nor last author lists an affiliation in a country on the list (1529; the country rule is explained under APOE4); journal not low-rated (1508; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (1316). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 202 of 1508 calls; its call stands. Result for the 1316 papers listed: 178 direct, 839 partly relevant, 116 reviews, 183 not relevant; 192 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 138 direct papers on a route, the map shows the 65 on a route other than deposits whose verdict is supports or contradicts. Not shown: 5 that found no difference, 24 mixed and 40 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Only papers published up to 2020 were searched. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.</p>"
 }

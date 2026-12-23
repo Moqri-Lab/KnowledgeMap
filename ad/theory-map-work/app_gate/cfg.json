@@ -2,12 +2,12 @@
  "name": "APP",
  "file": "app_candidates_screened.csv",
  "search_words": "APP or amyloid precursor protein",
- "search_extra": ", published up to 2015, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP",
+ "search_extra": ", published up to 2020, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP",
  "search_date": "2026-12-23",
- "now": 2015,
+ "now": 2020,
  "gene": {
   "name": "APP",
-  "title": "How do APP mutations lead to more amyloid? (papers to 2015)",
+  "title": "How do APP mutations lead to more amyloid? (papers to 2020)",
   "routes": "Routes from APP mutations to amyloid",
   "source": "APP mutation",
   "subject": "an APP mutation",
@@ -26,7 +26,7 @@
   "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant APP."
  },
  "claim_text": "For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.",
- "limits": "Only papers published up to 2015 were searched. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.",
+ "limits": "Only papers published up to 2020 were searched. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.",
  "phases": [
   [
    1991,
@@ -69,6 +69,12 @@
    1,
    "Patient neurons and more mutations",
    "Swedish and codon 716–717 mutations again raise Aβ or the Aβ42 share, now also in neurons grown from patients' cells. Arctic and Osaka peptides aggregate faster; Flemish peptide does not."
+  ],
+  [
+   2016,
+   1,
+   "Knock-in animals and cells",
+   "Swedish knock-in rats make more Aβ. Arctic peptide again aggregates faster, and Osaka knock-in mice build up Aβ oligomers inside neurons."
   ]
  ],
  "prologue": {
@@ -112,7 +118,7 @@
  "split": {
   "APP": {
    "gene": {
-    "title": "How do APP mutations outside Aβ lead to more amyloid? (papers to 2015)",
+    "title": "How do APP mutations outside Aβ lead to more amyloid? (papers to 2020)",
     "routes": "Routes from APP mutations outside Aβ to amyloid",
     "source": "APP mutation outside Aβ",
     "subject": "an APP mutation outside Aβ",
@@ -160,13 +166,19 @@
      1,
      "Patient neurons",
      "Swedish APP again raises β-cleavage and Aβ in mice and cells. Mutations at codons 716 and 717 raise the Aβ42 share, now also in neurons grown from a patient's cells."
+    ],
+    [
+     2016,
+     1,
+     "Knock-in rats",
+     "Rats carrying the Swedish mutation in their own APP gene shift processing toward the β-cut and make more Aβ."
     ]
    ]
   },
   "APPAB": {
    "gene": {
     "name": "APPAB",
-    "title": "How do APP mutations inside Aβ lead to more amyloid? (papers to 2015)",
+    "title": "How do APP mutations inside Aβ lead to more amyloid? (papers to 2020)",
     "routes": "Routes from APP mutations inside Aβ to amyloid",
     "source": "APP mutation inside Aβ",
     "subject": "an APP mutation inside Aβ",
@@ -214,6 +226,12 @@
      1,
      "More peptides, same pattern",
      "Arctic and Osaka peptides form fibrils faster than normal Aβ, while Flemish peptide is slower to start. Dutch Aβ40 blocks its own exit across the blood-brain barrier. E682K and K16N raise Aβ output."
+    ],
+    [
+     2016,
+     1,
+     "Oligomers in cells and mice",
+     "Arctic peptide again aggregates faster, in solution and inside cells. Cells with Dutch APP release more Aβ oligomers, and Osaka knock-in mice build up oligomers inside neurons."
     ]
    ]
   }

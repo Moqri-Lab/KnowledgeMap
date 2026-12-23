@@ -2,6 +2,24 @@
  "date": "2026-12-23",
  "excluded": [
   {
+   "pmid": "32312153",
+   "first": "Nguyen",
+   "year": "2020",
+   "journal": "Nucleosides Nucleotides Nucleic Acids",
+   "title": "Lesch-Nyhan disease: I. Construction of expression vectors for hypoxanthine-guanine phosphoribosyltransferase (HGprt) enzyme and amyloid precursor protein (APP).",
+   "rate": 1.27,
+   "h": 61
+  },
+  {
+   "pmid": "28102781",
+   "first": "Nguyen",
+   "year": "2017",
+   "journal": "Nucleosides Nucleotides Nucleic Acids",
+   "title": "A neurodevelopmental disorder with a nonsense mutation in the Ox-2 antigen domain of the amyloid precursor protein (APP) gene.",
+   "rate": 1.27,
+   "h": 61
+  },
+  {
    "pmid": "26398526",
    "first": "Nguyen",
    "year": "2015",
