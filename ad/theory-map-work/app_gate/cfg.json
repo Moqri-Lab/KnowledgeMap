@@ -2,12 +2,12 @@
  "name": "APP",
  "file": "app_candidates_screened.csv",
  "search_words": "APP or amyloid precursor protein",
- "search_extra": ", published up to 2000, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP",
+ "search_extra": ", published up to 2005, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP",
  "search_date": "2026-12-23",
- "now": 2000,
+ "now": 2005,
  "gene": {
   "name": "APP",
-  "title": "How do APP mutations lead to more amyloid? (papers to 2000)",
+  "title": "How do APP mutations lead to more amyloid? (papers to 2005)",
   "routes": "Routes from APP mutations to amyloid",
   "source": "APP mutation",
   "subject": "an APP mutation",
@@ -26,7 +26,7 @@
   "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant APP."
  },
  "claim_text": "For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.",
- "limits": "Only papers published up to 2000 were searched, so the Arctic and Iowa mutations (both reported in 2001) are missing. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.",
+ "limits": "Only papers published up to 2005 were searched. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.",
  "phases": [
   [
    1991,
@@ -51,6 +51,12 @@
    1,
    "Mutations that do not fit",
    "Mutations inside the Aβ sequence (Flemish, Dutch) and V715M give mixed results on production, and Swedish APP does not raise Aβ in every cell type. Dutch-type Aβ peptide is shown again to aggregate faster than normal Aβ."
+  ],
+  [
+   2001,
+   1,
+   "Mutations inside Aβ: aggregation and removal",
+   "The Arctic mutation is found and its peptide forms protofibrils faster than normal Aβ, while Flemish peptide aggregates more slowly. Peptides with the Dutch and related mutations are also shown to leave the brain more slowly and to resist an Aβ-degrading enzyme. Mutations near the γ-secretase site again raise the share of Aβ42."
   ]
  ],
  "prologue": {

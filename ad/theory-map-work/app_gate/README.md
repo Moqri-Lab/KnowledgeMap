@@ -1,6 +1,6 @@
 # APP to amyloid: entry rules and screen
 
-One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2000 only.
+One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2005 (first run to 2000; extended on 23 December 2026, the to-2000 lists are kept in `to2000/`).
 
 ## Steps
 
@@ -8,6 +8,7 @@ One gene of the gene-to-amyloid map. The comparison judged is mutant APP against
 2. `python3 ../gate/rules.py entry APP` — applies the entry rules, including the country rule on first and last author; writes `entry.json` with the papers kept, those removed and the count after each rule (401 found by the first search and 84 more by the second, 427 kept).
 3. `python3 ../gate/rules.py journal APP` — the journal rule of the APOE4 list (still publishing, OpenAlex two-year citation rate below 2, h-index below 100); writes `excluded_journal.json`. It removed three papers, leaving 424.
 4. Reading, from titles and abstracts only. Seven first readers followed `reader_brief.md` on `abstracts_0.md` to `abstracts_6.md` (`reader1_*.json`); seven sceptical second readers followed `second_reader_brief.md` and their calls stand (`reader2_*.json`). They changed 26 of 344 papers. The 80 papers of the second search are batch 7 (`abstracts_7.md`), read after a paragraph on peptide studies was added to `reader_brief.md`; the second reader changed 3 of them. That second reader's session ended on a usage limit after it had written its complete file, so its own account of how it worked is missing.
+   The extension to 2005 added 285 papers (806 found, 713 after the entry rules, 709 after the journal rule, 424 already read): batches 8 to 13, six first readers and six second readers, who changed 44 calls. No brief was changed for them.
 5. `python3 ../gate/build_layer.py APP` — writes the gene's layer and screened list into `../apoe4_gate/map/`. Gene wording, claims, timeline headings and the prologue are in `cfg.json`, written by hand.
 6. `python3 ../apoe4_gate/build_map.py` — rebuilds the page.
 

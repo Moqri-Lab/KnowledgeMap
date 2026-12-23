@@ -2,6 +2,15 @@
  "date": "2026-12-23",
  "excluded": [
   {
+   "pmid": "16908990",
+   "first": "da Cruz E Silva",
+   "year": "2004",
+   "journal": "Neurodegener Dis",
+   "title": "A model system to study intracellular trafficking and processing of the Alzheimer's amyloid precursor protein.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
    "pmid": "7761987",
    "first": "Younkin",
    "year": "1994",

@@ -50,7 +50,7 @@ GENES = {
 LABEL = {
  "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2010",
  "PSEN2": "1-2a. PSEN2 or presenilin 2 in title and an amyloid term",
- "APP": "1-2a. Published up to 2000 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
+ "APP": "1-2a. Published up to 2005 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
  "CLU": "1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term",
  "ABCA7": "1-2a. ABCA7 in title and an amyloid term",
  "PICALM": "1-2a. PICALM in title and an amyloid term"
@@ -60,8 +60,8 @@ LABEL = {
 MUTATION_WORD = '(mutation[tiab] OR mutations[tiab] OR mutant[tiab] OR mutants[tiab] OR Swedish[tiab] OR London[tiab] OR familial[tiab])'
 EXCEPTIONS = {
  "APP": {
-  "years": ("1987", "2000"),
-  "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000.",
+  "years": ("1987", "2005"),
+  "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000, then on 23 December 2026 up to 2005.",
   "extra_query": MUTATION_WORD,
   "extra_why": "APP's own name contains 'amyloid', so rule 2b removes nothing: without a mutation word the search returns 1,619 papers, most on normal APP.",
   "second_search": '(amyloid[ti] OR abeta[ti] OR "a beta"[ti] OR "beta-protein"[ti]) AND (Dutch[tiab] OR Flemish[tiab] OR E22Q[tiab] OR E693Q[tiab] OR A21G[tiab] OR A692G[tiab] OR E22G[tiab] OR E693G[tiab] OR E22K[tiab] OR E693K[tiab] OR D23N[tiab] OR D694N[tiab] OR "codon 22"[tiab] OR "position 22"[tiab] OR "codon 692"[tiab] OR "codon 693"[tiab])',
@@ -201,6 +201,7 @@ RS = r"\brs\d{4,}\b"                               # a variant by its rs number
 DELETION = r"Δ ?[A-Z]\d{1,4}(?:/Δ[A-Z]\d{1,4})?|Δ ?exon ?\d+|ins[A-Z]\d{2,4}"   # a deletion or insertion (ΔE9, Δexon 10, insR352)
 COMMON_NAMES = [("Swedish (K670N/M671L)", r"Swedish|K670N|M671L"), ("London (V717I)", r"London|V717I"), ("Dutch (E693Q)", r"Dutch|E693Q|E22Q"),
                 ("Italian (E693K)", r"Italian|E693K|E22K"), ("Flemish (A692G)", r"Flemish|A692G|A21G"),
+                ("Arctic (E693G)", r"Arctic|E693G|E22G"), ("Iowa (D694N)", r"Iowa|D694N|D23N"),
                 ("ΔE9 (exon 9 deleted)", r"ΔE9|Δ ?exon ?9\b|deltaE9")]   # mutations known by more than one name
 MANIPULATION = [("Knockout", r"knockout|deficien|deletion|\bnull\b|-/-|\bloss\b|without functional"), ("One copy lost", r"heterozyg|\+/-|one cop"),
                 ("Knockdown", r"knockdown|siRNA|silenc|depletion|underexpress|lowers canonical"),

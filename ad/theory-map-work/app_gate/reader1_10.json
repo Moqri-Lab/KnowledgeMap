@@ -1,0 +1,482 @@
+[
+ {
+  "pmid": "12363410",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch Aβ40 killed pericytes; catalase blocked this; no comparison with normal Aβ on any step.",
+  "finding": "Catalase, but not other antioxidants, inhibited Dutch Aβ40 toxicity to human brain pericytes by binding Aβ and reducing its assembly at the cell surface.",
+  "mutation": "Dutch (E22Q)"
+ },
+ {
+  "pmid": "12383342",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of APP biological functions; no data on APP mutations and Aβ.",
+  "finding": "Review proposing that the cytosolic tail of APP has several biological activities, from axonal transport to nuclear signalling.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12384234",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice used as model; Aβ plaque load not compared with normal human APP.",
+  "finding": "Tg2576 mice showed reduced muscarinic receptor binding before plaque deposition and reduced choline uptake and nicotinic binding at older ages.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12391606",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Mixed",
+  "result": "Dutch Aβ aggregated much more than normal Aβ; Flemish Aβ did not.",
+  "finding": "Isomerisation of Aβ at Asp23 enhanced aggregation in vitro and isoAsp23 Aβ was found in plaques and vascular amyloid of Alzheimer brains.",
+  "mutation": "Dutch (E22Q), Flemish (A21G)"
+ },
+ {
+  "pmid": "12395079",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "On a Swedish background, Arctic, Dutch and Italian lowered secreted Aβ40 and Aβ42; Flemish raised both.",
+  "finding": "The Arctic mutation lowered secreted Aβ and αAPPs but raised βAPPs and Aβ/p3 ratios, indicating altered processing of APP.",
+  "mutation": "Arctic, Dutch, Italian, Flemish (with Swedish)"
+ },
+ {
+  "pmid": "12425945",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Normal APP overexpression only; Aβ not measured and no disease mutation tested.",
+  "finding": "Overexpressed wild-type APP raised neuronal calcium and activated calpain, which mediated caspase-3 activation; an APP lacking Aβ(1-20) did not.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "12428810",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review stating APP mutations raise Aβ production or aggregation; no data of its own.",
+  "finding": "Review of how APP and presenilin mutations may disrupt synaptic function, calcium homeostasis and plasticity in Alzheimer's disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12433263",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mutation screen of APP and presenilins in Spanish patients; no experiment on Aβ.",
+  "finding": "Presenilin coding mutations explained over half of autosomal dominant early-onset Alzheimer families in Spain and were rare in other groups.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12437577",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Aβ secretion tracked mature mutant nicastrin levels; no APP mutation compared with normal APP.",
+  "finding": "Levels of mature glycosylated mutant nicastrin correlated with Aβ40 and Aβ42 secretion without affecting α- or β-secretase processing.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12460547",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "A PS1 deletion mutant delayed Aβ secretion and raised surface APP; no APP mutation tested.",
+  "finding": "Presenilin 1 regulates glycosylation and delivery of APP and selected membrane proteins to the cell surface.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12480183",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Normal but not familial-mutant APP activated p38 MAPK/MEF2 signalling; Aβ not measured.",
+  "finding": "Wild-type APP, but not familial Alzheimer mutant APP, increased MEF2 phosphorylation through p38 MAPK, protecting cells from apoptosis.",
+  "mutation": "familial AD mutant (not named)"
+ },
+ {
+  "pmid": "12480757",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Autopsy of Iowa mutation brain showed vessel smooth muscle loss; no experiment on Aβ.",
+  "finding": "Iowa-type hereditary amyloid angiopathy brain showed smooth muscle cell loss, perivascular glial inflammation and tortuous vessels.",
+  "mutation": "Iowa (D694N)"
+ },
+ {
+  "pmid": "12480759",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review: Dutch, Iowa and double-mutant Aβ40 formed fibrils faster than normal Aβ40 in earlier work.",
+  "finding": "Review of how Dutch and Iowa mutations promote Aβ fibril formation and toxicity to cerebrovascular smooth muscle cells, with preliminary transgenic mouse data.",
+  "mutation": "Dutch (E22Q), Iowa (D23N)"
+ },
+ {
+  "pmid": "12489805",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of secretases and presenilin; no data on APP mutations and Aβ.",
+  "finding": "Review arguing presenilin is the catalytic component of γ-secretase and weighing γ- against β-secretase as drug targets.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12505425",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Mixed",
+  "result": "Dutch Aβ aggregated faster and Flemish Aβ slower than normal Aβ.",
+  "finding": "Dutch Aβ caused more apoptosis after 24 hours while Flemish and wild-type Aβ did so after 2 hours, suggesting two-phase toxicity; tau phosphorylation was unchanged.",
+  "mutation": "Dutch (E693Q), Flemish (A692G)"
+ },
+ {
+  "pmid": "12882368",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mice with near-null APP studied for behaviour; Aβ not measured, no disease mutation.",
+  "finding": "Early postnatal handling restored spatial learning of APP-underexpressing mice to wild-type levels but did not correct their open-field activity deficit.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "12431992",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I APP in PS1-deficient neurons enlarged ER calcium stores with more APP products; no normal-APP comparison on Aβ.",
+  "finding": "Mutant PS1 attenuated capacitative calcium entry independently of APP, but raised ER calcium release through APP processing products.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "12435726",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "PS1 variants changed APP vesicle trafficking and surface delivery; Aβ not measured, no APP mutation.",
+  "finding": "Presenilin 1 regulates formation of APP-containing vesicles; familial PS1 mutants reduced delivery of APP to the cell surface.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12472467",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Normal but not familial-mutant APP inhibited staurosporine apoptosis; Aβ not measured.",
+  "finding": "Wild-type APP, unlike familial mutant APP, protected cells from apoptosis through PI3-kinase/Akt-dependent activation of the transcription factor LSF.",
+  "mutation": "familial AD mutant (not named)"
+ },
+ {
+  "pmid": "12497595",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Simulation: peptide-water interaction was weaker for Dutch than normal Aβ(10-35); no aggregation step tested.",
+  "finding": "Molecular dynamics showed ordered hydration water around Aβ(10-35), with weaker peptide-solvent interaction in the Dutch mutant than in wild type.",
+  "mutation": "Dutch (E22Q)"
+ },
+ {
+  "pmid": "12506199",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "SUMO-3 overexpression lowered Aβ production; no APP mutation compared with normal APP.",
+  "finding": "Polysumoylation reduced Aβ generation, while monosumoylation or reduced sumoylation increased it.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12515826",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Cholesterol depletion lowered and raft clustering raised Aβ production; no APP mutation compared.",
+  "finding": "β-Secretase cleavage of APP depends on lipid rafts and endocytosis, while APP outside rafts is cut by α-secretase.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12535780",
+  "call": "not relevant",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "BACE polymorphism association study; nothing on APP mutations and Aβ.",
+  "finding": "The BACE 786C/G coding polymorphism was not significantly associated with Alzheimer's disease in 98 patients and 138 controls.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12557012",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Iowa brain: Aβ40 about 20-fold above Aβ42; isoAsp23 Aβ only in vascular deposits.",
+  "finding": "In Iowa-type amyloid angiopathy brain, Aβ40 predominated and isoAsp23 Aβ was confined to vascular deposits, suggesting isomerisation promotes vascular deposition.",
+  "mutation": "Iowa (D23N)"
+ },
+ {
+  "pmid": "12558980",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "London APP mouse plaques held human and mouse Aβ, mostly Aβ42; no normal-APP control.",
+  "finding": "Plaques of APP-London mice consisted of several human and mouse Aβ variants, with preferential deposition of Aβ42 and enrichment of Aβ11-42.",
+  "mutation": "London (V717I)"
+ },
+ {
+  "pmid": "12559106",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice had moderately raised Aβ40 versus non-transgenic mice; no normal human APP control.",
+  "finding": "APPswe/PS1 double-mutant mice had impaired auditory gating, while increased N35 latency followed APP genotype independent of Aβ42.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12562529",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Antibody-bound APP killed neurons through JNK, independent of Aβ; no disease mutation tested.",
+  "finding": "JNK mediates neuronal death triggered by antibody-bound APP, acting downstream of the G protein Go.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12586838",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "BACE binding partner study; nothing on APP mutations and Aβ.",
+  "finding": "Phospholipid scramblase 1 binds the cytoplasmic tail of BACE through its dileucine motif and shares its trafficking pathway and lipid raft localisation.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12623017",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Aggregation in solution",
+  "verdict": "Not compared",
+  "result": "Simulation predicted E22 mutant 16-22 fragments unlikely to form ordered fibrils; no full mutant-versus-normal Aβ test.",
+  "finding": "Simulations showed Aβ(16-22) peptides assemble into antiparallel β-sheets through an α-helical intermediate, stabilised by hydrophobic and electrostatic interactions.",
+  "mutation": "Arctic (E22G), Dutch (E22Q), Italian (E22K)"
+ },
+ {
+  "pmid": "12634421",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Breakdown by cells",
+  "verdict": "Not compared",
+  "result": "IDE knockout halved Aβ degradation and raised endogenous brain Aβ; no APP mutation tested.",
+  "finding": "Mice lacking insulin-degrading enzyme had over 50% less Aβ degradation, more cerebral Aβ and APP intracellular domain, hyperinsulinaemia and glucose intolerance.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "12654973",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Iowa APP mutation found in a Spanish family with haemorrhagic stroke; no functional test.",
+  "finding": "The Iowa APP mutation was identified in a Spanish family with haemorrhagic stroke, dementia, leukoencephalopathy and occipital calcifications.",
+  "mutation": "Iowa (D694N)"
+ },
+ {
+  "pmid": "12675155",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of guinea pigs as a non-transgenic model of APP processing; no mutation data.",
+  "finding": "Review arguing guinea pigs, which make human-sequence Aβ, are a more physiological model of APP processing than mutant-APP transgenic mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12689602",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Tg2576 had 21-fold more Aβ and 64% less sAPPα than non-transgenic controls; no normal human APP control.",
+  "finding": "In Tg2576 mice NGF mRNA was reduced; propentofylline raised NGF and sAPPα and lowered Aβ, and acetyl-L-carnitine raised p75 and lowered Aβ.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12695513",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Breakdown by cells",
+  "verdict": "Mixed",
+  "result": "IDE degraded Dutch and Arctic Aβ less than normal Aβ; Flemish, Italian and Iowa were degraded equally.",
+  "finding": "Insulin-degrading enzyme degraded Dutch and Arctic Aβ poorly but other variants like wild type; SDS-stable dimers of all variants resisted degradation.",
+  "mutation": "Dutch (E22Q), Arctic (E22G), Flemish (A21G), Italian (E22K), Iowa (D23N)"
+ },
+ {
+  "pmid": "12707272",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Membranes with Aβ42-raising mutant APP made more CTFγ49-99 than normal APP; own Aβ42 comparison not stated.",
+  "finding": "In a cell-free system, mutant APP or presenilin and conditions raising Aβ42 shifted ε-cleavage from CTFγ50-99 towards CTFγ49-99.",
+  "mutation": "mutant APP (not named)"
+ },
+ {
+  "pmid": "12716424",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Neurons expressing normal or familial-mutant APP activated phagocytes via Aβ and sAPP; no mutant-versus-normal result stated.",
+  "finding": "Processing products from APP-expressing neurons activated mononuclear phagocytes, causing reactive oxygen species, glutamate release and NMDA receptor-mediated neurotoxicity.",
+  "mutation": "familial AD mutants (not named)"
+ },
+ {
+  "pmid": "12716908",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Supports",
+  "result": "Mixing Italian or Dutch Aβ40 with normal Aβ40 induced fibril elongation.",
+  "finding": "Toxic Aβ aggregates form early in fibrillogenesis; specific mixtures, such as Aβ40:Aβ42 at 10:1 or wild-type with Italian or Dutch Aβ40, promoted elongation.",
+  "mutation": "Italian (E22K), Dutch (E22Q)"
+ },
+ {
+  "pmid": "12719632",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mice expressing normal and Dutch APP in brain endothelium were made; no Aβ result reported.",
+  "finding": "The von Willebrand factor promoter targeted expression of wild-type and Dutch human APP specifically to brain vascular endothelial cells of transgenic mice.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "12730216",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP cells showed more caspase and JNK activation after peroxide; Aβ not measured.",
+  "finding": "PC12 cells with Swedish APP showed enhanced caspase-3, -2, -8 and JNK activation under oxidative stress, attenuated by a JNK inhibitor.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12732258",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice with plaques used as model; no Aβ comparison with normal APP.",
+  "finding": "Swedish APP transgenic mice had higher cytochrome oxidase activity than controls in many plaque-free limbic and non-limbic brain regions.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12736275",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "BACE1 and BACE2 cleaved a Swedish-sequence peptide substrate more than the normal-sequence substrate.",
+  "finding": "BACE-overexpressing cells and paired wild-type and Swedish fluorimetric substrates gave a specific β-secretase assay, used to identify statine-derived BACE inhibitors.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12737530",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of secretases as drug targets; no data of its own on APP mutations.",
+  "finding": "Review of APP-cleaving secretases, their ancillary proteins and the influence of familial mutations, drawn from transgenic and transfected-cell studies.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12742740",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice reached 60-100 pmol/g brain Aβ42 by 24-26 months; no normal human APP control.",
+  "finding": "Mice expressing Swedish APP at three-fold endogenous levels showed no memory impairment up to 26 months despite high Aβ and beginning deposits.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12788508",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice used as plaque model; no Aβ comparison with normal APP.",
+  "finding": "In 19-month-old Tg2576 mice, cholinergic fibres degenerated near Aβ plaques alongside activated microglia, astrogliosis and neuronal degeneration.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12799176",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "C99 with familial mutations gave unaltered AICD signalling; Aβ itself not measured.",
+  "finding": "AICD release depends on presenilin and γ-secretase, and AICD signalling was unchanged by familial Alzheimer mutations in C99.",
+  "mutation": "familial AD mutations (not named)"
+ },
+ {
+  "pmid": "12801742",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Breakdown by cells",
+  "verdict": "Supports",
+  "result": "Dutch, Flemish, Italian and Arctic Aβ resisted degradation by neprilysin compared with normal Aβ.",
+  "finding": "Aβ carrying Dutch, Flemish, Italian or Arctic mutations was resistant to neprilysin, which could lengthen Aβ half-life in the brain.",
+  "mutation": "Dutch, Flemish, Italian, Arctic"
+ },
+ {
+  "pmid": "12805296",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP-PS1 proximity imaged in cells; Aβ not measured and no APP mutation tested.",
+  "finding": "Fluorescence lifetime imaging showed APP associates with presenilin 1 near the cell surface at a nicastrin-dependent docking site, even when γ-secretase is blocked.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12805363",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ARH knockdown raised cell-surface APP; Aβ not measured and no APP mutation tested.",
+  "finding": "The adapter protein ARH binds the APP intracellular domain and its knockdown increased cell membrane APP levels.",
+  "mutation": "not stated"
+ }
+]
