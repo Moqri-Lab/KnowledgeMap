@@ -2,6 +2,69 @@
  "date": "2026-12-23",
  "excluded": [
   {
+   "pmid": "20919856",
+   "first": "Brohede",
+   "year": "2010",
+   "journal": "J Neurogenet",
+   "title": "A DNA methylation study of the amyloid precursor protein gene in several brain regions from patients with familial Alzheimer disease.",
+   "rate": 0.95,
+   "h": 70
+  },
+  {
+   "pmid": "20689247",
+   "first": "Hussain",
+   "year": "2011",
+   "journal": "Neurodegener Dis",
+   "title": "TASTPM mice expressing amyloid precursor protein and presenilin-1 mutant transgenes are sensitive to γ-secretase modulation and amyloid-β₄₂ lowering by GSM-10h.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "20119496",
+   "first": "Cohen",
+   "year": "2009",
+   "journal": "Lett Drug Des Discov",
+   "title": "Anti-Amyloid Effects of Small Molecule Aβ-Binding Agents in PS1/APP Mice.",
+   "rate": 1.65,
+   "h": 44
+  },
+  {
+   "pmid": "20021415",
+   "first": "Hock",
+   "year": "2009",
+   "journal": "Curr Aging Sci",
+   "title": "Pathology associated memory deficits in Swedish mutant genome-based amyloid precursor protein transgenic mice.",
+   "rate": 1.5,
+   "h": 58
+  },
+  {
+   "pmid": "19066434",
+   "first": "Ozmen",
+   "year": "2009",
+   "journal": "Neurodegener Dis",
+   "title": "Expression of transgenic APP mRNA is the key determinant for beta-amyloid deposition in PS2APP transgenic mice.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "18322377",
+   "first": "Eckert",
+   "year": "2008",
+   "journal": "Neurodegener Dis",
+   "title": "Soluble beta-amyloid leads to mitochondrial defects in amyloid precursor protein and tau transgenic mice.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "17596701",
+   "first": "Rebelo",
+   "year": "2007",
+   "journal": "Neurodegener Dis",
+   "title": "Tyrosine 687 phosphorylated Alzheimer's amyloid precursor protein is retained intracellularly and exhibits a decreased turnover rate.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
    "pmid": "16908990",
    "first": "da Cruz E Silva",
    "year": "2004",
@@ -18,6 +81,15 @@
    "title": "The amyloid beta protein precursor mutations linked to familial Alzheimer's disease alter processing in a way that fosters amyloid deposition.",
    "rate": 1.54,
    "h": 97
+  },
+  {
+   "pmid": "18322387",
+   "first": "Eikelenboom",
+   "year": "2008",
+   "journal": "Neurodegener Dis",
+   "title": "Neuroinflammation in plaque and vascular beta-amyloid disorders: clinical and therapeutic implications.",
+   "rate": 1.8,
+   "h": 85
   },
   {
    "pmid": "8971863",
