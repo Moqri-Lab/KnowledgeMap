@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APOE4 to Amyloid Theory Map</title>
+<meta name="claude:search" content="An evidence map of the experimental literature on how APOE4, SORL1 loss and TREM2 loss lead to more amyloid-beta in the brain. For each gene it shows the competing routes to amyloid, how many papers support or contradict each, how the literature grew over time, and a timeline of the papers with what each found. Every APOE4 paper on the map was read in full. Filters narrow the papers by study system and verdict. A literature map or knowledge map for Alzheimer's disease research.">
+<style>
+:root{--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--border:#e3e3e3;--accent:#1757ac;--chip:#f1f1f1;
+--t0:#257de0;--t1:#ec4647;--t2:#f47230;--t3:#00b894;--t4:#f2a600;--t5:#ee7fac;--t6:#008a17;--t7:#6a4ce2;--t8:#8a8a8a;--t9:#5f6b7a;--t10:#8a8a8a;--t11:#8a8a8a;--t12:#8a8a8a;--t13:#8a8a8a;--t14:#8a8a8a;--t15:#8a8a8a}
+@media (prefers-color-scheme:dark){:root{--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--border:#303030;--accent:#84b9f3;--chip:#2a2a2a;
+--t0:#338ced;--t1:#eb6263;--t2:#e76624;--t3:#00a888;--t4:#d28e05;--t5:#e24d8b;--t6:#0aac23;--t7:#9887ef;--t9:#8b97a6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:26px;margin:0 0 4px;font-weight:650}
+h2{font-size:18px;margin:0 0 4px;font-weight:650}
+p{margin:0 0 10px}.sub{color:var(--ink2);font-size:14px}
+a{color:var(--accent)}
+.stats{display:flex;flex-wrap:wrap;gap:6px 26px;margin:14px 0}
+.stats b{font-size:22px;font-weight:700;margin-right:6px}.stats span{color:var(--ink2)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-bottom:16px}
+.filters label{color:var(--ink2);font-size:14px}
+select,button{font:inherit;color:var(--ink)}
+select{margin-left:6px;padding:5px 8px;border:1px solid var(--axis);border-radius:8px;background:var(--surface)}
+.grid{display:grid;grid-template-columns:3fr 2fr;gap:16px}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 20px;min-width:0}
+.card+.card,.grid+.card,.card+.grid{margin-top:16px}.grid .card{margin-top:0}
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px}
+.seg button{padding:5px 12px;border:1px solid var(--axis);border-radius:999px;background:var(--surface);cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface));font-weight:600}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+svg{display:block;width:100%;height:auto}#routes svg{max-width:640px;margin:0 auto}svg text{fill:var(--ink);font-family:inherit}
+.node{cursor:pointer}.node rect.bg{fill:var(--surface);stroke:var(--border)}
+.node.sel rect.bg{stroke:var(--ink);stroke-width:1.5}.dim{opacity:.22}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px;font-size:13.5px}
+.legend span{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.sw{width:14px;height:3px;border-radius:2px;display:inline-block}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+#tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.14);display:none;z-index:5;max-width:300px}
+#tip div{display:flex;gap:8px;align-items:center}#tip b{margin-left:auto;padding-left:14px}
+.tl{display:grid;grid-template-columns:64px 1fr 1fr;gap:0 22px;margin-top:14px}
+.tl .hd{font-size:12px;letter-spacing:.06em;color:var(--ink2);padding-bottom:8px}.tl .hd b{display:block;color:var(--ink);font-size:12.5px}
+.tl .yr{font-weight:700;font-size:17px;padding-top:12px;border-right:2px solid var(--grid);position:relative}
+.tl .mo{font-weight:400;font-size:12.5px;color:var(--ink2)}
+.tl .lk{font-size:13.5px;color:var(--ink2);margin-top:5px}.tl .lk b{font-weight:600;color:var(--ink)}.tl .yr{scroll-margin-top:12px}
+.tl .ph{grid-column:1/-1;margin:22px 0 2px;padding:10px 14px;background:var(--chip);border-radius:10px;font-size:14px;color:var(--ink2)}.tl .ph b{display:block;font-size:16px;color:var(--ink);margin-bottom:2px}
+.tl .st{padding:12px 0;font-size:15.5px}.tl .ev{padding:12px 0;font-size:14px}
+.tl .row{display:contents}
+.pro{margin-top:14px;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;font-size:14.5px}
+.pro b.t{display:block;font-size:16px;margin-bottom:6px}.pro .pi{display:grid;grid-template-columns:86px 1fr;gap:2px 12px;margin:5px 0}.pro .py{font-weight:700}.pro .src{color:var(--ink2);font-size:13px}.pro .end{margin-top:8px;color:var(--ink2)}
+@media (max-width:760px){.tl{grid-template-columns:52px 1fr}.tl .ev{grid-column:2;padding-top:0}.tl .hd.e{display:none}}
+.chip.vd{background:none;border:1px solid var(--ink2);font-weight:600}.chip.vd b{font-weight:700}
+.chip{display:inline-flex;align-items:center;gap:5px;background:var(--chip);border-radius:999px;padding:1px 9px;font-size:12.5px;margin:3px 4px 3px 0;white-space:nowrap}
+.find{border-left:3px solid var(--grid);padding-left:10px;margin:5px 0;color:var(--ink)}
+.meta{color:var(--ink2);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin-top:10px}
+th{text-align:left;color:var(--ink2);font-weight:600;border-bottom:1px solid var(--axis);padding:6px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--grid);padding:7px 8px;vertical-align:top}
+.scroll{max-height:640px;overflow:auto}
+.bars{display:grid;grid-template-columns:max-content 1fr max-content;gap:7px 10px;align-items:center;margin-top:12px;font-size:14px}
+.bars .bar{height:14px;border-radius:0 4px 4px 0;min-width:2px}
+details{margin-top:12px}summary{cursor:pointer;font-weight:600}
+details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Genes that cause or raise the risk of Alzheimer's, and how each leads to more amyloid</h1>
+<p class="sub" style="margin-bottom:14px">Five genes: PSEN1 and PSEN2, where a mutation causes the disease, and SORL1, APOE4 and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
+<section class="card" id="cmpCard" style="margin:0 0 22px">
+ <h2>All genes, side by side</h2>
+ <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it, with the two counts underneath. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below.</p>
+ <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
+</section>
+<h2 id="h1" style="font-size:22px;margin-top:4px"></h2>
+<p class="sub" id="lede"></p>
+<div class="stats" id="stats"></div>
+<p class="sub" id="dataLinks"></p>
+<div class="filters" id="filters"></div>
+
+<div class="grid">
+ <section class="card">
+  <h2 id="routesH"></h2>
+  <p class="sub" id="routesSub"></p>
+  <div id="routes"></div>
+  <p class="sub" id="routeNote"></p>
+ </section>
+ <section class="card">
+  <div class="head"><h2>Papers on a route over time</h2>
+   <div class="seg" id="modeSeg"></div></div>
+  <div class="legend" id="legend"></div>
+  <div id="chart"></div>
+ </section>
+</div>
+
+<section class="card">
+ <div class="head"><div><h2 id="tlTitle"></h2><p class="sub" id="tlSub"></p></div></div>
+ <div id="prologue"></div>
+ <div id="timeline"></div>
+</section>
+
+
+<section class="card">
+ <details><summary>Method and definitions</summary><div id="method"></div></details>
+</section>
+</main>
+<div id="tip"></div>
+
+<script>
+const GENES = /*DATA*/null;
+let D = Object.values(GENES)[0];
+// Paper row: [pmid, first author, year, journal, title, direct(1/0), system, comparison, cause, amyloid measured, route, finding, cited-by count]
+const TH = D.theories.map(t=>t[0]), NT = TH.length-1, G = NT, col = i=>`var(--t${D.slots[i]??9})`;
+const S = {ev:-1, sys:-1, cmp:-1, cau:-1, av:-1, vd:-1, th:-1, view:"key", mode:"cum"};
+const $ = id=>document.getElementById(id);
+const esc = s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pm = p=>`https://pubmed.ncbi.nlm.nih.gov/${p}/`;
+const pass = p=>(S.ev<0||p[5]==S.ev)&&(S.sys<0||p[6]==S.sys)&&(S.cmp<0||p[7]==S.cmp)&&(S.cau<0||p[8]==S.cau)&&(S.av<0||p[15]==S.av)&&(S.vd<0||p[17]==S.vd);
+const filtered = ()=>D.P.filter(pass);
+// Routes are drawn in groups: produced, deposited, cleared. Colours stay with the route.
+const ORD = D.groups.flatMap(g=>g[1]), POS = [], GRP = []; ORD.forEach((r,k)=>POS[r]=k); D.groups.forEach((g,k)=>g[1].forEach(r=>GRP[r]=k));
+
+function stats(F){
+  const OUT=new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])); F=F.filter(p=>!OUT.has(p[10]));
+  const c=D.counts, on=F.length<D.P.filter(p=>!OUT.has(p[10])).length?" (with these filters)":"";
+  $("stats").innerHTML=[[F.filter(p=>p[17]==0).length,"papers support a route's claim"+on],[F.filter(p=>p[17]==1).length,"contradict it"],[c.screened,"papers screened"]]
+    .map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("");
+}
+function filters(){
+  const defs=[["sys","System",D.sys,"All systems"],["vd","Verdict on the claim",D.vds.slice(0,2),"Either"]].filter(d=>d[2].length);
+  const FI={sys:6,cmp:7,cau:8,av:15,vd:17}, has=(k,i)=>D.P.some(p=>p[FI[k]]==i);
+  $("filters").innerHTML=defs.map(([k,lab,opts,all])=>`<label>${lab}<select id="f_${k}"><option value="-1">${all}</option>${opts.map((o,i)=>has(k,i)?`<option value="${i}">${esc(o)}</option>`:"").join("")}</select></label>`).join("");
+  defs.forEach(([k])=>$("f_"+k).onchange=e=>{S[k]=+e.target.value;render()});
+}
+function seg(id,opts,key){
+  $(id).innerHTML=opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${S[key]==v}">${l}</button>`).join("");
+  $(id).onclick=e=>{const b=e.target.closest("button");if(b){S[key]=b.dataset.v;seg(id,opts,key);render()}};
+}
+function pick(t){S.th=S.th==t?-1:t;render()}
+
+function routes(F){
+  const dir=Array(NT+1).fill(0), par=Array(NT+1).fill(0);
+  F.forEach(p=>p[5]?dir[p[10]]++:par[p[10]]++); 
+  const vt=Array.from({length:NT+1},()=>[0,0,0,0,0]); F.forEach(p=>vt[p[10]][p[17]]++); const VS=["✓","✕","=","±","–"]; const sc=vt.map(v=>v[0]-v[1]);
+  const OUT=new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])), scored=[...Array(NT).keys()].filter(i=>!OUT.has(i));
+  const sysmix=i=>{const m={};F.forEach(p=>{if(p[10]==i)m[p[6]]=(m[p[6]]||0)+1});return Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${n} ${D.sys[k].toLowerCase()}`).join(" · ")};
+  const NAR=$("routes").clientWidth<440;
+  const W=NAR?390:660,BH=36,rowH=44,top=6,gap=12,hd=26,pad=8,cx=NAR?5:180,cw=NAR?380:300,bx=cx+10,bw=cw-20,mx=Math.max(1,...scored.map(i=>sc[i]));
+  const Y=[], GB=[]; let o=top;
+  D.groups.forEach(g=>{if(g[2]){GB.push(null);return} if(g[1].length==1){Y[g[1][0]]=o+BH/2;o+=BH;GB.push(null);o+=gap;return} const a=o; o+=hd; g[1].forEach(r=>{Y[r]=o+rowH/2; o+=rowH}); o+=pad-(rowH-BH); GB.push([a,o]); o+=gap});
+  const H=o-gap+top, cy=H/2, sw=n=>n>0?Math.max(1.5,n/mx*14):1, y=i=>Y[i];
+  const gmax=Math.max(...D.groups.filter(g=>!g[2]).map(g=>g[1].reduce((x,r)=>x+sc[r],0))), rmax=Math.max(...scored.map(i=>sc[i]));
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(D.gene.routes)}, with scores">`;
+  D.groups.forEach((g,k)=>{if(g[2]||!GB[k])return; const [a,b]=GB[k], n=g[1].reduce((x,r)=>x+sc[r],0);
+    if(g[2]){s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:none;stroke:var(--axis);stroke-dasharray:5 4"/><text x="${cx+12}" y="${a+17}" font-size="12.5" font-weight="650">${esc(g[0])}</text><text x="${cx+cw-12}" y="${a+17}" text-anchor="end" font-size="11" style="fill:var(--ink2)">${NAR?"":"what every route predicts · not scored"}</text></g>`;return}
+    s+=`<g><rect x="${cx}" y="${a}" width="${cw}" height="${b-a}" rx="8" style="fill:var(--chip);stroke:var(--axis);stroke-width:1"/><text x="${cx+cw/2}" y="${a+17}" text-anchor="middle" font-size="12.5" font-weight="650">${esc(g[0])}</text></g>`});
+  for(let i=0;i<NT;i++){
+    const d=S.th>=0&&S.th!=i?' class="dim"':'';
+    if(dir[i]&&!OUT.has(i)&&!NAR) s+=`<g${d} fill="none" stroke="${col(i)}" stroke-width="${sw(sc[i])}"${sc[i]>0?"":' stroke-dasharray="3 3"'} stroke-linecap="butt" opacity=".8"><path d="M94 ${cy} C150 ${cy} 130 ${y(i)} ${bx} ${y(i)}"/><path d="M${bx+bw} ${y(i)} C${W-130} ${y(i)} ${W-150} ${cy} ${W-94} ${cy}"/></g>`;
+  }
+  if(!NAR) s+=`<g><rect x="4" y="${cy-24}" width="90" height="48" rx="6" fill="var(--surface)" stroke="var(--ink2)" stroke-width="1.5"/><text x="49" y="${cy-2}" text-anchor="middle" font-size="${D.gene.source.length>7?12:14}" font-weight="650">${esc(D.gene.source)}</text><text x="49" y="${cy+14}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">${S.th<0?"all routes":"selected route"}</text></g>`;
+  if(!NAR) s+=`<g><rect x="${W-94}" y="${cy-24}" width="90" height="48" rx="6" fill="var(--surface)" stroke="var(--ink2)" stroke-width="1.5"/><text x="${W-49}" y="${cy-2}" text-anchor="middle" font-size="12.5" font-weight="650">More amyloid</text><text x="${W-49}" y="${cy+14}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">plaques</text></g>`;
+  for(let i=0;i<NT;i++){
+    if(OUT.has(i)) continue;
+    const yy=y(i)-BH/2, cls="node"+(S.th==i?" sel":"")+(S.th>=0&&S.th!=i?" dim":"");
+    s+=`<g class="${cls}" data-t="${i}" tabindex="0" role="button" aria-label="${esc(TH[i])}: ${dir[i]} papers; ${vt[i][0]} support, ${vt[i][1]} contradict, ${vt[i][2]} no difference, ${vt[i][3]} mixed, ${vt[i][4]} not compared"><title>${esc(D.gene.desc?D.theories[i][1]:D.claims[D.tkeys[i]])}</title>
+      <rect class="bg" x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5"/><rect x="${bx}" y="${yy}" width="5" height="${BH}" rx="2" fill="${col(i)}"/>
+      <text x="${bx+bw/2}" y="${yy+15}" text-anchor="middle" font-size="13" font-weight="650">${esc(TH[i])}</text>
+      <text x="${bx+bw/2}" y="${yy+29}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">✓ ${vt[i][0]} support   ✕ ${vt[i][1]} contradict</text>${sc[i]==rmax&&rmax>0?`<rect x="${bx}" y="${yy}" width="${bw}" height="${BH}" rx="5" fill="${col(i)}" fill-opacity=".18" stroke="${col(i)}" stroke-width="3" pointer-events="none"/>`:""}
+      ${OUT.has(i)?`<text x="${bx+bw-10}" y="${yy+BH/2+4}" font-size="11" text-anchor="end" style="fill:var(--ink2)">not scored</text>`:`<text x="${bx+bw-10}" y="${yy+BH/2+5}" font-size="14" font-weight="650" text-anchor="end">${sc[i]>0?"+":""}${sc[i]}</text>`}</g>`;
+  }
+  $("routes").innerHTML=s+"</svg>";
+  $("routes").querySelectorAll(".node").forEach(n=>{n.onclick=()=>pick(+n.dataset.t);n.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();pick(+n.dataset.t)}}});
+  $("routeNote").innerHTML=(S.th>=0?`<b>Claim judged:</b> ${esc(D.claims[D.tkeys[S.th]])}${D.gene.desc?" "+esc(D.theories[S.th][1])+".":""}`:"Each paper is on one route: the step its main result is about, chosen by two readers from its abstract"+(D.fulltext?" and checked against the full text.":"."))+`<br>Not shown: ${D.counts.vd["No difference"]} papers that ${D.gene.nodiff}, ${D.counts.vd["Mixed"]} with mixed results and ${D.counts.vd["Not compared"]} that ${D.gene.notcmp}.`;
+}
+
+function chart(F){
+  const y0=Math.min(...D.P.map(p=>p[2])), y1=Math.max(...D.P.map(p=>p[2])), n=y1-y0+1;
+  let ser=Array.from({length:NT},()=>Array(n).fill(0));
+  F.forEach(p=>{if(p[10]<NT)ser[p[10]][p[2]-y0]++});
+  const tot=ser.map(a=>a.reduce((x,y)=>x+y,0));
+  if(S.mode!="year") ser=ser.map(a=>{let c=0;return a.map(v=>c+=v)});
+  if(S.mode=="share"){const sum=Array(n).fill(0);ser.forEach(a=>a.forEach((v,k)=>sum[k]+=v));ser=ser.map(a=>a.map((v,k)=>sum[k]?v/sum[k]*100:0))}
+  const W=560,H=330,L=40,R=14,T=10,B=28,mx=S.mode=="share"?100:Math.max(1,...ser.flat());
+  const step=mx<=10?2:mx<=25?5:mx<=60?10:mx<=120?25:50, top=Math.ceil(mx/step)*step;
+  const X=k=>L+k/(n-1)*(W-L-R), Y=v=>T+(1-v/top)*(H-T-B);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Relevant papers by route over time">`;
+  for(let v=0;v<=top;v+=step) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" style="fill:var(--ink2)">${v}${S.mode=="share"?"%":""}</text>`;
+  for(let yr=Math.ceil(y0/5)*5;yr<=y1;yr+=5) s+=`<text x="${X(yr-y0)}" y="${H-8}" font-size="11" text-anchor="middle" style="fill:var(--ink2)">${yr}</text>`;
+  s+=`<line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--axis)"/>`;
+  for(let i=0;i<NT;i++){
+    if(!tot[i]) continue;
+    s+=`<path${S.th>=0&&S.th!=i?' class="dim"':''} d="${ser[i].map((v,k)=>(k?"L":"M")+X(k).toFixed(1)+" "+Y(v).toFixed(1)).join("")}" fill="none" stroke="${col(i)}" stroke-width="${S.th==i?3:2}" stroke-linejoin="round"/>`;
+  }
+  s+=`<line id="cross" y1="${T}" y2="${H-B}" stroke="var(--axis)" style="display:none"/><rect id="hit" x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent"/></svg>`;
+  $("chart").innerHTML=s;
+  $("legend").innerHTML=ORD.filter(i=>D.groups.every(g=>!g[2]||!g[1].includes(i))).map(i=>[TH[i],i]).map(([t,i])=>`<span data-t="${i}"${S.th>=0&&S.th!=i?' class="dim"':''}><i class="sw" style="background:${col(i)}"></i>${esc(t)}</span>`).join("");
+  $("legend").onclick=e=>{const g=e.target.closest("span");if(g)pick(+g.dataset.t)};
+  const svg=$("chart").firstChild, hit=$("hit"), cross=$("cross"), tip=$("tip");
+  hit.onmousemove=e=>{
+    const r=svg.getBoundingClientRect(), k=Math.max(0,Math.min(n-1,Math.round(((e.clientX-r.left)/r.width*W-L)/(W-L-R)*(n-1))));
+    cross.setAttribute("x1",X(k));cross.setAttribute("x2",X(k));cross.style.display="";
+    const rows=ser.map((a,i)=>[a[k],i]).filter(x=>tot[x[1]]).sort((a,b)=>b[0]-a[0]);
+    tip.innerHTML=`<strong>${y0+k}${S.mode=="year"?"":" (up to)"}</strong>`+rows.map(([v,i])=>`<div><i class="sw" style="background:${col(i)}"></i>${esc(TH[i])}<b>${S.mode=="share"?v.toFixed(0)+"%":v}</b></div>`).join("");
+    tip.style.display="block";
+    const tw=tip.offsetWidth; tip.style.left=Math.min(innerWidth-tw-8,e.clientX+14)+"px"; tip.style.top=Math.max(8,e.clientY-tip.offsetHeight/2)+"px";
+  };
+  hit.onmouseleave=()=>{cross.style.display="none";tip.style.display="none"};
+}
+
+const MON=["","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const chip=(i,t)=>`<span class="chip"><i class="dot" style="background:${col(i)}"></i>${esc(t)}</span>`, plain=t=>`<span class="chip">${esc(t)}</span>`;
+const VD={"Supports":["✓","Supports the route","The result goes the way the route claims"],"Contradicts":["✕","Contradicts the route","The result goes the other way, or the route is ruled out"],"No difference":["=","No difference","The two forms behave alike on this step; counted against the route"],"Mixed":["±","Mixed","the result depends on conditions, or supports only part of the claim"],"Not compared":["–","Variants not compared","The gene is studied without the comparison the claim needs"]};
+const vchip=k=>{const v=VD[D.verdicts[k]]||VD["Not compared"];return `<span class="chip vd" title="${v[2]}"><b>${v[0]}</b>${v[1]}</span>`}, vcell=p=>{const v=VD[D.vds[p[17]]];return `<b>${v[0]}</b> ${v[1]}${p[18]?`<div class="meta">ApoE itself: ${esc(p[18].toLowerCase())}</div>`:""}<div class="meta">${esc(p[19])}</div>`};
+function timeline(F){
+  const byId=Object.fromEntries(D.P.concat(D.LM).map(p=>[p[0],p])), onMap=new Set(D.P.map(p=>p[0]));
+  {
+    const K=F.filter(p=>S.th<0||p[10]==S.th).sort((a,b)=>a[2]-b[2]||a[14]-b[14]||a[0]-b[0]);
+    $("tlTitle").textContent=`Timeline`;
+    const nL=K.filter(p=>!onMap.has(p[0])).length, bare=K.filter(p=>D.basis[p[0]][0]!="abstract").length;
+    $("tlSub").textContent=`${K.length-nL} papers on the map: those that support or contradict a route's claim${nL?`, and ${nL} landmark papers that are not counted on a route (marked ◆)`:""}. Oldest first. Follows the filters and the selected route. ${(n=>n==K.length&&n?"All were checked against the full text.":`${n} of these were checked against the full text; the rest rest on the abstract alone${bare?` (${bare} on the title)`:""}, so treat their numbers as the authors' own summary.`)(K.filter(p=>D.basis[p[0]][2]).length)}`;
+    let h=`<div class="tl"><div></div><div class="hd"><b>THE RESULT</b>${esc(D.gene.result)}</div><div class="hd e"><b>THE EVIDENCE</b>For researchers: paper, labels and finding</div>`, last=0;
+    const ph=p=>{let i=0;D.phases.forEach((f,j)=>{if(p[2]>f[0]||(p[2]==f[0]&&(p[14]||1)>=f[1]))i=j});return i};
+    const span=i=>{const a=D.phases[i][0],n=D.phases[i+1],b=n?(n[1]>1?n[0]:n[0]-1):D.now;return a==b?a:a+"–"+b};
+    let lastPh=-1;
+    K.forEach(p=>{
+      const pi=ph(p);
+      if(pi!=lastPh){const n=K.filter(q=>ph(q)==pi).length;h+=`<div class="ph"><b>${span(pi)} · ${esc(D.phases[pi][2])}</b><span>${esc(D.phases[pi][3])} ${n} ${n==1?"study":"studies"}.</span></div>`;lastPh=pi;last=0}
+      const lk=(D.links[p[0]]||[]).map(l=>{const q=byId[l[1]],shown=K.includes(q),twin=D.key.some(k=>k!=q[0]&&byId[k][1]==q[1]&&byId[k][2]==q[2]),nm=`${esc(q[1])} ${twin?MON[q[14]]+" ":""}${q[2]}`;return `<div class="lk">↳ <b>${esc(l[0])}</b> ${shown?`<a href="#p${q[0]}">${nm}</a>`:nm}: ${esc(l[2])}</div>`}).join("");
+      h+=`<div class="row"><div class="yr" id="p${p[0]}">${p[2]!=last?p[2]:""}<div class="mo">${MON[p[14]]}</div></div><div class="st">${esc(D.stories[p[0]]||p[19]||p[11])}${lk}</div>
+      <div class="ev"><a href="${pm(p[0])}" target="_blank" rel="noopener">${esc(p[1])} ${p[2]}, <i>${esc(p[3])}</i></a><br>${onMap.has(p[0])?"":`<span class="chip vd" title="Cited by ${D.landmark} or more of the relevant papers and reviews. Not counted on the routes."><b>◆</b>${p[5]?"Landmark, not on a route":"Landmark, not direct evidence"}</span>`}${p[10]<G?chip(p[10],TH[p[10]]):plain("Step: "+p[16])}${plain(D.sys[p[6]])}${p[10]<G?vchip(p[0]):""}
+      <div class="meta">${esc(p[4])}</div><div class="find">${esc(p[11])}</div>${D.form&&D.form[p[0]]?`<div class="meta"><b>ApoE used:</b> ${esc(D.form[p[0]])}.</div>`:""}<div class="meta"><b>Rests on:</b> ${D.basis[p[0]][2]?"full text":D.basis[p[0]][0]=="abstract"?"the abstract only. Not checked against the full paper":"the title only; PubMed has no abstract. Not checked against the full paper"}${D.basis[p[0]][1]?` (<a href="https://pmc.ncbi.nlm.nih.gov/articles/${D.basis[p[0]][1]}/" target="_blank" rel="noopener">free full text</a>)`:" (no free full text in PubMed Central)"}. <span title="Cited by ${p[12]} of the ${D.counts.base} relevant papers and reviews in the screened list">Cited by ${p[12]} of ${D.counts.base}.</span></div></div></div>`;
+      last=p[2];
+    });
+    $("timeline").innerHTML=h+"</div>";
+  }
+}
+
+function method(){
+  if(D.method){$("method").innerHTML=D.method;return}
+  const c=D.counts, steps=Object.entries(D.log).filter(([k,v])=>/^\d/.test(k));
+  $("method").innerHTML=`
+  <p style="margin-top:10px"><b>Where the papers come from.</b> A PubMed search on ${esc(D.log["PubMed search date"])} for papers that name apoE in the title and an amyloid term anywhere, narrowed by fixed entry rules:</p>
+  <ul>${steps.map(([k,v])=>`<li>${esc(k.replace(/^[\d\-a-z]+\.\s*/,""))}: <b>${v.toLocaleString()}</b></li>`).join("")}</ul>
+  <p><b>Country rule.</b> A paper is left out if its first or last author lists an affiliation in a country on the list (<a href="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/high_retraction_countries.csv" target="_blank" rel="noopener">high_retraction_countries.csv</a>). The list is not my choice: it is the eight countries with the highest retraction rates among large research-producing nations in a <i>Nature</i> analysis of two decades of retractions (<a href="https://doi.org/10.1038/d41586-023-03974-8" target="_blank" rel="noopener">Van Noorden 2023</a>), with the figures as quoted by <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11781634/" target="_blank" rel="noopener">Ioannidis and colleagues 2025</a>. Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author, which is common for last authors before 2014. An author with affiliations in two countries counts for both. The rule was applied in two passes; the second removed ${D.countryrule.removed} papers, listed with the affiliation that counted in <code>data/excluded_by_country_rule.csv</code>. The rule judges a paper by where its authors work and not by its content, so it also removes sound papers.</p>
+  <p><b>How they were read.</b> Every one of the ${c.screened+D.countryrule.removed} papers that passed the earlier rules was read from its title and abstract by a Claude reader. A second, sceptical reader re-read every paper called relevant, and a third settled disagreements. Of the ${c.screened} papers now listed, ${c.nr} research articles were judged not relevant and are not shown. At this stage full texts were not read; the papers on the map were read in full later (see <i>What each entry rests on</i>). The tallies of calls changed by a second reader, given below, were counted before the country rule was widened.</p>
+  <p><b>Direct evidence:</b> the paper's central aim is a mechanism by which apoE or an APOE variant affects amyloid-β, with its own data. <b>Partly relevant</b> (not shown on this map; ${c.partial} papers, listed in the data table): its own data bear on the question, but it is not the central aim, there is no comparison of variants, it is an observation in people or human tissue, or it studies apoE's own behaviour without measuring amyloid.</p>
+  <p><b>Routes.</b> ${D.theories.slice(0,NT).map(t=>`<i>${esc(t[0])}</i>: ${esc(t[1])}.`).join(" ")}</p>
+  <p><b>Deposits are the outcome.</b> More deposit with APOE4 is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>${esc(TH[2])}</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline. Because deposits are the outcome, a paper that only compares how much plaque there is belongs with them as well. Sixteen direct papers that compare APOE4 with another variant on plaque load had been left off as no step tested; two readers read their abstracts again against the deposits claim, the second sceptical and seeing the first answer, and the second changed 4 of 16 calls. Eight support the claim and one found no difference, and these nine now carry that verdict in the data table; seven do not state the comparison for their own plaque data in the abstract and stay in the data table. The same two readers re-read Lin 2018 (<i>Neuron</i>) and Wang 2018 (<i>Nat Med</i>), two human stem-cell papers called partly relevant; both readers kept that call, since amyloid-β is one of several readouts in each, so they are not on the map.</p>
+  <p><b>How the routes were set.</b> Two further readers went through every relevant paper (direct and partly relevant) without seeing any earlier tag. For each they named the step in the life of Aβ that the main result is about, and what about apoE was varied. The second reader was sceptical and changed 12 of 427 calls; the second reader's call stands. For papers whose main measure is plaque in tissue, the second reader also decided whether the paper tests how deposits form (on the deposit route) or only measures how much plaque there is (not on a route). Each paper has one step, so a paper that bears on two is counted under one.</p>
+  <p><b>Removal, sorted by exit.</b> Papers on the removal of Aβ were read again by two readers and sorted by where the Aβ goes: into cells to be broken down, across the blood-brain barrier to blood, or out with brain fluid (interstitial fluid, drainage along vessels, cerebrospinal fluid). Uptake through a named receptor counts under the exit it serves. Each paper was judged against the claim for its exit. The second reader changed 2 of 39 calls. Vessel-wall amyloid is a deposit, not an exit, so its papers are shown under deposits; each keeps the verdict it got on the vessel claim (${esc(D.claims["Vessel-wall amyloid"])}). Where a paper measures clearance from interstitial fluid without identifying the exit, it is under brain fluid and the data table says the exit was not identified.</p>
+  <p><b>Binding is not a route.</b> The readers tagged ${c.binding} direct papers as measuring how apoE binds Aβ. Binding is left off the map because weaker or stronger binding does not by itself change how much Aβ there is; it matters only through aggregation or removal. A binding paper would be shown under another route if readers judged that it supports or contradicts that route's claim. Two were candidates, and a reader judged that neither compares variants on aggregation, so none moved. The binding papers stay in the data table.</p>
+  <p><b>What is shown.</b> Of ${c.ontopic} direct papers that test a step, the map shows the ${D.P.filter(p=>D.groups.every(g=>!g[2]||!g[1].includes(p[10]))).length} on a route whose verdict is supports or contradicts; papers on deposits, the outcome, are not drawn. The ${c.vd["No difference"]} that found no difference between variants, the ${c.vd["Mixed"]} mixed and the ${c.vd["Not compared"]} that did not compare variants are in the data table with their verdicts, which rest on abstracts alone. A finding of no difference also counts against a claim, so the ✕ count understates the evidence against each route. The score is a count of papers: it does not weigh the size of a study, its system or how directly it tests the step. A further ${c.otherremoval} direct papers are on a removal step that fits none of the three exits; they are in the data table and not on the map.</p>
+  <p><b>${esc(TH[G])}.</b> ${c.nostep} direct papers are not shown: ${D.theories[G][1].charAt(0).toLowerCase()+D.theories[G][1].slice(1)}. They are in the data table with the step the reader named. </p>
+  <p><b>Verdict on the route's claim.</b> Every paper on the map was read once more by two readers against its route's claim about APOE4, worded as one sentence: ${D.tkeys.slice(0,NT).map((k,i)=>`<i>${esc(TH[i])}</i>: ${esc(D.claims[k])}`).join(" ")} A paper <i>supports</i> if it compares APOE4 with APOE3 or APOE2 on that step and the difference goes the way the claim says, <i>contradicts</i> if it goes the other way, finds <i>no difference</i>, is <i>mixed</i> if the direction depends on conditions, or does <i>not compare</i> variants. For papers that do not compare variants the readers also noted whether apoE itself pushed the step toward more or less amyloid. The second reader was sceptical and changed 2 of 134 calls; the second reader's call stands. The second reader saw the first answer, so this is a check, not a blind repeat. These verdicts came from abstracts; for the papers on the map they were then checked against the full text, as the next paragraph says.</p>
+  <p><b>What each entry rests on.</b> The readers who set the verdicts saw titles and abstracts only. ${D.fulltext?`On ${esc(D.fulltext.date)}, ${D.fulltext.read} of the papers then on the map were read in full, each by one reader, against their verdict (<code>data/fulltext_check.csv</code>). ${D.fulltext.held} verdicts held. ${D.fulltext.off} papers turned out not to compare apoE4 with another variant on the step, and have left the map. In ${D.fulltext.lipid} others the difference was seen with lipid-free or lipid-poor apoE and not with apoE on lipoprotein particles or made by the cells. A difference seen with lipid-free apoE counts as support, so these stay on the map, and for every paper read in full the timeline says which form of apoE was used. ${D.fulltext.noaccess?`${D.fulltext.noaccess} paper whose full text could not be obtained was taken off the map, since its verdict could not be checked; it is in the data table.`:""} Every paper now on the map has been read in full. One verdict was settled by me against the reader: the reader scored Sun 2023 as mixed because the share of Aβ42 rose, and it is kept as contradicting because both Aβ40 and Aβ42 fell.`:"No entry has been checked against the full paper."} Each timeline entry says what it rests on, and links to the free full text where PubMed Central has one.</p>
+  <p><b>Phases.</b> The headings on the timeline are date bands I drew to give the story shape (<code>manual/key_phases.csv</code>). A study sits in a phase by its publication date, not its topic, so a phase can hold a paper from an older line of work.</p>
+  <p><b>Links between papers.</b> Under a story line, an arrow names an earlier key study that this one follows up, confirms, explains, extends or contradicts. The relation is my reading of the two abstracts; every link shown was checked against citation data, so the later paper does cite the earlier one (<code>manual/key_links.csv</code>).</p>
+  <p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research. Its papers are linked to PubMed. Most are studies of people or of human tissue, which the entry rules leave out, so they are not on the map and were not read by the readers.</p>
+  <p><b>Timeline.</b> The timeline holds the papers on the map and no others. Each entry says how many of the relevant papers and reviews in the screened list cite it (${c.base}; citation links from NIH iCite, ${esc(D.icite)}). The line on the left of each entry is a short account of the result, written from the full text of the paper.</p>
+  <p><b>Reviews.</b> ${c.reviews} reviews passed the entry rules and were read as statements of theory, not evidence. They are not shown on this map; they are in the data table, and they count among the citing papers.</p>
+  <p><b>Limits.</b> Papers that do not name apoE in the title are missing, as are studies of people only, papers left out by the country rule, low-rated journals and items that were not peer reviewed. Calls near a boundary are soft, and papers judged not relevant had one reader. Only the papers on the map were read in full, each by one reader; every paper off the map, including those that found no difference, was judged from its abstract alone. The build scripts and the hand-written files named above (<code>manual/…</code>) are not in the public repository; the data table is.</p>`;
+}
+
+function prologue(){
+  const p=D.prologue; if(!p){$("prologue").innerHTML="";return}
+  $("prologue").innerHTML=`<div class="pro"><b class="t">${esc(p.title)}</b>${p.items.map(([y,t,s])=>`<div class="pi"><div class="py">${esc(y)}</div><div>${esc(t)}${s.length?` <span class="src">${s.map(([n,id])=>`<a href="${pm(id)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(", ")}</span>`:""}</div></div>`).join("")}<div class="end">${esc(p.end)}</div></div>`;
+}
+function render(){const OUT=new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])), F=filtered().filter(p=>!OUT.has(p[10]));stats(F);routes(F);chart(F);timeline(F)}
+seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode");
+
+function compare(cur){
+  // Columns run along the path of Aβ: genes that act on production first, then removal. A gene not named here goes last.
+  const CO=["PSEN1","PSEN2","SORL1","APOE4","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
+  const names=Object.keys(GENES).sort((a,b)=>rk(a)-rk(b)), R=[];
+  D.groups.forEach(g=>{if(!g[2])g[1].forEach(r=>R.push([r,g[0],false]))});  // the outcome group (deposits) is not a route and is left out
+  const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
+  const V=Object.fromEntries(names.map(n=>[n,sc(n)])), net=(n,r)=>V[n][r][0]-V[n][r][1];
+  const mx=Math.max(1,...names.flatMap(n=>R.map(x=>net(n,x[0])))), top=Object.fromEntries(names.map(n=>[n,Math.max(...R.filter(x=>!x[2]).map(x=>net(n,x[0])))]));
+  const GS=D.groups.filter(g=>!g[2]), b=k=>k?"border-left:1px solid var(--grid);":"";
+  let h=`<thead><tr><th style="border-bottom:0"></th>${GS.map((g,k)=>`<th colspan="${g[1].length}" style="text-align:center;font-size:12px;border-bottom:0;${b(k)}">${esc(g[0])}</th>`).join("")}</tr><tr><th>Gene</th>`
+    +R.map(([r])=>`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;${b(r!=R[0][0]&&GS.some(g=>g[1][0]==r))}"><i class="dot" style="background:${col(r)};display:block;margin:0 auto 4px"></i>${esc(TH[r])}</th>`).join("")+`</tr></thead><tbody>`;
+  names.forEach(n=>{
+    h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0">${n}</button></td>`
+      +R.map(([r])=>{const [a,c]=V[n][r], s=a-c, w=s>0?Math.round(10+s/mx*62):0, hi=s==top[n]&&s>0;
+        return `<td style="text-align:center;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b>${a+c?`<div style="font-size:11px;color:var(--ink2)">✓ ${a}  ✕ ${c}</div>`:""}</td>`}).join("")+"</tr>"});
+  h+="</tbody>";
+  $("cmpTable").innerHTML=h; $("cmpCard").style.display=names.length>1?"":"none";
+  $("cmpTable").onclick=e=>{const b=e.target.closest("button.cg");if(b)setGene(b.dataset.v)};
+}
+function setGene(g){
+  D=GENES[g]; Object.assign(S,{ev:-1,sys:-1,cmp:-1,cau:-1,av:-1,vd:-1,th:-1});
+  const names=Object.keys(GENES);
+  $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
+  $("routesSub").textContent=`Each route is one way ${D.gene.subject||D.gene.source} could lead to more Aβ. A route's score is the papers that support it (✓) minus those that contradict it (✕). The highest score is highlighted. Click a box to see its papers.`;
+  $("lede").textContent="A map of the experimental literature, sorted by the step in the life of amyloid-β that each paper tests. "+(D.fulltext?"Papers were found and sorted from their abstracts; every paper shown here was then read in full.":"Built from titles and abstracts, which have not been checked against the full papers; a reader's tag is a starting point, not a verdict.");
+  filters();method();prologue();render();compare(g);
+  const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv"}[g];
+  $("dataLinks").innerHTML=`Every screened paper, shown or not, with each reader's call: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
+}
+setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
+let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
+addEventListener("claude:export",e=>e.detail.setRows("#timeline",filtered().map(p=>({Year:p[2],Paper:`${p[1]}, ${p[3]}`,Title:p[4],Link:pm(p[0]),System:D.sys[p[6]],Route:TH[p[10]],"Step measured":p[16],"ApoE studied":D.av[p[15]],Finding:p[11],"Verdict on the claim":D.vds[p[17]],"ApoE effect where variants are not compared":p[18],"Result on this step":p[19]}))));
+</script>
+</body>
+</html>

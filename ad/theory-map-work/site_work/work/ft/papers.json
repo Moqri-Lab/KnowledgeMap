@@ -1,0 +1,1364 @@
+[
+ {
+  "pmid": "8040342",
+  "author": "Sanan",
+  "year": 1994,
+  "journal": "J Clin Invest",
+  "title": "Apolipoprotein E associates with beta amyloid peptide of Alzheimer's disease to form novel monofibrils. Isoform apoE4 associates more efficiently than apoE3.",
+  "pmc": "PMC296168",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE4/Aβ monofibrils appeared earlier and denser than apoE3/Aβ",
+  "finding": "ApoE4 formed denser Abeta monofibrils and did so sooner than apoE3 in co-incubations.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC296168",
+  "doi": "10.1172/jci117407",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Free",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 9417,
+  "xml_cc": "",
+  "copyright": "",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "7969426",
+  "author": "Ma",
+  "year": 1994,
+  "journal": "Nature",
+  "title": "Amyloid-associated proteins alpha 1-antichymotrypsin and apolipoprotein E promote assembly of Alzheimer beta-protein into filaments.",
+  "pmc": "",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE raised Aβ filament formation 10–20 fold, apoE4 the most",
+  "finding": "ApoE promoted Abeta filament formation 10- to 20-fold, with apoE4 showing the highest activity.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1038/372092a0",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "7977635",
+  "author": "Wisniewski",
+  "year": 1994,
+  "journal": "Am J Pathol",
+  "title": "Acceleration of Alzheimer's fibril formation by apolipoprotein E in vitro.",
+  "pmc": "PMC1887417",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE, and apoE4 in particular, enhanced Aβ fibril formation",
+  "finding": "ApoE, apoE4 in particular, accelerated spontaneous Abeta fibril formation in vitro by electron microscopy and thioflavin T.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC1887417",
+  "doi": "",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Free",
+    "abs",
+    "ajp.amjpathol.org"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 6052,
+  "xml_cc": "",
+  "copyright": "",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "7534068",
+  "author": "Castano",
+  "year": 1995,
+  "journal": "Biochem J",
+  "title": "Fibrillogenesis in Alzheimer's disease of amyloid beta peptides and apolipoprotein E.",
+  "pmc": "PMC1136559",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE4 enhanced amyloid fibril formation more than apoE3",
+  "finding": "ApoE sped up Abeta fibril formation in vitro, and apoE4 did so more than apoE3.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC1136559",
+  "doi": "10.1042/bj3060599",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 7131,
+  "xml_cc": "",
+  "copyright": "",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "9057828",
+  "author": "Pillot",
+  "year": 1997,
+  "journal": "Eur J Biochem",
+  "title": "Specific modulation of the fusogenic properties of the Alzheimer beta-amyloid peptide by apolipoprotein E isoforms.",
+  "pmc": "",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE2 and apoE3 inhibited Aβ fragment aggregation; apoE4 had no effect",
+  "finding": "ApoE2 and apoE3, but not apoE4, bound Abeta and blocked its fusogenic and aggregation properties.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1111/j.1432-1033.1997.00650.x",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Free",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "10338292",
+  "author": "Yang",
+  "year": 1999,
+  "journal": "Neuroscience",
+  "title": "Apolipoprotein E promotes the binding and uptake of beta-amyloid into Chinese hamster ovary cells in an isoform-specific manner.",
+  "pmc": "",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Supports",
+  "result": "apoE2 and apoE3 gave higher cell association of Aβ than apoE4, via LRP",
+  "finding": "ApoE2 and E3 raised Abeta cell association more than E4; heparin and anti-LRP blocked it.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1016/s0306-4522(98)00561-2",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "10194381",
+  "author": "Moir",
+  "year": 1999,
+  "journal": "Biochemistry",
+  "title": "Differential effects of apolipoprotein E isoforms on metal-induced aggregation of A beta using physiological concentrations.",
+  "pmc": "",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "metal-induced Aβ aggregation was highest with apoE4",
+  "finding": "Metal-induced Abeta aggregation at physiological concentrations was highest with apoE4, supporting a chaperone-like role of apoE.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1021/bi982437d",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "11523796",
+  "author": "Hass",
+  "year": 2001,
+  "journal": "Mol Genet Genomics",
+  "title": "Intracellular apolipoprotein E affects Amyloid Precursor Protein processing and amyloid Abeta production in COS-1 cells.",
+  "pmc": "",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "Aβ production induced specifically by apoE4; apoE3 only when ER-targeted",
+  "finding": "Intracellular apoE interacted with APP, altered its maturation and secretion, and induced Abeta production in an allele-specific way (epsilon4).",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1007/s004380100473",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "11553277",
+  "author": "Vincent",
+  "year": 2001,
+  "journal": "Eur J Neurosci",
+  "title": "Astrocytes down-regulate neuronal beta-amyloid precursor protein expression and modify its processing in an apolipoprotein E isoform-specific manner.",
+  "pmc": "",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "apoE4 astrocytes in contact with neurons raised Aβ production; apoE2 astrocytes protective",
+  "finding": "ApoE4 astrocytes in contact with neurons raised Abeta production and cut sAPPalpha; apoE2 astrocytes were protective.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1046/j.0953-816x.2001.01643.x",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "12000192",
+  "author": "Esler",
+  "year": 2002,
+  "journal": "Amyloid",
+  "title": "Apolipoprotein E affects amyloid formation but not amyloid growth in vitro: mechanistic implications for apoE4 enhanced amyloid burden and risk for Alzheimer's disease.",
+  "pmc": "",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "Aβ amyloid formed faster with apoE4 than apoE3; growth of existing amyloid unaffected",
+  "finding": "ApoE4 sped Aβ amyloid formation more than apoE3 but neither changed growth of existing fibrils, acting on oligomeric intermediates.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.3109/13506120209072439",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "15225622",
+  "author": "Yamamoto",
+  "year": 2004,
+  "journal": "FEBS Lett",
+  "title": "Accelerated Abeta aggregation in the presence of GM1-ganglioside-accumulated synaptosomes of aged apoE4-knock-in mouse brain.",
+  "pmc": "",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "Aβ aggregation markedly accelerated with synaptosomes from aged apoE4 knock-in brain",
+  "finding": "Synaptosomes from aged apoE4 knock-in mice had more GM1 and accelerated Aβ aggregation more than apoE3 ones.",
+  "sys": "Animal",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1016/j.febslet.2004.05.037",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Free",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "16344478",
+  "author": "Ye",
+  "year": 2005,
+  "journal": "Proc Natl Acad Sci U S A",
+  "title": "Apolipoprotein (apo) E4 enhances amyloid beta peptide production in cultured neuronal cells: apoE structure as a potential therapeutic target.",
+  "pmc": "PMC1311738",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "lipid-poor apoE4 raised Aβ production 60%, apoE3 30%",
+  "finding": "Lipid-poor apoE4 raised Abeta production more than apoE3 in neuronal cells by stimulating APP recycling via LRP.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC1311738",
+  "doi": "10.1073/pnas.0508693102",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Free",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 10062,
+  "xml_cc": "",
+  "copyright": "Copyright © 2005, The National Academy of Sciences",
+  "no_xml_note": true,
+  "html_words": 4900,
+  "html_has_sections": true,
+  "html_cc": "",
+  "html_copyright": "Copyright Notice\" data-ga-label=\"New disclaimer box\" href=\"/about/copyright/\">\n        PMC Copyright Notice",
+  "text_file": "text/16344478_Ye_2005.md",
+  "repo_text": ""
+ },
+ {
+  "pmid": "17428983",
+  "author": "He",
+  "year": 2007,
+  "journal": "J Neurosci",
+  "title": "Apolipoprotein receptor 2 and X11 alpha/beta mediate apolipoprotein E-induced endocytosis of amyloid-beta precursor protein and beta-secretase, leading to amyloid-beta production.",
+  "pmc": "PMC6672528",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "apoE4 triggered more Aβ production than apoE2 or apoE3",
+  "finding": "ApoE binding to ApoER2 with X11 triggered APP and BACE endocytosis and Aβ production, with apoE4 producing more Aβ than E2 or E3.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "cc by-nc-sa",
+  "epmc_pmcid": "PMC6672528",
+  "doi": "10.1523/jneurosci.3993-06.2007",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 8354,
+  "xml_cc": "",
+  "copyright": "Copyright © 2007 Society for Neuroscience 0270-6474/07/274052-09$15.00/0",
+  "no_xml_note": true,
+  "html_words": 6749,
+  "html_has_sections": true,
+  "html_cc": "",
+  "html_copyright": "Copyright Notice\" data-ga-label=\"New disclaimer box\" href=\"/about/copyright/\">\n        PMC Copyright Notice",
+  "text_file": "text/17428983_He_2007.md",
+  "repo_text": ""
+ },
+ {
+  "pmid": "19033669",
+  "author": "Deane",
+  "year": 2008,
+  "journal": "J Clin Invest",
+  "title": "apoE isoform-specific disruption of amyloid beta peptide clearance from mouse brain.",
+  "pmc": "PMC2582453",
+  "route": "Slower Aβ exit to blood",
+  "verdict": "Supports",
+  "result": "Aβ-apoE4 complexes cleared across the blood-brain barrier more slowly than apoE2 or apoE3 complexes",
+  "finding": "ApoE4 disrupted Abeta clearance across the mouse blood-brain barrier more than apoE3 or apoE2, shifting it from LRP1 to slower VLDLR.",
+  "sys": "Animal",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC2582453",
+  "doi": "10.1172/jci36663",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Free",
+    "abs",
+    "www.jci.org"
+   ],
+   [
+    "Free",
+    "html",
+    "www.jci.org"
+   ],
+   [
+    "Free",
+    "pdf",
+    "www.jci.org"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 8343,
+  "xml_cc": "",
+  "copyright": "Copyright © 2008, American Society for Clinical Investigation",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "19295164",
+  "author": "Zhao",
+  "year": 2009,
+  "journal": "J Neurosci",
+  "title": "Macrophage-mediated degradation of beta-amyloid via an apolipoprotein E isoform-dependent mechanism.",
+  "pmc": "PMC6665249",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Supports",
+  "result": "apoE2 macrophages degraded plaque Aβ better than apoE4; apoE3 no better than apoE4",
+  "finding": "Macrophages with apoE2 degraded Abeta plaques best, E3 and E4 less; anti-apoE antibody and receptor blockade reduced degradation, MMP-9 differed.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "cc by-nc-sa",
+  "epmc_pmcid": "PMC6665249",
+  "doi": "10.1523/jneurosci.5302-08.2009",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Free after 6 months",
+    "html",
+    "www.jneurosci.org"
+   ],
+   [
+    "Free after 6 months",
+    "pdf",
+    "www.jneurosci.org"
+   ],
+   [
+    "Free",
+    "abs",
+    "www.jneurosci.org"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 9322,
+  "xml_cc": "",
+  "copyright": "Copyright © 2009 Society for Neuroscience 0270-6474/09/293603-10$15.00/0",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "21593558",
+  "author": "Hopkins",
+  "year": 2011,
+  "journal": "J Alzheimers Dis",
+  "title": "The impact of a novel apolipoprotein E and amyloid-β protein precursor-interacting protein on the production of amyloid-β.",
+  "pmc": "",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "with TMCC2, apoE4 stimulated Aβ production more than apoE3",
+  "finding": "ApoE with TMCC2 raised Abeta production from APP, more with apoE4 than apoE3, and favored Abeta42.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "cc by-nc",
+  "epmc_pmcid": "",
+  "doi": "10.3233/jad-2011-102115",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "21715678",
+  "author": "Castellano",
+  "year": 2011,
+  "journal": "Sci Transl Med",
+  "title": "Human apoE isoforms differentially regulate brain amyloid-β peptide clearance.",
+  "pmc": "PMC3192364",
+  "route": "Slower Aβ exit via brain fluid",
+  "verdict": "Supports",
+  "result": "interstitial fluid Aβ clearance differed by apoE isoform, paralleling deposition; synthesis unchanged",
+  "finding": "ApoE isoform set brain interstitial Abeta clearance and levels in mice, matching deposition; Abeta synthesis did not differ by isoform.",
+  "sys": "Animal",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC3192364",
+  "doi": "10.1126/scitranslmed.3002156",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 157978,
+  "xml_cc": "",
+  "copyright": "",
+  "no_xml_note": false,
+  "text_file": "text/21715678_Castellano_2011.md",
+  "license_text": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "repo_text": ""
+ },
+ {
+  "pmid": "22848551",
+  "author": "Hawkes",
+  "year": 2012,
+  "journal": "PLoS One",
+  "title": "Disruption of arterial perivascular drainage of amyloid-β from the brains of mice expressing the human APOE ε4 allele.",
+  "pmc": "PMC3404985",
+  "route": "Slower Aβ exit via brain fluid",
+  "verdict": "Supports",
+  "result": "injected Aβ40 aggregated in peri-arterial drainage pathways in apoE4 mice, not apoE3 mice",
+  "finding": "Injected Aβ40 aggregated along perivascular drainage routes and deposited more in APOE4 than APOE3 mice, with altered basement membrane proteins.",
+  "sys": "Animal",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC3404985",
+  "doi": "10.1371/journal.pone.0041636",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 107509,
+  "xml_cc": "by 4.0",
+  "copyright": "Hawkes et al.",
+  "no_xml_note": false,
+  "text_file": "text/22848551_Hawkes_2012.md",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited.",
+  "repo_text": "data/fulltext/22848551_Hawkes_2012.md",
+  "cc": "CC BY 4.0"
+ },
+ {
+  "pmid": "23100439",
+  "author": "Hashimoto",
+  "year": 2012,
+  "journal": "J Neurosci",
+  "title": "Apolipoprotein E, especially apolipoprotein E4, increases the oligomerization of amyloid β peptide.",
+  "pmc": "PMC3493562",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE increased Aβ oligomers in the order apoE2 < apoE3 < apoE4",
+  "finding": "ApoE raised Abeta oligomer formation in order E2<E3<E4, via its C-terminal domain; APOE4/4 AD brains had 2.7-fold more oligomers.",
+  "sys": "Test tube",
+  "epmc_oa": "N",
+  "epmc_license": "cc by-nc-sa",
+  "epmc_pmcid": "PMC3493562",
+  "doi": "10.1523/jneurosci.1542-12.2012",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 11121,
+  "xml_cc": "",
+  "copyright": "Copyright © 2012 the authors 0270-6474/12/3215181-12$15.00/0",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "25207746",
+  "author": "Garai",
+  "year": 2014,
+  "journal": "Biochemistry",
+  "title": "The binding of apolipoprotein E to oligomers and fibrils of amyloid-β alters the kinetics of amyloid aggregation.",
+  "pmc": "PMC4196732",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Contradicts",
+  "result": "apoE slowed Aβ40 aggregation, most strongly apoE4, less apoE3 and apoE2",
+  "finding": "ApoE slowed Abeta aggregation by binding oligomers and fibrils, most strongly for Abeta40 with apoE4, stabilizing toxic oligomers.",
+  "sys": "Test tube",
+  "epmc_oa": "Y",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC4196732",
+  "doi": "10.1021/bi5008172",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 110345,
+  "xml_cc": "",
+  "copyright": "Copyright © 2014 American Chemical\nSociety",
+  "no_xml_note": false,
+  "text_file": "text/25207746_Garai_2014.md",
+  "license_text": "Terms of Use",
+  "repo_text": ""
+ },
+ {
+  "pmid": "25482438",
+  "author": "Yajima",
+  "year": 2015,
+  "journal": "Biochem Biophys Res Commun",
+  "title": "ApoE-isoform-dependent cellular uptake of amyloid-β is mediated by lipoprotein receptor LR11/SorLA.",
+  "pmc": "",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Contradicts",
+  "result": "LR11-mediated cell uptake of Aβ was highest with apoE4, then apoE3, then apoE2",
+  "finding": "ApoE4 formed the most LR11/SorLA complex and most increased Abeta uptake, versus apoE3 and apoE2.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1016/j.bbrc.2014.11.111",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "25918154",
+  "author": "Hori",
+  "year": 2015,
+  "journal": "J Biol Chem",
+  "title": "Role of Apolipoprotein E in β-Amyloidogenesis: ISOFORM-SPECIFIC EFFECTS ON PROTOFIBRIL TO FIBRIL CONVERSION OF Aβ IN VITRO AND BRAIN Aβ DEPOSITION IN VIVO.",
+  "pmc": "PMC4463458",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "protofibril-to-fibril conversion was slower with apoE2 or apoE3 than apoE4",
+  "finding": "ApoE3 but not apoE4 slowed Abeta protofibril-to-fibril conversion and reduced deposition after protofibril injection in mice.",
+  "sys": "Animal",
+  "epmc_oa": "N",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC4463458",
+  "doi": "10.1074/jbc.m114.622209",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 10049,
+  "xml_cc": "",
+  "copyright": "© 2015 by The American Society for Biochemistry and Molecular Biology, Inc.",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "26923027",
+  "author": "Simonovitch",
+  "year": 2016,
+  "journal": "J Alzheimers Dis",
+  "title": "Impaired Autophagy in APOE4 Astrocytes.",
+  "pmc": "",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Supports",
+  "result": "apoE4 astrocytes eliminated Aβ plaques less effectively than apoE3 astrocytes, with lower autophagy",
+  "finding": "ApoE4 astrocytes had lower autophagic flux and cleared Abeta plaques less than apoE3; rapamycin improved degradation.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.3233/jad-151101",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "28111074",
+  "author": "Huang",
+  "year": 2017,
+  "journal": "Cell",
+  "title": "ApoE2, ApoE3, and ApoE4 Differentially Stimulate APP Transcription and Aβ Secretion.",
+  "pmc": "PMC5310835",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "glial apoE stimulated neuronal Aβ production in the order apoE4 > apoE3 > apoE2",
+  "finding": "ApoE stimulated neuronal Abeta production through receptors and DLK-ERK-AP-1 raising APP transcription: apoE4 > apoE3 > apoE2.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC5310835",
+  "doi": "10.1016/j.cell.2016.12.044",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 189881,
+  "xml_cc": "",
+  "copyright": "",
+  "no_xml_note": false,
+  "text_file": "text/28111074_Huang_2017.md",
+  "license_text": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "repo_text": ""
+ },
+ {
+  "pmid": "28994390",
+  "author": "Robert",
+  "year": 2017,
+  "journal": "Elife",
+  "title": "Clearance of beta-amyloid is facilitated by apolipoprotein E and circulating high-density lipoproteins in bioengineered human vessels.",
+  "pmc": "PMC5634784",
+  "route": "Slower Aβ exit to blood",
+  "verdict": "Supports",
+  "result": "apoE4 promoted Aβ transport across engineered human vessels less than apoE2",
+  "finding": "In engineered human vessels apoE and HDL aided Aβ transport, Aβ42 more than Aβ40, and apoE4 was less effective than apoE2.",
+  "sys": "Cells",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC5634784",
+  "doi": "10.7554/elife.29595",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 170653,
+  "xml_cc": "by 4.0",
+  "copyright": "© 2017, Robert et al",
+  "no_xml_note": false,
+  "text_file": "text/28994390_Robert_2017.md",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/This article is distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use and redistribution provided that the original author and source are credited.",
+  "repo_text": "data/fulltext/28994390_Robert_2017.md",
+  "cc": "CC BY 4.0"
+ },
+ {
+  "pmid": "29743204",
+  "author": "Dafnis",
+  "year": 2018,
+  "journal": "Biochem J",
+  "title": "ApoE isoforms and carboxyl-terminal-truncated apoE4 forms affect neuronal BACE1 levels and Aβ production independently of their cholesterol efflux capacity.",
+  "pmc": "",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "lipoprotein apoE raised Aβ production and BACE1 in the order apoE4 ≥ apoE3 > apoE2",
+  "finding": "ApoE isoforms and truncated apoE4 raised BACE1 and Abeta production in neuronal cells (E4 >= E3 > E2), not tracking cholesterol efflux.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1042/bcj20180068",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "29946028",
+  "author": "Prasad",
+  "year": 2018,
+  "journal": "Proc Natl Acad Sci U S A",
+  "title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+  "pmc": "PMC6048470",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Supports",
+  "result": "apoE4 astrocytes lost surface LRP1 and cleared less Aβ than apoE3 astrocytes",
+  "finding": "ApoE4 astrocytes had acidic endosomes trapping LRP1 and impaired Abeta clearance; HDAC inhibitors restored NHE6, pH and clearance.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "PMC6048470",
+  "doi": "10.1073/pnas.1801612115",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Free",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "pdf",
+    "Europe_PMC"
+   ],
+   [
+    "Free",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "xml_body": false,
+  "xml_len": 10503,
+  "xml_cc": "",
+  "copyright": "",
+  "no_xml_note": true,
+  "html_words": 0,
+  "html_has_sections": false,
+  "html_cc": "",
+  "html_copyright": "Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar l=this||self;/*\n\n Copyright 2024 Google, Inc",
+  "repo_text": ""
+ },
+ {
+  "pmid": "30340601",
+  "author": "Ma",
+  "year": 2018,
+  "journal": "Mol Neurodegener",
+  "title": "Blood-brain barrier-associated pericytes internalize and clear aggregated amyloid-β42 by LRP1-dependent apolipoprotein E isoform-specific mechanism.",
+  "pmc": "PMC6194676",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Supports",
+  "result": "apoE3, not apoE4, restored pericyte clearance of aggregated Aβ42 via LRP1",
+  "finding": "Pericytes cleared aggregated Aβ42 via LRP1 and apoE; lipidated apoE3 restored clearance but apoE4 did not.",
+  "sys": "Cells",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC6194676",
+  "doi": "10.1186/s13024-018-0286-0",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Open access",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 147580,
+  "xml_cc": "by 4.0",
+  "copyright": "© The Author(s). 2018",
+  "no_xml_note": false,
+  "text_file": "text/30340601_Ma_2018.md",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/Open AccessThis article is distributed under the terms of the Creative Commons Attribution 4.0 International License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in any medium, provided you give appropriate credit to the original author(s) and the source, provide a link to the Creative Comm",
+  "repo_text": "data/fulltext/30340601_Ma_2018.md",
+  "cc": "CC BY 4.0"
+ },
+ {
+  "pmid": "34450034",
+  "author": "Lee",
+  "year": 2021,
+  "journal": "Stem Cell Reports",
+  "title": "APOE4-carrying human astrocytes oversupply cholesterol to promote neuronal lipid raft expansion and Aβ generation.",
+  "pmc": "PMC8452535",
+  "route": "More Aβ production",
+  "verdict": "Supports",
+  "result": "media from apoE4 astrocytes raised neuronal APP and Aβ secretion versus apoE3",
+  "finding": "ApoE4 astrocytes oversupplied cholesterol, expanding neuronal lipid rafts and raising APP and Aβ secretion versus ApoE3.",
+  "sys": "Cells",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by-nc-nd",
+  "epmc_pmcid": "PMC8452535",
+  "doi": "10.1016/j.stemcr.2021.07.017",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Open access",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 74280,
+  "xml_cc": "by-nc-nd 4.0",
+  "copyright": "© 2021 The Authors",
+  "no_xml_note": false,
+  "text_file": "text/34450034_Lee_2021.md",
+  "license_text": "https://creativecommons.org/licenses/by-nc-nd/4.0/This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).",
+  "repo_text": "data/fulltext/34450034_Lee_2021.md",
+  "cc": "CC BY-NC-ND 4.0"
+ },
+ {
+  "pmid": "36582176",
+  "author": "Sun",
+  "year": 2023,
+  "journal": "J Neurochem",
+  "title": "Apolipoprotein E4 inhibits γ-secretase activity via binding to the γ-secretase complex.",
+  "pmc": "",
+  "route": "More Aβ production",
+  "verdict": "Contradicts",
+  "result": "apoE4 cells had lower Aβ levels and γ-secretase activity than apoE3 cells",
+  "finding": "ApoE4 bound gamma-secretase more than apoE3 and lowered its activity and Abeta in knock-in cells, raising Abeta42/40 ratio.",
+  "sys": "Cells",
+  "epmc_oa": "N",
+  "epmc_license": "",
+  "epmc_pmcid": "",
+  "doi": "10.1111/jnc.15750",
+  "inEPMC": "N",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ]
+  ],
+  "repo_text": ""
+ },
+ {
+  "pmid": "37155564",
+  "author": "Chernyaeva",
+  "year": 2023,
+  "journal": "EMBO Rep",
+  "title": "Reduced binding of apoE4 to complement factor H promotes amyloid-β oligomerization and neuroinflammation.",
+  "pmc": "PMC10328077",
+  "route": "Faster Aβ aggregation",
+  "verdict": "Supports",
+  "result": "apoE4 bound factor H less than apoE2/apoE3; these complexes reduce Aβ42 oligomerization",
+  "finding": "ApoE2 and E3 bound factor H more than apoE4; FH/apoE complexes reduced Aβ1-42 oligomerization and microglial uptake.",
+  "sys": "Test tube",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC10328077",
+  "doi": "10.15252/embr.202256467",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Open access",
+    "pdf",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 251783,
+  "xml_cc": "by 4.0",
+  "copyright": "",
+  "no_xml_note": false,
+  "text_file": "text/37155564_Chernyaeva_2023.md",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/This is an open access article under the terms of the http://creativecommons.org/licenses/by/4.0/ License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+  "repo_text": "data/fulltext/37155564_Chernyaeva_2023.md",
+  "cc": "CC BY 4.0"
+ },
+ {
+  "pmid": "39394110",
+  "author": "Ding",
+  "year": 2024,
+  "journal": "Fluids Barriers CNS",
+  "title": "iPSC-derived blood-brain barrier modeling reveals APOE isoform-dependent interactions with amyloid beta.",
+  "pmc": "PMC11468049",
+  "route": "Slower Aβ exit to blood",
+  "verdict": "Supports",
+  "result": "APOE4 impeded brain-to-blood Aβ40 transport across endothelial cells; APOE2 increased Aβ42 transport",
+  "finding": "In iPSC blood-brain barrier models, apoE4 impeded and apoE2 increased Abeta transport via LRP1 and P-gp; APOE4 pericytes had most extracellular amyloid.",
+  "sys": "Cells",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC11468049",
+  "doi": "10.1186/s12987-024-00580-2",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Open access",
+    "doi",
+    "Unpaywall"
+   ],
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 217559,
+  "xml_cc": "by 4.0",
+  "copyright": "© The Author(s) 2024",
+  "no_xml_note": false,
+  "text_file": "text/39394110_Ding_2024.md",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were ma",
+  "repo_text": "data/fulltext/39394110_Ding_2024.md",
+  "cc": "CC BY 4.0"
+ },
+ {
+  "pmid": "40164781",
+  "author": "Bassal",
+  "year": 2025,
+  "journal": "Inflamm Res",
+  "title": "APOE4 impairs autophagy and Aβ clearance by microglial cells.",
+  "pmc": "PMC11958439",
+  "route": "Weaker Aβ breakdown by cells",
+  "verdict": "Supports",
+  "result": "APOE4 microglia cleared Aβ plaques less well than APOE3 or APOE2 microglia",
+  "finding": "APOE4 microglia cleared Abeta plaques and soluble Abeta less than APOE3 or APOE2, with reduced autophagic flux.",
+  "sys": "Cells",
+  "epmc_oa": "Y",
+  "epmc_license": "cc by",
+  "epmc_pmcid": "PMC11958439",
+  "doi": "10.1007/s00011-025-02016-5",
+  "inEPMC": "Y",
+  "urls": [
+   [
+    "Subscription required",
+    "doi",
+    "DOI"
+   ],
+   [
+    "Open access",
+    "html",
+    "Europe_PMC"
+   ],
+   [
+    "Open access",
+    "pdf",
+    "Europe_PMC"
+   ]
+  ],
+  "xml_body": true,
+  "xml_len": 133981,
+  "xml_cc": "by 4.0",
+  "copyright": "© The Author(s) 2025",
+  "no_xml_note": false,
+  "text_file": "text/40164781_Bassal_2025.md",
+  "license_text": "https://creativecommons.org/licenses/by/4.0/Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were ma",
+  "repo_text": "data/fulltext/40164781_Bassal_2025.md",
+  "cc": "CC BY 4.0"
+ }
+]

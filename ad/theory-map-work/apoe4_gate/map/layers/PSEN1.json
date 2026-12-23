@@ -1,0 +1,655 @@
+{
+"gene": {
+"name": "PSEN1",
+"title": "How do PSEN1 mutations lead to more amyloid? (1996–1999 papers)",
+"routes": "Routes from PSEN1 mutations to amyloid",
+"source": "PSEN1 mutation",
+"subject": "a PSEN1 mutation",
+"claim": "a disease mutation in PSEN1 does this compared with normal PSEN1",
+"compare": "mutant PSEN1 with normal PSEN1",
+"result": "What the paper found for PSEN1, in one line",
+"nodiff": "found no difference",
+"notcmp": "made no such comparison"
+},
+"P": [
+[
+"8705854",
+"Scheuner",
+1996,
+"Nat Med",
+"Secreted amyloid beta-protein similar to that in the senile plaques of Alzheimer's disease is increased in vivo by the presenilin 1 and 2 and APP mutations linked to familial Alzheimer's disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"FAD-linked PS1, PS2 and APP mutations all raise extracellular Aβ42(43) in carriers' plasma and cultured fibroblast media.",
+39,
+"",
+8,
+0,
+"Production",
+0,
+"",
+"Aβ42(43) was elevated in plasma and in fibroblast media from PS1 mutation carriers versus controls."
+],
+[
+"8878479",
+"Duff",
+1996,
+"Nature",
+"Increased amyloid-beta42(43) in brains of mice expressing mutant presenilin 1.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Mutant but not wild-type PS1 transgenes selectively raise brain Aβ42(43) in mice, suggesting a dominant gain of deleterious function.",
+36,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"Mice overexpressing mutant, but not wild-type, PS1 had selectively increased brain Aβ42(43)."
+],
+[
+"8938131",
+"Borchelt",
+1996,
+"Neuron",
+"Familial Alzheimer's disease-linked presenilin 1 variants elevate Abeta1-42/1-40 ratio in vitro and in vivo.",
+1,
+1,
+0,
+0,
+1,
+3,
+"FAD-linked PSEN1 variants uniformly elevated the Aβ42(43)/Aβ40 ratio in cells and in APP-coexpressing mouse brains compared with wild-type human PSEN1.",
+30,
+"",
+11,
+0,
+"Production",
+0,
+"",
+"Three FAD PSEN1 variants raised the Aβ42(43)/Aβ40 ratio in N2a media and transgenic mouse brain versus wild-type PSEN1."
+],
+[
+"9354339",
+"Borchelt",
+1997,
+"Neuron",
+"Accelerated amyloid deposition in the brains of transgenic mice coexpressing mutant presenilin 1 and amyloid precursor proteins.",
+1,
+2,
+0,
+0,
+1,
+2,
+"Mice coexpressing A246E PSEN1 and Swedish APP developed numerous amyloid deposits much earlier than age-matched mice with wild-type human PSEN1 plus APP or APP alone.",
+8,
+"",
+10,
+0,
+"Deposit formation",
+0,
+"",
+"A246E PSEN1 with Swedish APP gave amyloid deposits much earlier than wild-type PSEN1 with APP or APP alone."
+],
+[
+"9375682",
+"Ancolio",
+1997,
+"J Neurochem",
+"Alpha-secretase-derived product of beta-amyloid precursor protein is decreased by presenilin 1 mutations linked to familial Alzheimer's disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"In transfected HEK293 cells, FAD-linked PS1 mutants increase the Aβ42 to total Aβ ratio and drastically lower α-secretase-derived APPα compared with wild-type PS1.",
+6,
+"",
+12,
+0,
+"Production",
+0,
+"",
+"FAD PS1 mutants raised the Aβ42 share of secreted Aβ and lowered APPα versus wild-type PS1 in HEK293 cells."
+],
+[
+"9427614",
+"Holcomb",
+1998,
+"Nat Med",
+"Accelerated Alzheimer-type phenotype in transgenic mice carrying both mutant amyloid precursor protein and presenilin 1 transgenes.",
+1,
+2,
+0,
+0,
+1,
+2,
+"Tg2576 mice crossed with mutant PS1 M146L mice develop fibrillar Aβ deposits far earlier than singly transgenic littermates, preceded by a selective Aβ42(43) rise.",
+8,
+"",
+1,
+0,
+"Deposit formation",
+0,
+"",
+"Adding M146L PS1 to Tg2576 mice raised brain Aβ42(43) by 41% and brought fibrillar deposits far earlier."
+],
+[
+"9562461",
+"Borchelt",
+1998,
+"Neurobiol Aging",
+"Metabolism of presenilin 1: influence of presenilin 1 on amyloid precursor protein processing.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Wild-type and A246E PSEN1 were both endoproteolytically cleaved in transgenic mice, and mutant PSEN1 raised the brain Aβ42/43-to-Aβ40 ratio by 50%.",
+0,
+"",
+1,
+0,
+"Production",
+0,
+"",
+"A246E PSEN1 with Swedish APP raised brain Aβ42/43 to Aβ40 ratio by 50% versus wild-type PSEN1 with APP."
+],
+[
+"9485068",
+"Mehta",
+1998,
+"Ann Neurol",
+"Increased Abeta42(43) from cell lines expressing presenilin 1 mutations.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Transfecting cells with several PS1 mutants, but not wild-type PS1, increases Aβ42(43) production; effect size did not informatively track age of onset.",
+3,
+"",
+2,
+0,
+"Production",
+0,
+"",
+"Several mutant, but not wild-type, PS1 cDNAs increased Aβ42(43) production in transfected cells; ΔE9 strongest."
+],
+[
+"9562973",
+"Marambaud",
+1998,
+"Mol Med",
+"Proteasome inhibitors prevent the degradation of familial Alzheimer's disease-linked presenilin 1 and potentiate A beta 42 recovery from human cells.",
+1,
+1,
+0,
+0,
+1,
+3,
+"PS1 is polyubiquitinated and degraded by the proteasome in HEK293 cells; proteasome inhibitors further raise the Aβ42 ratio in mutant but not wild-type cells.",
+3,
+"",
+3,
+0,
+"Production",
+0,
+"",
+"FAD PS1 mutants raised the Aβ42 to total Aβ ratio versus wild-type PS1; proteasome inhibitors amplified this."
+],
+[
+"9639678",
+"Tan",
+1998,
+"Biochim Biophys Acta",
+"Presenilin-1 mutations associated with familial Alzheimer's disease do not disrupt protein transport from the endoplasmic reticulum to the Golgi apparatus.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Mutant PS1 increases the proportion of Aβ42 without disrupting ER-to-Golgi protein transport or α- and β-secretase ectodomain secretion.",
+0,
+"",
+7,
+0,
+"Production",
+0,
+"",
+"M146L and L286V PS1 raised the Aβ42 share of total Aβ in HEK293 medium without altering ER-to-Golgi transport."
+],
+[
+"9751187",
+"Sudoh",
+1998,
+"J Neurochem",
+"Presenilin 1 mutations linked to familial Alzheimer's disease increase the intracellular levels of amyloid beta-protein 1-42 and its N-terminally truncated variant(s) which are generated at distinct sites.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Inducing mutant PSEN1 in Neuro 2a cells increased intracellular Aβ1-42 and Aβx-42, which appear to be generated in distinct Golgi or post-Golgi compartments.",
+0,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"M146L and Δexon 10 PSEN1 raised intracellular and extracellular Aβ1-42 and Aβx-42 in Neuro 2a cells."
+],
+[
+"9843412",
+"Xia",
+1998,
+"Biochemistry",
+"Presenilin 1 regulates the processing of beta-amyloid precursor protein C-terminal fragments and the generation of amyloid beta-protein in endoplasmic reticulum and Golgi.",
+1,
+1,
+0,
+0,
+1,
+3,
+"PS1 and APP interact in ER and Golgi; PS1 is needed for γ-secretase processing of APP fragments, and PS1 mutations raise Aβ42 mainly in Golgi-like vesicles.",
+2,
+"",
+11,
+0,
+"Production",
+0,
+"",
+"Mutant PS1 significantly increased Aβ42 in Golgi-rich fractions of CHO cells; PS1 knockout raised APP C-terminal fragments."
+],
+[
+"10360683",
+"Komano",
+1999,
+"Mech Ageing Dev",
+"Implications of presenilin 1 mutations in Alzheimer's disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Inducing mutant PSEN1 in Neuro 2a cells raised Aβ42 species, with Aβx-42 generated in proximal Golgi and Aβ1-42 in distal Golgi or post-Golgi compartments.",
+0,
+"",
+3,
+0,
+"Production",
+0,
+"",
+"M146L and Δexon 10 PSEN1 raised extra- and intracellular Aβ1-42 and Aβx-42 in inducible Neuro 2a cells."
+],
+[
+"10327206",
+"Murayama",
+1999,
+"Neurosci Lett",
+"Enhancement of amyloid beta 42 secretion by 28 different presenilin 1 mutations of familial Alzheimer's disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"All 28 FAD-linked PS1 mutations tested increased the secreted Aβ42 ratio, but the size of increase did not correlate with age of onset.",
+0,
+"",
+4,
+0,
+"Production",
+0,
+"",
+"All 28 FAD PS1 mutants raised the Aβ42 to total Aβ ratio versus wild-type PS1 in COS-1 cells."
+],
+[
+"10383647",
+"Nakano",
+1999,
+"Eur J Neurosci",
+"Accumulation of murine amyloidbeta42 in a gene-dosage-dependent manner in PS1 'knock-in' mice.",
+1,
+2,
+0,
+0,
+1,
+3,
+"I213T PSEN1 knock-in mice expressing the mutation at endogenous levels showed a gene-dosage-dependent increase of murine Aβ42(43), with Aβ40 unchanged.",
+0,
+"",
+7,
+0,
+"Production",
+0,
+"",
+"I213T PSEN1 knock-in mice accumulated Aβ42(43) but not Aβ40; two mutant alleles gave twice the increase of one."
+],
+[
+"10525535",
+"Annaert",
+1999,
+"J Cell Biol",
+"Presenilin 1 controls gamma-secretase processing of amyloid precursor protein in pre-golgi compartments of hippocampal neurons.",
+1,
+1,
+0,
+0,
+1,
+3,
+"PS1 fragments and APP C-terminal fragments localise to pre-Golgi compartments in neurons, where PS1 controls γ42-secretase activity; PS1 and APP-London mutations act additively.",
+1,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"M146L and L286V PS1 raised secreted Aβ42 relative to Aβ40 in mouse hippocampal neurons, additively with APP-London."
+]
+],
+"LM": [],
+"key": [
+"8705854",
+"8878479",
+"8938131",
+"9354339",
+"9375682",
+"9427614",
+"9562461",
+"9485068",
+"9562973",
+"9639678",
+"9751187",
+"9843412",
+"10360683",
+"10327206",
+"10383647",
+"10525535"
+],
+"stories": {},
+"verdicts": {
+"8705854": "Supports",
+"8878479": "Supports",
+"8938131": "Supports",
+"9354339": "Supports",
+"9375682": "Supports",
+"9427614": "Supports",
+"9562461": "Supports",
+"9485068": "Supports",
+"9562973": "Supports",
+"9639678": "Supports",
+"9751187": "Supports",
+"9843412": "Supports",
+"10360683": "Supports",
+"10327206": "Supports",
+"10383647": "Supports",
+"10525535": "Supports"
+},
+"links": {},
+"basis": {
+"8705854": [
+"abstract",
+""
+],
+"8878479": [
+"abstract",
+""
+],
+"8938131": [
+"abstract",
+""
+],
+"9354339": [
+"abstract",
+""
+],
+"9375682": [
+"abstract",
+""
+],
+"9427614": [
+"abstract",
+""
+],
+"9562461": [
+"abstract",
+""
+],
+"9485068": [
+"abstract",
+""
+],
+"9562973": [
+"abstract",
+"PMC2230353"
+],
+"9639678": [
+"abstract",
+""
+],
+"9751187": [
+"abstract",
+""
+],
+"9843412": [
+"abstract",
+""
+],
+"10360683": [
+"abstract",
+""
+],
+"10327206": [
+"abstract",
+""
+],
+"10383647": [
+"abstract",
+""
+],
+"10525535": [
+"abstract",
+"PMC2174229"
+]
+},
+"phases": [
+[
+1996,
+1,
+"Mutations and Aβ42",
+"PSEN1 mutations found in families are put into cells and mice. Against normal PSEN1, each raises the longer form of Aβ, Aβ42, or its share."
+],
+[
+1998,
+1,
+"The same answer, many ways",
+"More mutations, more cell types and a knock-in mouse give the same result, and Aβ42 is traced to compartments inside the cell."
+]
+],
+"now": 1999,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [],
+"cau": [],
+"av": [],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Production": "A PSEN1 mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal PSEN1.",
+"Aggregation in solution": "Aβ aggregates more or faster with mutant PSEN1 than with normal PSEN1.",
+"Deposit formation": "Deposits start earlier or build up more with mutant PSEN1 than with normal PSEN1.",
+"Breakdown by cells": "Cells take up or break down less Aβ with mutant PSEN1 than with normal PSEN1.",
+"Export to blood": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant PSEN1.",
+"Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant PSEN1."
+},
+"counts": {
+"ontopic": 25,
+"vd": {
+"Supports": 16,
+"Contradicts": 0,
+"No difference": 0,
+"Mixed": 0,
+"Not compared": 9
+},
+"base": 50,
+"screened": 52,
+"partial": 23,
+"reviews": 2
+},
+"log": {
+"1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 1999": 116,
+"2b. amyloid in title or three times in abstract": 74,
+"4. English, not a preprint": 72,
+"5. not comment, editorial, news or erratum": 69,
+"6. not retracted": 69,
+"12. neither first nor last author lists an affiliation in a country on the list": 69,
+"10. journal not low-rated": 69,
+"13. not a study of people only (judged by the readers)": 52
+},
+"icite": "2026-12-22",
+"theories": [
+[
+"Faster Aβ aggregation",
+"ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+],
+[
+"Slower Aβ exit to blood",
+"Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+],
+[
+"More Aβ deposits",
+"Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+],
+[
+"More Aβ production",
+"ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+],
+[
+"Weaker Aβ breakdown by cells",
+"Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+],
+[
+"Slower Aβ exit via brain fluid",
+"Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+],
+[
+"No step tested",
+"Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+]
+],
+"groups": [
+[
+"More Aβ made",
+[
+3
+]
+],
+[
+"More Aβ aggregates",
+[
+0
+]
+],
+[
+"Less Aβ removed",
+[
+4,
+1,
+5
+]
+],
+[
+"The outcome, not a route",
+[
+2
+],
+1
+]
+],
+"slots": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
+"prologue": {
+"title": "Prologue: how PSEN1 came into the picture",
+"items": [
+[
+"1995",
+"The gene behind most inherited early-onset Alzheimer's is found on chromosome 14 and later named presenilin 1. A close relative on chromosome 1, presenilin 2, follows within weeks.",
+[
+[
+"Sherrington 1995",
+"7596406"
+],
+[
+"Levy-Lahad 1995",
+"7638622"
+]
+]
+],
+[
+"1995",
+"Both genes were found by tracking the disease through large families. What the proteins do was unknown; the only lead was that carriers' blood and skin cells held more of the longer form of Aβ.",
+[]
+]
+],
+"end": "The papers below, from the four years that followed, ask what a disease mutation in PSEN1 does to Aβ compared with normal PSEN1."
+},
+"countryrule": {
+"removed": 0
+},
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-22 for papers that name PSEN1, presenilin 1 or PS1 in the title and amyloid-β in the title or abstract, published from 1996 to 1999 only: 116 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (74 left); English and not a preprint (72); not a comment, editorial, news item or erratum (69); not retracted (69); neither first nor last author lists an affiliation in a country on the list (69; the country rule is explained under APOE4); journal not low-rated (69; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (52). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 8 of 69 calls; its call stands. Result for the 52 papers listed: 25 direct, 23 partly relevant, 2 reviews, 2 not relevant; 17 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For PSEN1 the comparison is a disease-linked mutation against normal PSEN1. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42, because presenilin mutations are known to shift the mix of Aβ lengths. A knockout of PSEN1, an engineered mutation that is not linked to disease, or PSEN1 compared only with PSEN2, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 25 direct papers on a route, the map shows the 14 on a route other than deposits whose verdict is supports or contradicts. Not shown: 0 that found no difference, 0 mixed and 9 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Only papers published from 1996 to 1999 were searched: this is a four-year sample of a literature of about 2,200 papers, chosen as the years in which the effect of presenilin mutations on Aβ was first worked out. Papers that do not name PSEN1 in the title are missing, as are papers left out by the country rule.</p>"
+}

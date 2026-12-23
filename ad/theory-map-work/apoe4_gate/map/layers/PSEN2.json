@@ -1,0 +1,426 @@
+{
+"gene": {
+"name": "PSEN2",
+"title": "How do PSEN2 mutations lead to more amyloid?",
+"routes": "Routes from PSEN2 mutations to amyloid",
+"source": "PSEN2 mutation",
+"claim": "a disease mutation in PSEN2 does this compared with normal PSEN2",
+"compare": "mutant PSEN2 with normal PSEN2",
+"result": "What the paper found for PSEN2, in one line",
+"nodiff": "found no difference",
+"notcmp": "made no such comparison",
+"subject": "a PSEN2 mutation"
+},
+"P": [
+[
+"9050898",
+"Tomita",
+1997,
+"Proc Natl Acad Sci U S A",
+"The presenilin 2 mutation (N141I) linked to familial Alzheimer disease (Volga German families) increases the secretion of amyloid beta protein ending at the 42nd (or 43rd) residue.",
+1,
+1,
+0,
+0,
+1,
+3,
+"The Volga German N141I mutation did not change PS2 metabolism but raised secretion of Aβ ending at residue 42(43) in transfected COS-1 and Neuro2a cells.",
+14,
+"",
+3,
+0,
+"Production",
+0,
+"",
+"N141I PSEN2 cells secreted 1.5- to 10-fold more Aβ42(43) than cells expressing wild-type PSEN2."
+],
+[
+"9648880",
+"Oyama",
+1998,
+"J Neurochem",
+"Mutant presenilin 2 transgenic mouse: effect on an age-dependent increase of amyloid beta-protein 42 in the brain.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Mutant PS2 transgenic mice showed higher and steadily age-increasing brain Aβ42 than wild-type PS2 transgenic mice, with no difference in PS2 fragment levels.",
+8,
+"",
+7,
+0,
+"Production",
+0,
+"",
+"Brain Aβ42 was higher in N141I PSEN2 transgenic mice than wild-type PSEN2 transgenic mice at 2, 5 and 8 months."
+],
+[
+"9694871",
+"Tomita",
+1998,
+"J Biol Chem",
+"Molecular dissection of domains in mutant presenilin 2 that mediate overproduction of amyloidogenic forms of amyloid beta peptides. Inability of truncated forms of PS2 with familial Alzheimer's disease mutation to increase secretion of Abeta42.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Full-length mutant PS2 is required for Aβ42 overproduction in transfected cells, and a single mutation already gives the maximal effect.",
+4,
+"",
+8,
+0,
+"Production",
+0,
+"",
+"Full-length N141I, M239V or double-mutant PS2 raised secreted Aβ42 over wild-type; truncated mutant PS2 did not."
+],
+[
+"14725619",
+"Takeda",
+2004,
+"Eur J Neurosci",
+"Enhanced generation of intracellular Abeta42 amyloid peptide by mutation of presenilins PS1 and PS2.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Familial presenilin mutations increase intracellular Aβ42/Aβ40 ratios, matching secreted ratios, with Aβ42 partly localised to trans-Golgi network and endosomes.",
+0,
+"",
+1,
+0,
+"Production",
+0,
+"",
+"Mutant PS2 markedly raised intracellular Aβ42 and the Aβ42/40 ratio versus wild-type PS2 in SH-SY5Y cells."
+],
+[
+"16133940",
+"Hwang",
+2005,
+"Cell Mol Neurobiol",
+"Early changes in behavior deficits, amyloid beta-42 deposits and MAPK activation in doubly transgenic mice co-expressing NSE-controlled human mutant PS2 and APPsw.",
+1,
+2,
+0,
+0,
+1,
+2,
+"Doubly transgenic mutant PS2 plus APPsw mice show behavioural deficits, raised Aβ42 and MAPK activation much earlier than singly transgenic or non-transgenic littermates.",
+0,
+"",
+8,
+0,
+"Deposit formation",
+0,
+"",
+"Mice co-expressing mutant human PS2 and APPsw developed Aβ42 deposits much earlier than APPsw-only or PS2-only mice."
+],
+[
+"21234330",
+"Toda",
+2011,
+"J Biomed Biotechnol",
+"Presenilin-2 mutation causes early amyloid accumulation and memory impairment in a transgenic mouse model of Alzheimer's disease.",
+1,
+2,
+0,
+0,
+1,
+2,
+"The PS2 N141I mutation causes early cerebral amyloid accumulation and accelerates learning and memory impairment in APP Swedish transgenic mice.",
+6,
+"",
+1,
+0,
+"Deposit formation",
+0,
+"",
+"Adding N141I PS2 to Tg2576 mice induced Aβ deposition at 2-3 months, progressing at 4-5 months."
+],
+[
+"27293189",
+"Sannerud",
+2016,
+"Cell",
+"Restricted Location of PSEN2/γ-Secretase Determines Substrate Specificity and Generates an Intracellular Aβ Pool.",
+1,
+1,
+0,
+0,
+1,
+3,
+"A PSEN2 motif binding AP-1 targets its γ-secretase to late endosomes/lysosomes, restricting substrates and generating intracellular Aβ42-rich pools enhanced by FAD mutations.",
+6,
+"",
+6,
+0,
+"Production",
+0,
+"",
+"PSEN2 γ-secretase in late endosomes/lysosomes made an intracellular pool of longer Aβ; FAD PSEN2 mutations increased it further."
+]
+],
+"LM": [],
+"key": [
+"9050898",
+"9648880",
+"9694871",
+"14725619",
+"16133940",
+"21234330",
+"27293189"
+],
+"stories": {},
+"verdicts": {
+"9050898": "Supports",
+"9648880": "Supports",
+"9694871": "Supports",
+"14725619": "Supports",
+"16133940": "Supports",
+"21234330": "Supports",
+"27293189": "Supports"
+},
+"links": {},
+"basis": {
+"9050898": [
+"abstract",
+"PMC20036"
+],
+"9648880": [
+"abstract",
+""
+],
+"9694871": [
+"abstract",
+""
+],
+"14725619": [
+"abstract",
+""
+],
+"16133940": [
+"abstract",
+"PMC11529551"
+],
+"21234330": [
+"abstract",
+"PMC3018662"
+],
+"27293189": [
+"abstract",
+"PMC7439524"
+]
+},
+"phases": [
+[
+1997,
+1,
+"Mutations and Aβ42",
+"The first PSEN2 mutations are put into cells and mice. Each raises the longer form of Aβ, Aβ42, compared with normal PSEN2."
+],
+[
+2004,
+1,
+"Inside the cell",
+"Attention moves to Aβ made inside the cell, where PSEN2's cutting enzyme turns out to work."
+]
+],
+"now": 2026,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [],
+"cau": [],
+"av": [],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Production": "A PSEN2 mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal PSEN2.",
+"Aggregation in solution": "Aβ aggregates more or faster with mutant PSEN2 than with normal PSEN2.",
+"Deposit formation": "Deposits start earlier or build up more with mutant PSEN2 than with normal PSEN2.",
+"Breakdown by cells": "Cells take up or break down less Aβ with mutant PSEN2 than with normal PSEN2.",
+"Export to blood": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant PSEN2.",
+"Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant PSEN2."
+},
+"counts": {
+"ontopic": 28,
+"vd": {
+"Supports": 7,
+"Contradicts": 0,
+"No difference": 2,
+"Mixed": 3,
+"Not compared": 16
+},
+"base": 62,
+"screened": 64,
+"partial": 31,
+"reviews": 3
+},
+"log": {
+"1-2a. PSEN2 or presenilin 2 in title and an amyloid term": 156,
+"2b. amyloid in title or three times in abstract": 92,
+"4. English, not a preprint": 89,
+"5. not comment, editorial, news or erratum": 88,
+"6. not retracted": 88,
+"12. neither first nor last author lists an affiliation in a country on the list": 80,
+"10. journal not low-rated": 79,
+"13. not a study of people only (judged by the readers)": 64
+},
+"icite": "2026-12-22",
+"theories": [
+[
+"Faster Aβ aggregation",
+"ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+],
+[
+"Slower Aβ exit to blood",
+"Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+],
+[
+"More Aβ deposits",
+"Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+],
+[
+"More Aβ production",
+"ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+],
+[
+"Weaker Aβ breakdown by cells",
+"Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+],
+[
+"Slower Aβ exit via brain fluid",
+"Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+],
+[
+"No step tested",
+"Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+]
+],
+"groups": [
+[
+"More Aβ made",
+[
+3
+]
+],
+[
+"More Aβ aggregates",
+[
+0
+]
+],
+[
+"Less Aβ removed",
+[
+4,
+1,
+5
+]
+],
+[
+"The outcome, not a route",
+[
+2
+],
+1
+]
+],
+"slots": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
+"prologue": {
+"title": "Prologue: how PSEN2 came into the picture",
+"items": [
+[
+"1995",
+"A second gene for inherited early-onset Alzheimer's is found on chromosome 1, in families descended from Germans who settled on the Volga. It is a close relative of PSEN1, found on chromosome 14 the same year.",
+[
+[
+"Levy-Lahad 1995",
+"7638622"
+],
+[
+"Rogaev 1995",
+"7651536"
+]
+]
+],
+[
+"1996–1997",
+"People and mice carrying presenilin mutations have more of the longer form of Aβ, Aβ42, in blood, in cells and in brain.",
+[
+[
+"Scheuner 1996",
+"8705854"
+],
+[
+"Citron 1997",
+"8986743"
+]
+]
+],
+[
+"1999–2000",
+"The presenilins turn out to be the cutting core of γ-secretase, the enzyme that makes the last cut releasing Aβ. Without them no Aβ is made.",
+[
+[
+"Wolfe 1999",
+"10206644"
+],
+[
+"Herreman 2000",
+"10878813"
+]
+]
+]
+],
+"end": "The papers below ask what a disease mutation in PSEN2 does to Aβ, compared with normal PSEN2."
+},
+"countryrule": {
+"removed": 8
+},
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-22 for papers that name PSEN2, presenilin 2 or PS2 in the title and amyloid-β in the title or abstract: 156 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (92 left); English and not a preprint (89); not a comment, editorial, news item or erratum (88); not retracted (88); neither first nor last author lists an affiliation in a country on the list (80; the country rule is explained under APOE4); journal not low-rated (79; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (64). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 6 of 80 calls; its call stands. Result for the 64 papers listed: 28 direct, 31 partly relevant, 3 reviews, 2 not relevant; 15 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For PSEN2 the comparison is a disease-linked mutation against normal PSEN2. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42, because presenilin mutations are known to shift the mix of Aβ lengths. A knockout or knockdown of PSEN2, or PSEN2 compared only with PSEN1, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 28 direct papers on a route, the map shows the 5 on a route other than deposits whose verdict is supports or contradicts. Not shown: 2 that found no difference, 3 mixed and 16 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name PSEN2 in the title are missing; many papers on presenilins study PSEN1 and PSEN2 together and name neither in the title. Papers left out by the country rule are missing too.</p>"
+}

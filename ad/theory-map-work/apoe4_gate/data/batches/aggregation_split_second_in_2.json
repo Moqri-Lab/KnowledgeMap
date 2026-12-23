@@ -1,0 +1,38 @@
+[
+ {
+  "pmid": "8367470",
+  "title": "Binding of human apolipoprotein E to synthetic amyloid beta peptide: isoform-specific effects and implications for late-onset Alzheimer disease.",
+  "system": "Test tube",
+  "abstract": "Apolipoprotein E (apoE), a plasma apolipoprotein that plays a central role in lipoprotein metabolism, is localized in the senile plaques, congophilic angiopathy, and neurofibrillary tangles of Alzheimer disease. Late-onset familial and sporadic Alzheimer disease patients have an increased frequency of one of the three common apoE alleles, epsilon 4, suggesting apoE4 is associated with increased susceptibility to disease. To follow up on this suggestion, we compared the binding of synthetic amyloid beta (beta/A4) peptide to purified apoE4 and apoE3, the most common isoform. Both isoforms bound synthetic beta/A4 peptide, the primary constituent of the plaque and angiopathy, forming a complex that resisted dissociation by boiling in SDS. Oxygen-mediated complex formation was implicated because binding was increased in oxygenated buffer, reduced in nitrogen-purged buffer, and prevented by reduction with dithiothreitol or 2-mercaptoethanol. Binding of beta/A4 peptide was saturable at 10(-4) M peptide and required residues 12-28. Examination of apoE fragments revealed that residues 244-272 are critical for complex formation. Both oxidized apoE4 and apoE3 bound beta/A4 peptide; however, binding to apoE4 was observed in minutes, whereas binding to apoE3 required hours. In addition, apoE4 did not bind beta/A4 peptide at pH < 6.6, whereas apoE3 bound beta/A4 peptide from pH 7.6 to 4.6. Together these results indicate differences in the two isoforms in complexing with the beta/A4 peptide. Binding of beta/A4 peptide by oxidized apoE may determine the sequestration or targeting of either apoE or beta/A4 peptide, and isoform-specific differences in apoE binding or oxidation may be involved in the pathogenesis of the intra- and extracellular lesions of Alzheimer disease.",
+  "first_reader_subgroup": "Binding",
+  "first_reader_note": "ApoE4 binds Aβ faster (minutes vs hours) but not below pH 6.6; apoE3 binds across wider pH range.",
+  "proposed_route": "Binding"
+ },
+ {
+  "pmid": "7619525",
+  "title": "Characterization of stable complexes involving apolipoprotein E and the amyloid beta peptide in Alzheimer's disease brain.",
+  "system": "Human tissue",
+  "abstract": "Genetic evidence suggests a role for apolipoprotein E (apoE) in Alzheimer's disease (AD) amyloidogenesis. Here, amyloid-associated apoE from 32 AD patients was purified and characterized. We found that brain amyloid-associated apoE apparently exists not as free molecules but as complexes with polymers of the amyloid beta peptide (A beta). Brain A beta-apoE complexes were detected irrespective of the apoE genotype, and similar complexes could be mimicked in vitro. The fine structure of purified A beta-apoE complexes was fibrillar, and immunogold labeling revealed apoE immunoreactivity along the fibrils. Thus, we conclude that A beta-apoE complexes are principal components of AD-associated brain amyloid and that the data presented here support a role for apoE in the pathogenesis of AD.",
+  "first_reader_subgroup": "ApoE in human plaques",
+  "first_reader_note": "Stable apoE-Aβ complexes purified from AD brain amyloid, detected irrespective of apoE genotype.",
+  "proposed_route": "Binding"
+ },
+ {
+  "pmid": "16195918",
+  "title": "Apolipoprotein E co-localizes with newly formed amyloid beta-protein (Abeta) deposits lacking immunoreactivity against N-terminal epitopes of Abeta in a genotype-dependent manner.",
+  "system": "Human tissue",
+  "abstract": "Different types of amyloid beta-protein (Abeta)-containing plaques occur in brains of Alzheimer's disease (AD) patients. Diffuse plaques seen during early stages of AD differ from neuritic plaques in later stages both with respect to the length of the Abeta peptides and the presence of other proteins, e.g., apolipoprotein-E (apoE). Since apoE is involved in Abeta transport and clearance, and the epsilon4-allele of the apolipoprotein-E gene (APOE) is a major risk factor for sporadic AD, it is plausible to speculate that apoE plays a pathophysiological role in the initiation of Abeta deposition. To address the issue of whether binding of apoE to Abeta is involved in initial Abeta deposition, we studied the human medial temporal lobe of 60 autopsy cases encompassing the full spectrum of AD-related pathology. In temporal lobe regions, which become involved for the first time at a given stage of beta-amyloidosis, all plaques represent newly formed plaques, and these were studied with immunohistochemical methods. ApoE was present in 36 cases, and was frequently co-localized with newly formed Abeta deposits detectable with anti-Abeta(42) but not with antibodies raised against N-terminal epitopes of Abeta. In 10 additional cases, immunoreactivity against apoE was completely lacking in newly formed plaques, which, at the same time, displayed immunoreactivity against N-terminal epitopes of Abeta. The failure of N-terminal epitopes of Abeta to co-localize with apoE in newly formed plaques indicates that these deposits presumably contain apoE-Abeta complexes, in which the N-terminal epitopes of Abeta are often concealed after complexing with apoE, thus preventing subsequent binding of antibodies. Moreover, apoE-positive newly formed plaques were seen more frequently in APOE epsilon4/4 cases than in non-APOE epsilon4/4 individuals, thereby underlining the potentially crucial role of apoE for the development of Abeta deposits.",
+  "first_reader_subgroup": "ApoE in human plaques",
+  "first_reader_note": "ApoE co-localizes with newly formed plaques; apoE-positive new plaques more frequent in epsilon4/4 cases.",
+  "proposed_route": "Fibril and plaque formation"
+ },
+ {
+  "pmid": "21297948",
+  "title": "Apolipoprotein E: isoform specific differences in tertiary structure and interaction with amyloid-β in human Alzheimer brain.",
+  "system": "Human tissue",
+  "abstract": "We applied a novel application of FLIM-FRET to in situ measurement and quantification of protein interactions to explore isoform specific differences in Aβ-ApoE interaction and ApoE tertiary conformation in senile plaques in human Alzheimer brain. ApoE3 interacts more closely with Aβ than ApoE4, but a greater proportion of Aβ molecules within plaques are decorated with ApoE4 than ApoE3, lending strong support to the hypothesis that isoform specific differences in ApoE are linked with Aβ deposition. We found an increased number of ApoE N-terminal fragments in ApoE4 plaques, consistent with the observation that ApoE4 is more easily cleaved than ApoE3. In addition, we measured a small but significant isoform specific difference in ApoE domain interaction. Based on our in situ data, supported by traditional biochemical data, we propose a pathway by which isoform specific conformational differences increase the level of cleavage at the hinge region of ApoE4, leading to a loss of ApoE function to mediate clearance of Aβ and thereby increase the risk of AD for carriers of the APOEε4 allele.",
+  "first_reader_subgroup": "ApoE in human plaques",
+  "first_reader_note": "FLIM-FRET in plaques: apoE3 interacts more closely with Aβ; more Aβ decorated by apoE4.",
+  "proposed_route": "Binding"
+ }
+]

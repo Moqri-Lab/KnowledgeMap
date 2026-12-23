@@ -1,0 +1,122 @@
+[
+ {
+  "pmid": "10816430",
+  "title": "Lipidation of apolipoprotein E influences its isoform-specific interaction with Alzheimer's amyloid beta peptides.",
+  "call": "direct",
+  "system": "Test tube",
+  "theory": "Lipidation",
+  "key_finding": "Lipid-associated apoE3 bound Abeta with 2-3 fold higher affinity than apoE4; delipidation removed isoform difference."
+ },
+ {
+  "pmid": "22914594",
+  "title": "Influence of LRP-1 and apolipoprotein E on amyloid-β uptake and toxicity to cerebrovascular smooth muscle cells.",
+  "call": "direct",
+  "system": "Cells",
+  "theory": "Receptor or HSPG",
+  "key_finding": "HDL-ApoE isoforms reduced Abeta42 uptake by vascular smooth muscle cells via LRP-1; only HDL-ApoE3 reduced Abeta-induced cell death."
+ },
+ {
+  "pmid": "37155564",
+  "title": "Reduced binding of apoE4 to complement factor H promotes amyloid-β oligomerization and neuroinflammation.",
+  "call": "direct",
+  "system": "Test tube",
+  "theory": "Aggregation state",
+  "key_finding": "ApoE2 and E3 bound factor H more than apoE4; FH/apoE complexes reduced Aβ1-42 oligomerization and microglial uptake."
+ },
+ {
+  "pmid": "38306049",
+  "title": "APOE2 Heterozygosity Reduces Hippocampal Soluble Amyloid-β42 Levels in Non-Hyperlipidemic Mice.",
+  "call": "direct",
+  "system": "Animal",
+  "theory": "ApoE dose",
+  "key_finding": "In EFAD mice, APOE2 dosage changed hippocampal soluble Abeta42 (highest in E2/2), with no effect on insoluble Abeta42."
+ },
+ {
+  "pmid": "10413465",
+  "title": "Contribution of cysteine 158, the glycosylation site threonine 194, the amino- and carboxy-terminal domains of apolipoprotein E in the binding to amyloid peptide beta (1-40).",
+  "call": "direct",
+  "system": "Test tube",
+  "theory": "Aggregation state",
+  "key_finding": "Abeta40 binding to apoE followed E2>E3>E4; Cys158 in apoE4 restored binding and truncations mapped the binding regions."
+ },
+ {
+  "pmid": "42277961",
+  "title": "Longitudinal multiphoton imaging of cerebral amyloid angiopathy in response to anti-ApoE4 immunotherapy in mice.",
+  "call": "partial",
+  "system": "Animal",
+  "theory": "Aggregation state",
+  "key_finding": "Anti-ApoE4 antibody lowered total Aβ plaque area in 5xFAD-E4 mice but did not reduce vascular fibrillar Aβ."
+ },
+ {
+  "pmid": "17077814",
+  "title": "Transport pathways for clearance of human Alzheimer's amyloid beta-peptide and apolipoproteins E and J in the mouse central nervous system.",
+  "call": "partial",
+  "system": "Animal",
+  "theory": "Peripheral or vascular",
+  "key_finding": "Mouse clearance of Abeta, apoE and apoJ differ across blood-brain barrier; Abeta binding to apoE3 slowed its efflux."
+ },
+ {
+  "pmid": "42785300",
+  "title": "A pericyte-to-myofibroblast transition links APOE4 to cerebrovascular degeneration.",
+  "call": "partial",
+  "system": "Human tissue",
+  "theory": "Peripheral or vascular",
+  "key_finding": "APOE4 pericytes turn into fibronectin-secreting myofibroblasts via TGF-beta, raising vascular amyloid; TGF-beta inhibition lowered it to APOE3 levels."
+ },
+ {
+  "pmid": "32703241",
+  "title": "Trem2 deficiency differentially affects phenotype and transcriptome of human APOE3 and APOE4 mice.",
+  "call": "partial",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal",
+  "key_finding": "Trem2 loss reduced plaque compaction and raised plaque growth in APP mice with E3 or E4; plaque-associated apoE fell only with E4."
+ },
+ {
+  "pmid": "33837271",
+  "title": "APOE2 mitigates disease-related phenotypes in an isogenic hiPSC-based model of Alzheimer's disease.",
+  "call": "partial",
+  "system": "Cells",
+  "theory": "Abeta production",
+  "key_finding": "Converting APOE3 to APOE2 in iPSC neural cultures greatly reduced Aβ production, linked to more non-amyloidogenic APP processing."
+ },
+ {
+  "pmid": "35772923",
+  "title": "LDL cholesterol is associated with higher AD neuropathology burden independent of APOE.",
+  "call": "not relevant",
+  "system": "",
+  "theory": "",
+  "key_finding": "LDL cholesterol and pathology independent of APOE; no apoE effect on amyloid."
+ },
+ {
+  "pmid": "31717561",
+  "title": "Impact of ApoE Polymorphism and Physical Activity on Plasma Antioxidant Capability and Erythrocyte Membranes.",
+  "call": "not relevant",
+  "system": "",
+  "theory": "",
+  "key_finding": "Aβ measured in erythrocytes, not brain; oxidative stress focus."
+ },
+ {
+  "pmid": "36304458",
+  "title": "The C1q-ApoE complex: A new hallmark pathology of viral hepatitis and nonalcoholic fatty liver disease.",
+  "call": "not relevant",
+  "system": "",
+  "theory": "",
+  "key_finding": "C1q-ApoE complex in liver disease; no amyloid measurement."
+ },
+ {
+  "pmid": "35628225",
+  "title": "Impact of Atorvastatin on Skeletal Muscle Mitochondrial Activity, Locomotion and Axonal Excitability-Evidence from ApoE-/- Mice.",
+  "call": "not relevant",
+  "system": "",
+  "theory": "",
+  "key_finding": "Statin effects on muscle in apoE knockout atherosclerosis mice."
+ },
+ {
+  "pmid": "42615643",
+  "title": "Engineering ApoE3-Targeted NIR-Responsive Liposomes for Multimodal Inhibition of Amyloid-β Aggregation and Acetylcholinesterase Activity.",
+  "call": "not relevant",
+  "system": "",
+  "theory": "",
+  "key_finding": "ApoE3 used as liposome targeting ligand for drug delivery."
+ }
+]

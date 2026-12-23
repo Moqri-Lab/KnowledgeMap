@@ -1,0 +1,392 @@
+[
+ {
+  "pmid": "10197820",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "apoE3 and apoE4 both induced Aβ deposits inside vessel smooth muscle cells",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10320795",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "No",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE lowered extracellular Aβ in neuron cultures, likely receptor-mediated; isoform direction not given",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10338292",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE2 and apoE3 gave higher cell association of Aβ than apoE4, via LRP",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11070505",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoAII cut intracellular Aβ with apoE3, not apoE4; isoforms not compared directly on uptake",
+  "agree": false,
+  "reason": "The abstract reports how apoAII changes uptake within each isoform and never sets apoE4 against apoE3 or apoE2 on the amount of Aβ taken up, so Contradicts is not supported."
+ },
+ {
+  "pmid": "12214069",
+  "exit": "Export to blood",
+  "exit_identified": "Yes",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "Aβ clearance across the blood-brain barrier unaffected by apoE3, apoE4 or apoE absence",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11848621",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Mixed",
+  "apoe_effect": "",
+  "result": "apoE3 and apoE4 raised uptake equally; internalized Aβ barely catabolized with apoE4; apoE2 inactive",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "12614344",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Mixed",
+  "result": "apoE raised synaptosome uptake of soluble Aβ40 about 50%, lowered uptake of aggregated Aβ",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "12944519",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "APP mice lacking apoE developed no vessel amyloid through 24 months",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "14741101",
+  "exit": "Clearance with brain fluid",
+  "exit_identified": "No",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE-knockout mice had higher interstitial and CSF Aβ and altered interstitial Aβ half-life",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15195085",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE-knockout astrocytes failed to internalize and degrade deposited Aβ; wild-type astrocytes did",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15772340",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 mice had substantial vessel amyloid at 15 months; apoE3 mice almost none",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "18480287",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "human apoE3 and apoE4 both strongly reduced microvascular amyloid, shifting it to plaques",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "18485101",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "sulfatides markedly increased apoE-mediated cell uptake of Aβ through endocytosis",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "18549781",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE strongly enhanced Aβ degradation inside microglia; isoform-dependent, direction not given",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "19033669",
+  "exit": "Export to blood",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "Aβ-apoE4 complexes cleared across the blood-brain barrier more slowly than apoE2 or apoE3 complexes",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "19295164",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "No",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE2 macrophages degraded plaque Aβ better than apoE4; apoE3 no better than apoE4",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "20412390",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Mixed",
+  "result": "an apoE4 fragment promoted neuronal Aβ uptake and retention; full-length apoE4 did not",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "21239853",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "blocking apoE-Aβ binding reduced fibrillar vessel amyloid and microhemorrhages in mice",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "21350674",
+  "exit": "None of these",
+  "exit_identified": "No",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "after neprilysin inhibition Aβ42 accumulated in neurons of apoE4, not apoE3, mice",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "21715678",
+  "exit": "Clearance with brain fluid",
+  "exit_identified": "No",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "interstitial fluid Aβ clearance differed by apoE isoform, paralleling deposition; synthesis unchanged",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "22130662",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE lowered microglial cholesterol, speeding Aβ delivery to lysosomes and its degradation",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "22848551",
+  "exit": "Clearance with brain fluid",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "injected Aβ40 aggregated in peri-arterial drainage pathways in apoE4 mice, not apoE3 mice",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "22914594",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "all three HDL-apoE isoforms reduced Aβ42 uptake into vessel smooth muscle cells",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "23499462",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Mixed",
+  "result": "astrocyte apoE increased neuronal Aβ uptake and impaired its intraneuronal degradation",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "23620513",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "apoE competed with soluble Aβ for LRP1-dependent uptake by astrocytes; isoform direction not given",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "24491019",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE increased cell association of Aβ40 through heparan sulfate and LRP1",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "25482438",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Contradicts",
+  "apoe_effect": "",
+  "result": "LR11-mediated cell uptake of Aβ was highest with apoE4, then apoE3, then apoE2",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "26327683",
+  "exit": "None of these",
+  "exit_identified": "No",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE4-Aβ complexes attached to basement membrane laminin more weakly than apoE3-Aβ; drainage not measured",
+  "agree": false,
+  "reason": "The paper measured attachment of apoE-Aβ complexes to laminin by atomic force microscopy, not Aβ leaving the brain; perivascular drainage is the authors' inference, so no removal step was measured."
+ },
+ {
+  "pmid": "26923027",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 astrocytes eliminated Aβ plaques less effectively than apoE3 astrocytes, with lower autophagy",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "27151330",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "apoE3 and apoE4 particles equally inhibited heparan-sulfate-dependent cell uptake of Aβ",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "28994390",
+  "exit": "Export to blood",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 promoted Aβ transport across engineered human vessels less than apoE2",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "29946028",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 astrocytes lost surface LRP1 and cleared less Aβ than apoE3 astrocytes",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "30340601",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE3, not apoE4, restored pericyte clearance of aggregated Aβ42 via LRP1",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "30741718",
+  "exit": "None of these",
+  "exit_identified": "No",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE4 raised Aβ deposition over apoE3 only when neuronal LRP1 was present",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "32514169",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "in-vitro human blood-brain barrier accumulated significantly more amyloid with APOE4 than APOE3",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "33597265",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "anti-APOE antibody reduced vessel amyloid in APOE4 mice without causing microhemorrhages",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "36922879",
+  "exit": "Vessel-wall deposit",
+  "exit_identified": "Yes",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "removing astrocytic APOE4 shifted fibrillar Aβ from parenchyma to vessels, increasing vessel amyloid",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "39394110",
+  "exit": "Export to blood",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "APOE4 impeded brain-to-blood Aβ40 transport across endothelial cells; APOE2 increased Aβ42 transport",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "40164781",
+  "exit": "Cell uptake and breakdown",
+  "exit_identified": "Yes",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "APOE4 microglia cleared Aβ plaques less well than APOE3 or APOE2 microglia",
+  "agree": true,
+  "reason": ""
+ }
+]

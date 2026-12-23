@@ -1,0 +1,9 @@
+{
+"36582176": {"verdict": "Contradicts",
+ "evidence": "Fig. 2e: in fibroblasts from APOE4 knock-in mice given human APP, secreted Aβ40 fell to about half that of APOE3 cells (P=0.0003) and Aβ42 by about a third (P=0.0024); γ-secretase activity was lower (P=0.0084) and β-secretase unchanged. Fig. 2a: in the cortex of APOE4 knock-in mice both Aβ40 and Aβ42 were lower than in APOE3 mice (n=6 per group). Because Aβ40 fell more, the Aβ42/40 ratio rose about 1.2-fold in the cells (P=0.038) but not in brain. The reader called this mixed on account of the ratio; it is recorded as contradicts because the claim is about how much Aβ is made.",
+ "corrected": "ApoE4 cells and mouse cortex made less Aβ40 and Aβ42 than apoE3; in the cells the Aβ42/40 ratio rose.", "sysnote": "The deciding experiment is in cells, but the paper also has an animal arm (knock-in mouse cortex) that agrees.",
+ "caveats": "The cells are mouse fibroblasts overexpressing human APP, not neurons. Aβ40 fell more than Aβ42, so the Aβ42/40 ratio rose in the cells; the authors argue that this, with slower clearance, is how apoE4 still leads to more amyloid. They do not claim apoE4 protects. ApoE levels were lower in the apoE4 cells and cortex. No apoE2. Small n (three preparations).",
+ "other": "ApoE4 bound the γ-secretase component PS1 more than apoE3 did, in cortex and in cells.", "conf": "high", "src": "PDF supplied by the user (J Neurochem, subscription)", "lic": "No Creative Commons licence; publisher copyright",
+ "form": "apoE made by the cells themselves (knock-in mouse fibroblasts and mouse cortex); lipidation not stated",
+ "story": "Against the supply claim. Cells and brains of APOE4 knock-in mice make less Aβ than those with APOE3: apoE4 binds the cutting enzyme γ-secretase and slows it. Aβ40 falls most, so in the cells the share of the stickier Aβ42 rises."}
+}

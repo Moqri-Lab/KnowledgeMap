@@ -1,0 +1,832 @@
+{
+"gene": {
+"name": "SORL1",
+"title": "How does SORL1 loss lead to more amyloid?",
+"routes": "Routes from SORL1 loss to amyloid",
+"source": "SORL1 loss",
+"claim": "reduced, absent or faulty SORL1 does this compared with normal SORL1",
+"compare": "reduced, absent or faulty SORL1 with normal SORL1",
+"result": "What the paper found for SORL1, in one line",
+"nodiff": "found no difference",
+"notcmp": "made no such comparison"
+},
+"P": [
+[
+"16174740",
+"Andersen",
+2005,
+"Proc Natl Acad Sci U S A",
+"Neuronal sorting protein-related receptor sorLA/LR11 regulates processing of the amyloid precursor protein.",
+1,
+1,
+0,
+0,
+1,
+3,
+"SorLA binds APP and holds it in the Golgi, so that less APP is cut into Aβ, and mice lacking sorLA have more brain Aβ.",
+47,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SorLA overexpression moves APP to Golgi and lowers Aβ; knockout mice have more Aβ."
+],
+[
+"16407538",
+"Spoelgen",
+2006,
+"J Neurosci",
+"Interaction of the cytosolic domains of sorLA/LR11 with the amyloid precursor protein (APP) and beta-secretase beta-site APP-cleaving enzyme.",
+1,
+1,
+0,
+0,
+1,
+3,
+"SorLA binds both APP and BACE, lowers their contact in the Golgi and so reduces beta-cleavage of APP and secreted Aβ.",
+19,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SorLA and its tail reduce BACE cleavage of APP and secreted Aβ."
+],
+[
+"16452683",
+"Offe",
+2006,
+"J Neurosci",
+"The lipoprotein receptor LR11 regulates amyloid beta production and amyloid precursor protein traffic in endosomal compartments.",
+1,
+1,
+0,
+0,
+1,
+3,
+"LR11 is lost in vulnerable regions of Alzheimer's brains, and raising it in cells changes APP trafficking in endosomes and strongly lowers extracellular Aβ.",
+32,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"LR11 overexpression sharply lowers extracellular Aβ and alters APP endosomal traffic."
+],
+[
+"17220890",
+"Rogaeva",
+2007,
+"Nat Genet",
+"The neuronal sortilin-related receptor SORL1 is genetically associated with Alzheimer disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Inherited SORL1 variants are associated with late-onset Alzheimer's disease, and lowering SORL1 in cells sorts APP into compartments that generate Aβ.",
+37,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"Underexpressed SORL1 sends APP into Aβ-generating compartments instead of recycling pathways."
+],
+[
+"17855360",
+"Schmidt",
+2007,
+"J Biol Chem",
+"SorLA/LR11 regulates processing of amyloid precursor protein via interaction with adaptors GGA and PACS-1.",
+1,
+1,
+0,
+0,
+1,
+3,
+"SorLA retains APP in the trans-Golgi network through the adaptors GGA and PACS-1, and misrouted sorLA lets APP into processing pathways that yield more Aβ.",
+24,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SorLA mistargeted away from the Golgi causes faulty APP trafficking and more amyloidogenic processing."
+],
+[
+"18362153",
+"Rohe",
+2008,
+"J Biol Chem",
+"Sortilin-related receptor with A-type repeats (SORLA) affects the amyloid precursor protein-dependent stimulation of ERK signaling and adult neurogenesis.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Mice lacking SORLA process more APP, deposit more plaque in a PDAPP background, and the extra soluble APP stimulates ERK signalling and neurogenesis.",
+18,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SORLA-deficient mice show more amyloidogenic APP processing and aggravated plaque deposition."
+],
+[
+"19036982",
+"Dodson",
+2008,
+"J Neurosci",
+"Loss of LR11/SORLA enhances early pathology in a mouse model of amyloidosis: evidence for a proximal role in Alzheimer's disease.",
+1,
+2,
+0,
+0,
+1,
+3,
+"LR11 deficiency in APP/PS1 mice increases APP processing and Aβ levels and brings forward amyloid pathology in a gene dose-dependent way.",
+25,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"LR11 loss raises APP processing by all secretases, Aβ levels and early amyloid."
+],
+[
+"20007471",
+"Rohe",
+2009,
+"J Neurosci",
+"Brain-derived neurotrophic factor reduces amyloidogenic processing through control of SORLA gene expression.",
+1,
+2,
+0,
+0,
+1,
+3,
+"BDNF switches on Sorla transcription through ERK and thereby lowers Aβ production in neurons and mouse brain, an effect lost in mice lacking Sorla.",
+7,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"BDNF induces Sorla and lowers Aβ production, but not in Sorla-deficient mice."
+],
+[
+"21147781",
+"Herskowitz",
+2011,
+"J Biol Chem",
+"Rho kinase II phosphorylation of the lipoprotein receptor LR11/SORLA alters amyloid-beta production.",
+1,
+1,
+0,
+0,
+1,
+3,
+"ROCK2 binds and phosphorylates LR11, and mutating the phosphorylated serine 2206 reduces LR11 shedding and abolishes its ability to lower Aβ.",
+6,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"Serine 2206 mutant LR11 loses the Aβ-lowering effect of normal LR11."
+],
+[
+"21989385",
+"Schmidt",
+2012,
+"EMBO J",
+"Quantitative modelling of amyloidogenic processing and its influence by SORLA in Alzheimer's disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Kinetic modelling with biochemical data shows secretases prefer oligomeric APP and that SORLA blocks APP oligomerization, lowering amyloidogenic processing.",
+13,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SORLA prevents APP oligomerization, making secretase cleavage of APP less efficient."
+],
+[
+"22279231",
+"Fjorback",
+2012,
+"J Neurosci",
+"Retromer binds the FANSHY sorting motif in SorLA to regulate amyloid precursor protein sorting and processing.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Retromer binds the FANSHY motif of sorLA, and a sorLA mutant lacking this site misroutes APP to a non-Golgi compartment with increased amyloidogenic processing.",
+18,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"Retromer-binding-defective sorLA misdirects APP out of the Golgi, increasing amyloid processing."
+],
+[
+"22621900",
+"Herskowitz",
+2012,
+"Mol Biol Cell",
+"GGA1-mediated endocytic traffic of LR11/SorLA alters APP intracellular distribution and amyloid-β production.",
+1,
+1,
+0,
+0,
+1,
+3,
+"LR11 lowers Aβ by moving APP to the endocytic recycling compartment, and this depends on its ectodomain, its GGA-binding motif and the adaptor GGA1.",
+9,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"LR11 lowers Aβ; this needs its ectodomain, GGA-binding motif and GGA1."
+],
+[
+"22727043",
+"Lao",
+2012,
+"BMC Syst Biol",
+"Multi-compartmental modeling of SORLA's influence on amyloidogenic processing in Alzheimer's disease.",
+1,
+5,
+0,
+0,
+1,
+3,
+"A multi-compartment mathematical model concludes that SORLA inhibits amyloidogenic processing by acting on APP dimers and on beta-secretase behaviour.",
+1,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"Model on dose-response data: SORLA impairs processing of APP dimers and alters beta-secretase."
+],
+[
+"22996644",
+"Ciarlo",
+2013,
+"Dis Model Mech",
+"An intronic ncRNA-dependent regulation of SORL1 expression affecting Aβ formation is upregulated in post-mortem Alzheimer's disease brain samples.",
+1,
+1,
+0,
+0,
+1,
+3,
+"An antisense non-coding RNA, 51A, shifts SORL1 splicing away from the canonical protein, which increases Aβ formation, and 51A is raised in Alzheimer's cortex.",
+1,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"ncRNA 51A lowers canonical SORL1 variant A, impairing APP processing and raising Aβ."
+],
+[
+"24001769",
+"Burgert",
+2013,
+"Mol Cell Biol",
+"SORLA-dependent and -independent functions for PACS1 in control of amyloidogenic processes.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Disrupting the SORLA-PACS1 interaction stops SORLA/APP complexes reaching the trans-Golgi network and increases APP processing in mouse brain.",
+5,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"PACS1-binding-defective SORLA fails to sort APP to the Golgi; brain APP processing increases."
+],
+[
+"24523320",
+"Caglayan",
+2014,
+"Sci Transl Med",
+"Lysosomal sorting of amyloid-β by the SORLA receptor is impaired by a familial Alzheimer's disease mutation.",
+1,
+2,
+0,
+0,
+1,
+4,
+"Overexpressed SORLA lowers brain Aβ in mice by binding nascent Aβ and directing it to lysosomes, and a familial Alzheimer's mutation weakens that binding.",
+15,
+"",
+0,
+0,
+"Breakdown by cells",
+0,
+"",
+"SORLA overexpression lowers brain Aβ by lysosomal targeting; familial mutation impairs Aβ binding."
+],
+[
+"25525276",
+"Mehmedbasic",
+2015,
+"J Biol Chem",
+"SorLA complement-type repeat domains protect the amyloid precursor protein against processing.",
+1,
+1,
+0,
+0,
+1,
+3,
+"The complement-type repeat cluster of SorLA is essential for binding APP and for protecting it from processing, and mutations there change APP glycosylation.",
+8,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SorLA lacking its CR-cluster cannot bind APP and no longer protects it from processing."
+],
+[
+"26377460",
+"Dumanis",
+2015,
+"J Neurosci",
+"Distinct Functions for Anterograde and Retrograde Sorting of SORLA in Amyloidogenic Processes in the Brain.",
+1,
+2,
+0,
+0,
+1,
+3,
+"In mice, SORLA lacking retromer binding increases APP processing, while SORLA lacking GGA binding raises brain Aβ through defective lysosomal targeting of Aβ.",
+3,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"Retromer-binding-defective SORLA raises APP processing; GGA-binding-defective raises Aβ without changing processing."
+],
+[
+"27466343",
+"Huang",
+2016,
+"J Neurosci",
+"SNX27 and SORLA Interact to Reduce Amyloidogenic Subcellular Distribution and Processing of Amyloid Precursor Protein.",
+1,
+1,
+0,
+0,
+1,
+3,
+"SNX27 binds the SORLA tail and together they recycle APP to the cell surface, away from amyloidogenic compartments, which lowers Aβ production.",
+3,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SORLA depletion slows APP recycling to the surface; SORLA lowers Aβ, needing SNX27."
+],
+[
+"28188785",
+"Na",
+2017,
+"Biochem Biophys Res Commun",
+"Sortilin-related receptor 1 interacts with amyloid precursor protein and is activated by 6-shogaol, leading to inhibition of the amyloidogenic pathway.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Knocking down SORL1 increases BACE, soluble APP-beta and Aβ, whereas 6-shogaol activates SORL1 and lowers them in cells and transgenic mice.",
+0,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"SORL1 siRNA raises BACE, sAPPbeta and Aβ; 6-shogaol raises SORL1 and lowers them."
+],
+[
+"42630093",
+"Lep",
+2026,
+"Alzheimers Dement",
+"SORL1 variant links endosomal amyloid precursor protein mis-sorting to axonal transport defects and neuronal dysfunction.",
+1,
+1,
+0,
+0,
+1,
+3,
+"The SORL1 Y1816C variant, like knockout, impairs SORLA maturation and causes enlarged endosomes, APP retention, more Aβ secretion and axonal transport defects in human neurons.",
+0,
+"",
+0,
+0,
+"Production",
+0,
+"",
+"Y1816C variant and knockout cause APP retention in endosomes and elevated Aβ secretion."
+]
+],
+"LM": [],
+"key": [
+"16174740",
+"16407538",
+"16452683",
+"17220890",
+"17855360",
+"18362153",
+"19036982",
+"20007471",
+"21147781",
+"21989385",
+"22279231",
+"22621900",
+"22727043",
+"22996644",
+"24001769",
+"24523320",
+"25525276",
+"26377460",
+"27466343",
+"28188785",
+"42630093"
+],
+"stories": {},
+"verdicts": {
+"16174740": "Supports",
+"16407538": "Supports",
+"16452683": "Supports",
+"17220890": "Supports",
+"17855360": "Supports",
+"18362153": "Supports",
+"19036982": "Supports",
+"20007471": "Supports",
+"21147781": "Supports",
+"21989385": "Supports",
+"22279231": "Supports",
+"22621900": "Supports",
+"22727043": "Supports",
+"22996644": "Supports",
+"24001769": "Supports",
+"24523320": "Supports",
+"25525276": "Supports",
+"26377460": "Supports",
+"27466343": "Supports",
+"28188785": "Supports",
+"42630093": "Supports"
+},
+"links": {},
+"basis": {
+"16174740": [
+"abstract",
+"PMC1224625"
+],
+"16407538": [
+"abstract",
+"PMC6674411"
+],
+"16452683": [
+"abstract",
+"PMC2638122"
+],
+"17220890": [
+"abstract",
+"PMC2657343"
+],
+"17855360": [
+"abstract",
+""
+],
+"18362153": [
+"abstract",
+""
+],
+"19036982": [
+"abstract",
+"PMC2669320"
+],
+"20007471": [
+"abstract",
+"PMC6666105"
+],
+"21147781": [
+"abstract",
+"PMC3057792"
+],
+"21989385": [
+"abstract",
+"PMC3252570"
+],
+"22279231": [
+"abstract",
+"PMC6796259"
+],
+"22621900": [
+"abstract",
+"PMC3395654"
+],
+"22727043": [
+"abstract",
+"PMC3483162"
+],
+"22996644": [
+"abstract",
+"PMC3597024"
+],
+"24001769": [
+"abstract",
+"PMC3811889"
+],
+"24523320": [
+"abstract",
+""
+],
+"25525276": [
+"abstract",
+"PMC4319007"
+],
+"26377460": [
+"abstract",
+"PMC6795211"
+],
+"27466343": [
+"abstract",
+"PMC4961782"
+],
+"28188785": [
+"abstract",
+""
+],
+"42630093": [
+"abstract",
+"PMC13498896"
+]
+},
+"phases": [
+[
+2005,
+1,
+"A sorting receptor for APP",
+"SORLA binds the precursor protein APP and holds it in the Golgi, away from the enzymes that cut it. More SORLA, less Aβ."
+],
+[
+2007,
+1,
+"Genetics and mice",
+"SORL1 variants are tied to Alzheimer's risk, and mice without SORLA process more APP and deposit amyloid earlier."
+],
+[
+2011,
+1,
+"How the sorting works",
+"Which parts of SORLA, and which adaptor proteins, move APP between the Golgi, the endosome and the cell surface."
+],
+[
+2020,
+1,
+"Patient variants",
+"Variants found in patients are tested in human cells."
+]
+],
+"now": 2026,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [],
+"cau": [],
+"av": [],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Production": "With reduced, absent or faulty SORL1, more Aβ is produced: the precursor protein (APP) is made, trafficked or cut so that more Aβ results.",
+"Aggregation in solution": "With reduced, absent or faulty SORL1, Aβ aggregates faster in solution.",
+"Deposit formation": "With reduced, absent or faulty SORL1, Aβ deposits start earlier, are denser, or build up more in tissue or vessel walls.",
+"Breakdown by cells": "With reduced, absent or faulty SORL1, cells take up or break down less Aβ.",
+"Export to blood": "With reduced, absent or faulty SORL1, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+"Clearance from brain": "With reduced, absent or faulty SORL1, Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly."
+},
+"counts": {
+"ontopic": 26,
+"vd": {
+"Supports": 21,
+"Contradicts": 0,
+"No difference": 1,
+"Mixed": 0,
+"Not compared": 4
+},
+"base": 50,
+"screened": 58,
+"partial": 15,
+"reviews": 9
+},
+"log": {
+"PubMed search date": "2026-12-22",
+"1-2a. SORL1, SORLA or LR11 in title and an amyloid term": 143,
+"2b. amyloid in title or three times in abstract": 82,
+"3. not a study of people only": 65,
+"4. English, not a preprint": 63,
+"5. not comment, editorial, news or erratum": 63,
+"6. not retracted": 63,
+"OpenAlex lookup date": "2026-12-22",
+"10. journal not low-rated, and the first pass of the country rule": 59,
+"11. not a conference abstract, proceedings chapter, reply or newsletter": 59,
+"12. neither first nor last author lists an affiliation in a country on the list": 58,
+"Reviews in the final list": 8,
+"Countries unresolved": 2
+},
+"icite": "2026-12-22",
+"method": "\n<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-22 for papers that name SORL1, SORLA or LR11 in the title and amyloid-β in the title or abstract, passed through the same entry rules as the APOE4 list: amyloid-β in the title or at least three times in the abstract; not a study of people only; English and peer reviewed; neither first nor last author lists an affiliation in a country on the list (the country rule, explained under APOE4); journal not low-rated. 58 papers passed; the country rule as now applied removed 1 of the 59 first read (<code>data/excluded_by_country_rule.csv</code>).</p>\n<p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 3 of the 59 calls made before the country rule was widened; its call stands. Result for the 58 papers now listed: 26 direct, 15 partly relevant, 9 reviews, 8 not relevant.</p>\n<p><b>The claim judged.</b> For SORL1 the comparison is reduced, absent or faulty SORL1 against normal SORL1. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added SORL1 giving the opposite change also supports.</p>\n<p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p> <p><b>What is shown.</b> Of 26 direct papers on a route, the map shows the 21 whose verdict is supports or contradicts. Not shown: 1 that found no difference, 0 mixed and 4 that made no such comparison. They are in the data table.</p>\n<p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only, so a paper with results on two steps is counted once. Papers that do not name SORL1 in the title are missing, as are papers left out by the country rule. The abstract rule counts mentions of amyloid-β and not of its precursor APP, which removes some papers on APP trafficking.</p>",
+"theories": [
+[
+"Faster Aβ aggregation",
+"ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+],
+[
+"Slower Aβ exit to blood",
+"Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+],
+[
+"More Aβ deposits",
+"Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+],
+[
+"More Aβ production",
+"ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+],
+[
+"Weaker Aβ breakdown by cells",
+"Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+],
+[
+"Slower Aβ exit via brain fluid",
+"Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+],
+[
+"No step tested",
+"Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+]
+],
+"groups": [
+[
+"More Aβ made",
+[
+3
+]
+],
+[
+"More Aβ aggregates",
+[
+0
+]
+],
+[
+"Less Aβ removed",
+[
+4,
+1,
+5
+]
+],
+[
+"The outcome, not a route",
+[
+2
+],
+1
+]
+],
+"slots": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
+"countryrule": {
+"removed": 1
+},
+"prologue": {
+"title": "Prologue: how SORL1 came into the picture",
+"items": [
+[
+"2004",
+"SORLA (also called LR11), a receptor that sorts proteins inside neurons, is found to be reduced in Alzheimer brains.",
+[
+[
+"Scherzer 2004",
+"15313836"
+]
+]
+],
+[
+"2005",
+"SORLA binds the precursor protein APP and holds it away from the enzymes that cut it into Aβ.",
+[
+[
+"Andersen 2005",
+"16174740"
+]
+]
+],
+[
+"2007",
+"Inherited variants in its gene, SORL1, are tied to late-onset Alzheimer's.",
+[
+[
+"Rogaeva 2007",
+"17220890"
+]
+]
+],
+[
+"2012",
+"Rare variants that are likely to disable the gene are found in families with early-onset disease.",
+[
+[
+"Pottier 2012",
+"22472873"
+]
+]
+]
+],
+"end": "The papers below ask what losing SORLA does to Aβ."
+}
+}

@@ -1,0 +1,15 @@
+{
+ "PubMed search date": "2026-12-22",
+ "1-2a. TREM2 in title and an amyloid term": 355,
+ "2b. amyloid in title or three times in abstract": 209,
+ "3. not a study of people only": 189,
+ "4. English, not a preprint": 179,
+ "5. not comment, editorial, news or erratum": 166,
+ "6. not retracted": 166,
+ "9. first author not in an excluded country": 119,
+ "OpenAlex lookup date": "2026-12-22",
+ "10. journal not low-rated": 119,
+ "11. not a conference abstract, proceedings chapter, reply or newsletter": 119,
+ "Reviews in the final list": 19,
+ "Countries unresolved": 4
+}

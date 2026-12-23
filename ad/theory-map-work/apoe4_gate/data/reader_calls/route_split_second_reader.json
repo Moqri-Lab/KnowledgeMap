@@ -1,0 +1,898 @@
+[
+ {
+  "pmid": "1625800",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8446617",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8484748",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7824054",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7969426",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7977635",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8040342",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8089103",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7534068",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7695621",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "agree": false,
+  "reason": "Assay is exogenous apoE binding to plaques in sections, mediated by Aβ, isoforms compared; a binding measurement, not apoE found in deposits."
+ },
+ {
+  "pmid": "7715296",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7846048",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "E4 equipotent or slightly weaker inhibitor; E3 dimer clearly stronger, so borderline E4 more/No difference."
+ },
+ {
+  "pmid": "8631862",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8679539",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8726460",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8733730",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8762193",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8823200",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8892351",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8939715",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9003062",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9057828",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9166797",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9211985",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9224643",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9265639",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9369317",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9370233",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9398632",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9412500",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9651008",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9689467",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9861015",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9922155",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9886074",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10194381",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10197820",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10413465",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10428074",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10502286",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10611368",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10694577",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10842709",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "Isoforms differ in fibril affinity but abstract gives no direction."
+ },
+ {
+  "pmid": "10861213",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "10920030",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11045665",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11070505",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11123940",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": "Own data use apoE3 only; E4 statement is background."
+ },
+ {
+  "pmid": "11145984",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11338204",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "11732920",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": "Isoform-specific effect stated without clear direction for fibril formation."
+ },
+ {
+  "pmid": "11950276",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "12000192",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "12015813",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "12393935",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "12451108",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15225622",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15312232",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15312961",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15331417",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15365176",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "15837562",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "Total association equal for E3 and E4; SDS-stable complex E3 > E4."
+ },
+ {
+  "pmid": "15880461",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "16011742",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "16140289",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "16401069",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": false,
+  "reason": "Readout is apoE particle assembly state and LRP/LDL receptor binding; no Aβ binding, aggregation or apoE seeding measured."
+ },
+ {
+  "pmid": "16890957",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "17116874",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "17916554",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "18023277",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "20140182",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": "Simulation reports E4 misfolding on binding, not more or less binding."
+ },
+ {
+  "pmid": "20170526",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": false,
+  "reason": "Measures native disulphide apoE dimers in cortex; not self-aggregation, misfolding, seeding, or any Aβ readout."
+ },
+ {
+  "pmid": "21069870",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "21219931",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "21239853",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "21266538",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "With E4 oligomers doubled but fibrillar content reduced."
+ },
+ {
+  "pmid": "21368138",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": "Full-length E3 and E4 gave similar deposition; only truncated E4 differed."
+ },
+ {
+  "pmid": "23100439",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "23293020",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "23430745",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "23499462",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "24117759",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "24849360",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "24972680",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "Compared with E2 only, not E3."
+ },
+ {
+  "pmid": "25058565",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "Haptoglobin promotes complex to differing extents per isoform; direction not given."
+ },
+ {
+  "pmid": "25207746",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 less",
+  "agree": true,
+  "reason": "ApoE4 slowed Aβ40 aggregation most."
+ },
+ {
+  "pmid": "25546376",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "25918154",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "25982728",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "26346625",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "28808293",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "29216449",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "29450841",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "29600961",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "29950521",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "30367942",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "30850702",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "31058310",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "Self-aggregation isoform-dependent but direction not stated."
+ },
+ {
+  "pmid": "31071995",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "31287614",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "31829176",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "31571352",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "31953617",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "31991844",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "32580638",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "Abstract says E4 binding free energy \"higher\"; sign ambiguous, read as stronger given stated increased deposition."
+ },
+ {
+  "pmid": "33597265",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "34954207",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "35041991",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": "Both binding and fibrillation measured for desialylated apoE2; E4 not tested with Aβ."
+ },
+ {
+  "pmid": "35285073",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "35454088",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "35768831",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "37155564",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "38010414",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "38421952",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "38824138",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "Isoform-specific modulation stated without a single direction."
+ },
+ {
+  "pmid": "39419029",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "40005250",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "agree": false,
+  "reason": "Screen for small molecules stabilising apoE4 structure; no aggregation, seeding or Aβ readout reported."
+ },
+ {
+  "pmid": "40307479",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "40892789",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "40962157",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "41185093",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": false,
+  "reason": "Own data are binding-site mapping and binding simulations (E4 binds more); aggregation effect is inferred via a prior framework."
+ },
+ {
+  "pmid": "41726734",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "E4 weakest binder for Aβ42 but strongest for Aβ40."
+ },
+ {
+  "pmid": "41916957",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "42277961",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8367470",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "Test-tube binding of Aβ to purified apoE; apoE4 complexes in minutes versus hours for apoE3, though apoE4 fails to bind below pH 6.6."
+ },
+ {
+  "pmid": "7619525",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": false,
+  "reason": "ApoE purified from brain amyloid, complexed with Aβ polymers in fibrils: apoE inside deposits, not soluble binding. Genotypes only noted as all positive."
+ },
+ {
+  "pmid": "16195918",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "Immunohistochemistry of newly formed plaques; apoE-positive new deposits more frequent in ε4/4 cases. Binding is inferred, not measured."
+ },
+ {
+  "pmid": "21297948",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "FLIM-FRET measures apoE-Aβ molecular interaction, albeit inside plaques: apoE3 interacts more closely, but more Aβ is decorated with apoE4."
+ }
+]

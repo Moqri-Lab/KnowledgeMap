@@ -1,0 +1,35 @@
+[
+ {
+  "pmid": "17428983",
+  "paper": "He 2007, J Neurosci",
+  "file": "~/ai/work/ft/text/17428983_He_2007.md",
+  "route": "More Aβ production",
+  "claim": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE4 triggered more Aβ production than apoE2 or apoE3",
+  "abstract_finding": "ApoE binding to ApoER2 with X11 triggered APP and BACE endocytosis and Aβ production, with apoE4 producing more Aβ than E2 or E3.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "39394110",
+  "paper": "Ding 2024, Fluids Barriers CNS",
+  "file": "~/ai/work/ft/text/39394110_Ding_2024.md",
+  "route": "Slower Aβ exit to blood",
+  "claim": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "APOE4 impeded brain-to-blood Aβ40 transport across endothelial cells; APOE2 increased Aβ42 transport",
+  "abstract_finding": "In iPSC blood-brain barrier models, apoE4 impeded and apoE2 increased Abeta transport via LRP1 and P-gp; APOE4 pericytes had most extracellular amyloid.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "40164781",
+  "paper": "Bassal 2025, Inflamm Res",
+  "file": "~/ai/work/ft/text/40164781_Bassal_2025.md",
+  "route": "Weaker Aβ breakdown by cells",
+  "claim": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "APOE4 microglia cleared Aβ plaques less well than APOE3 or APOE2 microglia",
+  "abstract_finding": "APOE4 microglia cleared Abeta plaques and soluble Abeta less than APOE3 or APOE2, with reduced autophagic flux.",
+  "system_tag": "Cells"
+ }
+]

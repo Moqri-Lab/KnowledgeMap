@@ -1,0 +1,647 @@
+{
+ "date": "2026-12-23",
+ "work_source": {
+  "28350801": "S197939330",
+  "27293189": "S110447773",
+  "30892128": "S102544370",
+  "23907580": "S120502300",
+  "31121203": "S8734658",
+  "40281586": "S40861184",
+  "31991578": "S10623703",
+  "32075202": "S110785341",
+  "38178159": "S199572710",
+  "21206757": "S202381698",
+  "29945658": "S40861184",
+  "32087291": "S35878148",
+  "34002480": "S108427512",
+  "41929977": "S4210202104",
+  "21234330": "S1010394304",
+  "20974250": "S128018148",
+  "23197721": "S5555990",
+  "27889678": "S284573",
+  "22074918": "S140251998",
+  "28994238": "S76698325",
+  "32032730": "S35878148",
+  "32741831": "S25155249",
+  "40486492": "S2764640729",
+  "22249458": "S38023437",
+  "29021256": "S140251998",
+  "32917274": "S140755874",
+  "39559858": "S108427512",
+  "40906048": "S198620474",
+  "23546527": "S95395365",
+  "33494218": "S2736626452",
+  "21146496": "S151589183",
+  "31462168": "S94095188",
+  "38713059": "S2479884170",
+  "26593275": "S102243518",
+  "29187699": "S4210168996",
+  "31606858": "S107309357",
+  "23370287": "S203050076",
+  "22950863": "S188438558",
+  "23589300": "S140251998",
+  "29333315": "S147542015",
+  "34816813": "S14544163",
+  "22872014": "S199832308",
+  "20850903": "S284573",
+  "37501340": "S84392608",
+  "37108607": "S10623703",
+  "35992913": "S115201632",
+  "36362122": "S10623703",
+  "24363250": "S67514239",
+  "39273625": "S10623703",
+  "42712639": "S2898321583",
+  "10518543": "S125754415",
+  "9050898": "S125754415",
+  "10497236": "S140251998",
+  "9055862": "S203256638",
+  "15663477": "S135837084",
+  "12684521": "S140251998",
+  "16183170": "S284573",
+  "12039862": "S25293849",
+  "11031265": "S140251998",
+  "9648880": "S135837084",
+  "14769392": "S165592611",
+  "17251422": "S5555990",
+  "9450781": "S114530997",
+  "10846187": "S140251998",
+  "9694871": "S140251998",
+  "14725619": "S171130801",
+  "11283011": "S140251998",
+  "10617607": "S140251998",
+  "10575009": "S140251998",
+  "10078972": "S35878148",
+  "18727676": "S162635963",
+  "9791533": "S60362788",
+  "10652366": "S140251998",
+  "20164579": "S25155249",
+  "19073399": "S4306525036",
+  "9831466": "S121278948",
+  "12210343": "S4210224978",
+  "16133940": "S33948212",
+  "16775391": "S45104802",
+  "9535056": "S100175869"
+ },
+ "sources": {
+  "S4306525036": {
+   "name": "PubMed",
+   "type": "repository",
+   "rate": 0.73,
+   "h": 891,
+   "works": {
+    "2024": 20939,
+    "2025": 19375
+   }
+  },
+  "S202381698": {
+   "name": "PLoS ONE",
+   "type": "journal",
+   "rate": 4.53,
+   "h": 656,
+   "works": {
+    "2024": 17735,
+    "2025": 19606
+   }
+  },
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S125754415": {
+   "name": "Proceedings of the National Academy of Sciences",
+   "type": "journal",
+   "rate": 10.79,
+   "h": 1290,
+   "works": {
+    "2024": 3954,
+    "2025": 4362
+   }
+  },
+  "S25293849": {
+   "name": "The FASEB Journal",
+   "type": "journal",
+   "rate": 4.48,
+   "h": 434,
+   "works": {
+    "2024": 778,
+    "2025": 1106
+   }
+  },
+  "S10623703": {
+   "name": "International Journal of Molecular Sciences",
+   "type": "journal",
+   "rate": 7.21,
+   "h": 483,
+   "works": {
+    "2024": 13493,
+    "2025": 12344
+   }
+  },
+  "S151589183": {
+   "name": "Biochemical and Biophysical Research Communications",
+   "type": "journal",
+   "rate": 2.83,
+   "h": 426,
+   "works": {
+    "2024": 1467,
+    "2025": 1596
+   }
+  },
+  "S14544163": {
+   "name": "Medicine & Science in Sports & Exercise",
+   "type": "journal",
+   "rate": 0.46,
+   "h": 408,
+   "works": {
+    "2024": 2817,
+    "2025": 2193
+   }
+  },
+  "S108427512": {
+   "name": "Alzheimer's & Dementia",
+   "type": "journal",
+   "rate": 1.48,
+   "h": 240,
+   "works": {
+    "2024": 6060,
+    "2025": 7181
+   }
+  },
+  "S5555990": {
+   "name": "Journal of Neuroscience",
+   "type": "journal",
+   "rate": 4.99,
+   "h": 710,
+   "works": {
+    "2024": 729,
+    "2025": 761
+   }
+  },
+  "S110785341": {
+   "name": "Nutrients",
+   "type": "journal",
+   "rate": 8.27,
+   "h": 383,
+   "works": {
+    "2024": 4443,
+    "2025": 3942
+   }
+  },
+  "S203050076": {
+   "name": "Neuroscience Letters",
+   "type": "journal",
+   "rate": 2.5,
+   "h": 291,
+   "works": {
+    "2024": 314,
+    "2025": 250
+   }
+  },
+  "S60362788": {
+   "name": "Cellular and Molecular Life Sciences",
+   "type": "journal",
+   "rate": 7.56,
+   "h": 361,
+   "works": {
+    "2024": 503,
+    "2025": 464
+   }
+  },
+  "S135837084": {
+   "name": "Journal of Neurochemistry",
+   "type": "journal",
+   "rate": 4.75,
+   "h": 374,
+   "works": {
+    "2024": 265,
+    "2025": 356
+   }
+  },
+  "S1010394304": {
+   "name": "BioMed Research International",
+   "type": "journal",
+   "rate": 1.96,
+   "h": 284,
+   "works": {
+    "2024": 670,
+    "2025": 206
+   }
+  },
+  "S128018148": {
+   "name": "Free Radical Biology and Medicine",
+   "type": "journal",
+   "rate": 3.9,
+   "h": 409,
+   "works": {
+    "2024": 998,
+    "2025": 1278
+   }
+  },
+  "S110447773": {
+   "name": "Cell",
+   "type": "journal",
+   "rate": 41.99,
+   "h": 1319,
+   "works": {
+    "2024": 580,
+    "2025": 510
+   }
+  },
+  "S2736626452": {
+   "name": "Cells",
+   "type": "journal",
+   "rate": 7.72,
+   "h": 259,
+   "works": {
+    "2024": 2081,
+    "2025": 2064
+   }
+  },
+  "S115201632": {
+   "name": "Frontiers in Neuroscience",
+   "type": "journal",
+   "rate": 5.14,
+   "h": 249,
+   "works": {
+    "2024": 1263,
+    "2025": 1108
+   }
+  },
+  "S114530997": {
+   "name": "Annals of Neurology",
+   "type": "journal",
+   "rate": 6.71,
+   "h": 467,
+   "works": {
+    "2024": 303,
+    "2025": 320
+   }
+  },
+  "S165592611": {
+   "name": "Experimental Neurology",
+   "type": "journal",
+   "rate": 5.29,
+   "h": 294,
+   "works": {
+    "2024": 376,
+    "2025": 398
+   }
+  },
+  "S203256638": {
+   "name": "Nature Medicine",
+   "type": "journal",
+   "rate": 32.15,
+   "h": 818,
+   "works": {
+    "2024": 713,
+    "2025": 747
+   }
+  },
+  "S284573": {
+   "name": "Neurobiology of Aging",
+   "type": "journal",
+   "rate": 3.84,
+   "h": 286,
+   "works": {
+    "2024": 155,
+    "2025": 147
+   }
+  },
+  "S171130801": {
+   "name": "European Journal of Neuroscience",
+   "type": "journal",
+   "rate": 3.09,
+   "h": 307,
+   "works": {
+    "2024": 409,
+    "2025": 437
+   }
+  },
+  "S2479884170": {
+   "name": "Journal of Materials Chemistry B",
+   "type": "journal",
+   "rate": 5.87,
+   "h": 192,
+   "works": {
+    "2024": 1068,
+    "2025": 1227
+   }
+  },
+  "S25155249": {
+   "name": "Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 3.87,
+   "h": 242,
+   "works": {
+    "2024": 793,
+    "2025": 917
+   }
+  },
+  "S121278948": {
+   "name": "Neuroreport",
+   "type": "journal",
+   "rate": 2.41,
+   "h": 261,
+   "works": {
+    "2024": 136,
+    "2025": 118
+   }
+  },
+  "S199832308": {
+   "name": "Human Genetics",
+   "type": "journal",
+   "rate": 4.35,
+   "h": 222,
+   "works": {
+    "2024": 95,
+    "2025": 78
+   }
+  },
+  "S4210224978": {
+   "name": "American Journal of Medical Genetics",
+   "type": "journal",
+   "rate": 0,
+   "h": 216,
+   "works": {
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  "S38023437": {
+   "name": "Journal of Neuropathology & Experimental Neurology",
+   "type": "journal",
+   "rate": 2.31,
+   "h": 247,
+   "works": {
+    "2024": 143,
+    "2025": 154
+   }
+  },
+  "S162635963": {
+   "name": "European Journal of Neurology",
+   "type": "journal",
+   "rate": 4.98,
+   "h": 194,
+   "works": {
+    "2024": 411,
+    "2025": 473
+   }
+  },
+  "S102243518": {
+   "name": "Brain, Behavior, and Immunity",
+   "type": "journal",
+   "rate": 5.64,
+   "h": 267,
+   "works": {
+    "2024": 619,
+    "2025": 573
+   }
+  },
+  "S198620474": {
+   "name": "Acta Neuropathologica",
+   "type": "journal",
+   "rate": 10.71,
+   "h": 304,
+   "works": {
+    "2024": 185,
+    "2025": 131
+   }
+  },
+  "S35878148": {
+   "name": "Neurobiology of Disease",
+   "type": "journal",
+   "rate": 6.72,
+   "h": 243,
+   "works": {
+    "2024": 359,
+    "2025": 454
+   }
+  },
+  "S197939330": {
+   "name": "PLoS Medicine",
+   "type": "journal",
+   "rate": 11.98,
+   "h": 376,
+   "works": {
+    "2024": 158,
+    "2025": 196
+   }
+  },
+  "S107309357": {
+   "name": "Aging Clinical and Experimental Research",
+   "type": "journal",
+   "rate": 5.68,
+   "h": 140,
+   "works": {
+    "2024": 253,
+    "2025": 366
+   }
+  },
+  "S102544370": {
+   "name": "Autophagy",
+   "type": "journal",
+   "rate": 12.8,
+   "h": 254,
+   "works": {
+    "2024": 239,
+    "2025": 242
+   }
+  },
+  "S199572710": {
+   "name": "Journal of Neuroinflammation",
+   "type": "journal",
+   "rate": 13.48,
+   "h": 227,
+   "works": {
+    "2024": 332,
+    "2025": 342
+   }
+  },
+  "S100175869": {
+   "name": "Journal of Neuroendocrinology",
+   "type": "journal",
+   "rate": 5.71,
+   "h": 172,
+   "works": {
+    "2024": 125,
+    "2025": 155
+   }
+  },
+  "S33948212": {
+   "name": "Cellular and Molecular Neurobiology",
+   "type": "journal",
+   "rate": 8.79,
+   "h": 140,
+   "works": {
+    "2024": 77,
+    "2025": 121
+   }
+  },
+  "S4210168996": {
+   "name": "Experimental Animals",
+   "type": "journal",
+   "rate": 1.47,
+   "h": 73,
+   "works": {
+    "2024": 68,
+    "2025": 57
+   }
+  },
+  "S120502300": {
+   "name": "Apoptosis",
+   "type": "journal",
+   "rate": 9.43,
+   "h": 160,
+   "works": {
+    "2024": 135,
+    "2025": 139
+   }
+  },
+  "S2764640729": {
+   "name": "Biochemistry and Biophysics Reports",
+   "type": "journal",
+   "rate": 4.27,
+   "h": 69,
+   "works": {
+    "2024": 265,
+    "2025": 502
+   }
+  },
+  "S140755874": {
+   "name": "Alzheimer's Research & Therapy",
+   "type": "journal",
+   "rate": 10.82,
+   "h": 161,
+   "works": {
+    "2024": 279,
+    "2025": 292
+   }
+  },
+  "S188438558": {
+   "name": "Current Alzheimer Research",
+   "type": "journal",
+   "rate": 3.02,
+   "h": 131,
+   "works": {
+    "2024": 60,
+    "2025": 77
+   }
+  },
+  "S40861184": {
+   "name": "Molecular Neurodegeneration",
+   "type": "journal",
+   "rate": 19.65,
+   "h": 174,
+   "works": {
+    "2024": 100,
+    "2025": 130
+   }
+  },
+  "S2898321583": {
+   "name": "Alzheimer's & Dementia: Translational Research & Clinical Interventions",
+   "type": "journal",
+   "rate": 8.5,
+   "h": 91,
+   "works": {
+    "2024": 83,
+    "2025": 168
+   }
+  },
+  "S45104802": {
+   "name": "NeuroMolecular Medicine",
+   "type": "journal",
+   "rate": 4.41,
+   "h": 106,
+   "works": {
+    "2024": 54,
+    "2025": 76
+   }
+  },
+  "S4210202104": {
+   "name": "Journal of Alzheimer's Disease Reports",
+   "type": "journal",
+   "rate": 4.24,
+   "h": 44,
+   "works": {
+    "2024": 143,
+    "2025": 182
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  },
+  "S67514239": {
+   "name": "Experimental Biology and Medicine",
+   "type": "journal",
+   "rate": 4.76,
+   "h": 266,
+   "works": {
+    "2024": 68,
+    "2025": 103
+   }
+  },
+  "S8734658": {
+   "name": "Neuroscience Research",
+   "type": "journal",
+   "rate": 3.83,
+   "h": 156,
+   "works": {
+    "2024": 86,
+    "2025": 114
+   }
+  },
+  "S94095188": {
+   "name": "Bioscience, Biotechnology, and Biochemistry",
+   "type": "journal",
+   "rate": 1.79,
+   "h": 178,
+   "works": {
+    "2024": 215,
+    "2025": 200
+   }
+  },
+  "S95395365": {
+   "name": "Molecular Medicine Reports",
+   "type": "journal",
+   "rate": 4.72,
+   "h": 127,
+   "works": {
+    "2024": 272,
+    "2025": 360
+   }
+  },
+  "S76698325": {
+   "name": "Journal of Cellular and Molecular Medicine",
+   "type": "journal",
+   "rate": 4.91,
+   "h": 201,
+   "works": {
+    "2024": 771,
+    "2025": 686
+   }
+  },
+  "S84392608": {
+   "name": "CNS Neuroscience & Therapeutics",
+   "type": "journal",
+   "rate": 7.07,
+   "h": 131,
+   "works": {
+    "2024": 545,
+    "2025": 547
+   }
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "name": "PSEN1",
+ "file": "psen1_candidates_screened.csv",
+ "search_words": "PSEN1, presenilin 1 or PS1",
+ "search_extra": ", published from 1996 to 1999 only",
+ "gene": {
+  "name": "PSEN1",
+  "title": "How do PSEN1 mutations lead to more amyloid? (1996–1999 papers)",
+  "routes": "Routes from PSEN1 mutations to amyloid",
+  "source": "PSEN1 mutation",
+  "subject": "a PSEN1 mutation",
+  "claim": "a disease mutation in PSEN1 does this compared with normal PSEN1",
+  "compare": "mutant PSEN1 with normal PSEN1",
+  "result": "What the paper found for PSEN1, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "A PSEN1 mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal PSEN1.",
+  "Aggregation in solution": "Aβ aggregates more or faster with mutant PSEN1 than with normal PSEN1.",
+  "Deposit formation": "Deposits start earlier or build up more with mutant PSEN1 than with normal PSEN1.",
+  "Breakdown by cells": "Cells take up or break down less Aβ with mutant PSEN1 than with normal PSEN1.",
+  "Export to blood": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant PSEN1.",
+  "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant PSEN1."
+ },
+ "claim_text": "For PSEN1 the comparison is a disease-linked mutation against normal PSEN1. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42, because presenilin mutations are known to shift the mix of Aβ lengths. A knockout of PSEN1, an engineered mutation that is not linked to disease, or PSEN1 compared only with PSEN2, makes no such comparison.",
+ "limits": "Only papers published from 1996 to 1999 were searched: this is a four-year sample of a literature of about 2,200 papers, chosen as the years in which the effect of presenilin mutations on Aβ was first worked out. Papers that do not name PSEN1 in the title are missing, as are papers left out by the country rule.",
+ "phases": [
+  [
+   1996,
+   1,
+   "Mutations and Aβ42",
+   "PSEN1 mutations found in families are put into cells and mice. Against normal PSEN1, each raises the longer form of Aβ, Aβ42, or its share."
+  ],
+  [
+   1998,
+   1,
+   "The same answer, many ways",
+   "More mutations, more cell types and a knock-in mouse give the same result, and Aβ42 is traced to compartments inside the cell."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how PSEN1 came into the picture",
+  "items": [
+   [
+    "1995",
+    "The gene behind most inherited early-onset Alzheimer's is found on chromosome 14 and later named presenilin 1. A close relative on chromosome 1, presenilin 2, follows within weeks.",
+    [
+     [
+      "Sherrington 1995",
+      "7596406"
+     ],
+     [
+      "Levy-Lahad 1995",
+      "7638622"
+     ]
+    ]
+   ],
+   [
+    "1995",
+    "Both genes were found by tracking the disease through large families. What the proteins do was unknown; the only lead was that carriers' blood and skin cells held more of the longer form of Aβ.",
+    []
+   ]
+  ],
+  "end": "The papers below, from the four years that followed, ask what a disease mutation in PSEN1 does to Aβ compared with normal PSEN1."
+ },
+ "now": 1999
+}
