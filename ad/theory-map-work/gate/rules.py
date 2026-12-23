@@ -215,6 +215,15 @@ def changes(text):
         m = m.replace("Δ ", "Δ")
         if m not in out: out.append(m)
     return out + [lab for lab, pat in MANIPULATION if re.search(pat, text, re.I)]
+# ---------------------------------------------------------------- APP is shown as two rows
+# Set by the lab head on 23 December 2026. A mutation lies inside Aβ if it has one of these names, or sits at APP codon
+# 672 to 713, or is written in Aβ numbering (position 1 to 42). A paper that names any mutation inside Aβ goes to the row
+# APP-Aβ; every other APP paper stays in the row APP (mutations outside Aβ).
+SPLIT = {"APP": "APPAB"}
+INSIDE_NAMES = {"Flemish", "Dutch", "Arctic", "Italian", "Iowa"}
+def inside_abeta(label):
+    m = re.fullmatch(r"[A-Z](\d{2,4})[A-Z]", label)
+    return label in INSIDE_NAMES or bool(m and (int(m.group(1)) <= 42 or 672 <= int(m.group(1)) <= 713))
 def variants():
     L = os.path.join(ROOT, "apoe4_gate", "map", "layers"); out = {}
     for g in json.load(open(os.path.join(L, "order.json"))):
@@ -227,11 +236,17 @@ def variants():
             elif R: nm = changes(R[str(p[0])]["mutation"])
             else: nm = changes(" ".join(str(p[i] or "") for i in (4, 11, 13, 19)))
             scored = p[10] not in outcome and p[17] in (0, 1); before += scored
+            if nm and g in SPLIT and any(inside_abeta(n) for n in nm):   # the second row of a split gene
+                o = out.setdefault(SPLIT[g], {"kind": "Variants, mutations or changes examined", "rule": True, "n": 0, "before": 0, "keep": [], "c": C.Counter()})
+                o["keep"].append(p[0]); before -= scored; o["before"] += scored; o["n"] += scored
+                if scored: o["c"].update(nm)
+                continue
             if nm:
                 keep.append(p[0])
                 if scored:
                     after += 1
                     for n in nm: c[n] += 1
+        if g in SPLIT: o = out[SPLIT[g]]; o["items"] = sorted(o.pop("c").items(), key=lambda kv: (-kv[1], kv[0])); print(f"{SPLIT[g]}: {o['before']} scored papers -> {o['n']}", o["items"][:7])
         out[g] = {"kind": "Variants, mutations or changes examined", "rule": True, "n": after, "before": before, "keep": keep, "items": sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))}
         print(f"{g}: {before} scored papers -> {after}", out[g]["items"][:7])
     json.dump(out, open(os.path.join(L, "variants.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

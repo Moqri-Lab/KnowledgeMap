@@ -29,6 +29,16 @@ def four_routes(d):
 
 GENES = {g: four_routes(d) for g, d in GENES.items()}
 VAR = json.load(open(os.path.join(L, "variants.json"), encoding="utf-8"))   # written by variants.py
+import copy
+for g in list(GENES):   # a gene shown as two rows (the rule is SPLIT in ../gate/rules.py; the wording is "split" in the gene's cfg.json)
+    sp = json.load(open(os.path.join(H, "..", g.lower() + "_gate", "cfg.json"), encoding="utf-8")).get("split") if os.path.exists(os.path.join(H, "..", g.lower() + "_gate", "cfg.json")) else None
+    if not sp: continue
+    new = {}
+    for k, d in GENES.items():
+        if k != g: new[k] = d; continue
+        for name, w in sp.items():
+            e = copy.deepcopy(d); e["gene"].update(w["gene"]); e["phases"] = w["phases"]; new[name] = e
+    GENES = new
 for g, d in GENES.items():
     d["variants"] = v = VAR.get(g)
     if v and v.get("rule"):   # the variant rule: only papers that examine a named variant or mutation are shown

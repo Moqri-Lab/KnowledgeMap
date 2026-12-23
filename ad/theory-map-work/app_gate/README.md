@@ -18,3 +18,7 @@ All steps were run on 23 December 2026. A new search would return a different li
 ## Limits
 
 Abstracts only; nothing was checked against the full paper. Studies of people only were identified by the readers, not by a rule. One line was added to `second_reader_brief.md` (normal-APP papers are `partial` only if they measure APP cleavage or Aβ) after the second readers of batches 0, 3 and 6 had started, so those three batches were checked without it; the line moves papers between `partial` and `not relevant` only, neither of which is drawn on the map.
+
+## Two rows on the page
+
+On 23 December 2026 the lab head asked for APP to be shown as two rows. The rule is `SPLIT` in `../gate/rules.py`: a paper that names any mutation inside the Aβ sequence (Flemish, Dutch, Arctic, Italian, Iowa, or a change at APP codon 672 to 713 or in Aβ numbering) is in the row APP-Aβ; every other APP paper is in the row APP. The search, reading, layer file and data table are shared; the split is made when the page is assembled, with each row's headings in `cfg.json` under `split`.

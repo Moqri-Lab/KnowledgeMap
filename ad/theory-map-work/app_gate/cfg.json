@@ -102,5 +102,102 @@
    ]
   ],
   "end": "The papers below ask what a disease mutation in APP does to Aβ compared with normal APP."
+ },
+ "split": {
+  "APP": {
+   "gene": {
+    "title": "How do APP mutations outside Aβ lead to more amyloid? (papers to 2010)",
+    "routes": "Routes from APP mutations outside Aβ to amyloid",
+    "source": "APP mutation outside Aβ",
+    "subject": "an APP mutation outside Aβ",
+    "note": "APP papers are split by a written rule: a paper that names any mutation lying inside the Aβ sequence (Flemish, Dutch, Arctic, Italian, Iowa, or any change at APP codon 672 to 713) is in the row APP-Aβ; all other APP papers are in the row APP. The two rows share one search, one reading and one data table."
+   },
+   "phases": [
+    [
+     1991,
+     1,
+     "Do the mutations change APP processing?",
+     "The first family mutations are put into cells. Early tests see no change; then the Swedish mutation is shown to raise Aβ output several-fold over normal APP."
+    ],
+    [
+     1994,
+     1,
+     "Two kinds of effect",
+     "Swedish APP gives more Aβ of every length. Mutations at codon 717 leave the amount alone and raise the share of the longer form, Aβ42."
+    ],
+    [
+     1996,
+     1,
+     "Checked in neurons and mice",
+     "The same comparisons are repeated in neurons, knock-in mice and transgenic mice, and for newly found mutations next to codon 717."
+    ],
+    [
+     1998,
+     1,
+     "Not in every cell",
+     "V715M gives a mixed result on production, and Swedish APP does not raise Aβ in every cell type."
+    ],
+    [
+     2001,
+     1,
+     "More mutations next to the γ-cut",
+     "Mutations near the γ-secretase site again raise the share of Aβ42, in neurons and in a knock-in mouse."
+    ],
+    [
+     2006,
+     1,
+     "New mutations, same effect",
+     "Newly found mutations near the γ-secretase site (K724N, I716F) raise the share of Aβ42."
+    ]
+   ]
+  },
+  "APPAB": {
+   "gene": {
+    "name": "APPAB",
+    "title": "How do APP mutations inside Aβ lead to more amyloid? (papers to 2010)",
+    "routes": "Routes from APP mutations inside Aβ to amyloid",
+    "source": "APP mutation inside Aβ",
+    "subject": "an APP mutation inside Aβ",
+    "note": "APP papers are split by a written rule: a paper that names any mutation lying inside the Aβ sequence (Flemish, Dutch, Arctic, Italian, Iowa, or any change at APP codon 672 to 713) is in the row APP-Aβ; all other APP papers are in the row APP. The two rows share one search, one reading and one data table."
+   },
+   "phases": [
+    [
+     1991,
+     1,
+     "Does the mutant peptide aggregate faster?",
+     "Peptide made with the Dutch mutation forms fibrils faster than normal Aβ."
+    ],
+    [
+     1994,
+     1,
+     "Flemish and Dutch APP in cells",
+     "The Flemish and Dutch mutations are put into cells to see whether they change how much Aβ is made."
+    ],
+    [
+     1996,
+     1,
+     "Checked again",
+     "The same comparisons are repeated in other systems."
+    ],
+    [
+     1998,
+     1,
+     "Mutations that do not fit",
+     "Flemish and Dutch APP give mixed results on production. Dutch-type Aβ peptide is shown again to aggregate faster than normal Aβ."
+    ],
+    [
+     2001,
+     1,
+     "Aggregation and removal",
+     "The Arctic mutation is found and its peptide forms protofibrils faster than normal Aβ, while Flemish peptide aggregates more slowly. Peptides with the Dutch and related mutations are also shown to leave the brain more slowly and to resist an Aβ-degrading enzyme."
+    ],
+    [
+     2006,
+     1,
+     "Arctic, Iowa and A673V",
+     "The Arctic and Iowa peptides aggregate faster than normal Aβ, though a short Arctic fragment does not. Arctic, Flemish and A673V APP also raise Aβ output."
+    ]
+   ]
+  }
  }
 }
