@@ -48,7 +48,7 @@ GENES = {
  "PICALM": "(PICALM[ti] OR \"phosphatidylinositol binding clathrin assembly\"[ti] OR \"phosphatidylinositol-binding clathrin assembly\"[ti])"
 }
 LABEL = {
- "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2010",
+ "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2020",
  "PSEN2": "1-2a. PSEN2 or presenilin 2 in title and an amyloid term",
  "APP": "1-2a. Published up to 2020 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
  "CLU": "1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term",
@@ -68,8 +68,8 @@ EXCEPTIONS = {
   "second_why": "Studies of Aβ peptide carrying a mutation that lies inside Aβ name Aβ in the title, not APP.",
  },
  "PSEN1": {
-  "years": ("1996", "2010"),
-  "years_why": "The lab head asked for 1996 to 2010; the same search returns 1,664 more papers after 2010.",
+  "years": ("1996", "2020"),
+  "years_why": "The lab head asked for 1996 to 2010, then on 23 December 2026 to 2020.",
  },
  "APOE4": {"legacy": "Screened before this file existed, with apoe4_gate/gate.py: the same rules 1 to 10, but studies of people only were removed by a rule on PubMed tags (rule 3) and conference abstracts by rule 11, not by readers; route papers were then read in full text. Its layer cannot be rebuilt from this file."},
  "SORL1": {"legacy": "Screened before this file existed, with sorl1_gate/gate.py (a copy of the APOE4 gate). Its layer cannot be rebuilt from this file."},
@@ -198,7 +198,7 @@ def journal(gene):
 AA = r"\b[A-Z]\d{2,4}[A-Z]\b"                      # an amino-acid change: letter, position, letter (R47H)
 AA3 = r"p\.[A-Z][a-z]{2}\d{2,4}[A-Z][a-z]{2}"      # the same in three-letter form (p.Gly1527Ala)
 RS = r"\brs\d{4,}\b"                               # a variant by its rs number
-DELETION = r"Δ ?[A-Z]\d{1,4}(?:/Δ[A-Z]\d{1,4})?|Δ ?exon ?\d+|ins[A-Z]\d{2,4}"   # a deletion or insertion (ΔE9, Δexon 10, insR352)
+DELETION = r"Δ ?[A-Z]\d{1,4}(?:/Δ[A-Z]\d{1,4})?|Δ ?exon ?\d+|ins[A-Z]\d{2,4}|\b[A-Z]\d{2,4}del\b"   # a deletion or insertion (ΔE9, Δexon 10, insR352, F175del)
 COMMON_NAMES = [("Swedish", r"Swedish|K670N|M671L"), ("London", r"London|V717I"), ("Dutch", r"Dutch|E693Q|E22Q"),
                 ("Italian", r"Italian|E693K|E22K"), ("Flemish", r"Flemish|A692G|A21G"),
                 ("Arctic", r"Arctic|E693G|E22G"), ("Iowa", r"Iowa|D694N|D23N"), ("Osaka", r"Osaka|E693Δ|E22Δ|ΔE693|ΔE22|E693del"),
