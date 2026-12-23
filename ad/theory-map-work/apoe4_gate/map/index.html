@@ -272,7 +272,7 @@ seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode
 
 function compare(cur){
   // Columns run along the path of Aβ: genes that act on production first, then removal. A gene not named here goes last.
-  const CO=["PSEN1","PSEN2","SORL1","APP","APOE4","CLU","ABCA7","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
+  const CO=["PSEN1","PSEN2","SORL1","ABCA7","APP","APOE4","CLU","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
   const names=Object.keys(GENES).sort((a,b)=>rk(a)-rk(b)), R=[];
   D.groups.forEach(g=>{if(!g[2])g[1].forEach(r=>R.push([r,g[0],false]))});  // the outcome group (deposits) is not a route and is left out
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
