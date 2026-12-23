@@ -199,9 +199,9 @@ AA = r"\b[A-Z]\d{2,4}[A-Z]\b"                      # an amino-acid change: lette
 AA3 = r"p\.[A-Z][a-z]{2}\d{2,4}[A-Z][a-z]{2}"      # the same in three-letter form (p.Gly1527Ala)
 RS = r"\brs\d{4,}\b"                               # a variant by its rs number
 DELETION = r"Δ ?[A-Z]\d{1,4}(?:/Δ[A-Z]\d{1,4})?|Δ ?exon ?\d+|ins[A-Z]\d{2,4}"   # a deletion or insertion (ΔE9, Δexon 10, insR352)
-COMMON_NAMES = [("Swedish (K670N/M671L)", r"Swedish|K670N|M671L"), ("London (V717I)", r"London|V717I"), ("Dutch (E693Q)", r"Dutch|E693Q|E22Q"),
-                ("Italian (E693K)", r"Italian|E693K|E22K"), ("Flemish (A692G)", r"Flemish|A692G|A21G"),
-                ("Arctic (E693G)", r"Arctic|E693G|E22G"), ("Iowa (D694N)", r"Iowa|D694N|D23N"),
+COMMON_NAMES = [("Swedish", r"Swedish|K670N|M671L"), ("London", r"London|V717I"), ("Dutch", r"Dutch|E693Q|E22Q"),
+                ("Italian", r"Italian|E693K|E22K"), ("Flemish", r"Flemish|A692G|A21G"),
+                ("Arctic", r"Arctic|E693G|E22G"), ("Iowa", r"Iowa|D694N|D23N"),
                 ("ΔE9", r"ΔE9|Δ ?exon ?9\b|deltaE9")]   # mutations known by more than one name
 MANIPULATION = [("Knockout", r"knockout|deficien|deletion|\bnull\b|-/-|\bloss\b|without functional"), ("One copy lost", r"heterozyg|\+/-|one cop"),
                 ("Knockdown", r"knockdown|siRNA|silenc|depletion|underexpress|lowers canonical"),
