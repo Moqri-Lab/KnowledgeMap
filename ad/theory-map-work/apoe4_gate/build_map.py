@@ -9,6 +9,25 @@ import json, os
 H = os.path.dirname(os.path.abspath(__file__)); M = os.path.join(H, "map"); L = os.path.join(M, "layers")
 order = json.load(open(os.path.join(L, "order.json")))
 GENES = {g: json.load(open(os.path.join(L, g + ".json"), encoding="utf-8")) for g in order}
+
+def four_routes(d):
+    """The layers keep six steps. The page shows four routes: the two exits (to blood, via brain fluid) are one route,
+    'Less Aβ clearance', and the labels are parallel. A paper's exit is still in the data table and in its step field."""
+    assert d["tkeys"][:6] == ["Aggregation in solution", "Export to blood", "Deposit formation", "Production", "Breakdown by cells", "Clearance from brain"], d["tkeys"]
+    for p in d["P"]:
+        if p[10] == 5: p[10] = 1
+        elif p[10] == 6: p[10] = 5
+    th = d["theories"]
+    th[0][0], th[4][0] = "More Aβ aggregation", "Less Aβ breakdown"
+    th[1] = ["Less Aβ clearance", "Aβ leaves the brain more slowly: across the blood-brain barrier to blood, or out with the brain's fluid, along vessels and into the spinal fluid. Papers here measure transport across the barrier or how fast Aβ leaves the brain"]
+    del th[5]
+    c = d["claims"]; blood, fluid = c.get("Export to blood", ""), c.get("Clearance from brain", "")
+    c["Clearance"] = (blood + " Or: " + fluid) if blood and fluid else blood or fluid
+    d["tkeys"][1] = "Clearance"; del d["tkeys"][5]; del d["slots"][5]
+    d["groups"] = [[n, [i for i in ix if i != 5]] + r for n, ix, *r in d["groups"]]
+    return d
+
+GENES = {g: four_routes(d) for g, d in GENES.items()}
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag
