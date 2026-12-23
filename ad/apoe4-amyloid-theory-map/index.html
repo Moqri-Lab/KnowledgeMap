@@ -75,7 +75,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 
 <section class="card" id="cmpCard" style="margin:14px 0 16px">
  <h2>All genes, side by side</h2>
- <p class="sub">Each cell is a route's score for that gene: papers that support the route minus papers that contradict it, with the two counts underneath. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to open its map.</p>
+ <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it, with the two counts underneath. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to open its map.</p>
  <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
 </section>
 
@@ -279,12 +279,15 @@ function compare(cur){
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
   const V=Object.fromEntries(names.map(n=>[n,sc(n)])), net=(n,r)=>V[n][r][0]-V[n][r][1];
   const mx=Math.max(1,...names.flatMap(n=>R.map(x=>net(n,x[0])))), top=Object.fromEntries(names.map(n=>[n,Math.max(...R.filter(x=>!x[2]).map(x=>net(n,x[0])))]));
-  let h=`<thead><tr><th>Route</th>${names.map(n=>`<th style="text-align:center"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 4px">${n}</button></th>`).join("")}</tr></thead><tbody>`, last="";
-  R.forEach(([r,gn,out])=>{
-    if(gn!=last){h+=`<tr><td colspan="${names.length+1}" style="font-size:12px;color:var(--ink2);font-weight:600;padding-top:12px;border-bottom:0">${esc(gn)}</td></tr>`;last=gn}
-    h+=`<tr><td style="white-space:nowrap"><i class="dot" style="background:${col(r)};margin-right:7px"></i>${esc(TH[r])}</td>`+names.map(n=>{const [a,b]=V[n][r], s=a-b, w=s>0?Math.round(10+s/mx*62):0, hi=!out&&s==top[n]&&s>0;
-      return `<td style="text-align:center;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${b} contradict"><b style="font-size:15px">${a+b?(s>0?"+":"")+s:"·"}</b>${a+b?`<div style="font-size:11px;color:var(--ink2)">✓ ${a}  ✕ ${b}</div>`:""}</td>`}).join("")+"</tr>"});
-  h+=`<tr><td style="color:var(--ink2)">Papers on the map</td>${names.map(n=>`<td style="text-align:center;color:var(--ink2)">${GENES[n].P.filter(p=>ON.has(p[10])).length}</td>`).join("")}</tr></tbody>`;
+  const GS=D.groups.filter(g=>!g[2]), b=k=>k?"border-left:1px solid var(--grid);":"";
+  let h=`<thead><tr><th style="border-bottom:0"></th>${GS.map((g,k)=>`<th colspan="${g[1].length}" style="text-align:center;font-size:12px;border-bottom:0;${b(k)}">${esc(g[0])}</th>`).join("")}<th style="border-bottom:0"></th></tr><tr><th>Gene</th>`
+    +R.map(([r])=>`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;${b(r!=R[0][0]&&GS.some(g=>g[1][0]==r))}"><i class="dot" style="background:${col(r)};display:block;margin:0 auto 4px"></i>${esc(TH[r])}</th>`).join("")+`<th style="text-align:center;white-space:normal">Papers on the map</th></tr></thead><tbody>`;
+  names.forEach(n=>{
+    h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0">${n}</button></td>`
+      +R.map(([r])=>{const [a,c]=V[n][r], s=a-c, w=s>0?Math.round(10+s/mx*62):0, hi=s==top[n]&&s>0;
+        return `<td style="text-align:center;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b>${a+c?`<div style="font-size:11px;color:var(--ink2)">✓ ${a}  ✕ ${c}</div>`:""}</td>`}).join("")
+      +`<td style="text-align:center;vertical-align:middle;color:var(--ink2)">${GENES[n].P.filter(p=>ON.has(p[10])).length}</td></tr>`});
+  h+="</tbody>";
   $("cmpTable").innerHTML=h; $("cmpCard").style.display=names.length>1?"":"none";
   $("cmpTable").onclick=e=>{const b=e.target.closest("button.cg");if(b)setGene(b.dataset.v)};
 }
