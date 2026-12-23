@@ -67,7 +67,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <body>
 <main>
 <h1>Genetic risks of Alzheimer's and their mechanisms</h1>
-<p class="sub" style="margin-bottom:14px">Six genes: APP, PSEN1 and PSEN2, where a mutation causes the disease, and SORL1, APOE4 and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
+<p class="sub" style="margin-bottom:14px">Six genes: PSEN1, PSEN2 and APP, where a mutation causes the disease, and SORL1, APOE4 and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
  <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below, or a cell to open that route's papers.</p>
@@ -272,7 +272,7 @@ seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode
 
 function compare(cur){
   // Columns run along the path of Aβ: genes that act on production first, then removal. A gene not named here goes last.
-  const CO=["APP","PSEN1","PSEN2","SORL1","APOE4","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
+  const CO=["PSEN1","PSEN2","SORL1","APP","APOE4","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
   const names=Object.keys(GENES).sort((a,b)=>rk(a)-rk(b)), R=[];
   D.groups.forEach(g=>{if(!g[2])g[1].forEach(r=>R.push([r,g[0],false]))});  // the outcome group (deposits) is not a route and is left out
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
@@ -303,7 +303,7 @@ function setGene(g){
   const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv"}[g];
   $("dataLinks").innerHTML=`Every screened paper, shown or not, with each reader's call: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
 }
-setGene(GENES.APP?"APP":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
+setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
 let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
 addEventListener("claude:export",e=>e.detail.setRows("#timeline",filtered().map(p=>({Year:p[2],Paper:`${p[1]}, ${p[3]}`,Title:p[4],Link:pm(p[0]),System:D.sys[p[6]],Route:TH[p[10]],"Step measured":p[16],"ApoE studied":D.av[p[15]],Finding:p[11],"Verdict on the claim":D.vds[p[17]],"ApoE effect where variants are not compared":p[18],"Result on this step":p[19]}))));
 </script>

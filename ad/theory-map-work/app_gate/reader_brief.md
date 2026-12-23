@@ -10,6 +10,8 @@ For each paper give:
    - `people only`: a study of patients, families, genetics, imaging, biomarkers or autopsy tissue with no experiment (a report of a new APP variant with no functional test belongs here; a report that also tests the variant in cells is `direct` or `partial`).
    - `review`: a review with no data of its own.
    - `not relevant`: nothing on APP mutations and Aβ (for example "APP" meaning something else, or a mutation word used only for another gene).
+   **Peptide studies (added for batch 7).** A study of synthetic Aβ peptide carrying a disease mutation that lies inside Aβ (Dutch E22Q = E693Q, Flemish A21G = A692G, and others the abstract names) counts as a study of that APP mutation. It is `direct` when its central aim is how the mutant peptide differs from normal Aβ. Its route is the step tested: aggregation or fibril formation in solution is `Aggregation in solution`; breakdown by an enzyme or by cells is `Breakdown by cells`; passage across the blood-brain barrier is `Export to blood`. Toxicity to cells, binding to other proteins, or structure alone, with no such step, is `No step tested`. The verdict needs the paper's own mutant-against-normal peptide comparison on that step. Other amyloid diseases (transthyretin, cystatin C, haemoglobin and so on) are `not relevant`.
+
 2. **system**: Test tube, Cells, Animal, Human tissue, Living people, or Not stated (the system of the main Aβ result).
 3. **route**: the ONE step in the life of Aβ that the paper's main Aβ result is about, exactly one of:
    - `Production`: how much Aβ is cut from its precursor APP, or what share of it is Aβ42 (γ-secretase activity, Aβ42/Aβ40 ratio, APP processing).
