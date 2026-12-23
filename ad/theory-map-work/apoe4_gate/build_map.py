@@ -12,7 +12,7 @@ GENES = {g: json.load(open(os.path.join(L, g + ".json"), encoding="utf-8")) for 
 
 def four_routes(d):
     """The layers keep six steps. The page shows four routes: the two exits (to blood, via brain fluid) are one route,
-    'Less Aβ clearance', and the labels are parallel. A paper's exit is still in the data table and in its step field."""
+    'Less Aβ clearance', the labels are parallel, and there are no group headings. A paper's exit is still in the data table and in its step field."""
     assert d["tkeys"][:6] == ["Aggregation in solution", "Export to blood", "Deposit formation", "Production", "Breakdown by cells", "Clearance from brain"], d["tkeys"]
     for p in d["P"]:
         if p[10] == 5: p[10] = 1
@@ -24,7 +24,7 @@ def four_routes(d):
     c = d["claims"]; blood, fluid = c.get("Export to blood", ""), c.get("Clearance from brain", "")
     c["Clearance"] = (blood + " Or: " + fluid) if blood and fluid else blood or fluid
     d["tkeys"][1] = "Clearance"; del d["tkeys"][5]; del d["slots"][5]
-    d["groups"] = [[n, [i for i in ix if i != 5]] + r for n, ix, *r in d["groups"]]
+    d["groups"] = [["", [3]], ["", [0]], ["", [4]], ["", [1]]] + [g for g in d["groups"] if len(g) > 2]  # four plain routes, no group headings; the outcome group (deposits) is kept, unshown
     return d
 
 GENES = {g: four_routes(d) for g, d in GENES.items()}

@@ -67,7 +67,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <body>
 <main>
 <h1>Genetic risks of Alzheimer's and their mechanisms</h1>
-<p class="sub" style="margin-bottom:14px">Nine genes: PSEN1, PSEN2 and APP, where a mutation causes the disease, and SORL1, ABCA7, APOE4, CLU, PICALM and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
+<p class="sub" style="margin-bottom:14px">Eight genes: PSEN1, PSEN2 and APP, where a mutation causes the disease, and SORL1, ABCA7, APOE4, CLU and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
  <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below, or a cell to open that route's papers.</p>
@@ -272,14 +272,14 @@ seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode
 
 function compare(cur){
   // Columns run along the path of Aβ: genes that act on production first, then removal. A gene not named here goes last.
-  const CO=["PSEN1","PSEN2","SORL1","ABCA7","APP","APOE4","CLU","PICALM","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
+  const CO=["PSEN1","PSEN2","SORL1","ABCA7","APP","APOE4","CLU","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
   const names=Object.keys(GENES).sort((a,b)=>rk(a)-rk(b)), R=[];
   D.groups.forEach(g=>{if(!g[2])g[1].forEach(r=>R.push([r,g[0],false]))});  // the outcome group (deposits) is not a route and is left out
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
   const V=Object.fromEntries(names.map(n=>[n,sc(n)])), net=(n,r)=>V[n][r][0]-V[n][r][1];
   const mx=Math.max(1,...names.flatMap(n=>R.map(x=>net(n,x[0])))), top=Object.fromEntries(names.map(n=>[n,Math.max(...R.filter(x=>!x[2]).map(x=>net(n,x[0])))]));
   const GS=D.groups.filter(g=>!g[2]), b=k=>k?"border-left:1px solid var(--grid);":"";
-  let h=`<thead><tr><th style="border-bottom:0"></th>${GS.map((g,k)=>`<th colspan="${g[1].length}" style="text-align:center;font-size:12px;border-bottom:0;${b(k)}">${esc(g[0])}</th>`).join("")}</tr><tr><th>Gene</th>`
+  let h=`<thead>${GS.some(g=>g[0])?`<tr><th style="border-bottom:0"></th>${GS.map((g,k)=>`<th colspan="${g[1].length}" style="text-align:center;font-size:12px;border-bottom:0;${b(k)}">${esc(g[0])}</th>`).join("")}</tr>`:""}<tr><th>Gene</th>`
     +R.map(([r])=>`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;${b(r!=R[0][0]&&GS.some(g=>g[1][0]==r))}"><i class="dot" style="background:${col(r)};display:block;margin:0 auto 4px"></i>${esc(TH[r])}</th>`).join("")+`</tr></thead><tbody>`;
   names.forEach(n=>{
     h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0">${n}</button></td>`

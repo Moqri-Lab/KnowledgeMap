@@ -31,5 +31,3 @@ Two papers that turned out not to compare apoE4 with another variant on the step
 `clu_candidates_screened.csv` is the same kind of list for clusterin (less or no clusterin against normal clusterin), all years: read from abstracts by two readers on 23 December 2026.
 
 `abca7_candidates_screened.csv` is the same kind of list for ABCA7 (reduced, absent or faulty ABCA7 against normal), all years: read from abstracts by two readers on 23 December 2026.
-
-`picalm_candidates_screened.csv` is the same kind of list for PICALM (reduced or absent PICALM against normal), all years: read from abstracts by two readers on 23 December 2026.
