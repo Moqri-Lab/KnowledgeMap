@@ -8,7 +8,7 @@ Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-the
 
 `trem2_candidates_screened.csv` is the same kind of list for TREM2: 110 papers, with an extra column marking papers whose main result is how microglia respond to plaques.
 
-`psen2_candidates_screened.csv` is the same kind of list for PSEN2 (mutant against normal PSEN2): 65 papers, read from abstracts only by two readers on 22 December 2026, with the mutation each paper studied. The journal-rating rule could not be reproduced for this list and was not applied; studies of people only were identified by the readers.
+`psen2_candidates_screened.csv` is the same kind of list for PSEN2 (mutant against normal PSEN2): 64 papers, read from abstracts only by two readers on 22 December 2026, with the mutation each paper studied. Studies of people only were identified by the readers. The journal rule of the APOE4 list was applied to the PSEN2 and PSEN1 lists on 23 December 2026, after the reading: it removed one PSEN2 paper (Tanaka 2018, Exp Anim) and no PSEN1 paper.
 
 `psen1_candidates_screened.csv` is the same kind of list for PSEN1, for papers published from 1996 to 1999 only: 52 papers, read from abstracts by two readers on 22 December 2026. It is a four-year sample of a much larger literature.
 
