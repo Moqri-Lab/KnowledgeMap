@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-23",
+ "excluded": [
+  {
+   "pmid": "7761987",
+   "first": "Younkin",
+   "year": "1994",
+   "journal": "Tohoku J Exp Med",
+   "title": "The amyloid beta protein precursor mutations linked to familial Alzheimer's disease alter processing in a way that fosters amyloid deposition.",
+   "rate": 1.54,
+   "h": 97
+  }
+ ]
+}

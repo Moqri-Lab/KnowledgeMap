@@ -1,0 +1,94 @@
+{
+ "name": "APP",
+ "file": "app_candidates_screened.csv",
+ "search_words": "APP or amyloid precursor protein",
+ "search_extra": ", published up to 2000, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial)",
+ "search_date": "2026-12-23",
+ "now": 2000,
+ "gene": {
+  "name": "APP",
+  "title": "How do APP mutations lead to more amyloid? (papers to 2000)",
+  "routes": "Routes from APP mutations to amyloid",
+  "source": "APP mutation",
+  "subject": "an APP mutation",
+  "claim": "a disease mutation in APP does this compared with normal APP",
+  "compare": "mutant APP with normal APP",
+  "result": "What the paper found for APP, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "An APP mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal APP.",
+  "Aggregation in solution": "Aβ carrying the mutation aggregates more or faster than normal Aβ.",
+  "Deposit formation": "Deposits start earlier or build up more with mutant APP than with normal APP.",
+  "Breakdown by cells": "Cells take up or break down less Aβ with mutant APP than with normal APP.",
+  "Export to blood": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant APP.",
+  "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant APP."
+ },
+ "claim_text": "For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. Mutations that lie inside the Aβ sequence, such as the Dutch mutation, can also be judged on aggregation. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.",
+ "limits": "Only papers published up to 2000 were searched, and only those that name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers that do not name APP in the title are missing, as are papers left out by the country rule.",
+ "phases": [
+  [
+   1991,
+   1,
+   "Do the mutations change APP processing?",
+   "The first family mutations are put into cells. Early tests see no change; then the Swedish mutation is shown to raise Aβ output several-fold over normal APP."
+  ],
+  [
+   1994,
+   1,
+   "Two kinds of effect",
+   "Swedish APP gives more Aβ of every length. Mutations at codon 717 leave the amount alone and raise the share of the longer form, Aβ42."
+  ],
+  [
+   1996,
+   1,
+   "Checked in neurons and mice",
+   "The same comparisons are repeated in neurons, knock-in mice and transgenic mice, and for newly found mutations next to codon 717."
+  ],
+  [
+   1998,
+   1,
+   "Mutations that do not fit",
+   "Mutations inside the Aβ sequence (Flemish, Dutch) and V715M give mixed results, and Swedish APP does not raise Aβ in every cell type."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how APP came into the picture",
+  "items": [
+   [
+    "1984–1987",
+    "The protein in the amyloid of Alzheimer brain vessels is purified and sequenced. Three years later its gene is found on chromosome 21: Aβ is a small piece cut from a much larger precursor protein, APP.",
+    [
+     [
+      "Glenner 1984",
+      "6375662"
+     ],
+     [
+      "Kang 1987",
+      "2881207"
+     ]
+    ]
+   ],
+   [
+    "1990–1992",
+    "Mutations in APP are found in families: first in a Dutch family with brain haemorrhages, then in families with early-onset Alzheimer's (the London mutation at codon 717, the Swedish double mutation just before the start of Aβ).",
+    [
+     [
+      "Levy 1990",
+      "2111584"
+     ],
+     [
+      "Goate 1991",
+      "1671712"
+     ],
+     [
+      "Mullan 1992",
+      "1302033"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below ask what a disease mutation in APP does to Aβ compared with normal APP."
+ }
+}

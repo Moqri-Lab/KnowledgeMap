@@ -1,0 +1,876 @@
+{
+"gene": {
+"name": "APP",
+"title": "How do APP mutations lead to more amyloid? (papers to 2000)",
+"routes": "Routes from APP mutations to amyloid",
+"source": "APP mutation",
+"subject": "an APP mutation",
+"claim": "a disease mutation in APP does this compared with normal APP",
+"compare": "mutant APP with normal APP",
+"result": "What the paper found for APP, in one line",
+"nodiff": "found no difference",
+"notcmp": "made no such comparison"
+},
+"P": [
+[
+"1465129",
+"Citron",
+1992,
+"Nature",
+"Mutation of the beta-amyloid precursor protein in familial Alzheimer's disease increases beta-protein production.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Cultured cells expressing APP with the Swedish double mutation produced about 6-8-fold more Aβ than cells expressing normal APP.",
+94,
+"",
+12,
+0,
+"Production",
+0,
+"",
+"Swedish APP made cells produce about 6-8-fold more Aβ than normal APP; Met-to-Leu change mainly responsible."
+],
+[
+"8424174",
+"Cai",
+1993,
+"Science",
+"Release of excess amyloid beta protein from a mutant amyloid beta protein precursor.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Neuroblastoma cells expressing Swedish mutant APP release six times more Aβ than cells expressing wild-type APP.",
+79,
+"",
+1,
+0,
+"Production",
+0,
+"",
+"Swedish APP cells released six times more Aβ and held five times more Aβ-bearing C-terminal fragment than wild-type."
+],
+[
+"8239266",
+"Golde",
+1993,
+"Ann N Y Acad Sci",
+"Production of amyloid beta protein from normal amyloid beta-protein precursor (beta APP) and the mutated beta APPS linked to familial Alzheimer's disease.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Cultured cells normally release Aβ, and neuroblastoma cells expressing Swedish mutant APP release six-fold more of it than cells expressing wild-type APP.",
+1,
+"",
+9,
+0,
+"Production",
+0,
+"",
+"Swedish APP cells released six-fold more Aβ and had five-fold more Aβ-bearing C-terminal fragment than wild-type."
+],
+[
+"8012386",
+"Felsenstein",
+1994,
+"Nat Genet",
+"Altered cleavage and secretion of a recombinant beta-APP bearing the Swedish familial Alzheimer's disease mutation.",
+1,
+1,
+0,
+0,
+1,
+3,
+"In a recombinant reporter system, Swedish APP is cleaved near the Aβ N-terminus in the secretory pathway rather than within Aβ.",
+13,
+"",
+3,
+0,
+"Production",
+0,
+"",
+"Swedish mutation shifted cleavage from within Aβ to near its N-terminus; total secreted product matched wild-type."
+],
+[
+"8191290",
+"Suzuki",
+1994,
+"Science",
+"An increased percentage of long amyloid beta protein secreted by familial amyloid beta protein precursor (beta APP717) mutants.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Neuroblastoma cells expressing familial APP717 mutants secrete a higher proportion of long Aβ than cells expressing wild-type APP.",
+60,
+"",
+5,
+0,
+"Production",
+0,
+"",
+"APP717 mutants raised the percentage of longer Aβ (Aβ1-42) 1.5- to 1.9-fold over wild-type APP."
+],
+[
+"8021287",
+"Haass",
+1994,
+"J Biol Chem",
+"Mutations associated with a locus for familial Alzheimer's disease result in alternative processing of amyloid beta-protein precursor.",
+1,
+1,
+0,
+0,
+1,
+3,
+"The disease-linked A692G mutation and similar glycine or proline substitutions nearby increase Aβ secretion relative to p3 and produce truncated Aβ peptides.",
+26,
+"",
+7,
+0,
+"Production",
+0,
+"",
+"A692G APP gave relatively more secreted Aβ and less p3 peptide; conservative substitutions did not."
+],
+[
+"7957938",
+"Johnston",
+1994,
+"FEBS Lett",
+"Increased beta-amyloid release and levels of amyloid precursor protein (APP) in fibroblast cell lines from family members with the Swedish Alzheimer's disease APP670/671 mutation.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Fibroblasts carrying the Swedish APP670/671 mutation release about three times more Aβ than controls, with unchanged APP mRNA.",
+8,
+"",
+11,
+0,
+"Production",
+0,
+"",
+"Fibroblasts from Swedish mutation carriers released about three-fold more Aβ than control fibroblasts."
+],
+[
+"7983032",
+"Lo",
+1994,
+"J Biol Chem",
+"Metabolism of the \"Swedish\" amyloid precursor protein variant in Madin-Darby canine kidney cells.",
+1,
+1,
+0,
+0,
+1,
+3,
+"In polarised kidney cells, Swedish APP undergoes intracellular beta-secretase cleavage, with products secreted apically and Aβ released basolaterally.",
+9,
+"",
+12,
+0,
+"Production",
+0,
+"",
+"Swedish APP cells had elevated Aβ-containing C-terminal fragment and beta-secretase-cleaved soluble APP, unlike wild-type cells."
+],
+[
+"7588622",
+"De Strooper",
+1995,
+"EMBO J",
+"Production of intracellular amyloid-containing fragments in hippocampal neurons expressing human amyloid precursor protein and protection against amyloidogenesis by subtle amino acid substitutions in the rodent sequence.",
+1,
+1,
+0,
+0,
+1,
+3,
+"In rat hippocampal neurons, clinical APP mutants increase and mouse APP decreases amyloid-containing fragments, and humanising rodent APP restores Aβ production.",
+17,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"Two Alzheimer-linked APP mutants dramatically raised amyloid-containing fragments in neurons compared with wild-type human APP."
+],
+[
+"7592902",
+"Martin",
+1995,
+"J Biol Chem",
+"Intracellular accumulation of beta-amyloid in cells expressing the Swedish mutant amyloid precursor protein.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Swedish APP yields intracellular Aβ made in the Golgi and secreted Aβ made post-Golgi, through distinct processing pathways.",
+10,
+"",
+11,
+0,
+"Production",
+0,
+"",
+"Swedish APP cells contained cell-associated Aβ that was not detected in cells expressing wild-type APP."
+],
+[
+"8573139",
+"Iizuka",
+1996,
+"Biochem Biophys Res Commun",
+"Intracellular generation of amyloid beta-protein from amyloid beta-protein precursor fragment by direct cleavage with beta- and gamma-secretase.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Aβ is cut directly at both ends from a 103-residue APP fragment inside COS-7 cells, and the Swedish substitution enhances this.",
+1,
+"",
+1,
+0,
+"Production",
+0,
+"",
+"Swedish substitution in a C-terminal APP fragment promoted intracellular Aβ production and release over the normal fragment."
+],
+[
+"8621560",
+"Perez",
+1996,
+"J Biol Chem",
+"Enhanced release of amyloid beta-protein from codon 670/671 \"Swedish\" mutant beta-amyloid precursor protein occurs in both secretory and endocytic pathways.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Swedish APP is processed through the same pathways as wild-type APP, with more Aβ arising from enhanced beta-secretase cleavage.",
+13,
+"",
+4,
+0,
+"Production",
+0,
+"",
+"Swedish APP cells released more Aβ and beta-cleaved soluble APP than wild-type cells in secretory and endocytic pathways."
+],
+[
+"8621605",
+"Thinakaran",
+1996,
+"J Biol Chem",
+"Metabolism of the \"Swedish\" amyloid precursor protein variant in neuro2a (N2a) cells. Evidence that cleavage at the \"beta-secretase\" site occurs in the golgi apparatus.",
+1,
+1,
+0,
+0,
+1,
+3,
+"In N2a cells, beta-secretase cleavage of Swedish APP occurs within the Golgi apparatus and reduces alpha-secretase-generated soluble APP.",
+19,
+"",
+4,
+0,
+"Production",
+0,
+"",
+"Swedish APP cells secreted high levels of Aβ and beta-cleaved soluble APP relative to wild-type APP cells."
+],
+[
+"8798542",
+"Reaume",
+1996,
+"J Biol Chem",
+"Enhanced amyloidogenic processing of the beta-amyloid precursor protein in gene-targeted mice bearing the Swedish familial Alzheimer's disease mutations and a \"humanized\" Abeta sequence.",
+1,
+2,
+0,
+0,
+1,
+3,
+"Gene-targeted mice with Swedish mutations and humanized Aβ express APP at normal levels yet show enhanced amyloidogenic and depressed non-amyloidogenic processing.",
+2,
+"",
+9,
+0,
+"Production",
+0,
+"",
+"Swedish knock-in mice showed enhanced beta-secretase cleavage and Aβ nine-fold above normal human brain."
+],
+[
+"8886002",
+"Maruyama",
+1996,
+"Biochem Biophys Res Commun",
+"Familial Alzheimer's disease-linked mutations at Val717 of amyloid precursor protein are specific for the increased secretion of A beta 42(43).",
+1,
+1,
+0,
+0,
+1,
+3,
+"Only the familial-disease substitutions at Val717 specifically increased Aβ42(43) secretion, pointing to a role of this residue in γ-cleavage.",
+4,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"The three familial Val717 mutations raised Aβ42(43) level or ratio in COS cells; most non-familial substitutions did not."
+],
+[
+"9285791",
+"Lamb",
+1997,
+"Hum Mol Genet",
+"Altered metabolism of familial Alzheimer's disease-linked amyloid precursor protein variants in yeast artificial chromosome transgenic mice.",
+1,
+2,
+0,
+0,
+1,
+3,
+"In YAC transgenic mice, Swedish APP raised brain Aβ and lowered α-secretase products, and V717I raised longer Aβ species, relative to wild-type APP.",
+2,
+"",
+9,
+0,
+"Production",
+0,
+"",
+"Swedish APP mice had higher brain Aβ, and V717I mice more Aβ42/43, than wild-type APP mice."
+],
+[
+"9312066",
+"McPhie",
+1997,
+"J Biol Chem",
+"Neuronal expression of beta-amyloid precursor protein Alzheimer mutations causes intracellular accumulation of a C-terminal fragment containing both the amyloid beta and cytoplasmic domains.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Neuronal expression of familial APP mutations caused intracellular accumulation of an Aβ-containing C-terminal fragment and increased Aβ secretion.",
+6,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"Five familial APP mutations increased Aβ secretion from neurons relative to wild-type APP."
+],
+[
+"9328472",
+"Eckman",
+1997,
+"Hum Mol Genet",
+"A new pathogenic mutation in the APP gene (I716V) increases the relative proportion of A beta 42(43).",
+1,
+1,
+0,
+0,
+1,
+3,
+"A new familial APP mutation, I716V, increases Aβ42(43) production in transfected cells.",
+7,
+"",
+11,
+0,
+"Production",
+0,
+"",
+"I716V APP cells produced more Aβ42(43) than wild-type APP cells, additive with V717I."
+],
+[
+"9398269",
+"Lichtenthaler",
+1997,
+"Biochemistry",
+"Mutations in the transmembrane domain of APP altering gamma-secretase specificity.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Point mutations at Thr43 of the APP transmembrane domain shift γ-secretase specificity towards Aβ42, more strongly when combined with the familial Val46Phe mutation.",
+3,
+"",
+12,
+0,
+"Production",
+0,
+"",
+"Familial V717F (Aβ Val46Phe) raised the Aβ42/40 ratio 3.3- to 3.6-fold over wild-type."
+],
+[
+"9786896",
+"Macq",
+1998,
+"J Biol Chem",
+"The long term adenoviral expression of the human amyloid precursor protein shows different secretase activities in rat cortical neurons and astrocytes.",
+1,
+1,
+0,
+0,
+1,
+3,
+"Swedish APP is cleaved by beta-secretase early in the secretory pathway in rat neurons and astrocytes, suggesting a different beta-secretase activity from normal APP.",
+0,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"Rat astrocytes made no detectable Aβ from normal human APP but high amounts from Swedish APP."
+],
+[
+"10359654",
+"Watson",
+1999,
+"Biochem J",
+"Effects of the amyloid precursor protein Glu693-->Gln 'Dutch' mutation on the production and stability of amyloid beta-protein.",
+1,
+1,
+0,
+0,
+1,
+3,
+"The Dutch mutation increased secretion of full-length and truncated Aβ peptides from HEK293 cells without changing the Aβ to p3 ratio or peptide stability.",
+0,
+"",
+6,
+0,
+"Production",
+0,
+"",
+"Dutch APP cells secreted more Aβ starting at Asp1 than wild-type APP cells; Aβ stability unchanged."
+],
+[
+"10665499",
+"Kwok",
+2000,
+"Ann Neurol",
+"Novel Leu723Pro amyloid precursor protein mutation increases amyloid beta42(43) peptide levels and induces apoptosis.",
+1,
+1,
+0,
+0,
+1,
+3,
+"A novel L723P APP mutation from an early-onset family increases Aβ42(43) production in CHO cells and can cause apoptosis.",
+0,
+"",
+2,
+0,
+"Production",
+0,
+"",
+"L723P APP raised Aβ42(43) production 1.4- to 1.9-fold over wild-type APP in CHO cells."
+],
+[
+"10818140",
+"Mucke",
+2000,
+"J Neurosci",
+"High-level neuronal expression of abeta 1-42 in wild-type human amyloid protein precursor transgenic mice: synaptotoxicity without plaque formation.",
+1,
+2,
+0,
+0,
+1,
+2,
+"In expression-matched mice, FAD-mutant hAPP raised Aβ1-42 and gave plaques while wild-type hAPP did not, yet both lost presynaptic terminals in proportion to Aβ levels.",
+0,
+"",
+6,
+0,
+"Deposit formation",
+0,
+"",
+"FAD-mutant hAPP mice had higher Aβ1-42 and formed plaques; expression-matched wild-type hAPP mice formed none."
+]
+],
+"LM": [],
+"key": [
+"1465129",
+"8424174",
+"8239266",
+"8012386",
+"8191290",
+"8021287",
+"7957938",
+"7983032",
+"7588622",
+"7592902",
+"8573139",
+"8621560",
+"8621605",
+"8798542",
+"8886002",
+"9285791",
+"9312066",
+"9328472",
+"9398269",
+"9786896",
+"10359654",
+"10665499",
+"10818140"
+],
+"stories": {},
+"verdicts": {
+"1465129": "Supports",
+"8424174": "Supports",
+"8239266": "Supports",
+"8012386": "Supports",
+"8191290": "Supports",
+"8021287": "Supports",
+"7957938": "Supports",
+"7983032": "Supports",
+"7588622": "Supports",
+"7592902": "Supports",
+"8573139": "Supports",
+"8621560": "Supports",
+"8621605": "Supports",
+"8798542": "Supports",
+"8886002": "Supports",
+"9285791": "Supports",
+"9312066": "Supports",
+"9328472": "Supports",
+"9398269": "Supports",
+"9786896": "Supports",
+"10359654": "Supports",
+"10665499": "Supports",
+"10818140": "Supports"
+},
+"links": {},
+"basis": {
+"1465129": [
+"abstract",
+""
+],
+"8424174": [
+"abstract",
+""
+],
+"8239266": [
+"abstract",
+""
+],
+"8012386": [
+"abstract",
+""
+],
+"8191290": [
+"abstract",
+""
+],
+"8021287": [
+"abstract",
+""
+],
+"7957938": [
+"abstract",
+""
+],
+"7983032": [
+"abstract",
+""
+],
+"7588622": [
+"abstract",
+"PMC394596"
+],
+"7592902": [
+"abstract",
+""
+],
+"8573139": [
+"abstract",
+""
+],
+"8621560": [
+"abstract",
+""
+],
+"8621605": [
+"abstract",
+""
+],
+"8798542": [
+"abstract",
+""
+],
+"8886002": [
+"abstract",
+""
+],
+"9285791": [
+"abstract",
+""
+],
+"9312066": [
+"abstract",
+""
+],
+"9328472": [
+"abstract",
+""
+],
+"9398269": [
+"abstract",
+""
+],
+"9786896": [
+"abstract",
+""
+],
+"10359654": [
+"abstract",
+"PMC1220301"
+],
+"10665499": [
+"abstract",
+""
+],
+"10818140": [
+"abstract",
+"PMC6772621"
+]
+},
+"phases": [
+[
+1991,
+1,
+"Do the mutations change APP processing?",
+"The first family mutations are put into cells. Early tests see no change; then the Swedish mutation is shown to raise Aβ output several-fold over normal APP."
+],
+[
+1994,
+1,
+"Two kinds of effect",
+"Swedish APP gives more Aβ of every length. Mutations at codon 717 leave the amount alone and raise the share of the longer form, Aβ42."
+],
+[
+1996,
+1,
+"Checked in neurons and mice",
+"The same comparisons are repeated in neurons, knock-in mice and transgenic mice, and for newly found mutations next to codon 717."
+],
+[
+1998,
+1,
+"Mutations that do not fit",
+"Mutations inside the Aβ sequence (Flemish, Dutch) and V715M give mixed results, and Swedish APP does not raise Aβ in every cell type."
+]
+],
+"now": 2000,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [],
+"cau": [],
+"av": [],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Production": "An APP mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal APP.",
+"Aggregation in solution": "Aβ carrying the mutation aggregates more or faster than normal Aβ.",
+"Deposit formation": "Deposits start earlier or build up more with mutant APP than with normal APP.",
+"Breakdown by cells": "Cells take up or break down less Aβ with mutant APP than with normal APP.",
+"Export to blood": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant APP.",
+"Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant APP."
+},
+"counts": {
+"ontopic": 36,
+"vd": {
+"Supports": 23,
+"Contradicts": 0,
+"No difference": 2,
+"Mixed": 5,
+"Not compared": 6
+},
+"base": 216,
+"screened": 268,
+"partial": 151,
+"reviews": 29
+},
+"log": {
+"1-2a. APP or amyloid precursor protein in title, an amyloid term and a mutation word, published up to 2000": 401,
+"2b. amyloid in title or three times in abstract": 366,
+"4. English, not a preprint": 357,
+"5. not comment, editorial, news or erratum": 346,
+"6. not retracted": 346,
+"12. neither first nor last author lists an affiliation in a country on the list": 345,
+"10. journal not low-rated": 344,
+"13. not a study of people only (judged by the readers)": 268
+},
+"icite": "2026-12-23",
+"theories": [
+[
+"Faster Aβ aggregation",
+"ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+],
+[
+"Slower Aβ exit to blood",
+"Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+],
+[
+"More Aβ deposits",
+"Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+],
+[
+"More Aβ production",
+"ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+],
+[
+"Weaker Aβ breakdown by cells",
+"Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+],
+[
+"Slower Aβ exit via brain fluid",
+"Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+],
+[
+"No step tested",
+"Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+]
+],
+"groups": [
+[
+"More Aβ made",
+[
+3
+]
+],
+[
+"More Aβ aggregates",
+[
+0
+]
+],
+[
+"Less Aβ removed",
+[
+4,
+1,
+5
+]
+],
+[
+"The outcome, not a route",
+[
+2
+],
+1
+]
+],
+"slots": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
+"prologue": {
+"title": "Prologue: how APP came into the picture",
+"items": [
+[
+"1984–1987",
+"The protein in the amyloid of Alzheimer brain vessels is purified and sequenced. Three years later its gene is found on chromosome 21: Aβ is a small piece cut from a much larger precursor protein, APP.",
+[
+[
+"Glenner 1984",
+"6375662"
+],
+[
+"Kang 1987",
+"2881207"
+]
+]
+],
+[
+"1990–1992",
+"Mutations in APP are found in families: first in a Dutch family with brain haemorrhages, then in families with early-onset Alzheimer's (the London mutation at codon 717, the Swedish double mutation just before the start of Aβ).",
+[
+[
+"Levy 1990",
+"2111584"
+],
+[
+"Goate 1991",
+"1671712"
+],
+[
+"Mullan 1992",
+"1302033"
+]
+]
+]
+],
+"end": "The papers below ask what a disease mutation in APP does to Aβ compared with normal APP."
+},
+"countryrule": {
+"removed": 1
+},
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, published up to 2000, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial): 401 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (366 left); English and not a preprint (357); not a comment, editorial, news item or erratum (346); not retracted (346); neither first nor last author lists an affiliation in a country on the list (345; the country rule is explained under APOE4); journal not low-rated (344; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (268). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 26 of 344 calls; its call stands. Result for the 268 papers listed: 36 direct, 151 partly relevant, 29 reviews, 52 not relevant; 76 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. Mutations that lie inside the Aβ sequence, such as the Dutch mutation, can also be judged on aggregation. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 36 direct papers on a route, the map shows the 22 on a route other than deposits whose verdict is supports or contradicts. Not shown: 2 that found no difference, 5 mixed and 6 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Only papers published up to 2000 were searched, and only those that name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers that do not name APP in the title are missing, as are papers left out by the country rule.</p>"
+}

@@ -1,0 +1,18 @@
+# APP to amyloid: entry rules and screen
+
+One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2000 only.
+
+## Steps
+
+1. `python3 fetch.py` — PubMed search (the query is at the top of the file); writes `raw.json`. Beyond the other genes' rules, the title or abstract must name a mutation (mutation, mutant, Swedish, London or familial): without that rule the search returns 1,619 papers, because APP's own name contains "amyloid".
+2. `python3 rules.py` — applies the entry rules, including the country rule on first and last author; writes `entry.json` with the papers kept, those removed and the count after each rule (401 found, 345 kept).
+3. `python3 journal_rule.py` — the journal rule of the APOE4 list (still publishing, OpenAlex two-year citation rate below 2, h-index below 100); writes `excluded_journal.json`. It removed one paper, leaving 344.
+4. Reading, from titles and abstracts only. Seven first readers followed `reader_brief.md` on `abstracts_0.md` to `abstracts_6.md` (`reader1_*.json`); seven sceptical second readers followed `second_reader_brief.md` and their calls stand (`reader2_*.json`). They changed 26 of 344 papers.
+5. `python3 build_layer.py` — writes the gene's layer and screened list into `../apoe4_gate/map/`. Gene wording, claims, timeline headings and the prologue are in `cfg.json`, written by hand.
+6. `python3 ../apoe4_gate/build_map.py` — rebuilds the page.
+
+All steps were run on 23 December 2026. A new search would return a different list.
+
+## Limits
+
+Abstracts only; nothing was checked against the full paper. Studies of people only were identified by the readers, not by a rule. One line was added to `second_reader_brief.md` (normal-APP papers are `partial` only if they measure APP cleavage or Aβ) after the second readers of batches 0, 3 and 6 had started, so those three batches were checked without it; the line moves papers between `partial` and `not relevant` only, neither of which is drawn on the map.
