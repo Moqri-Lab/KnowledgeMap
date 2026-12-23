@@ -272,7 +272,8 @@ seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode
 
 function compare(cur){
   const names=Object.keys(GENES), R=[];
-  D.groups.forEach(g=>g[1].forEach(r=>R.push([r,g[0],!!g[2]])));
+  D.groups.forEach(g=>{if(!g[2])g[1].forEach(r=>R.push([r,g[0],false]))});  // the outcome group (deposits) is not a route and is left out
+  const ON=new Set(R.map(x=>x[0]));
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
   const V=Object.fromEntries(names.map(n=>[n,sc(n)])), net=(n,r)=>V[n][r][0]-V[n][r][1];
   const mx=Math.max(1,...names.flatMap(n=>R.map(x=>net(n,x[0])))), top=Object.fromEntries(names.map(n=>[n,Math.max(...R.filter(x=>!x[2]).map(x=>net(n,x[0])))]));
@@ -281,7 +282,7 @@ function compare(cur){
     if(gn!=last){h+=`<tr><td colspan="${names.length+1}" style="font-size:12px;color:var(--ink2);font-weight:600;padding-top:12px;border-bottom:0">${esc(gn)}</td></tr>`;last=gn}
     h+=`<tr><td style="white-space:nowrap"><i class="dot" style="background:${col(r)};margin-right:7px"></i>${esc(TH[r])}</td>`+names.map(n=>{const [a,b]=V[n][r], s=a-b, w=s>0?Math.round(10+s/mx*62):0, hi=!out&&s==top[n]&&s>0;
       return `<td style="text-align:center;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${b} contradict"><b style="font-size:15px">${a+b?(s>0?"+":"")+s:"·"}</b>${a+b?`<div style="font-size:11px;color:var(--ink2)">✓ ${a}  ✕ ${b}</div>`:""}</td>`}).join("")+"</tr>"});
-  h+=`<tr><td style="color:var(--ink2)">Papers on the map</td>${names.map(n=>`<td style="text-align:center;color:var(--ink2)">${GENES[n].P.length}</td>`).join("")}</tr></tbody>`;
+  h+=`<tr><td style="color:var(--ink2)">Papers on the map</td>${names.map(n=>`<td style="text-align:center;color:var(--ink2)">${GENES[n].P.filter(p=>ON.has(p[10])).length}</td>`).join("")}</tr></tbody>`;
   $("cmpTable").innerHTML=h; $("cmpCard").style.display=names.length>1?"":"none";
   $("cmpTable").onclick=e=>{const b=e.target.closest("button.cg");if(b)setGene(b.dataset.v)};
 }
