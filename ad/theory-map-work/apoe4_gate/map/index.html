@@ -278,9 +278,9 @@ function compare(cur){
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
   const V=Object.fromEntries(names.map(n=>[n,sc(n)])), net=(n,r)=>V[n][r][0]-V[n][r][1];
   const mx=Math.max(1,...names.flatMap(n=>R.map(x=>net(n,x[0])))), top=Object.fromEntries(names.map(n=>[n,Math.max(...R.filter(x=>!x[2]).map(x=>net(n,x[0])))]));
-  const mut=n=>{const v=GENES[n].variants; if(!v) return "<td></td>"; const it=v.items.filter(i=>i[0]!="not named"), un=v.items.find(i=>i[0]=="not named"), top=it.slice(0,4), f=i=>`${esc(i[0])} <span style="color:var(--ink2)">${i[1]}</span>`;
-    const all=v.items.map(i=>`${i[0]}: ${i[1]}`).join("; ");
-    return `<td style="vertical-align:middle;font-size:12.5px;line-height:1.45;min-width:190px;max-width:300px;white-space:normal" title="${esc(v.kind)}, in the ${v.n} papers on the map. ${esc(all)}">${top.map(f).join(" · ")}${it.length>4?` · <span style="color:var(--ink2)">+${it.length-4} more</span>`:""}${un?` · <span style="color:var(--ink2)">not named ${un[1]}</span>`:""}</td>`};
+  const mut=n=>{const v=GENES[n].variants; if(!v) return "<td></td>"; const it=v.items.filter(i=>i[0]!="not named"), top=it.slice(0,4), f=i=>`${esc(i[0])} <span style="color:var(--ink2)">${i[1]}</span>`;
+    const all=it.map(i=>`${i[0]}: ${i[1]}`).join("; ");
+    return `<td style="vertical-align:middle;font-size:12.5px;line-height:1.45;min-width:190px;max-width:300px;white-space:normal" title="${esc(v.kind)}, in the ${v.n} papers on the map. ${esc(all)}">${top.map(f).join(" · ")}${it.length>4?` · <span style="color:var(--ink2)">+${it.length-4} more</span>`:""}</td>`};
   const GS=D.groups.filter(g=>!g[2]), b=k=>k?"border-left:1px solid var(--grid);":"";
   let h=`<thead>${GS.some(g=>g[0])?`<tr><th style="border-bottom:0"></th>${GS.map((g,k)=>`<th colspan="${g[1].length}" style="text-align:center;font-size:12px;border-bottom:0;${b(k)}">${esc(g[0])}</th>`).join("")}</tr>`:""}<tr><th>Gene</th><th style="font-weight:600;color:var(--ink);vertical-align:bottom">Mutations or changes studied</th>`
     +R.map(([r])=>`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;${b(r!=R[0][0]&&GS.some(g=>g[1][0]==r))}"><i class="dot" style="background:${col(r)};display:block;margin:0 auto 4px"></i>${esc(TH[r])}</th>`).join("")+`</tr></thead><tbody>`;
