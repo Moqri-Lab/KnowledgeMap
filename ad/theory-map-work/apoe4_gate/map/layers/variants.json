@@ -86,11 +86,11 @@
     5
    ],
    [
-    "Knockdown",
-    4
+    "More protein",
+    5
    ],
    [
-    "More protein",
+    "Knockdown",
     4
    ],
    [
@@ -381,6 +381,10 @@
    [
     "V717G",
     2
+   ],
+   [
+    "Engineered mutant",
+    1
    ],
    [
     "Flemish (A692G)",

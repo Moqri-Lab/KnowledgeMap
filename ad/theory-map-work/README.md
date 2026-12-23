@@ -6,7 +6,8 @@ Everything needed to rebuild the page in `../apoe4-amyloid-theory-map/`: one fol
 |---|---|
 | `apoe4_gate/` | The APOE4 list, and the page itself: `map/template.html`, `map/layers/<GENE>.json`, `map/data/`, and `build_map.py`, which puts them together into `map/index.html`. Start with its `README.md`. |
 | `sorl1_gate/`, `trem2_gate/` | The SORL1 and TREM2 lists. |
-| `app_gate/`, `clu_gate/`, `abca7_gate/`, `psen1_gate/`, `psen2_gate/` | The APP, clusterin, ABCA7, PSEN1 and PSEN2 lists; `build_layer.py` in each writes that gene's layer. |
+| `gate/` | **The rules.** `rules.py` holds every rule for every gene, with per-gene exceptions and their reasons; `build_layer.py` turns a gene's reader calls into its layer. |
+| `app_gate/`, `clu_gate/`, `abca7_gate/`, `psen1_gate/`, `psen2_gate/` | The APP, clusterin, ABCA7, PSEN1 and PSEN2 lists; `../gate/build_layer.py` writes that gene's layer. |
 | `site_work/` | A record of the changes made on 22 December 2026 by patch scripts: the wider country rule, the full-text reading of the APOE4 map papers, page changes. |
 
 ## Working from more than one computer

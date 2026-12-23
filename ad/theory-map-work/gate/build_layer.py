@@ -10,7 +10,7 @@ which stand) and cfg.json (gene wording, claims, timeline headings, prologue). W
 and this gene's rows in ../apoe4_gate/map/data/excluded_by_country_rule.csv.
 Routes, groups and colours are taken from the SORL1 layer so that every gene shares them. Then run ../apoe4_gate/build_map.py."""
 import sys,json,csv,io,os,time,urllib.request,copy,collections as C
-H=os.path.dirname(os.path.abspath(__file__)); os.chdir(H); MAP='../apoe4_gate/map/'
+H=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),sys.argv[1].lower()+'_gate'); os.chdir(H); MAP='../apoe4_gate/map/'
 d='.'; cfg=json.load(open(f'{d}/cfg.json')); g=cfg['name']
 E=json.load(open(f'{d}/entry.json')); K={r['pmid']:r for r in E['kept']}
 R={}

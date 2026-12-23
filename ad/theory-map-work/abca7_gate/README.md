@@ -4,11 +4,11 @@ One gene of the gene-to-amyloid map. The comparison judged is reduced, absent or
 
 ## Steps
 
-1. `python3 fetch.py` — PubMed search (the query is at the top of the file); writes `raw.json` (48 papers, all years).
-2. `python3 rules.py` — applies the entry rules, including the country rule on first and last author; writes `entry.json` (19 kept: 22 lacked amyloid in the title or three times in the abstract, 7 fell to the country rule).
-3. `python3 journal_rule.py` — the journal rule of the APOE4 list; writes `excluded_journal.json`. It removed no paper.
+1. `python3 ../gate/rules.py fetch ABCA7` — PubMed search (the query, and any exception for this gene, is in `../gate/rules.py`); writes `raw.json` (48 papers, all years).
+2. `python3 ../gate/rules.py entry ABCA7` — applies the entry rules, including the country rule on first and last author; writes `entry.json` (19 kept: 22 lacked amyloid in the title or three times in the abstract, 7 fell to the country rule).
+3. `python3 ../gate/rules.py journal ABCA7` — the journal rule of the APOE4 list; writes `excluded_journal.json`. It removed no paper.
 4. Reading, from titles and abstracts only. One first reader followed `reader_brief.md` on `abstracts_0.md` (`reader1_0.json`); a sceptical second reader followed `second_reader_brief.md` and its calls stand (`reader2_0.json`). It changed none of the 19.
-5. `python3 build_layer.py` — writes the gene's layer and screened list into `../apoe4_gate/map/`. Gene wording, claims, timeline headings and the prologue are in `cfg.json`, written by hand.
+5. `python3 ../gate/build_layer.py ABCA7` — writes the gene's layer and screened list into `../apoe4_gate/map/`. Gene wording, claims, timeline headings and the prologue are in `cfg.json`, written by hand.
 6. `python3 ../apoe4_gate/build_map.py` — rebuilds the page.
 
 All steps were run on 23 December 2026. A new search would return a different list.

@@ -67,7 +67,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <body>
 <main>
 <h1>Genetic risks of Alzheimer's and their mechanisms</h1>
-<p class="sub" style="margin-bottom:14px">Eight genes: PSEN1, PSEN2 and APP, where a mutation causes the disease, and SORL1, ABCA7, APOE4, CLU and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
+<p class="sub" style="margin-bottom:14px">Eight genes: PSEN1, PSEN2 and APP, where a mutation causes the disease, and SORL1, ABCA7, APOE4, CLU (APOJ) and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
  <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. The second column lists the mutations, variants or manipulations in the papers behind the scores, with the number of papers for each; hover for the full list. Only papers that examine a specific change are counted: a named mutation or variant, or a named kind of manipulation such as a knockout, a knockdown or more protein. Click a gene to see its map below, or a cell to open that route's papers.</p>
@@ -286,7 +286,7 @@ function compare(cur){
   let h=`<thead>${GS.some(g=>g[0])?`<tr><th style="border-bottom:0"></th>${GS.map((g,k)=>`<th colspan="${g[1].length}" style="text-align:center;font-size:12px;border-bottom:0;${b(k)}">${esc(g[0])}</th>`).join("")}</tr>`:""}<tr><th>Gene</th><th style="font-weight:600;color:var(--ink);vertical-align:bottom">Mutations or changes studied</th>`
     +R.map(([r])=>`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;${b(r!=R[0][0]&&GS.some(g=>g[1][0]==r))}"><i class="dot" style="background:${col(r)};display:block;margin:0 auto 4px"></i>${esc(TH[r])}</th>`).join("")+`</tr></thead><tbody>`;
   names.forEach(n=>{
-    h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0">${n}</button></td>`
+    h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0;white-space:nowrap">${n=="CLU"?"CLU (APOJ)":n}</button></td>`
       +mut(n)
       +R.map(([r])=>{const [a,c]=V[n][r], s=a-c, w=s>0?Math.round(10+s/mx*62):0, hi=s==top[n]&&s>0;
         const sel=n==cur&&S.th==r; return `<td class="cc" data-g="${n}" data-r="${r}" tabindex="0" role="button" aria-pressed="${sel}" style="cursor:pointer;${sel?"box-shadow:inset 0 0 0 3px var(--accent);":""}text-align:center;vertical-align:middle;padding:12px 8px;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b></td>`}).join("")+"</tr>"});
