@@ -36,7 +36,7 @@ RELABEL = {'ap_e4': 'APOE e4 allele (rs429358), risk rises with dose; e4/e4 near
 # Sign fixes. Convention: node labels name the changed state; '+' = source state promotes target state.
 SIGN_FIX = {'ap_edg3': '+', 'el_e9': '+', 'el_e10': '+', 'el_e20': '+'}
 # Steps that have their own in-depth literature report, embedded in the viewer under the graph.
-DEEP_DIVES = {('ap_e4', 'h_ab'): {'title': "How five Alzheimer's genes lead to more amyloid", 'href': 'apoe4-amyloid-theory-map/index.html',
+DEEP_DIVES = {('ap_e4', 'h_ab'): {'title': "Genetic risks of Alzheimer's and their mechanisms", 'href': 'apoe4-amyloid-theory-map/index.html',
     'summary': 'Experimental papers on PSEN1, PSEN2, SORL1, APOE4 and TREM2, scored by the route from gene to amyloid-β that each supports or contradicts.'}}
 
 # ---- import the curated APOE4 graph (lipid/H5, tau, BBB, myelin arms; the FAD arm is owned by the amyloid curator)
