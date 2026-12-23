@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-23",
+ "work_source": {
+  "26005850": "S2298632",
+  "24067654": "S125754415",
+  "22539346": "S140251998",
+  "30041013": "S102243518",
+  "20838239": "S38023437",
+  "22888099": "S45087425",
+  "22254144": "S147542015",
+  "21347408": "S202381698",
+  "27430330": "S82595977",
+  "36707892": "S40861184",
+  "20674675": "S203050076",
+  "28357335": "S2765077297",
+  "32436237": "S55107261",
+  "31300465": "S44425019"
+ },
+ "sources": {
+  "S202381698": {
+   "name": "PLoS ONE",
+   "type": "journal",
+   "rate": 4.53,
+   "h": 656,
+   "works": {
+    "2024": 17735,
+    "2025": 19606
+   }
+  },
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S125754415": {
+   "name": "Proceedings of the National Academy of Sciences",
+   "type": "journal",
+   "rate": 10.79,
+   "h": 1290,
+   "works": {
+    "2024": 3954,
+    "2025": 4362
+   }
+  },
+  "S203050076": {
+   "name": "Neuroscience Letters",
+   "type": "journal",
+   "rate": 2.5,
+   "h": 291,
+   "works": {
+    "2024": 314,
+    "2025": 250
+   }
+  },
+  "S44425019": {
+   "name": "Biochemical Journal",
+   "type": "journal",
+   "rate": 4.89,
+   "h": 434,
+   "works": {
+    "2024": 112,
+    "2025": 130
+   }
+  },
+  "S55107261": {
+   "name": "British Journal of Pharmacology",
+   "type": "journal",
+   "rate": 7.19,
+   "h": 346,
+   "works": {
+    "2024": 347,
+    "2025": 372
+   }
+  },
+  "S38023437": {
+   "name": "Journal of Neuropathology & Experimental Neurology",
+   "type": "journal",
+   "rate": 2.31,
+   "h": 247,
+   "works": {
+    "2024": 143,
+    "2025": 154
+   }
+  },
+  "S102243518": {
+   "name": "Brain, Behavior, and Immunity",
+   "type": "journal",
+   "rate": 5.64,
+   "h": 267,
+   "works": {
+    "2024": 619,
+    "2025": 573
+   }
+  },
+  "S2298632": {
+   "name": "Nature Neuroscience",
+   "type": "journal",
+   "rate": 18.35,
+   "h": 646,
+   "works": {
+    "2024": 313,
+    "2025": 340
+   }
+  },
+  "S82595977": {
+   "name": "BMC Neuroscience",
+   "type": "journal",
+   "rate": 4.44,
+   "h": 147,
+   "works": {
+    "2024": 80,
+    "2025": 70
+   }
+  },
+  "S45087425": {
+   "name": "Disease Models & Mechanisms",
+   "type": "journal",
+   "rate": 3.04,
+   "h": 148,
+   "works": {
+    "2024": 186,
+    "2025": 205
+   }
+  },
+  "S40861184": {
+   "name": "Molecular Neurodegeneration",
+   "type": "journal",
+   "rate": 19.65,
+   "h": 174,
+   "works": {
+    "2024": 100,
+    "2025": 130
+   }
+  },
+  "S2765077297": {
+   "name": "Microbial Cell",
+   "type": "journal",
+   "rate": 5.63,
+   "h": 58,
+   "works": {
+    "2024": 30,
+    "2025": 24
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}
