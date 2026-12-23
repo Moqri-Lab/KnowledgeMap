@@ -137,3 +137,7 @@ The three calls:
 - **The gate misses relevant papers by design.** Studies where apoE is not in the title (for example work on its receptors or on TREM2) and studies of people only are outside it.
 - **The readers are language models.** Their calls are repeatable in method, not in every individual call; a re-run of the reading will differ on some papers.
 - **The thresholds are judgement calls.** The two-mention rule, the plaque rule, the people-only rule and the journal cut-offs were chosen to trade list size against relevance. They are set as constants at the top of `gate.py` and can be changed there.
+
+## Mutations column
+
+`python3 variants.py` tallies, for each gene, the mutations or changes studied by the papers on its scored routes, by the patterns written in that file, and writes `map/layers/variants.json`; `build_map.py` puts it in the side-by-side table. Run it after any layer changes.

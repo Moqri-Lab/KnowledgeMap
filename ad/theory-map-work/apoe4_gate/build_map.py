@@ -28,6 +28,8 @@ def four_routes(d):
     return d
 
 GENES = {g: four_routes(d) for g, d in GENES.items()}
+VAR = json.load(open(os.path.join(L, "variants.json"), encoding="utf-8"))   # written by variants.py
+for g, d in GENES.items(): d["variants"] = VAR.get(g)
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag
