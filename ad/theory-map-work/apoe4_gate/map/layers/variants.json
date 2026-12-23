@@ -1,6 +1,6 @@
 {
  "APOE4": {
-  "kind": "Variants or mutations examined",
+  "kind": "Variants, mutations or changes examined",
   "rule": true,
   "n": 27,
   "before": 29,
@@ -53,13 +53,12 @@
   ]
  },
  "SORL1": {
-  "kind": "How the gene was changed",
-  "rule": false,
-  "n": 21,
+  "kind": "Variants, mutations or changes examined",
+  "rule": true,
+  "n": 17,
   "before": 21,
   "keep": [
    "16174740",
-   "16407538",
    "16452683",
    "17220890",
    "17855360",
@@ -67,10 +66,7 @@
    "19036982",
    "20007471",
    "21147781",
-   "21989385",
    "22279231",
-   "22621900",
-   "22727043",
    "22996644",
    "24001769",
    "24523320",
@@ -98,29 +94,27 @@
     4
    ],
    [
-    "Named variant: Y1816C",
+    "Y1816C",
     1
    ]
   ]
  },
  "TREM2": {
-  "kind": "How the gene was changed",
-  "rule": false,
-  "n": 17,
+  "kind": "Variants, mutations or changes examined",
+  "rule": true,
+  "n": 15,
   "before": 17,
   "keep": [
    "27402340",
    "27477018",
    "28100745",
    "28894284",
-   "30341064",
    "30442540",
    "30617257",
    "32703241",
    "33090700",
    "33461764",
    "34187891",
-   "34427354",
    "35082148",
    "35672148",
    "35921534",
@@ -144,11 +138,11 @@
     2
    ],
    [
-    "Named variant: R47H",
+    "R47H",
     2
    ],
    [
-    "Named variant: H157Y",
+    "H157Y",
     1
    ],
    [
@@ -158,9 +152,9 @@
   ]
  },
  "PSEN1": {
-  "kind": "Variants or mutations examined",
+  "kind": "Variants, mutations or changes examined",
   "rule": true,
-  "n": 24,
+  "n": 25,
   "before": 37,
   "keep": [
    "9354339",
@@ -170,6 +164,7 @@
    "9485068",
    "9639678",
    "9751187",
+   "9843412",
    "10360683",
    "10383647",
    "10525535",
@@ -242,6 +237,10 @@
     1
    ],
    [
+    "Knockout",
+    1
+   ],
+   [
     "L166P",
     1
    ],
@@ -304,7 +303,7 @@
   ]
  },
  "PSEN2": {
-  "kind": "Variants or mutations examined",
+  "kind": "Variants, mutations or changes examined",
   "rule": true,
   "n": 3,
   "before": 5,
@@ -326,7 +325,7 @@
   ]
  },
  "APP": {
-  "kind": "Variants or mutations examined",
+  "kind": "Variants, mutations or changes examined",
   "rule": true,
   "n": 25,
   "before": 27,
@@ -398,8 +397,8 @@
   ]
  },
  "CLU": {
-  "kind": "How the gene was changed",
-  "rule": false,
+  "kind": "Variants, mutations or changes examined",
+  "rule": true,
   "n": 11,
   "before": 11,
   "keep": [
@@ -431,8 +430,8 @@
   ]
  },
  "ABCA7": {
-  "kind": "How the gene was changed",
-  "rule": false,
+  "kind": "Variants, mutations or changes examined",
+  "rule": true,
   "n": 6,
   "before": 6,
   "keep": [
@@ -458,11 +457,11 @@
     1
    ],
    [
-    "Named variant: p.Gly1527Ala",
+    "p.Gly1527Ala",
     1
    ],
    [
-    "Named variant: rs3752246",
+    "rs3752246",
     1
    ]
   ]

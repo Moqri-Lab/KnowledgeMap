@@ -3,12 +3,11 @@
 
     python3 variants.py        (then python3 build_map.py)
 
-Rule (set by the lab head on 23 December 2026): for the genes whose comparison is a mutation or an isoform (PSEN1,
-PSEN2, APP, APOE4), a paper is shown on the map only if it examines a specific, named variant or mutation. 'FAD
-mutations' with none named does not count. For the genes whose comparison is less protein against normal (SORL1,
-ABCA7, CLU, TREM2) the rule is not applied, because it would leave 1, 1, 0 and 3 papers; for them the column lists how
-the gene was changed. Nothing is set by hand: each paper's text is matched against the
-patterns below. The layers keep every paper; build_map.py drops the papers this file does not list under "keep".
+Rule (set by the lab head on 23 December 2026): a paper is shown on the map only if it examines a specific change to
+the gene: a named variant or mutation, or a named kind of manipulation (knockout, one copy lost, knockdown, more
+protein, an engineered mutant). 'FAD mutations' with none named does not count, nor does a paper whose text names no
+change at all. Nothing is set by hand: each paper's text is matched against the patterns below. The layers keep every
+paper; build_map.py drops the papers this file does not list under "keep".
 
 Where the text comes from:
   PSEN1, PSEN2, APP, CLU, ABCA7   the second reader's `mutation` field (reader2_*.json in the gene's folder)
@@ -26,7 +25,7 @@ NAMED = {  # label: pattern. Applied first; what they match is not counted again
          ("Dutch (E693Q)", r"Dutch|E693Q|E22Q"), ("Italian (E693K)", r"Italian|E693K|E22K"), ("Flemish (A692G)", r"Flemish|A692G|A21G")],
  "PSEN1": [("ΔE9 (exon 9 deleted)", r"ΔE9|Δ ?exon ?9|deltaE9"), ("Δexon 10", r"Δ ?exon ?10"), ("ΔI83/ΔM84", r"ΔI83/ΔM84|ΔI83"), ("ΔT440", r"ΔT440"), ("insR352", r"insR352")],
 }
-RULE = {"PSEN1", "PSEN2", "APP", "APOE4"}   # genes the variant rule applies to
+MUT = {"PSEN1", "PSEN2", "APP"}   # genes whose comparison is a mutation against the normal gene
 # For the other genes: how the gene was changed. Knockout also covers deficiency and loss of function; More protein
 # covers overexpression, added protein and activating antibodies.
 LOSS = [("Knockout", r"knockout|deficien|deletion|\bnull\b|-/-|\bloss\b|without functional"), ("One copy lost", r"heterozyg|\+/-|one cop"),
@@ -52,18 +51,14 @@ for g in json.load(open(os.path.join(L, "order.json"))):
         elif R: nm = names(R[str(p[0])]["mutation"], g)
         else: nm = names(" ".join(str(p[i] or "") for i in (4, 11, 13, 19)), g)
         scored = p[10] not in outcome and p[17] in (0, 1); before += scored
-        if g not in RULE:   # no rule: keep the paper, and describe how the gene was changed
+        if g != "APOE4":   # the kinds of manipulation count too; 'engineered mutant' only where less protein is the comparison
             text = R[str(p[0])]["mutation"] if R else " ".join(str(p[i] or "") for i in (13, 19))
-            nm = [lab for lab, pat in LOSS if re.search(pat, text, re.I)] + ["Named variant: " + n for n in nm]
+            nm = nm + [lab for lab, pat in LOSS if (g not in MUT or lab != "Engineered mutant") and re.search(pat, text, re.I)]
+        if nm:
             keep.append(p[0])
             if scored:
                 after += 1
                 for n in nm: c[n] += 1
-        elif nm:
-            keep.append(p[0])
-            if scored:
-                after += 1
-                for n in nm: c[n] += 1
-    out[g] = {"kind": "Variants or mutations examined" if g in RULE else "How the gene was changed", "rule": g in RULE, "n": after, "before": before, "keep": keep, "items": sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))}
+    out[g] = {"kind": "Variants, mutations or changes examined", "rule": True, "n": after, "before": before, "keep": keep, "items": sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))}
     print(f"{g}: {before} scored papers -> {after}", out[g]["items"][:8])
 json.dump(out, open(os.path.join(L, "variants.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
