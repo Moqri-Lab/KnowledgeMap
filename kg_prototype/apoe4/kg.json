@@ -987,7 +987,7 @@
   {
    "id": "ev5",
    "pmid": "32517777",
-   "cite": "Larramona-Arcas 2020, Alzheimers Res Ther",
+   "cite": "Larramona-Arcas 2020, Mol Neurodegener",
    "year": "2020",
    "design": "cell_genetic",
    "perturbation": "APOE4 vs APOE3 expression in immortalized astrocytes; targeted-replacement mice",
@@ -1031,7 +1031,7 @@
   {
    "id": "ev7",
    "pmid": "34450034",
-   "cite": "Lee 2021, Cell Rep",
+   "cite": "Lee 2021, Stem Cell Reports",
    "year": "2021",
    "design": "cell_genetic",
    "perturbation": "isogenic APOE4 vs APOE3 iPSC astrocytes, cholesterol manipulation",
@@ -1054,7 +1054,7 @@
   {
    "id": "ev8",
    "pmid": "40301465",
-   "cite": "2025, ApoE4 lipidation after NPC1 inhibition",
+   "cite": "Di Biase 2025, Sci Rep",
    "year": "2025",
    "design": "pharmacological",
    "perturbation": "NPC1 inhibition plus ApoE isoforms or lipopeptide",
@@ -2035,7 +2035,7 @@
   {
    "id": "evF8",
    "pmid": "39074479",
-   "cite": "Sun 2024, Lancet Neurol (DIAN-OBS)",
+   "cite": "Schultz 2024, Lancet Neurol (DIAN-OBS)",
    "year": "2024",
    "design": "human_genetics",
    "perturbation": "190 PSEN1 pathogenic variants, each characterised for gamma-secretase activity in PSEN1/PSEN2 double-knockout cells",
