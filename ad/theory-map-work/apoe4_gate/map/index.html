@@ -300,7 +300,7 @@ function setGene(g){
   $("routesSub").textContent=`Each route is one way ${D.gene.subject||D.gene.source} could lead to more Aβ. A route's score is the papers that support it (✓) minus those that contradict it (✕). The highest score is highlighted. Click a box to see its papers.`;
   $("lede").textContent="A map of the experimental literature, sorted by the step in the life of amyloid-β that each paper tests. "+(D.fulltext?"Papers were found and sorted from their abstracts; every paper shown here was then read in full.":"Built from titles and abstracts, which have not been checked against the full papers; a reader's tag is a starting point, not a verdict.");
   filters();method();prologue();render();
-  const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv"}[g];
+  const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv"}[g]||g.toLowerCase()+"_candidates_screened.csv";
   $("dataLinks").innerHTML=`Every screened paper, shown or not, with each reader's call: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
 }
 setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
