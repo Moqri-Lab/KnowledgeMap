@@ -29,7 +29,12 @@ def four_routes(d):
 
 GENES = {g: four_routes(d) for g, d in GENES.items()}
 VAR = json.load(open(os.path.join(L, "variants.json"), encoding="utf-8"))   # written by variants.py
-for g, d in GENES.items(): d["variants"] = VAR.get(g)
+for g, d in GENES.items():
+    d["variants"] = v = VAR.get(g)
+    if v and v.get("rule"):   # the variant rule: only papers that examine a named variant or mutation are shown
+        keep = set(v["keep"]); d["P"] = [p for p in d["P"] if p[0] in keep]; d["key"] = [k for k in d.get("key", []) if k in keep]
+        ids = {str(p[0]) for p in d["P"] + d.get("LM", [])}   # links between papers: drop those that point at a paper no longer shown
+        d["links"] = {k: [l for l in ls if str(l[1]) in ids] for k, ls in d.get("links", {}).items() if str(k) in ids}
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag
