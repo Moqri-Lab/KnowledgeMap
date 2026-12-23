@@ -1,0 +1,410 @@
+{
+"gene": {
+"name": "ABCA7",
+"title": "How does ABCA7 loss lead to more amyloid?",
+"routes": "Routes from ABCA7 loss to amyloid",
+"source": "ABCA7 loss",
+"subject": "ABCA7 loss",
+"claim": "reduced, absent or faulty ABCA7 does this compared with normal ABCA7",
+"compare": "reduced, absent or faulty ABCA7 with normal ABCA7",
+"result": "What the paper found for ABCA7, in one line",
+"nodiff": "found no difference",
+"notcmp": "made no such comparison"
+},
+"P": [
+[
+"18429932",
+"Chan",
+2008,
+"J Neurochem",
+"ATP-binding cassette transporter A7 regulates processing of amyloid precursor protein in vitro.",
+1,
+1,
+0,
+0,
+1,
+3,
+"ABCA7 expression stimulated cholesterol efflux to apoE discs and inhibited Aβ secretion from APP-expressing cells without changing secretase activities.",
+9,
+"",
+7,
+0,
+"Production",
+0,
+"",
+"Cells expressing ABCA7 secreted less Aβ than mock-transfected cells; secretase activities were unchanged and APP was retained near the nucleus."
+],
+[
+"23467355",
+"Kim",
+2013,
+"J Neurosci",
+"Deletion of Abca7 increases cerebral amyloid-β accumulation in the J20 mouse model of Alzheimer's disease.",
+1,
+2,
+0,
+0,
+1,
+2,
+"Deleting Abca7 in J20 mice doubled insoluble Aβ and plaques without altering APP processing, and knockout macrophages took up less oligomeric Aβ.",
+10,
+"",
+3,
+0,
+"Deposit formation",
+0,
+"",
+"Abca7 knockout doubled insoluble Aβ and plaques in J20 mice; APP processing unchanged; macrophages took up 51% less Aβ."
+],
+[
+"26260791",
+"Satoh",
+2015,
+"J Biol Chem",
+"ATP-binding cassette transporter A7 (ABCA7) loss of function alters Alzheimer amyloid processing.",
+1,
+1,
+0,
+0,
+1,
+3,
+"ABCA7 suppression or knockout increased β-secretase cleavage and Aβ production in cells and mice, with faster APP endocytosis and earlier deposition in young animals.",
+8,
+"",
+10,
+0,
+"Production",
+0,
+"",
+"ABCA7 knockdown raised β-secretase cleavage and Aβ in cell lines; knockout mice made more Aβ42; APP endocytosis was faster."
+],
+[
+"27030769",
+"Sakae",
+2016,
+"J Neurosci",
+"ABCA7 Deficiency Accelerates Amyloid-β Generation and Alzheimer's Neuronal Pathology.",
+1,
+2,
+0,
+0,
+1,
+3,
+"ABCA7 deficiency worsened plaque burden in APP/PS1 mice by raising BACE1 and SREBP2 and APP processing to Aβ, without changing the Aβ clearance rate.",
+5,
+"",
+3,
+0,
+"Production",
+0,
+"",
+"Abca7 knockout raised BACE1 and APP processing to Aβ and worsened plaques in APP/PS1 mice; Aβ clearance rate unaltered."
+],
+[
+"27314524",
+"Bamji-Mirza",
+2016,
+"J Alzheimers Dis",
+"Genetic Variations in ABCA7 Can Increase Secreted Levels of Amyloid-β40 and Amyloid-β42 Peptides and ABCA7 Transcription in Cell Culture Models.",
+1,
+1,
+0,
+0,
+1,
+3,
+"The ABCA7 rs3752246 risk allele raised secreted Aβ and β-secretase activity in cells, apparently through lost myristoylation, and the rs3764650 risk allele lowered ABCA7 expression.",
+0,
+"",
+6,
+0,
+"Production",
+0,
+"",
+"Cells expressing ABCA7 with the rs3752246 risk allele secreted more Aβ40 and Aβ42 and had higher β-secretase activity."
+],
+[
+"27472885",
+"Fu",
+2016,
+"J Alzheimers Dis",
+"ABCA7 Mediates Phagocytic Clearance of Amyloid-β in the Brain.",
+1,
+1,
+0,
+0,
+1,
+4,
+"Phagocytic clearance of Aβ oligomers was substantially reduced in microglia and macrophages from Abca7 knockout mice and in the knockout hippocampus in vivo.",
+6,
+"",
+9,
+0,
+"Breakdown by cells",
+0,
+"",
+"Abca7 knockout microglia and macrophages phagocytosed less oligomeric Aβ than wild type, also in the hippocampus in vivo."
+],
+[
+"30010117",
+"Lamartinière",
+2018,
+"J Alzheimers Dis",
+"ABCA7 Downregulation Modifies Cellular Cholesterol Homeostasis and Decreases Amyloid-β Peptide Efflux in an in vitro Model of the Blood-Brain Barrier.",
+1,
+1,
+0,
+0,
+1,
+1,
+"Silencing ABCA7 in a mouse blood-brain barrier model lowered ABCA1 and APOE secretion, reduced cholesterol exchange and decreased Aβ efflux across the barrier.",
+1,
+"",
+1,
+0,
+"Export to blood",
+0,
+"",
+"ABCA7 knockdown in brain endothelial cells reduced basolateral-to-apical Aβ transport in the presence of ApoA-I."
+]
+],
+"LM": [],
+"key": [
+"18429932",
+"23467355",
+"26260791",
+"27030769",
+"27314524",
+"27472885",
+"30010117"
+],
+"stories": {},
+"verdicts": {
+"18429932": "Supports",
+"23467355": "Supports",
+"26260791": "Supports",
+"27030769": "Supports",
+"27314524": "Supports",
+"27472885": "Supports",
+"30010117": "Supports"
+},
+"links": {},
+"basis": {
+"18429932": [
+"abstract",
+""
+],
+"23467355": [
+"abstract",
+"PMC6704948"
+],
+"26260791": [
+"abstract",
+"PMC4591804"
+],
+"27030769": [
+"abstract",
+"PMC4812140"
+],
+"27314524": [
+"abstract",
+""
+],
+"27472885": [
+"abstract",
+""
+],
+"30010117": [
+"abstract",
+""
+]
+},
+"phases": [
+[
+2008,
+1,
+"More ABCA7, less Aβ released",
+"Before the gene was linked to the disease, cells given extra ABCA7 are found to secrete less Aβ."
+],
+[
+2013,
+1,
+"Knockout mice",
+"Amyloid mice without ABCA7 have more plaques. Follow-up work traces this to more Aβ production and to weaker uptake by microglia and macrophages."
+],
+[
+2018,
+1,
+"Other steps and risk variants",
+"Knockdown in a barrier model slows Aβ exit to blood, and mice carrying risk variants are tested."
+]
+],
+"now": 2026,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [],
+"cau": [],
+"av": [],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Production": "With reduced, absent or faulty ABCA7, more Aβ is produced.",
+"Aggregation in solution": "With reduced, absent or faulty ABCA7, Aβ aggregates more or faster.",
+"Deposit formation": "With reduced, absent or faulty ABCA7, deposits start earlier or build up more, in tissue or in the walls of brain vessels.",
+"Breakdown by cells": "With reduced, absent or faulty ABCA7, cells take up or break down less Aβ.",
+"Export to blood": "With reduced, absent or faulty ABCA7, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+"Clearance from brain": "With reduced, absent or faulty ABCA7, Aβ leaves the brain's fluid more slowly."
+},
+"counts": {
+"ontopic": 10,
+"vd": {
+"Supports": 7,
+"Contradicts": 0,
+"No difference": 0,
+"Mixed": 1,
+"Not compared": 2
+},
+"base": 15,
+"screened": 16,
+"partial": 2,
+"reviews": 3
+},
+"log": {
+"1-2a. ABCA7 in title and an amyloid term": 48,
+"2b. amyloid in title or three times in abstract": 26,
+"4. English, not a preprint": 26,
+"5. not comment, editorial, news or erratum": 26,
+"6. not retracted": 26,
+"12. neither first nor last author lists an affiliation in a country on the list": 19,
+"10. journal not low-rated": 19,
+"13. not a study of people only (judged by the readers)": 16
+},
+"icite": "2026-12-23",
+"theories": [
+[
+"Faster Aβ aggregation",
+"ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+],
+[
+"Slower Aβ exit to blood",
+"Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+],
+[
+"More Aβ deposits",
+"Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+],
+[
+"More Aβ production",
+"ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+],
+[
+"Weaker Aβ breakdown by cells",
+"Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+],
+[
+"Slower Aβ exit via brain fluid",
+"Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+],
+[
+"No step tested",
+"Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+]
+],
+"groups": [
+[
+"More Aβ made",
+[
+3
+]
+],
+[
+"More Aβ aggregates",
+[
+0
+]
+],
+[
+"Less Aβ removed",
+[
+4,
+1,
+5
+]
+],
+[
+"The outcome, not a route",
+[
+2
+],
+1
+]
+],
+"slots": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
+"prologue": {
+"title": "Prologue: how ABCA7 came into the picture",
+"items": [
+[
+"2011",
+"A genome-wide study finds that common variants at ABCA7, a gene for a lipid transporter, change the risk of late-onset Alzheimer's.",
+[
+[
+"Hollingworth 2011",
+"21460840"
+]
+]
+],
+[
+"2015",
+"Rare variants that stop ABCA7 being made are found to raise the risk further, which points to loss of the protein as the cause.",
+[
+[
+"Steinberg 2015",
+"25807283"
+]
+]
+]
+],
+"end": "The papers below ask what reduced, absent or faulty ABCA7 does to Aβ compared with normal ABCA7."
+},
+"countryrule": {
+"removed": 7
+},
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name ABCA7 in the title and amyloid-β in the title or abstract: 48 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (26 left); English and not a preprint (26); not a comment, editorial, news item or erratum (26); not retracted (26); neither first nor last author lists an affiliation in a country on the list (19; the country rule is explained under APOE4); journal not low-rated (19; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (16). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 0 of 19 calls; its call stands. Result for the 16 papers listed: 10 direct, 2 partly relevant, 3 reviews, 1 not relevant; 3 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> The risk variants of ABCA7 include rare ones that stop the protein being made. So the comparison is reduced, absent or faulty ABCA7 against normal ABCA7: a knockout, one-copy loss or knockdown, a loss-of-function variant, or normal against extra ABCA7 read the same way round. A paper supports a route if less ABCA7 goes the way the route's claim says. ABCA7 only measured or located makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 10 direct papers on a route, the map shows the 6 on a route other than deposits whose verdict is supports or contradicts. Not shown: 0 that found no difference, 1 mixed and 2 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name ABCA7 in the title are missing, as are papers left out by the country rule.</p>"
+}

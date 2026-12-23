@@ -29,3 +29,5 @@ Two papers that turned out not to compare apoE4 with another variant on the step
 `app_candidates_screened.csv` is the same kind of list for APP (mutant against normal APP), for papers published up to 2000 (APP in the title with a mutation named, or Aβ peptide carrying a mutation that lies inside Aβ): read from abstracts by two readers on 23 December 2026.
 
 `clu_candidates_screened.csv` is the same kind of list for clusterin (less or no clusterin against normal clusterin), all years: read from abstracts by two readers on 23 December 2026.
+
+`abca7_candidates_screened.csv` is the same kind of list for ABCA7 (reduced, absent or faulty ABCA7 against normal), all years: read from abstracts by two readers on 23 December 2026.
