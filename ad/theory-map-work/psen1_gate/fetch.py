@@ -6,7 +6,7 @@ def get(u,raw=False):
             return r if raw else json.loads(r)
         except Exception as e: err=e; time.sleep(3*(t+1))
     raise err
-Q='(PSEN1[ti] OR "presenilin 1"[ti] OR "presenilin-1"[ti] OR PS1[ti] OR "PS-1"[ti]) AND (amyloid[tiab] OR abeta[tiab] OR "a beta"[tiab]) AND ("1996"[dp] : "1999"[dp])'
+Q='(PSEN1[ti] OR "presenilin 1"[ti] OR "presenilin-1"[ti] OR PS1[ti] OR "PS-1"[ti]) AND (amyloid[tiab] OR abeta[tiab] OR "a beta"[tiab]) AND ("1996"[dp] : "2010"[dp])'
 ids=get('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=1000&term='+urllib.parse.quote(Q))['esearchresult']['idlist']
 print('search',len(ids))
 recs=[]

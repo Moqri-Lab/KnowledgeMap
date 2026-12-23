@@ -2,10 +2,10 @@
  "name": "PSEN1",
  "file": "psen1_candidates_screened.csv",
  "search_words": "PSEN1, presenilin 1 or PS1",
- "search_extra": ", published from 1996 to 1999 only",
+ "search_extra": ", published from 1996 to 2010 only",
  "gene": {
   "name": "PSEN1",
-  "title": "How do PSEN1 mutations lead to more amyloid? (1996–1999 papers)",
+  "title": "How do PSEN1 mutations lead to more amyloid? (1996–2010 papers)",
   "routes": "Routes from PSEN1 mutations to amyloid",
   "source": "PSEN1 mutation",
   "subject": "a PSEN1 mutation",
@@ -24,7 +24,7 @@
   "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant PSEN1."
  },
  "claim_text": "For PSEN1 the comparison is a disease-linked mutation against normal PSEN1. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42, because presenilin mutations are known to shift the mix of Aβ lengths. A knockout of PSEN1, an engineered mutation that is not linked to disease, or PSEN1 compared only with PSEN2, makes no such comparison.",
- "limits": "Only papers published from 1996 to 1999 were searched: this is a four-year sample of a literature of about 2,200 papers, chosen as the years in which the effect of presenilin mutations on Aβ was first worked out. Papers that do not name PSEN1 in the title are missing, as are papers left out by the country rule.",
+ "limits": "Only papers published from 1996 to 2010 were searched (the 1996 to 1999 papers on 22 December 2026, the rest a day later); the literature after 2010 is not covered. Papers that do not name PSEN1 in the title are missing, as are papers left out by the country rule. One paper is in PubMed twice (PMID 18665160 and 28189012) and is listed twice.",
  "phases": [
   [
    1996,
@@ -37,6 +37,18 @@
    1,
    "The same answer, many ways",
    "More mutations, more cell types and a knock-in mouse give the same result, and Aβ42 is traced to compartments inside the cell."
+  ],
+  [
+   2000,
+   1,
+   "New mutations, knock-in mice",
+   "Mutations from newly described families and mice carrying the mutation in their own gene give the same result. In 2002 one mutation, an insertion, lowers Aβ instead."
+  ],
+  [
+   2006,
+   1,
+   "Less Aβ, but more of it Aβ42",
+   "Some mutations cut total Aβ while raising the share that is Aβ42, and in 2010 one nearly abolishes Aβ production. The claim holds for the share of Aβ42 more often than for the amount."
   ]
  ],
  "prologue": {
@@ -64,5 +76,6 @@
   ],
   "end": "The papers below, from the four years that followed, ask what a disease mutation in PSEN1 does to Aβ compared with normal PSEN1."
  },
- "now": 1999
+ "now": 2010,
+ "search_date": "2026-12-23"
 }

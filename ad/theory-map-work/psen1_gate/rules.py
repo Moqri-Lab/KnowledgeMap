@@ -42,7 +42,7 @@ def country_of(strings):
         if re.search(r'\b[A-Z]{2} \d{5}',s) or re.search(r'\b(MA|CA|NY|MO|WA|TX|IL|PA|MD|FL|OH|MN|NC|MI)\b',tail): return 'USA'
     return ''
 AMY=r'amyloid|a\s?β|abeta|a-beta|a beta|aβ|β-amyloid|a\(beta\)'
-log=C.OrderedDict(); cur=R; log['1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 1999']=len(cur)
+log=C.OrderedDict(); cur=R; log['1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2010']=len(cur)
 def step(name,keep):
     global cur
     cur=[r for r in cur if keep(r)]; log[name]=len(cur)

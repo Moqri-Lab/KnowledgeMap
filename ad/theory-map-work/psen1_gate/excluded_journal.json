@@ -1,4 +1,41 @@
 {
  "date": "2026-12-23",
- "excluded": []
+ "excluded": [
+  {
+   "pmid": "20689247",
+   "first": "Hussain",
+   "year": "2011",
+   "journal": "Neurodegener Dis",
+   "title": "TASTPM mice expressing amyloid precursor protein and presenilin-1 mutant transgenes are sensitive to γ-secretase modulation and amyloid-β₄₂ lowering by GSM-10h.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "20370487",
+   "first": "Danielyan",
+   "year": "2010",
+   "journal": "Rejuvenation Res",
+   "title": "Protective effects of intranasal losartan in the APP/PS1 transgenic mouse model of Alzheimer disease.",
+   "rate": 1.92,
+   "h": 93
+  },
+  {
+   "pmid": "20119496",
+   "first": "Cohen",
+   "year": "2009",
+   "journal": "Lett Drug Des Discov",
+   "title": "Anti-Amyloid Effects of Small Molecule Aβ-Binding Agents in PS1/APP Mice.",
+   "rate": 1.65,
+   "h": 44
+  },
+  {
+   "pmid": "17596707",
+   "first": "Herzig",
+   "year": "2007",
+   "journal": "Neurodegener Dis",
+   "title": "BACE1 and mutated presenilin-1 differently modulate Abeta40 and Abeta42 levels and cerebral amyloidosis in APPDutch transgenic mice.",
+   "rate": 1.8,
+   "h": 85
+  }
+ ]
 }

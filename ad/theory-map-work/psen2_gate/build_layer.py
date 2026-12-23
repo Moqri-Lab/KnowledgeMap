@@ -14,8 +14,11 @@ H=os.path.dirname(os.path.abspath(__file__)); os.chdir(H); MAP='../apoe4_gate/ma
 d='.'; cfg=json.load(open(f'{d}/cfg.json')); g=cfg['name']
 E=json.load(open(f'{d}/entry.json')); K={r['pmid']:r for r in E['kept']}
 R={}
-for k in (0,1):
-    for x in json.load(open(f'{d}/reader2_{k}.json')): R[str(x['pmid'])]=x
+import glob
+for rf in sorted(glob.glob(f'{d}/reader2_*.json')):
+    for x in json.load(open(rf)): R[str(x['pmid'])]=x
+JX0={x['pmid'] for x in json.load(open('excluded_journal.json'))['excluded']}
+for p in JX0: R.setdefault(p,{'call':'not read'})   # left out by the journal rule before the reading
 assert set(R)==set(K), (len(R),len(K),set(K)^set(R))
 # citation links and dates
 mf=f'{d}/meta.json'
@@ -67,14 +70,15 @@ D={'gene':cfg['gene'],'P':P,'LM':[],'key':[p[0] for p in P],'stories':cfg.get('s
    'basis':{p[0]:['abstract' if K[p[0]]['abstract'] else 'title only',K[p[0]].get('pmc','') or ''] for p in P},
    'phases':cfg['phases'],'now':cfg.get('now',2026),'landmark':100,'sys':SYS,'cmp':[],'cau':[],'av':[],'vds':VDS,'claims':cfg['claims'],
    'counts':{'ontopic':len(on),'vd':{v:sum(R[p]['verdict']==v for p in on) for v in VDS},'base':len(B),'screened':len(T),'partial':cc['partial'],'reviews':cc['review']},
-   'log':dict(list(E['log'].items())+[('10. journal not low-rated',len(K)-len(JX)),('13. not a study of people only (judged by the readers)',len(T))]),'icite':'2026-12-22',
+   'log':dict(list(E['log'].items())+[('10. journal not low-rated',len(K)-len(JX)),('13. not a study of people only (judged by the readers)',len(T))]),'icite':cfg.get('search_date','2026-12-22'),
    'theories':S['theories'],'groups':S['groups'],'slots':S['slots'],'tkeys':S['tkeys'],'rextra':S['rextra'],'prologue':cfg['prologue'],
    'countryrule':{'removed':len(E['excluded_country'])}}
-nchg=sum(bool(R[p].get('changed')) for p in K)
+READ=[p for p in K if R[p]['call']!='not read']
+nchg=sum(bool(R[p].get('changed')) for p in READ)
 L=E['log']; steps=list(L.items())
 c=D['counts']
-D['method']=(f"<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-22 for papers that name {cfg['search_words']} in the title and amyloid-β in the title or abstract{cfg.get('search_extra','')}: {steps[0][1]} papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract ({steps[1][1]} left); English and not a preprint ({steps[2][1]}); not a comment, editorial, news item or erratum ({steps[3][1]}); not retracted ({steps[4][1]}); neither first nor last author lists an affiliation in a country on the list ({steps[5][1]}; the country rule is explained under APOE4); journal not low-rated ({len(K)-len(JX)}; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only ({len(T)}). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p>"
- f"<p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed {nchg} of {len(K)} calls; its call stands. Result for the {len(T)} papers listed: {cc['direct']} direct, {cc['partial']} partly relevant, {cc['review']} reviews, {cc['not relevant']} not relevant; {len(people)} more were studies of people only and are not listed.</p>"
+D['method']=(f"<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on {cfg.get('search_date','2026-12-22')} for papers that name {cfg['search_words']} in the title and amyloid-β in the title or abstract{cfg.get('search_extra','')}: {steps[0][1]} papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract ({steps[1][1]} left); English and not a preprint ({steps[2][1]}); not a comment, editorial, news item or erratum ({steps[3][1]}); not retracted ({steps[4][1]}); neither first nor last author lists an affiliation in a country on the list ({steps[5][1]}; the country rule is explained under APOE4); journal not low-rated ({len(K)-len(JX)}; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only ({len(T)}). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p>"
+ f"<p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed {nchg} of {len(READ)} calls; its call stands. Result for the {len(T)} papers listed: {cc['direct']} direct, {cc['partial']} partly relevant, {cc['review']} reviews, {cc['not relevant']} not relevant; {len(people)} more were studies of people only and are not listed.</p>"
  f"<p><b>The claim judged.</b> {cfg['claim_text']}</p>"
  f"<p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p>"
  f"<p><b>What is shown.</b> Of {c['ontopic']} direct papers on a route, the map shows the {sum(1 for p in P if p[10]!=2)} on a route other than deposits whose verdict is supports or contradicts. Not shown: {c['vd']['No difference']} that found no difference, {c['vd']['Mixed']} mixed and {c['vd']['Not compared']} that made no such comparison. They are in the data table.</p>"
