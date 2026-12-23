@@ -13,6 +13,28 @@
 },
 "P": [
 [
+"1681804",
+"Wisniewski",
+1991,
+"Biochem Biophys Res Commun",
+"Peptides homologous to the amyloid protein of Alzheimer's disease containing a glutamine for glutamic acid substitution have accelerated amyloid fibril formation.",
+1,
+0,
+0,
+0,
+1,
+0,
+"Synthetic Aβ peptides carrying the Dutch glutamine-22 substitution show accelerated amyloid fibril formation in vitro, giving a mechanism for the Dutch variant.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"A 28-residue Dutch Aβ peptide formed fibrils faster than normal; eight-residue peptides needed the mutation to form fibrils."
+],
+[
 "1465129",
 "Citron",
 1992,
@@ -25,7 +47,7 @@
 1,
 3,
 "Cultured cells expressing APP with the Swedish double mutation produced about 6-8-fold more Aβ than cells expressing normal APP.",
-94,
+99,
 "",
 12,
 0,
@@ -47,7 +69,7 @@
 1,
 3,
 "Neuroblastoma cells expressing Swedish mutant APP release six times more Aβ than cells expressing wild-type APP.",
-79,
+83,
 "",
 1,
 0,
@@ -113,7 +135,7 @@
 1,
 3,
 "Neuroblastoma cells expressing familial APP717 mutants secrete a higher proportion of long Aβ than cells expressing wild-type APP.",
-60,
+65,
 "",
 5,
 0,
@@ -135,7 +157,7 @@
 1,
 3,
 "The disease-linked A692G mutation and similar glycine or proline substitutions nearby increase Aβ secretion relative to p3 and produce truncated Aβ peptides.",
-26,
+29,
 "",
 7,
 0,
@@ -187,6 +209,28 @@
 0,
 "",
 "Swedish APP cells had elevated Aβ-containing C-terminal fragment and beta-secretase-cleaved soluble APP, unlike wild-type cells."
+],
+[
+"7852387",
+"Soto",
+1995,
+"J Biol Chem",
+"The alpha-helical to beta-strand transition in the amino-terminal fragment of the amyloid beta-peptide modulates amyloid formation.",
+1,
+0,
+0,
+0,
+1,
+0,
+"The helix-to-strand balance of the Aβ N-terminal domain controls fibril formation: Val18Ala raises helix and cuts fibrils, the Dutch substitution does the opposite.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"Dutch Gln22 substitution lowered α-helix propensity of the Aβ N-terminal domain and increased amyloid formation."
 ],
 [
 "7588622",
@@ -399,7 +443,7 @@
 1,
 3,
 "A new familial APP mutation, I716V, increases Aβ42(43) production in transfected cells.",
-7,
+8,
 "",
 11,
 0,
@@ -465,7 +509,7 @@
 1,
 3,
 "The Dutch mutation increased secretion of full-length and truncated Aβ peptides from HEK293 cells without changing the Aβ to p3 ratio or peptide stability.",
-0,
+1,
 "",
 6,
 0,
@@ -473,6 +517,72 @@
 0,
 "",
 "Dutch APP cells secreted more Aβ starting at Asp1 than wild-type APP cells; Aβ stability unchanged."
+],
+[
+"10800967",
+"Melchor",
+2000,
+"J Neurochem",
+"Charge alterations of E22 enhance the pathogenic properties of the amyloid beta-protein.",
+1,
+1,
+0,
+0,
+1,
+0,
+"Loss or change of charge at Aβ position 22 lets Aβ1-40 bind cerebrovascular smooth muscle cells, form fibrils and cause pathologic responses.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"E22Q, E22K and E22A Aβ1-40 formed fibrils on smooth muscle cell surfaces; normal and E22D Aβ did not."
+],
+[
+"10821838",
+"Miravalle",
+2000,
+"J Biol Chem",
+"Substitutions at codon 22 of Alzheimer's abeta peptide induce diverse conformational changes and apoptotic effects in human cerebral endothelial cells.",
+1,
+0,
+0,
+0,
+1,
+0,
+"The Dutch E22Q peptide aggregated fastest and induced endothelial cell apoptosis, whereas wild-type and E22K Aβ40 had no apoptotic effect.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"E22Q Aβ40 had the most β-sheet and fastest aggregation among E22Q, E22K and normal peptides."
+],
+[
+"10861242",
+"Sian",
+2000,
+"Biochem J",
+"Oligomerization of beta-amyloid of the Alzheimer's and the Dutch-cerebral-haemorrhage types.",
+1,
+0,
+0,
+0,
+1,
+0,
+"A new ELISA showed Dutch E22Q Aβ oligomerises and fibrillises faster than native Aβ, and its aged fibrils are more toxic to neuroblastoma cells.",
+0,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"E22Q Aβ1-40 oligomerised, changed conformation and formed fibrils more rapidly than normal Aβ1-40."
 ],
 [
 "10665499",
@@ -487,7 +597,7 @@
 1,
 3,
 "A novel L723P APP mutation from an early-onset family increases Aβ42(43) production in CHO cells and can cause apoptosis.",
-0,
+1,
 "",
 2,
 0,
@@ -521,6 +631,7 @@
 ],
 "LM": [],
 "key": [
+"1681804",
 "1465129",
 "8424174",
 "8239266",
@@ -529,6 +640,7 @@
 "8021287",
 "7957938",
 "7983032",
+"7852387",
 "7588622",
 "7592902",
 "8573139",
@@ -542,11 +654,15 @@
 "9398269",
 "9786896",
 "10359654",
+"10800967",
+"10821838",
+"10861242",
 "10665499",
 "10818140"
 ],
 "stories": {},
 "verdicts": {
+"1681804": "Supports",
 "1465129": "Supports",
 "8424174": "Supports",
 "8239266": "Supports",
@@ -555,6 +671,7 @@
 "8021287": "Supports",
 "7957938": "Supports",
 "7983032": "Supports",
+"7852387": "Supports",
 "7588622": "Supports",
 "7592902": "Supports",
 "8573139": "Supports",
@@ -568,11 +685,18 @@
 "9398269": "Supports",
 "9786896": "Supports",
 "10359654": "Supports",
+"10800967": "Supports",
+"10821838": "Supports",
+"10861242": "Supports",
 "10665499": "Supports",
 "10818140": "Supports"
 },
 "links": {},
 "basis": {
+"1681804": [
+"abstract",
+""
+],
 "1465129": [
 "abstract",
 ""
@@ -602,6 +726,10 @@
 ""
 ],
 "7983032": [
+"abstract",
+""
+],
+"7852387": [
 "abstract",
 ""
 ],
@@ -657,6 +785,18 @@
 "abstract",
 "PMC1220301"
 ],
+"10800967": [
+"abstract",
+""
+],
+"10821838": [
+"abstract",
+""
+],
+"10861242": [
+"abstract",
+"PMC1221151"
+],
 "10665499": [
 "abstract",
 ""
@@ -671,7 +811,7 @@
 1991,
 1,
 "Do the mutations change APP processing?",
-"The first family mutations are put into cells. Early tests see no change; then the Swedish mutation is shown to raise Aβ output several-fold over normal APP."
+"The first family mutations are put into cells. Early tests see no change; then the Swedish mutation is shown to raise Aβ output several-fold over normal APP. Peptide made with the Dutch mutation forms fibrils faster than normal Aβ."
 ],
 [
 1994,
@@ -689,7 +829,7 @@
 1998,
 1,
 "Mutations that do not fit",
-"Mutations inside the Aβ sequence (Flemish, Dutch) and V715M give mixed results, and Swedish APP does not raise Aβ in every cell type."
+"Mutations inside the Aβ sequence (Flemish, Dutch) and V715M give mixed results on production, and Swedish APP does not raise Aβ in every cell type. Dutch-type Aβ peptide is shown again to aggregate faster than normal Aβ."
 ]
 ],
 "now": 2000,
@@ -721,28 +861,28 @@
 "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant APP."
 },
 "counts": {
-"ontopic": 36,
+"ontopic": 44,
 "vd": {
-"Supports": 23,
+"Supports": 28,
 "Contradicts": 0,
-"No difference": 2,
-"Mixed": 5,
+"No difference": 3,
+"Mixed": 7,
 "Not compared": 6
 },
-"base": 216,
-"screened": 268,
-"partial": 151,
-"reviews": 29
+"base": 260,
+"screened": 319,
+"partial": 172,
+"reviews": 38
 },
 "log": {
-"1-2a. APP or amyloid precursor protein in title, an amyloid term and a mutation word, published up to 2000": 401,
-"2b. amyloid in title or three times in abstract": 366,
-"4. English, not a preprint": 357,
-"5. not comment, editorial, news or erratum": 346,
-"6. not retracted": 346,
-"12. neither first nor last author lists an affiliation in a country on the list": 345,
-"10. journal not low-rated": 344,
-"13. not a study of people only (judged by the readers)": 268
+"1-2a. Published up to 2000 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 485,
+"2b. amyloid in title or three times in abstract": 450,
+"4. English, not a preprint": 440,
+"5. not comment, editorial, news or erratum": 428,
+"6. not retracted": 428,
+"12. neither first nor last author lists an affiliation in a country on the list": 427,
+"10. journal not low-rated": 424,
+"13. not a study of people only (judged by the readers)": 319
 },
 "icite": "2026-12-23",
 "theories": [
@@ -872,5 +1012,5 @@
 "countryrule": {
 "removed": 1
 },
-"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, published up to 2000, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial): 401 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (366 left); English and not a preprint (357); not a comment, editorial, news item or erratum (346); not retracted (346); neither first nor last author lists an affiliation in a country on the list (345; the country rule is explained under APOE4); journal not low-rated (344; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (268). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 26 of 344 calls; its call stands. Result for the 268 papers listed: 36 direct, 151 partly relevant, 29 reviews, 52 not relevant; 76 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. Mutations that lie inside the Aβ sequence, such as the Dutch mutation, can also be judged on aggregation. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 36 direct papers on a route, the map shows the 22 on a route other than deposits whose verdict is supports or contradicts. Not shown: 2 that found no difference, 5 mixed and 6 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Only papers published up to 2000 were searched, and only those that name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers that do not name APP in the title are missing, as are papers left out by the country rule.</p>"
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, published up to 2000, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP: 485 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (450 left); English and not a preprint (440); not a comment, editorial, news item or erratum (428); not retracted (428); neither first nor last author lists an affiliation in a country on the list (427; the country rule is explained under APOE4); journal not low-rated (424; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (319). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 29 of 424 calls; its call stands. Result for the 319 papers listed: 50 direct, 172 partly relevant, 38 reviews, 59 not relevant; 105 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 44 direct papers on a route, the map shows the 27 on a route other than deposits whose verdict is supports or contradicts. Not shown: 3 that found no difference, 7 mixed and 6 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Only papers published up to 2000 were searched, so the Arctic and Iowa mutations (both reported in 2001) are missing. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the search returns 1,619 papers, most on normal APP. Papers left out by the country rule are missing.</p>"
 }
