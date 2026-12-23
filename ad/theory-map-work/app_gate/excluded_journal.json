@@ -2,6 +2,51 @@
  "date": "2026-12-23",
  "excluded": [
   {
+   "pmid": "26398526",
+   "first": "Nguyen",
+   "year": "2015",
+   "journal": "Nucleosides Nucleotides Nucleic Acids",
+   "title": "Epigenetic Regulation in Amyloid Precursor Protein with Genomic Rearrangements and the Lesch-Nyhan Syndrome.",
+   "rate": 1.27,
+   "h": 61
+  },
+  {
+   "pmid": "26111745",
+   "first": "Krassnig",
+   "year": "2015",
+   "journal": "Neurodegener Dis",
+   "title": "Influence of Lentiviral β-Synuclein Overexpression in the Hippocampus of a Transgenic Mouse Model of Alzheimer's Disease on Amyloid Precursor Protein Metabolism and Pathology.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "24009040",
+   "first": "Muresan",
+   "year": "2014",
+   "journal": "Neurodegener Dis",
+   "title": "Functional interaction between amyloid-β precursor protein and peripherin neurofilaments: a shared pathway leading to Alzheimer's disease and amyotrophic lateral sclerosis?",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "22343802",
+   "first": "Ben Khalifa",
+   "year": "2012",
+   "journal": "Neurodegener Dis",
+   "title": "Contribution of Kunitz protease inhibitor and transmembrane domains to amyloid precursor protein homodimerization.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "22269310",
+   "first": "Rabinovich-Toidman",
+   "year": "2012",
+   "journal": "Neurodegener Dis",
+   "title": "Inhibition of amyloid precursor protein beta-secretase cleavage site affects survival and motor functions of amyotrophic lateral sclerosis transgenic mice.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
    "pmid": "20919856",
    "first": "Brohede",
    "year": "2010",
@@ -81,6 +126,24 @@
    "title": "The amyloid beta protein precursor mutations linked to familial Alzheimer's disease alter processing in a way that fosters amyloid deposition.",
    "rate": 1.54,
    "h": 97
+  },
+  {
+   "pmid": "25557380",
+   "first": "Kniewallner",
+   "year": "2015",
+   "journal": "Curr Neurovasc Res",
+   "title": "Platelets in the Alzheimer's disease brain: do they play a role in cerebral amyloid angiopathy?",
+   "rate": 1.87,
+   "h": 73
+  },
+  {
+   "pmid": "22156599",
+   "first": "Fossati",
+   "year": "2012",
+   "journal": "Neurodegener Dis",
+   "title": "Insights into caspase-mediated apoptotic pathways induced by amyloid-β in cerebral microvascular endothelial cells.",
+   "rate": 1.8,
+   "h": 85
   },
   {
    "pmid": "18322387",

@@ -50,7 +50,7 @@ GENES = {
 LABEL = {
  "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2010",
  "PSEN2": "1-2a. PSEN2 or presenilin 2 in title and an amyloid term",
- "APP": "1-2a. Published up to 2010 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
+ "APP": "1-2a. Published up to 2015 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
  "CLU": "1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term",
  "ABCA7": "1-2a. ABCA7 in title and an amyloid term",
  "PICALM": "1-2a. PICALM in title and an amyloid term"
@@ -60,8 +60,8 @@ LABEL = {
 MUTATION_WORD = '(mutation[tiab] OR mutations[tiab] OR mutant[tiab] OR mutants[tiab] OR Swedish[tiab] OR London[tiab] OR familial[tiab])'
 EXCEPTIONS = {
  "APP": {
-  "years": ("1987", "2010"),
-  "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000, then on 23 December 2026 up to 2005 and then 2010.",
+  "years": ("1987", "2015"),
+  "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000, then on 23 December 2026 up to 2005, then 2010, then 2015.",
   "extra_query": MUTATION_WORD,
   "extra_why": "APP's own name contains 'amyloid', so rule 2b removes nothing: without a mutation word the search returns 1,619 papers, most on normal APP.",
   "second_search": '(amyloid[ti] OR abeta[ti] OR "a beta"[ti] OR "beta-protein"[ti]) AND (Dutch[tiab] OR Flemish[tiab] OR E22Q[tiab] OR E693Q[tiab] OR A21G[tiab] OR A692G[tiab] OR E22G[tiab] OR E693G[tiab] OR E22K[tiab] OR E693K[tiab] OR D23N[tiab] OR D694N[tiab] OR "codon 22"[tiab] OR "position 22"[tiab] OR "codon 692"[tiab] OR "codon 693"[tiab])',
@@ -201,7 +201,7 @@ RS = r"\brs\d{4,}\b"                               # a variant by its rs number
 DELETION = r"Δ ?[A-Z]\d{1,4}(?:/Δ[A-Z]\d{1,4})?|Δ ?exon ?\d+|ins[A-Z]\d{2,4}"   # a deletion or insertion (ΔE9, Δexon 10, insR352)
 COMMON_NAMES = [("Swedish", r"Swedish|K670N|M671L"), ("London", r"London|V717I"), ("Dutch", r"Dutch|E693Q|E22Q"),
                 ("Italian", r"Italian|E693K|E22K"), ("Flemish", r"Flemish|A692G|A21G"),
-                ("Arctic", r"Arctic|E693G|E22G"), ("Iowa", r"Iowa|D694N|D23N"),
+                ("Arctic", r"Arctic|E693G|E22G"), ("Iowa", r"Iowa|D694N|D23N"), ("Osaka", r"Osaka|E693Δ|E22Δ|ΔE693|ΔE22|E693del"),
                 ("ΔE9", r"ΔE9|Δ ?exon ?9\b|deltaE9")]   # mutations known by more than one name
 MANIPULATION = [("Knockout", r"knockout|deficien|deletion|\bnull\b|-/-|\bloss\b|without functional"), ("One copy lost", r"heterozyg|\+/-|one cop"),
                 ("Knockdown", r"knockdown|siRNA|silenc|depletion|underexpress|lowers canonical"),
@@ -220,7 +220,7 @@ def changes(text):
 # 672 to 713, or is written in Aβ numbering (position 1 to 42). A paper that names any mutation inside Aβ goes to the row
 # APP-Aβ; every other APP paper stays in the row APP (mutations outside Aβ).
 SPLIT = {"APP": "APPAB"}
-INSIDE_NAMES = {"Flemish", "Dutch", "Arctic", "Italian", "Iowa"}
+INSIDE_NAMES = {"Flemish", "Dutch", "Arctic", "Italian", "Iowa", "Osaka"}
 def inside_abeta(label):
     m = re.fullmatch(r"[A-Z](\d{2,4})[A-Z]", label)
     return label in INSIDE_NAMES or bool(m and (int(m.group(1)) <= 42 or 672 <= int(m.group(1)) <= 713))

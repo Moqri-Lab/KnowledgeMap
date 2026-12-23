@@ -1,6 +1,6 @@
 # APP to amyloid: entry rules and screen
 
-One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2010 (first run to 2000; extended on 23 December 2026 to 2005 and then to 2010; the earlier lists are kept in `to2000/` and `to2005/`).
+One gene of the gene-to-amyloid map. The comparison judged is mutant APP against normal APP. Papers published up to 2015 (first run to 2000; extended on 23 December 2026 to 2005, 2010 and then 2015; the earlier lists are kept in `to2000/`, `to2005/` and `to2010/`).
 
 ## Steps
 
@@ -10,6 +10,7 @@ One gene of the gene-to-amyloid map. The comparison judged is mutant APP against
 4. Reading, from titles and abstracts only. Seven first readers followed `reader_brief.md` on `abstracts_0.md` to `abstracts_6.md` (`reader1_*.json`); seven sceptical second readers followed `second_reader_brief.md` and their calls stand (`reader2_*.json`). They changed 26 of 344 papers. The 80 papers of the second search are batch 7 (`abstracts_7.md`), read after a paragraph on peptide studies was added to `reader_brief.md`; the second reader changed 3 of them. That second reader's session ended on a usage limit after it had written its complete file, so its own account of how it worked is missing.
    The extension to 2005 added 285 papers (806 found, 713 after the entry rules, 709 after the journal rule, 424 already read): batches 8 to 13, six first readers and six second readers, who changed 44 calls. No brief was changed for them.
    The extension to 2010 added 291 papers (1,151 found, 1,012 after the entry rules, 1,000 after the journal rule, 709 already read): batches 14 to 20, seven first readers and seven second readers, who changed 52 calls. No brief was changed for them. The second readers of batches 15 and 16 set a computer-simulation result to Not compared; the brief does not say whether a simulation counts as data.
+   The extension to 2015 added 291 papers (1,520 found, 1,310 after the entry rules, 1,291 after the journal rule, 1,000 already read): batches 21 to 27, seven first readers and seven second readers, who changed 48 calls. No brief was changed for them.
 5. `python3 ../gate/build_layer.py APP` — writes the gene's layer and screened list into `../apoe4_gate/map/`. Gene wording, claims, timeline headings and the prologue are in `cfg.json`, written by hand.
 6. `python3 ../apoe4_gate/build_map.py` — rebuilds the page.
 
@@ -21,4 +22,4 @@ Abstracts only; nothing was checked against the full paper. Studies of people on
 
 ## Two rows on the page
 
-On 23 December 2026 the lab head asked for APP to be shown as two rows. The rule is `SPLIT` in `../gate/rules.py`: a paper that names any mutation inside the Aβ sequence (Flemish, Dutch, Arctic, Italian, Iowa, or a change at APP codon 672 to 713 or in Aβ numbering) is in the row APP-Aβ; every other APP paper is in the row APP. The search, reading, layer file and data table are shared; the split is made when the page is assembled, with each row's headings in `cfg.json` under `split`.
+On 23 December 2026 the lab head asked for APP to be shown as two rows. The rule is `SPLIT` in `../gate/rules.py`: a paper that names any mutation inside the Aβ sequence (Flemish, Dutch, Arctic, Italian, Iowa, Osaka, or a change at APP codon 672 to 713 or in Aβ numbering) is in the row APP-Aβ; every other APP paper is in the row APP. The search, reading, layer file and data table are shared; the split is made when the page is assembled, with each row's headings in `cfg.json` under `split`.
