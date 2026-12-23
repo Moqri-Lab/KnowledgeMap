@@ -1,0 +1,73 @@
+{
+ "name": "CLU",
+ "file": "clu_candidates_screened.csv",
+ "search_words": "CLU, clusterin or apolipoprotein J",
+ "search_date": "2026-12-23",
+ "gene": {
+  "name": "CLU",
+  "title": "How does less clusterin (CLU) lead to more amyloid?",
+  "routes": "Routes from less clusterin to amyloid",
+  "source": "Less clusterin",
+  "subject": "less clusterin",
+  "claim": "less or no clusterin does this compared with normal clusterin",
+  "compare": "less or no clusterin with normal clusterin",
+  "result": "What the paper found for clusterin, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "With less clusterin, more Aβ is produced.",
+  "Aggregation in solution": "With less clusterin, Aβ aggregates more or faster.",
+  "Deposit formation": "With less clusterin, deposits start earlier or build up more, in tissue or in the walls of brain vessels.",
+  "Breakdown by cells": "With less clusterin, cells take up or break down less Aβ.",
+  "Export to blood": "With less clusterin, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+  "Clearance from brain": "With less clusterin, Aβ leaves the brain's fluid more slowly."
+ },
+ "claim_text": "The risk variants of CLU do not change the protein; they are thought to lower how much clusterin is made. So the comparison is less or no clusterin against normal clusterin: a knockout or knockdown, Aβ without against with added clusterin in a test tube, or normal against extra clusterin read the same way round. A paper supports a route if less clusterin goes the way the route's claim says. Clusterin only measured, located or shown to bind Aβ makes no such comparison.",
+ "limits": "Papers that do not name clusterin in the title are missing, as are papers left out by the country rule. Almost no paper tests the risk variant itself; the comparison rests on the assumption that the variant lowers clusterin.",
+ "phases": [
+  [
+   1992,
+   1,
+   "A carrier that keeps Aβ soluble",
+   "Added to Aβ in a test tube, clusterin slows or blocks aggregation, and cells take up Aβ more readily when it is bound to clusterin."
+  ],
+  [
+   2002,
+   1,
+   "The knockout mouse disagrees",
+   "Amyloid mice without clusterin have fewer fibrillar deposits, not more. In the test tube the effect is found to depend on the ratio of clusterin to Aβ."
+  ],
+  [
+   2016,
+   1,
+   "Route by route",
+   "Newer work tests single steps: aggregation, crossing the blood-brain barrier and uptake by cells. Most results go with the claim, with one contradiction on aggregation and one on uptake."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how clusterin came into the picture",
+  "items": [
+   [
+    "1992–1993",
+    "Clusterin, also called apolipoprotein J, is found in plaques and spinal fluid, and is shown to carry soluble Aβ in body fluids. The first experiments on what it does to Aβ follow.",
+    []
+   ],
+   [
+    "2009",
+    "Two genome-wide studies, published together, find that common variants at the CLU gene change the risk of late-onset Alzheimer's. The variants do not alter the protein.",
+    [
+     [
+      "Harold 2009",
+      "19734902"
+     ],
+     [
+      "Lambert 2009",
+      "19734903"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below ask what less clusterin, or none, does to Aβ compared with normal clusterin."
+ }
+}

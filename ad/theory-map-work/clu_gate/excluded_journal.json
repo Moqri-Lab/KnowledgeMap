@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-23",
+ "excluded": [
+  {
+   "pmid": "37283687",
+   "first": "Manousopoulou",
+   "year": "2020",
+   "journal": "Free Neuropathol",
+   "title": "Quantitative proteomic profiling of white matter in cases of cerebral amyloid angiopathy reveals upregulation of extracellular matrix proteins and clusterin.",
+   "rate": 1.84,
+   "h": 18
+  }
+ ]
+}

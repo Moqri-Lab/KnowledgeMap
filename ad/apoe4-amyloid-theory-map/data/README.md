@@ -27,3 +27,5 @@ The rule first covered first authors in China only. Widening it removed 37 paper
 Two papers that turned out not to compare apoE4 with another variant on the step have left the map. Two others, where the difference was seen only with lipid-free or lipid-poor apoE, stay on it as support: a difference seen with lipid-free apoE counts, and the form of apoE used is recorded in the last column of `candidates_screened.csv` for every paper read in full. Three smaller corrections from the reading were also made there (one result line, two system tags).
 
 `app_candidates_screened.csv` is the same kind of list for APP (mutant against normal APP), for papers published up to 2000 (APP in the title with a mutation named, or Aβ peptide carrying a mutation that lies inside Aβ): read from abstracts by two readers on 23 December 2026.
+
+`clu_candidates_screened.csv` is the same kind of list for clusterin (less or no clusterin against normal clusterin), all years: read from abstracts by two readers on 23 December 2026.
