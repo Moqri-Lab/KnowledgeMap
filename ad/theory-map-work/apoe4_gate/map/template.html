@@ -70,7 +70,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <p class="sub" style="margin-bottom:14px">Five genes: PSEN1 and PSEN2, where a mutation causes the disease, and SORL1, APOE4 and TREM2, which raise the risk. For each, the experimental papers are sorted by the step in the life of amyloid-β they test.</p>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
- <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below.</p>
+ <p class="sub">One row per gene, one column per route. Each cell is the route's score for that gene: papers that support the route minus papers that contradict it. Darker means a higher score; each gene's highest is outlined. Counts ignore the filters. Click a gene to see its map below, or a cell to open that route's papers.</p>
  <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
 </section>
 <h2 id="h1" style="font-size:22px;margin-top:4px"></h2>
@@ -267,7 +267,7 @@ function prologue(){
   const p=D.prologue; if(!p){$("prologue").innerHTML="";return}
   $("prologue").innerHTML=`<div class="pro"><b class="t">${esc(p.title)}</b>${p.items.map(([y,t,s])=>`<div class="pi"><div class="py">${esc(y)}</div><div>${esc(t)}${s.length?` <span class="src">${s.map(([n,id])=>`<a href="${pm(id)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(", ")}</span>`:""}</div></div>`).join("")}<div class="end">${esc(p.end)}</div></div>`;
 }
-function render(){const OUT=new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])), F=filtered().filter(p=>!OUT.has(p[10]));stats(F);routes(F);chart(F);timeline(F)}
+function render(){const OUT=new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])), F=filtered().filter(p=>!OUT.has(p[10]));stats(F);routes(F);chart(F);timeline(F);compare(D.gene.name)}
 seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode");
 
 function compare(cur){
@@ -284,10 +284,14 @@ function compare(cur){
   names.forEach(n=>{
     h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0">${n}</button></td>`
       +R.map(([r])=>{const [a,c]=V[n][r], s=a-c, w=s>0?Math.round(10+s/mx*62):0, hi=s==top[n]&&s>0;
-        return `<td style="text-align:center;vertical-align:middle;padding:12px 8px;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b></td>`}).join("")+"</tr>"});
+        const sel=n==cur&&S.th==r; return `<td class="cc" data-g="${n}" data-r="${r}" tabindex="0" role="button" aria-pressed="${sel}" style="cursor:pointer;${sel?"box-shadow:inset 0 0 0 3px var(--accent);":""}text-align:center;vertical-align:middle;padding:12px 8px;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b></td>`}).join("")+"</tr>"});
   h+="</tbody>";
   $("cmpTable").innerHTML=h; $("cmpCard").style.display=names.length>1?"":"none";
-  $("cmpTable").onclick=e=>{const b=e.target.closest("button.cg");if(b)setGene(b.dataset.v)};
+  const pick=e=>{const b=e.target.closest("button.cg"), c=e.target.closest("td.cc");
+    if(b) setGene(b.dataset.v);
+    else if(c){const g=c.dataset.g, r=+c.dataset.r, off=g==D.gene.name&&S.th==r; if(g!=D.gene.name) setGene(g); S.th=off?-1:r; render();
+      if(!off) $("routesH").scrollIntoView({behavior:"smooth",block:"start"})}};
+  $("cmpTable").onclick=pick; $("cmpTable").onkeydown=e=>{if((e.key=="Enter"||e.key==" ")&&e.target.closest("td.cc")){e.preventDefault();pick(e)}};
 }
 function setGene(g){
   D=GENES[g]; Object.assign(S,{ev:-1,sys:-1,cmp:-1,cau:-1,av:-1,vd:-1,th:-1});
@@ -295,7 +299,7 @@ function setGene(g){
   $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
   $("routesSub").textContent=`Each route is one way ${D.gene.subject||D.gene.source} could lead to more Aβ. A route's score is the papers that support it (✓) minus those that contradict it (✕). The highest score is highlighted. Click a box to see its papers.`;
   $("lede").textContent="A map of the experimental literature, sorted by the step in the life of amyloid-β that each paper tests. "+(D.fulltext?"Papers were found and sorted from their abstracts; every paper shown here was then read in full.":"Built from titles and abstracts, which have not been checked against the full papers; a reader's tag is a starting point, not a verdict.");
-  filters();method();prologue();render();compare(g);
+  filters();method();prologue();render();
   const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv"}[g];
   $("dataLinks").innerHTML=`Every screened paper, shown or not, with each reader's call: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
 }
