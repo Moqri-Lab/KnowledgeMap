@@ -1,0 +1,35 @@
+[
+ {
+  "pmid": "25207746",
+  "paper": "Garai 2014, Biochemistry",
+  "file": "~/ai/work/ft/text/25207746_Garai_2014.md",
+  "route": "Faster Aβ aggregation",
+  "claim": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+  "abstract_verdict": "Contradicts",
+  "abstract_result": "apoE slowed Aβ40 aggregation, most strongly apoE4, less apoE3 and apoE2",
+  "abstract_finding": "ApoE slowed Abeta aggregation by binding oligomers and fibrils, most strongly for Abeta40 with apoE4, stabilizing toxic oligomers.",
+  "system_tag": "Test tube"
+ },
+ {
+  "pmid": "28111074",
+  "paper": "Huang 2017, Cell",
+  "file": "~/ai/work/ft/text/28111074_Huang_2017.md",
+  "route": "More Aβ production",
+  "claim": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "glial apoE stimulated neuronal Aβ production in the order apoE4 > apoE3 > apoE2",
+  "abstract_finding": "ApoE stimulated neuronal Abeta production through receptors and DLK-ERK-AP-1 raising APP transcription: apoE4 > apoE3 > apoE2.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "21715678",
+  "paper": "Castellano 2011, Sci Transl Med",
+  "file": "~/ai/work/ft/text/21715678_Castellano_2011.md",
+  "route": "Slower Aβ exit via brain fluid",
+  "claim": "Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "interstitial fluid Aβ clearance differed by apoE isoform, paralleling deposition; synthesis unchanged",
+  "abstract_finding": "ApoE isoform set brain interstitial Abeta clearance and levels in mice, matching deposition; Abeta synthesis did not differ by isoform.",
+  "system_tag": "Animal"
+ }
+]

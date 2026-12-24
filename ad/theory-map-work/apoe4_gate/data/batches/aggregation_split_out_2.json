@@ -1,0 +1,30 @@
+[
+ {
+  "pmid": "8367470",
+  "subgroup": "Binding",
+  "isoform_result": "Mixed",
+  "note": "ApoE4 binds Aβ faster (minutes vs hours) but not below pH 6.6; apoE3 binds across wider pH range.",
+  "route": "Binding"
+ },
+ {
+  "pmid": "7619525",
+  "subgroup": "ApoE in human plaques",
+  "isoform_result": "No difference",
+  "note": "Stable apoE-Aβ complexes purified from AD brain amyloid, detected irrespective of apoE genotype.",
+  "route": "Binding"
+ },
+ {
+  "pmid": "16195918",
+  "subgroup": "ApoE in human plaques",
+  "isoform_result": "E4 more",
+  "note": "ApoE co-localizes with newly formed plaques; apoE-positive new plaques more frequent in epsilon4/4 cases.",
+  "route": "Fibril and plaque formation"
+ },
+ {
+  "pmid": "21297948",
+  "subgroup": "ApoE in human plaques",
+  "isoform_result": "Mixed",
+  "note": "FLIM-FRET in plaques: apoE3 interacts more closely with Aβ; more Aβ decorated by apoE4.",
+  "route": "Binding"
+ }
+]

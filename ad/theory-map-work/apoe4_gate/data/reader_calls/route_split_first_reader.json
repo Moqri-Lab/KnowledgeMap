@@ -1,0 +1,898 @@
+[
+ {
+  "pmid": "1625800",
+  "subgroup": "ApoE in human plaques",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE immunoreactivity in cerebral and systemic amyloid deposits"
+ },
+ {
+  "pmid": "8446617",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "CSF apoE binds Aβ with high avidity; Aβ 12-28 required"
+ },
+ {
+  "pmid": "8484748",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "ApoE binds soluble Aβ with high avidity, membrane and ELISA"
+ },
+ {
+  "pmid": "7824054",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE colocalizes with amyloid plaques in aged rhesus monkey cortex"
+ },
+ {
+  "pmid": "7969426",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE promotes Aβ filament formation, E4 strongest"
+ },
+ {
+  "pmid": "7977635",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE enhances Aβ fibrillogenesis in vitro, E4 particularly"
+ },
+ {
+  "pmid": "8040342",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE-Aβ monofibrils form earlier and denser with E4"
+ },
+ {
+  "pmid": "8089103",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "E3-Aβ complex 20-fold higher than E4-Aβ complex"
+ },
+ {
+  "pmid": "7534068",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE accelerates Aβ fibril formation; E4 more efficient than E3"
+ },
+ {
+  "pmid": "7695621",
+  "subgroup": "ApoE in human plaques",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "In situ ApoE binding to plaques and tangles in AD brain; isoforms alike"
+ },
+ {
+  "pmid": "7715296",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE C-terminal fragment co-purifies with plaque Aβ and forms fibrils"
+ },
+ {
+  "pmid": "7846048",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "note": "ApoE delays Aβ nucleation; E4 equal or slightly weaker, dimer effects"
+ },
+ {
+  "pmid": "8631862",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "note": "ApoE3 and E4 bind Aβ with KD 20 nM; conformation-dependent"
+ },
+ {
+  "pmid": "8679539",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "note": "All isoforms form native complexes with Aβ; no isoform difference"
+ },
+ {
+  "pmid": "8726460",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "SDS-resistant Aβ complex with E3 but not E4"
+ },
+ {
+  "pmid": "8733730",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE shifts Aβ from non-amyloidogenic to amyloidogenic conformer"
+ },
+ {
+  "pmid": "8762193",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "ApoE overexpression inhibits APP C-terminal fragment aggregation in COS cells; E3 equals E4"
+ },
+ {
+  "pmid": "8823200",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "All three isoforms inhibit Aβ nucleation and seeding equally"
+ },
+ {
+  "pmid": "8892351",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "E4 promotes Aβ filament formation and neurotoxicity; blocked by peptides"
+ },
+ {
+  "pmid": "8939715",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE-Aβ complex poor seed; apoE inhibits fibril growth; binds fibrils"
+ },
+ {
+  "pmid": "9003062",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "Native E3 and E2 bind Aβ; E4 binding undetectable"
+ },
+ {
+  "pmid": "9057828",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 less",
+  "note": "E2/E3 but not E4 inhibit Aβ fusogenic and aggregational properties"
+ },
+ {
+  "pmid": "9166797",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "ApoE inhibits Aβ fibril formation kinetics; similar affinity across isoforms"
+ },
+ {
+  "pmid": "9211985",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "E2 and E3 form SDS-stable Aβ complex; E4 and rat apoE do not"
+ },
+ {
+  "pmid": "9224643",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "note": "ApoE binds APP Aβ region with 15 nM Kd; E3 equals E4"
+ },
+ {
+  "pmid": "9265639",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "Complex formation order E2 > E3 >> E4 for nascent apoE"
+ },
+ {
+  "pmid": "9369317",
+  "subgroup": "ApoE in human plaques",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "N-terminus truncated apoE is major species in AD amyloid deposits"
+ },
+ {
+  "pmid": "9370233",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE deposits accompany Aβ deposits in APP transgenic mouse pancreas"
+ },
+ {
+  "pmid": "9398632",
+  "subgroup": "ApoE in human plaques",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "ApoE/dimeric soluble Aβ complexes detected in AD brain supernatants"
+ },
+ {
+  "pmid": "9412500",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "E4 less",
+  "note": "Neurotoxicity of Aβ in neuron cultures; E3 protective, complex greater with E3"
+ },
+ {
+  "pmid": "9651008",
+  "subgroup": "ApoE in human plaques",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE and ACT colocalize with plaques in temporal cortex, not cerebellum"
+ },
+ {
+  "pmid": "9689467",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Laminin inhibits Aβ40 fibril formation, including E4-promoted"
+ },
+ {
+  "pmid": "9861015",
+  "subgroup": "ApoE in human plaques",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "ApoE-Aβ soluble complex lower in AD than control brains"
+ },
+ {
+  "pmid": "9922155",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE slows Aβ fibril nucleation and extension; kinetic analysis versus antioxidants"
+ },
+ {
+  "pmid": "9886074",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "ApoE C-terminal domain mediates Aβ binding; complexes SDS-resistant"
+ },
+ {
+  "pmid": "10194381",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Metal-induced Aβ aggregation highest with apoE4 at physiological concentrations"
+ },
+ {
+  "pmid": "10197820",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "Mixed",
+  "note": "ApoE treatment of vascular smooth muscle cells alters Aβ accumulation and APP mRNA; E4 differs"
+ },
+ {
+  "pmid": "10413465",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "Mutant and truncated apoE mapping of SDS-stable Aβ binding; Cys158 restores E4"
+ },
+ {
+  "pmid": "10428074",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "Molecular modeling of Aβ C-terminal and apoE helices interaction"
+ },
+ {
+  "pmid": "10502286",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "Binding affinity for Aβ42: E2 > E3 > E4; apoE-AII complex strongest"
+ },
+ {
+  "pmid": "10611368",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE-null APP mice lack amyloid deposits"
+ },
+ {
+  "pmid": "10694577",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Fibrillar deposits and neuritic plaques >10-fold higher with E4 in mice"
+ },
+ {
+  "pmid": "10842709",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "Radiolabeled apoE binding to Aβ fibrils; isoforms differ in affinity"
+ },
+ {
+  "pmid": "10861213",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "ApoE binding site shared by Aβ, gelsolin and prion amyloidogenic peptides"
+ },
+ {
+  "pmid": "10920030",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "N-terminal domain mediates SDS-resistant Aβ binding of apoE3"
+ },
+ {
+  "pmid": "11045665",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE-null APP mice: altered amount, form and distribution of Aβ deposits"
+ },
+ {
+  "pmid": "11070505",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "ApoAII boosts E2 and E3 binding to Aβ, not E4"
+ },
+ {
+  "pmid": "11123940",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "E3 binds Aβ40 and Aβ42 SDS-stable; E4 forms little; domain mapping"
+ },
+ {
+  "pmid": "11145984",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "E4 less",
+  "note": "Neuroprotection against non-fibrillar Aβ by E2/E3 not E4"
+ },
+ {
+  "pmid": "11338204",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Insoluble apoE rises with Aβ deposition in APP mouse brain"
+ },
+ {
+  "pmid": "11732920",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Melatonin blocks apoE4 profibrillogenic effect on Aβ"
+ },
+ {
+  "pmid": "11950276",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Human apoE isoforms delay Aβ deposition; E4 > E3 > E2 fibrillar/neuritic plaques"
+ },
+ {
+  "pmid": "12000192",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Aβ amyloid formation faster with E4 than E3; growth unaffected"
+ },
+ {
+  "pmid": "12015813",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "Salt bridges and Cys112 determine apoE-Aβ SDS-stable complex formation"
+ },
+ {
+  "pmid": "12393935",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "CSF apoE3 complexes with Aβ40 but CSF E4 does not"
+ },
+ {
+  "pmid": "12451108",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "After TBI in PDAPP mice, thioflavine-positive amyloid only with E4"
+ },
+ {
+  "pmid": "15225622",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "E4 knock-in synaptosomes with more GM1 accelerate Aβ aggregation"
+ },
+ {
+  "pmid": "15312232",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "Native E3 and E4 equally promote Aβ42 fibrillogenesis"
+ },
+ {
+  "pmid": "15312961",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE and ACT promote diffuse and fibrillar amyloid deposition in PDAPP mice"
+ },
+ {
+  "pmid": "15331417",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Peptide blocking apoE/Aβ binding reduces plaques in transgenic mice"
+ },
+ {
+  "pmid": "15365176",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE4 enhances nucleation of Aβ deposits in neprilysin-inhibited mice"
+ },
+ {
+  "pmid": "15837562",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "Astrocyte apoE associates equally with Aβ, but SDS-stable complexes E3 > E4"
+ },
+ {
+  "pmid": "15880461",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "FRET maps apoE C-terminal domain binding of Aβ42"
+ },
+ {
+  "pmid": "16011742",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "13 kDa apoE C-terminal fragment inhibits fibrils, stabilizes Aβ hexamers"
+ },
+ {
+  "pmid": "16140289",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "note": "Lipidated E4 binds intermediate aggregated Aβ 2-3-fold more"
+ },
+ {
+  "pmid": "16401069",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Self-assembly state of HEK-secreted apoE particles and receptor binding"
+ },
+ {
+  "pmid": "16890957",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE self-aggregates into neurotoxic fibrils, E4 > E3 > E2"
+ },
+ {
+  "pmid": "17116874",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Blocking peptide Aβ12-28P reduces plaques and CAA in two mouse models"
+ },
+ {
+  "pmid": "17916554",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "note": "ApoE3 and E4 bind and cross-link apoC-II and Aβ fibrils similarly"
+ },
+ {
+  "pmid": "18023277",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "Sialic acid on apoE3 Thr194 affects Aβ42 binding avidity"
+ },
+ {
+  "pmid": "20140182",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "In silico docking: only apoE4 misfolds when bound to Aβ"
+ },
+ {
+  "pmid": "20170526",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "note": "ApoE disulphide dimers in human cortex: E3 has them, E4 cannot"
+ },
+ {
+  "pmid": "21069870",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "E3 binds toxic Aβ oligomer with higher affinity and capacity than E4"
+ },
+ {
+  "pmid": "21219931",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE solubility shifts with Aβ42 in 5xFAD mouse brain extracts"
+ },
+ {
+  "pmid": "21239853",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Blocking apoE/Aβ reduces fibrillar vascular amyloid in TgSwDI mice"
+ },
+ {
+  "pmid": "21266538",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "E4 stabilizes Aβ oligomers and reduces fibrillar content"
+ },
+ {
+  "pmid": "21368138",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "Truncated apoE4 binds Aβ poorly, more deposition; E3 and E4 similar"
+ },
+ {
+  "pmid": "23100439",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE increases Aβ oligomerization E2 < E3 < E4; E4/E4 brains more oligomers"
+ },
+ {
+  "pmid": "23293020",
+  "subgroup": "ApoE in human plaques",
+  "route": "Binding",
+  "apoe4_result": "E4 less",
+  "note": "Soluble apoE/Aβ complex lower with E4 and AD in mice, human brain, CSF"
+ },
+ {
+  "pmid": "23430745",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE binding slows Aβ oligomer growth by FCCS"
+ },
+ {
+  "pmid": "23499462",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "note": "Blocking apoE/Aβ reduces intraneuronal Aβ accumulation and synaptic loss"
+ },
+ {
+  "pmid": "24117759",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Blocking apoE/Aβ reduces amyloid and tau pathology in 3xTg mice"
+ },
+ {
+  "pmid": "24849360",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Anti-apoE antibody after plaque onset reduces plaque load and new deposits"
+ },
+ {
+  "pmid": "24972680",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Aβ12-28P blocks apoE/Aβ in E2 and E4 mice; E4 had greater plaque load"
+ },
+ {
+  "pmid": "25058565",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "Haptoglobin binds Aβ and promotes apoE-Aβ complex, to differing extents per isoform"
+ },
+ {
+  "pmid": "25207746",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE binds Aβ oligomers and fibrils, slowing aggregation; strongest with E4"
+ },
+ {
+  "pmid": "25546376",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "note": "Cross-linking MS maps Aβ binding on both apoE domains; all isoforms"
+ },
+ {
+  "pmid": "25918154",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE4 less able to slow protofibril-to-fibril conversion and deposition than E3"
+ },
+ {
+  "pmid": "25982728",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE4-induced Aβ42 aggregation detected on gold nanoparticles"
+ },
+ {
+  "pmid": "26346625",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "Mixed",
+  "note": "ApoE-insulin receptor binding; E3 more IR, E4 more Aβ in APP mice"
+ },
+ {
+  "pmid": "28808293",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Peptoid blocking apoE/Aβ reduces pathology in APP/PS1 mice"
+ },
+ {
+  "pmid": "29216449",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE4 during seeding stage enhances amyloid deposition; E3 does not"
+ },
+ {
+  "pmid": "29450841",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "Mixed",
+  "note": "ApoE-insulin receptor and Aβ binding in human brain; E3 more IR, E4 more Aβ"
+ },
+ {
+  "pmid": "29600961",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Anti-apoE aggregate antibody reduces Aβ deposition in APPPS1/E4 mice"
+ },
+ {
+  "pmid": "29950521",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "note": "Flow cytometry: apoE4 associates with Aβ more strongly than E2/E3"
+ },
+ {
+  "pmid": "30367942",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Aβ42 raises apoE4 oligomers; C-terminal mutants reduce oligomerization and toxicity"
+ },
+ {
+  "pmid": "30850702",
+  "subgroup": "ApoE in human plaques",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "note": "ApoE-fragment/Aβ heteromers in AD brain, 18 kDa increased in E4 carriers"
+ },
+ {
+  "pmid": "31058310",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "note": "Lipid-free apoE aggregates isoform-dependently; lipidation prevents aggregation"
+ },
+ {
+  "pmid": "31071995",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Aggregation hot-spots in apoE sequence; apoE peptides aggregate"
+ },
+ {
+  "pmid": "31287614",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "note": "FRET: multivalent apoE-Aβ oligomer binding; E4 stronger than E3"
+ },
+ {
+  "pmid": "31829176",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "SPR and immunogold show lateral apoE binding along Aβ fibrils"
+ },
+ {
+  "pmid": "31571352",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE targets Aβ fibril elongation and prevents maturation"
+ },
+ {
+  "pmid": "31953617",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "ApoE isoforms equally inhibit Aβ40/42, not Aβ43 aggregation"
+ },
+ {
+  "pmid": "31991844",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Zinc links apoE and Aβ into complexes and plaques in Tg2576 mice"
+ },
+ {
+  "pmid": "32580638",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "note": "Simulations: E4 binds Aβ with higher free energy and misfolds"
+ },
+ {
+  "pmid": "33597265",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Anti-apoE antibody HAE-4 reduces plaques and CAA in 5XE4 mice"
+ },
+ {
+  "pmid": "34954207",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "No difference",
+  "note": "ApoE insoluble aggregates enriched in human amygdala dementia, regardless of ε4"
+ },
+ {
+  "pmid": "35041991",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "note": "ApoE isoforms differ in sialylation; apoE2 sialic acid reduces Aβ binding and fibrillation"
+ },
+ {
+  "pmid": "35285073",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "HAE-4 antibody reduces plaques and tau seeding in 5XFAD E4 mice"
+ },
+ {
+  "pmid": "35454088",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "In silico: enoxaparin competes with ApoE4-Aβ binding sites"
+ },
+ {
+  "pmid": "35768831",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Screen for drugs blocking apoE4-catalyzed Aβ polymerization"
+ },
+ {
+  "pmid": "37155564",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "E4 less",
+  "note": "ApoE-factor H binding by isoform; effects on Aβ phagocytosis and oligomerization"
+ },
+ {
+  "pmid": "38010414",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "Docking and MD of apoE onto patient-derived Aβ fibrils"
+ },
+ {
+  "pmid": "38421952",
+  "subgroup": "Other",
+  "route": "Neither",
+  "apoe4_result": "Not compared",
+  "note": "Intracellular apoE-Aβ interaction alters oligomer conformation and toxicity"
+ },
+ {
+  "pmid": "38824138",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Mixed",
+  "note": "ApoE-Aβ co-aggregates early in aggregation; isoform and lipidation specific effects"
+ },
+ {
+  "pmid": "39419029",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "ApoE aggregates in microglia seed Aβ amyloidosis in mice"
+ },
+ {
+  "pmid": "40005250",
+  "subgroup": "ApoE's own structure and aggregation",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Flavonoid screen for stabilizing apoE4 structure"
+ },
+ {
+  "pmid": "40307479",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE4 less effective than E3/E2 at inhibiting Aβ42 fibril elongation"
+ },
+ {
+  "pmid": "40892789",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Not compared",
+  "note": "In silico apoE nsSNPs and predicted Aβ docking"
+ },
+ {
+  "pmid": "40962157",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "APOE4 gives highest plaque burden; diffuse morphology unchanged by seeding"
+ },
+ {
+  "pmid": "41185093",
+  "subgroup": "Fibril formation in the test tube",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "Computational: apoE4 binds Aβ more and lowers nucleation barrier"
+ },
+ {
+  "pmid": "41726734",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "MST binding of isoforms to Aβ40/42; strength order differs by peptide"
+ },
+ {
+  "pmid": "41916957",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "APOE3-Christchurch astrocytic expression reduces oligomeric Aβ, more compact plaques"
+ },
+ {
+  "pmid": "42277961",
+  "subgroup": "Deposition and seeding in animals",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "note": "Anti-ApoE4 antibody reduces plaque Aβ, not vascular fibrillar Aβ"
+ },
+ {
+  "pmid": "8367470",
+  "subgroup": "Binding",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "ApoE4 binds Aβ faster (minutes vs hours) but not below pH 6.6; apoE3 binds across wider pH range."
+ },
+ {
+  "pmid": "7619525",
+  "subgroup": "ApoE in human plaques",
+  "route": "Binding",
+  "apoe4_result": "No difference",
+  "note": "Stable apoE-Aβ complexes purified from AD brain amyloid, detected irrespective of apoE genotype."
+ },
+ {
+  "pmid": "16195918",
+  "subgroup": "ApoE in human plaques",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "note": "ApoE co-localizes with newly formed plaques; apoE-positive new plaques more frequent in epsilon4/4 cases."
+ },
+ {
+  "pmid": "21297948",
+  "subgroup": "ApoE in human plaques",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "note": "FLIM-FRET in plaques: apoE3 interacts more closely with Aβ; more Aβ decorated by apoE4."
+ }
+]

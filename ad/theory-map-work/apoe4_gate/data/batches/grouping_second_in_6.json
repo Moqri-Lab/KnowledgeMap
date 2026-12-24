@@ -1,0 +1,781 @@
+[
+{
+"pmid": "29172001",
+"title": "Co-Expression of Glia Maturation Factor and Apolipoprotein E4 in Alzheimer's Disease Brain.",
+"system": "Not stated",
+"abstract": "Apolipoprotein E4 (ApoE4) is a major genetic risk factor for Alzheimer's disease (AD). The E4 allele of ApoE plays a crucial role in the inflammatory and neurodegenerative processes associated with AD. This is evident from the multiple effects of the ApoE isoforms in amyloid-β (Aβ) aggregation. Glia maturation factor (GMF) is a brain-specific neuroinflammatory protein that we have previously demonstrated to be significantly upregulated in various regions of AD brains compared to non-AD control brains and that it induces neurodegeneration. We have previously reported that GMF is predominantly expressed in the reactive astrocytes surrounding amyloid plaques (APs) in AD brain. In the present study, using immunohistochemical and dual immunofluorescence staining, we show the expression and colocalization of GMF and ApoE4 in AD brains. Our results show that ApoE4 is present within the APs of AD brain. Further, we found that GMF and ApoE4 were strongly expressed and co-associated in APs and in the reactive astrocytes surrounding APs in AD. An increased expression of GMF in APs and neurofibrillary tangles in the AD brain, and the co-localization of GMF and ApoE4 in APs suggest that GMF and ApoE4 together should be contributing to the neuropathological changes associated with AD.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE4 and GMF co-localize in plaques and reactive astrocytes"
+}
+},
+{
+"pmid": "29450841",
+"title": "Differential Binding of Human ApoE Isoforms to Insulin Receptor is Associated with Aberrant Insulin Signaling in AD Brain Samples.",
+"system": "Human tissue",
+"abstract": "Apolipoprotein E4 (ApoE4) is the strongest genetic risk factor for sporadic Alzheimer's disease (AD), where inheritance of this isoform predisposes development of AD in a gene dose-dependent manner. Although the mode of action of ApoE4 on AD onset and progression remains unknown, we have previously shown that ApoE4, and not ApoE3 expression, resulted in insulin signaling deficits in the presence of amyloid beta (Aβ). However, these reports were not conducted with clinical samples that more accurately reflect human disease. In this study, we investigated the effect of ApoE genotype on the insulin signaling pathway in control and AD human brain samples. We found that targets of the insulin signaling pathway were attenuated in AD cases, regardless of ApoE isoform. We also found a decrease in GluR1 subunit expression, and an increase NR2B subunit expression in AD cases, regardless of ApoE isoform. Lastly, we observed that more insulin receptor (IR) was immunoprecipitated in control cases, and more Aβ was immunoprecipitated with AD cases. But, when comparing among AD cases, we found that more IR was immunoprecipitated with ApoE3 than ApoE4, and more Aβ was immunoprecipitated with ApoE4 than ApoE3. Our results suggest that the difference in IR binding and effect on protein expression downstream of the IR may affect onset and progression of AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 pulls down more Aβ and less insulin receptor than apoE3"
+}
+},
+{
+"pmid": "29483128",
+"title": "ApoE facilitates the microglial response to amyloid plaque pathology.",
+"system": "Animal",
+"abstract": "One of the hallmarks of Alzheimer's disease is the presence of extracellular diffuse and fibrillar plaques predominantly consisting of the amyloid-β (Aβ) peptide. Apolipoprotein E (ApoE) influences the deposition of amyloid pathology through affecting the clearance and aggregation of monomeric Aβ in the brain. In addition to influencing Aβ metabolism, increasing evidence suggests that apoE influences microglial function in neurodegenerative diseases. Here, we characterize the impact that apoE has on amyloid pathology and the innate immune response in APPPS1ΔE9 and APPPS1-21 transgenic mice. We report that Apoe deficiency reduced fibrillar plaque deposition, consistent with previous studies. However, fibrillar plaques in Apoe-deficient mice exhibited a striking reduction in plaque compaction. Hyperspectral fluorescent imaging using luminescent conjugated oligothiophenes identified distinct Aβ morphotypes in Apoe-deficient mice. We also observed a significant reduction in fibrillar plaque-associated microgliosis and activated microglial gene expression in Apoe-deficient mice, along with significant increases in dystrophic neurites around fibrillar plaques. Our results suggest that apoE is critical in stimulating the innate immune response to amyloid pathology.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE loss reduces plaque compaction and microglial response around plaques"
+}
+},
+{
+"pmid": "29600961",
+"title": "Targeting of nonlipidated, aggregated apoE with antibodies inhibits amyloid accumulation.",
+"system": "Animal",
+"abstract": "The apolipoprotein E E4 allele of the APOE gene is the strongest genetic factor for late-onset Alzheimer disease (LOAD). There is compelling evidence that apoE influences Alzheimer disease (AD) in large part by affecting amyloid β (Aβ) aggregation and clearance; however, the molecular mechanism underlying these findings remains largely unknown. Herein, we tested whether anti-human apoE antibodies can decrease Aβ pathology in mice producing both human Aβ and apoE4, and investigated the mechanism underlying these effects. We utilized APPPS1-21 mice crossed to apoE4-knockin mice expressing human apoE4 (APPPS1-21/APOE4). We discovered an anti-human apoE antibody, anti-human apoE 4 (HAE-4), that specifically recognizes human apoE4 and apoE3 and preferentially binds nonlipidated, aggregated apoE over the lipidated apoE found in circulation. HAE-4 also binds to apoE in amyloid plaques in unfixed brain sections and in living APPPS1-21/APOE4 mice. When delivered centrally or by peripheral injection, HAE-4 reduced Aβ deposition in APPPS1-21/APOE4 mice. Using adeno-associated virus to express 2 different full-length anti-apoE antibodies in the brain, we found that HAE antibodies decreased amyloid accumulation, which was dependent on Fcγ receptor function. These data support the hypothesis that a primary mechanism for apoE-mediated plaque formation may be a result of apoE aggregation, as preferentially targeting apoE aggregates with therapeutic antibodies reduces Aβ pathology and may represent a selective approach to treat AD.",
+"first_reader": {
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "antibody to aggregated nonlipidated apoE cuts plaques via Fcγ receptors"
+}
+},
+{
+"pmid": "29632371",
+"title": "Gain of toxic apolipoprotein E4 effects in human iPSC-derived neurons is ameliorated by a small-molecule structure corrector.",
+"system": "Cells",
+"abstract": "Efforts to develop drugs for Alzheimer's disease (AD) have shown promise in animal studies, only to fail in human trials, suggesting a pressing need to study AD in human model systems. Using human neurons derived from induced pluripotent stem cells that expressed apolipoprotein E4 (ApoE4), a variant of the APOE gene product and the major genetic risk factor for AD, we demonstrated that ApoE4-expressing neurons had higher levels of tau phosphorylation, unrelated to their increased production of amyloid-β (Aβ) peptides, and that they displayed GABAergic neuron degeneration. ApoE4 increased Aβ production in human, but not in mouse, neurons. Converting ApoE4 to ApoE3 by gene editing rescued these phenotypes, indicating the specific effects of ApoE4. Neurons that lacked APOE behaved similarly to those expressing ApoE3, and the introduction of ApoE4 expression recapitulated the pathological phenotypes, suggesting a gain of toxic effects from ApoE4. Treatment of ApoE4-expressing neurons with a small-molecule structure corrector ameliorated the detrimental effects, thus showing that correcting the pathogenic conformation of ApoE4 is a viable therapeutic approach for ApoE4-related AD.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 conformation raises Aβ secretion in human neurons; corrector reverses"
+}
+},
+{
+"pmid": "29743204",
+"title": "ApoE isoforms and carboxyl-terminal-truncated apoE4 forms affect neuronal BACE1 levels and Aβ production independently of their cholesterol efflux capacity.",
+"system": "Cells",
+"abstract": "The β-site amyloid precursor protein-cleaving enzyme 1 (BACE1) initiates the production of amyloid-β peptide (Aβ), which is central to the pathogenesis of Alzheimer's disease (AD). Changes in brain cholesterol homeostasis have been suggested to affect Aβ metabolism. Cholesterol homeostasis is maintained in the brain by apolipoprotein E (apoE). The apoE4 isoform constitutes the major risk factor for AD. Here, we investigated the effect of apoE forms on Aβ generation and on BACE1 levels. We also examined the potential involvement in these processes of cholesterol transporters ABCG1 and ABCG4 or the lipoprotein receptor SR-BI, which are implicated in cholesterol efflux to apoE. It was found that reconstituted lipoprotein-associated apoE isoforms promoted the increase of Aβ production and oligomerization and of BACE1 levels in human neuroblastoma SK-N-SH cells, with an apoE4 ≥ apoE3 > apoE2 potency rank order. Progressive carboxyl-terminal apoE4 deletions between residues 230-299 decreased the protein's ability to increase BACE1, while further truncations up to residue 166 prevented apoE4 from increasing BACE1 and Aβ levels in SK-N-SH and primary mouse neuronal cells. ABCG1, but not ABCG4 or SR-BI, moderately increased Aβ production and BACE1 levels in SK-N-SH cells. All apoE forms affected Aβ production/oligomerization and BACE1 levels in a pattern that did not follow that of their capacity to promote ABCG1, ABCG4 or SR-BI-mediated cholesterol efflux. Overall, our data indicate that apoE-containing lipoprotein particles can have a direct effect on BACE1 levels and Aβ secretion and possibly contribute to AD pathogenetic processes, independently of their capacity to promote cholesterol efflux.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "lipoprotein apoE4 raises neuronal BACE1 and Aβ production, not via cholesterol efflux"
+}
+},
+{
+"pmid": "29861287",
+"title": "APOE4 Causes Widespread Molecular and Cellular Alterations Associated with Alzheimer's Disease Phenotypes in Human iPSC-Derived Brain Cell Types.",
+"system": "Cells",
+"abstract": "The apolipoprotein E4 (APOE4) variant is the single greatest genetic risk factor for sporadic Alzheimer's disease (sAD). However, the cell-type-specific functions of APOE4 in relation to AD pathology remain understudied. Here, we utilize CRISPR/Cas9 and induced pluripotent stem cells (iPSCs) to examine APOE4 effects on human brain cell types. Transcriptional profiling identified hundreds of differentially expressed genes in each cell type, with the most affected involving synaptic function (neurons), lipid metabolism (astrocytes), and immune response (microglia-like cells). APOE4 neurons exhibited increased synapse number and elevated Aβ42 secretion relative to isogenic APOE3 cells while APOE4 astrocytes displayed impaired Aβ uptake and cholesterol accumulation. Notably, APOE4 microglia-like cells exhibited altered morphologies, which correlated with reduced Aβ phagocytosis. Consistently, converting APOE4 to APOE3 in brain cell types from sAD iPSCs was sufficient to attenuate multiple AD-related pathologies. Our study establishes a reference for human cell-type-specific changes associated with the APOE4 variant. VIDEO ABSTRACT.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Production"
+],
+"mechanism": "apoE4 astrocytes and microglia take up less Aβ; neurons secrete more Aβ42"
+}
+},
+{
+"pmid": "29946028",
+"title": "Amyloid clearance defect in ApoE4 astrocytes is reversed by epigenetic correction of endosomal pH.",
+"system": "Cells",
+"abstract": "Endosomes have emerged as a central hub and pathogenic driver of Alzheimer's disease (AD). The earliest brain cytopathology in neurodegeneration, occurring decades before amyloid plaques and cognitive decline, is an expansion in the size and number of endosomal compartments. The strongest genetic risk factor for sporadic AD is the ε4 allele of Apolipoprotein E (ApoE4). Previous studies have shown that ApoE4 potentiates presymptomatic endosomal dysfunction and defective endocytic clearance of amyloid beta (Aβ), although how these two pathways are linked at a cellular and mechanistic level has been unclear. Here, we show that aberrant endosomal acidification in ApoE4 astrocytes traps the low-density lipoprotein receptor-related protein (LRP1) within intracellular compartments, leading to loss of surface expression and Aβ clearance. Pathological endosome acidification is caused by ε4 risk allele-selective down-regulation of the Na+/H+ exchanger isoform NHE6, which functions as a critical leak pathway for endosomal protons. In vivo, the NHE6 knockout (NHE6KO) mouse model showed elevated Aβ in the brain, consistent with a causal effect. Increased nuclear translocation of histone deacetylase 4 (HDAC4) in ApoE4 astrocytes, compared with the nonpathogenic ApoE3 allele, suggested a mechanistic basis for transcriptional down-regulation of NHE6. HDAC inhibitors that restored NHE6 expression normalized ApoE4-specific defects in endosomal pH, LRP1 trafficking, and amyloid clearance. Thus, NHE6 is a downstream effector of ApoE4 and emerges as a promising therapeutic target in AD. These observations have prognostic implications for patients who have Christianson syndrome with loss of function mutations in NHE6 and exhibit prominent glial pathology and progressive hallmarks of neurodegeneration.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 lowers NHE6, acidifies endosomes, traps LRP1, reducing astrocyte Aβ clearance"
+}
+},
+{
+"pmid": "29950521",
+"title": "A flow cytometry-based in vitro assay reveals that formation of apolipoprotein E (ApoE)-amyloid beta complexes depends on ApoE isoform and cell type.",
+"system": "Cells",
+"abstract": "Apolipoprotein E (ApoE) is a secreted apolipoprotein with three isoforms, E2, E3, and E4, that binds to lipids and facilitates their transport in the extracellular environment of the brain and the periphery. The E4 allele is a major genetic risk factor for the sporadic form of Alzheimer's disease (AD), and studies of human brain and mouse models have revealed that E4 significantly exacerbates the deposition of amyloid beta (Aβ). It has been suggested that this deposition could be attributed to the formation of soluble ApoE isoform-specific ApoE-Aβ complexes. However, previous studies have reported conflicting results regarding the directionality and strength of those interactions. In this study, using a series of flow cytometry assays that maintain the physiological integrity of ApoE-Aβ complexes, we systematically assessed the association of Aβ with ApoE2, E3, or E4. We used ApoE secreted from HEK cells or astrocytes overexpressing ApoE fused with a GFP tag. As a source of soluble Aβ peptide, we used synthetic Aβ40 or Aβ42 or physiological Aβ secreted from CHO cell lines overexpressing WT or V717F variant amyloid precursor protein (APP). We observed significant interactions between the different ApoE isoforms and Aβ, with E4 interacting with Aβ more strongly than the E2 and E3 isoforms. We also found subtle differences depending on the Aβ type and the ApoE-producing cell type. In conclusion, these results indicate that the strength of the ApoE-Aβ association depends on the source of Aβ or ApoE.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE4 forms stronger complexes with Aβ in flow cytometry assay"
+}
+},
+{
+"pmid": "30026023",
+"title": "Differential effects of apoE and apoJ mimetic peptides on the action of an anti-Aβ scFv in 3xTg-AD mice.",
+"system": "Animal",
+"abstract": "Anti-Aβ immunotherapy has emerged as a promising approach to treat Alzheimer's disease (AD). The single-chain variable fragment scFv-h3D6 is an anti-Aβ antibody fragment that lacks the Fc region, which is associated with the induction of microglial reactivity by the full-length monoclonal antibody bapineuzumab. ScFv-h3D6 was previously shown to restore the levels of apolipoprotein E (apoE) and apolipoprotein J (apoJ) in a triple-transgenic-AD (3xTg-AD) mouse model. Since apoE and apoJ play an important role in the development of AD, we aimed to study the in vivo effect of the combined therapy of scFv-h3D6 with apoE and apoJ mimetic peptides (MPs). Four-and-a-half-month-old 3xTg-AD mice were treated for six weeks with scFv-h3D6, apoE-MP, apoJ-MP, or a combination of scFv-h3D6 with each of the MPs, or a vehicle, and then the results were compared to non-transgenic mice. Magnetic Resonance Imaging showed a general tendency of the different treatments to protect against the reduction in brain volume. Aβ burden decreased after treatment with scFv-h3D6, apoE-MP, or apoJ-MP, but the effect was not as evident with the combined therapies. In terms of glial reactivity, apoE-MP showed a potent anti-inflammatory effect that was eased by the presence of scFv-h3D6, whereas the combination of apoJ-MP and scFv-h3D6 was not detrimental. ScFv-h3D6 alone did not induce microglial reactivity, as full-length antibodies do; rather, it reduced it. Endogenous apoE and apoJ levels were decreased by scFv-h3D6, but the MPs lead to a simultaneous increase of both apolipoproteins. While apoE-MP and apoJ-MP demonstrated different effects in the combined therapies with scFv-h3D6, they did not improve the overall protective effect of scFv-h3D6 in reducing the Aβ burden, apolipoproteins levels or microglial reactivity.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE mimetic peptide combined with anti-Aβ scFv lowers Aβ burden in mice"
+}
+},
+{
+"pmid": "30028014",
+"title": "High-density lipoprotein mimetic peptide 4F mitigates amyloid-β-induced inhibition of apolipoprotein E secretion and lipidation in primary astrocytes and microglia.",
+"system": "Cells",
+"abstract": "The apolipoprotein E (apoE) ε4 allele is the primary genetic risk factor for late-onset Alzheimer's disease (AD). ApoE in the brain is produced primarily by astrocytes; once secreted from these cells, apoE binds lipids and forms high-density lipoprotein (HDL)-like particles. Accumulation of amyloid-β protein (Aβ) in the brain is a key hallmark of AD, and is thought to initiate a pathogenic cascade leading to neurodegeneration and dementia. The level and lipidation state of apoE affect Aβ aggregation and clearance pathways. Elevated levels of plasma HDL are associated with lower risk and severity of AD; the underlying mechanisms, however, have not been fully elucidated. This study was designed to investigate the impact of an HDL mimetic peptide, 4F, on the secretion and lipidation of apoE. We found that 4F significantly increases apoE secretion and lipidation in primary human astrocytes as well as in primary mouse astrocytes and microglia. Aggregated Aβ inhibits glial apoE secretion and lipidation, causing accumulation of intracellular apoE, an effect that is counteracted by co-treatment with 4F. Pharmacological and gene editing approaches show that 4F mediates its effects partially through the secretory pathway from the endoplasmic reticulum to the Golgi apparatus and requires the lipid transporter ATP-binding cassette transporter A1. We conclude that the HDL mimetic peptide 4F promotes glial apoE secretion and lipidation and mitigates the detrimental effects of Aβ on proper cellular trafficking and functionality of apoE. These findings suggest that treatment with such an HDL mimetic peptide may provide therapeutic benefit in AD. Read the Editorial Highlight for this article on page 580.",
+"first_reader": {
+"apoe_variable": "Lipidation",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [],
+"mechanism": "4F peptide boosts astrocyte apoE secretion and lipidation via ABCA1, countering Aβ"
+}
+},
+{
+"pmid": "30182053",
+"title": "Sex differences in the association between apolipoprotein E ε4 allele and Alzheimer's disease markers.",
+"system": "Living people",
+"abstract": "We determined whether the effect of apolipoprotein E (APOE)-ε4 genotype on Alzheimer's disease (AD) markers differs in men and women across AD stages. Among normal control (NC) participants (N = 702) and participants with mild cognitive impairment (N = 576) and AD (N = 305), we examined the associations of sex and APOE-ε4 carrier status with cortical amyloid-β (Aβ) burden, hippocampal volume ratio (HpVR; hippocampal volume/intracranial volume × 103), brain glucose metabolism, and verbal memory. In NC, APOE-ε4 related to greater Aβ burden and poorer verbal memory across sex but to smaller HpVR and hypometabolism in men only. In mild cognitive impairment, APOE-ε4 related to smaller HpVR, hypometabolism, greater Aβ burden, and poorer verbal memory across sex. In AD, APOE-ε4 related to greater Aβ burden in men only and smaller HpVR across sex and showed no association with hypometabolism or verbal memory. Sex differences in the association between APOE-ε4 and AD markers vary by disease stage.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 carriers' amyloid PET burden differs by sex and disease stage"
+}
+},
+{
+"pmid": "30340601",
+"title": "Blood-brain barrier-associated pericytes internalize and clear aggregated amyloid-β42 by LRP1-dependent apolipoprotein E isoform-specific mechanism.",
+"system": "Cells",
+"abstract": "Clearance at the blood-brain barrier (BBB) plays an important role in removal of Alzheimer's amyloid-β (Aβ) toxin from brain both in humans and animal models. Apolipoprotein E (apoE), the major genetic risk factor for AD, disrupts Aβ clearance at the BBB. The cellular and molecular mechanisms, however, still remain unclear, particularly whether the BBB-associated brain capillary pericytes can contribute to removal of aggregated Aβ from brain capillaries, and whether removal of Aβ aggregates by pericytes requires apoE, and if so, is Aβ clearance on pericytes apoE isoform-specific. We performed immunostaining for Aβ and pericyte biomarkers on brain capillaries (< 6 μm in diameter) on tissue sections derived from AD patients and age-matched controls, and APPSwe/0 mice and littermate controls. Human Cy3-Aβ42 uptake by pericytes was studied on freshly isolated brain slices from control mice, pericyte LRP1-deficient mice (Lrplox/lox;Cspg4-Cre) and littermate controls. Clearance of aggregated Aβ42 by mouse pericytes was studied on multi-spot glass slides under different experimental conditions including pharmacologic and/or genetic inhibition of the low density lipoprotein receptor related protein 1 (LRP1), an apoE receptor, and/or silencing mouse endogenous Apoe in the presence and absence of human astrocyte-derived lipidated apoE3 or apoE4. Student's t-test and one-way ANOVA followed by Bonferroni's post-hoc test were used for statistical analysis. First, we found that 35% and 60% of brain capillary pericytes accumulate Aβ in AD patients and 8.5-month-old APPSw/0 mice, respectively, compared to negligible uptake in controls. Cy3-Aβ42 species were abundantly taken up by pericytes on cultured mouse brain slices via LRP1, as shown by both pharmacologic and genetic inhibition of LRP1 in pericytes. Mouse pericytes vigorously cleared aggregated Cy3-Aβ42 from multi-spot glass slides via LRP1, which was inhibited by pharmacologic and/or genetic knockdown of mouse endogenous apoE. Human astrocyte-derived lipidated apoE3, but not apoE4, normalized Aβ42 clearance by mouse pericytes with silenced mouse apoE. Our data suggest that BBB-associated pericytes clear Aβ aggregates via an LRP1/apoE isoform-specific mechanism. These data support the role of LRP1/apoE interactions on pericytes as a potential therapeutic target for controlling Aβ clearance in AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "pericyte LRP1 clears aggregated Aβ42 with apoE3 but not apoE4"
+}
+},
+{
+"pmid": "30367942",
+"title": "Amyloid-peptide β 42 Enhances the Oligomerization and Neurotoxicity of apoE4: The C-terminal Residues Leu279, Lys282 and Gln284 Modulate the Structural and Functional Properties of apoE4.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E4 (apoE4), one of the three apoE isoforms, is the strongest factor for raising the risk for late-onset Alzheimer's disease (AD) and has been proposed to play a major role in AD pathogenesis. Amyloid-peptide β 42 (Aβ42) has also been proposed to affect neuronal degeneration and AD pathogenesis, possibly by interacting with apoE. Previous studies have shown that the functions of apoE forms can be dictated by their structural and biophysical properties. Here we show that apoE4 can form SDS-stable oligomers, possibly reflecting aggregated forms, which increase following incubation of apoE4 with Aβ42. In addition, extracellular apoE4 is cytotoxic for human neuroblastoma SK-N-SH cells, while Aβ42 enhances the cytotoxicity of apoE4. Carboxyl-terminal point mutations L279Q, K282A or Q284A reduced the capacity of apoE4 to form SDS-stable oligomers, as well as its cytotoxicity, both in the absence and presence of Aβ42. Structural and thermodynamic analyses showed that all three apoE4 mutants have significantly increased α-helical and decreased β-sheet content, have reduced portion of hydrophobic surfaces exposed to the solvent and have a reduced conformational stability during chemical denaturation. Overall, our data highlight a pathogenic role of apoE4 that could be linked to the capacity of the protein to form oligomeric species especially in the presence of Aβ42 and to induce cytotoxicity. Carboxyl-terminal residues L279, K282 or Q284 appear to be involved in the conformation of apoE4 that may underlie the protein's functional properties related to neurotoxicity.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "Aβ42 boosts apoE4 oligomers and toxicity; C-terminal mutations reduce both"
+}
+},
+{
+"pmid": "30617257",
+"title": "Loss of TREM2 function increases amyloid seeding but reduces plaque-associated ApoE.",
+"system": "Animal",
+"abstract": "Coding variants in the triggering receptor expressed on myeloid cells 2 (TREM2) are associated with late-onset Alzheimer's disease (AD). We demonstrate that amyloid plaque seeding is increased in the absence of functional Trem2. Increased seeding is accompanied by decreased microglial clustering around newly seeded plaques and reduced plaque-associated apolipoprotein E (ApoE). Reduced ApoE deposition in plaques is also observed in brains of AD patients carrying TREM2 coding variants. Proteomic analyses and microglia depletion experiments revealed microglia as one origin of plaque-associated ApoE. Longitudinal amyloid small animal positron emission tomography demonstrates accelerated amyloidogenesis in Trem2 loss-of-function mutants at early stages, which progressed at a lower rate with aging. These findings suggest that in the absence of functional Trem2, early amyloidogenesis is accelerated due to reduced phagocytic clearance of amyloid seeds despite reduced plaque-associated ApoE.",
+"first_reader": {
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "Trem2 loss raises seeding; microglia supply plaque-associated apoE"
+}
+},
+{
+"pmid": "30714958",
+"title": "Alzheimer's Disease Markers in Aged ApoE-PON1 Deficient Mice.",
+"system": "Animal",
+"abstract": "Alzheimer's disease (AD) is a neurodegenerative disorder associated with aging. Cardiovascular risk factors like hypertension and atherosclerosis increase the risk for AD. Polymorphic alleles of apolipoprotein E (ApoE) are one of the main genetic determinants of AD. Mice, double-knockout (DKO) for ApoE (major cholesterol carrier in brain) and PON1 (paroxonase1, reduces oxidative stress), showed severe age-dependent atherosclerosis of the arteries carrying blood to the brain even on normal diet. This prompted us to investigate the possibility of an AD pathology resulting from the deficiency of ApoE and the induction of oxidative stress. Atherosclerotic lesions were quantified by ImageJ. The brain hippocampus of young and old ApoE-PON1 DKO mice and control mice were harvested. RT-PCR analysis was performed for mRNA levels of AD specific markers. Blood levels of S100 calcium-binding protein B (S100B) protein were measured by ELISA. H&E as well as immunostaining was performed to detect amyloid-β (Aβ) plaques and neurofibrillary tangles (NFTs) in brain tissues. Evans blue dye was used to evaluate the vascular permeability and blood-brain barrier (BBB) dysfunction. Results showed that the older DKO mice had severe carotid atherosclerosis, increased mRNA levels of AD markers in brain tissue, and elevated levels of serum S100B protein. Immunological staining confirmed the characteristics of AD. Ex-vivo imaging showed higher levels of Evans blue dye in the ApoE-PON1 DKO mice brain tissues, pointing toward impaired vasculature. Aged ApoE-PON1 DKO mice displaying AD specific markers along with Aβ plaques, NFTs, and disrupted BBB suggests the animals are suffering from AD.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE and PON1 deficiency gives atherosclerosis, plaques, tangles and leaky barrier"
+}
+},
+{
+"pmid": "30741718",
+"title": "APOE4-mediated amyloid-β pathology depends on its neuronal receptor LRP1.",
+"system": "Animal",
+"abstract": "Carrying the ε4 allele of the APOE gene encoding apolipoprotein E (APOE4) markedly increases the risk for late-onset Alzheimer's disease (AD), in which APOE4 exacerbates the brain accumulation and subsequent deposition of amyloid-β (Aβ) peptides. While the LDL receptor-related protein 1 (LRP1) is a major apoE receptor in the brain, we found that its levels are associated with those of insoluble Aβ depending on APOE genotype status in postmortem AD brains. Thus, to determine the functional interaction of apoE4 and LRP1 in brain Aβ metabolism, we crossed neuronal LRP1-knockout mice with amyloid model APP/PS1 mice and APOE3-targeted replacement (APO3-TR) or APOE4-TR mice. Consistent with previous findings, mice expressing apoE4 had increased Aβ deposition and insoluble amounts of Aβ40 and Aβ42 in the hippocampus of APP/PS1 mice compared with those expressing apoE3. Intriguingly, such effects were reversed in the absence of neuronal LRP1. Neuronal LRP1 deficiency also increased detergent-soluble apoE4 levels, which may contribute to the inhibition of Aβ deposition. Together, our results suggest that apoE4 exacerbates Aβ pathology through a mechanism that depends on neuronal LRP1. A better understanding of apoE isoform-specific interaction with their metabolic receptor LRP1 on Aβ metabolism is crucial for defining APOE4-related risk for AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 raises Aβ deposition through neuronal LRP1"
+}
+},
+{
+"pmid": "30760557",
+"title": "Opposing Roles of apolipoprotein E in aging and neurodegeneration.",
+"system": "Animal",
+"abstract": "Apolipoprotein E (APOE) effects on brain function remain controversial. Removal of APOE not only impairs cognitive functions but also reduces neuritic amyloid plaques in mouse models of Alzheimer's disease (AD). Can APOE simultaneously protect and impair neural circuits? Here, we dissociated the role of APOE in AD versus aging to determine its effects on neuronal function and synaptic integrity. Using two-photon calcium imaging in awake mice to record visually evoked responses, we found that genetic removal of APOE improved neuronal responses in adult APP/PSEN1 mice (8-10 mo). These animals also exhibited fewer neuritic plaques with less surrounding synapse loss, fewer neuritic dystrophies, and reactive glia. Surprisingly, the lack of APOE in aged mice (18-20 mo), even in the absence of amyloid, disrupted visually evoked responses. These results suggest a dissociation in APOE's role in AD versus aging: APOE may be neurotoxic during early stages of amyloid deposition, although being neuroprotective in latter stages of aging.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE removal reduces neuritic plaques and synapse loss in young APP mice"
+}
+},
+{
+"pmid": "30850702",
+"title": "ApoE-fragment/Aβ heteromers in the brain of patients with Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "Identification of endogenous pathological amyloid β peptides (Aβ) forms in the brains of patients with Alzheimer's disease (AD) is still unclear. In healthy brain, Aβ can associate with Apolipoprotein E (ApoE) which is involved in its metabolism and clearance. In the brain of patients with AD, ApoE is cleaved and produces ApoE fragments. We studied the forms of Aβ and their interaction with the ApoE fragments in post-mortem brains from control and AD patients by western blots and co-immunoprecipitation. Three Aβ-containing peptides and three ApoE fragments were specifically found in the brain of AD patients. Co-immunoprecipitations showed that ApoE fragments and Aβ1-42 peptides are co-partners in heteromers of 18 and 16 kDa while ApoE-fragments and Aβ peptides of 12 kDa did not interact with each other. Formation of the 18 kDa ApoE-fragment/Aβ heteromers is specifically increased in ApoE4 carriers and is a strong brain marker of AD while 16 kDa ApoE-fragment/Aβ and Aβ 12 kDa correlate to memory deficit. These data show that in patients with AD, ApoE fragmentation generates peptides that trap Aβ in the brain. Inhibiting the fragmentation or targeting ApoE fragments could be exploited to define strategies to detect or reverse AD.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE fragments form heteromers with Aβ42 in AD brain, more in apoE4"
+}
+},
+{
+"pmid": "30918495",
+"title": "Brain ApoA-I, ApoJ and ApoE Immunodetection in Cerebral Amyloid Angiopathy.",
+"system": "Human tissue",
+"abstract": "Cerebral amyloid angiopathy (CAA) is a common cause of lobar intracerebral hemorrhage (ICH) in elderly individuals and it is the result of the cerebrovascular deposition of beta-amyloid (Aβ) protein. CAA is frequently found in patients with Alzheimer's disease (AD), although it has an independent contribution to the cognitive deterioration associated with age. Specific apolipoproteins (Apo) have been associated with Aβ fibrillization and clearance from the brain. In this regard, in the present study, we analyzed the brain levels of ApoE, ApoA-I, and ApoJ/clusterin in autopsy brains from 20 post-mortem cases with CAA type I, CAA type II, with parenchymal Aβ deposits or without Aβ deposits. Our objective was to find a possible differential pattern of apolipoproteins distribution in the brain depending on the CAA pathological presentation. The protein expression levels were adjusted by the APOE genotype of the patients included in the study. We found that ApoE and ApoJ were abundantly present in meningeal, cortical, and capillary vessels of the brains with vascular Aβ accumulation. ApoE and ApoJ also deposited extracellularly in the parenchyma, especially in cases presenting Aβ diffuse and neuritic parenchymal deposits. In contrast, ApoA-I staining was only relevant in capillary walls in CAA type I cases. On the other hand, ICH was the principal cause of death among CAA patients in our cohort. We found that CAA patients with ICH more commonly had APOEε2 compared with CAA patients without ICH. In addition, patients who suffered an ICH presented higher vascular ApoE levels in brain. However, higher ApoE presence in cortical arteries was the only independent predictor of suffering an ICH in our cohort after adjusting by age and APOE genotype. In conclusion, while ApoE and ApoJ appear to be involved in both vascular and parenchymal Aβ pathology, ApoA-I seems to be mainly associated with CAA, especially in CAA type I pathology. We consider that our study helps to molecularly characterize the distribution subtypes of Aβ deposition within the brain.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE and apoJ found in vascular and parenchymal Aβ deposits"
+}
+},
+{
+"pmid": "30954674",
+"title": "Female mice with apolipoprotein E4 domain interaction demonstrated impairments in spatial learning and memory performance and disruption of hippocampal cyto-architecture.",
+"system": "Animal",
+"abstract": "We have previously reported cognitive impairments in both young and old mice, particularly in female mice expressing mouse Arg-61 apoE, with a point mutation to mimic the domain interaction feature of human apoE4, as compared to the wildtype mouse (C57BL/6J) apoE. In this study, we further evaluated water maze performance in the female Arg-61 mice at an additional time point and then investigated related hippocampal cyto-architecture in these young female Arg-61 apoE mice vs. the wildtype mice. The results of behavioral performance consistently support our previous report that the young female Arg-61 apoE showed cognitive impairment versus C57BL/6J at the same age. The cyto-architectural results showed that volume of the granular cell layer (GCL) was significantly larger in both 5- and 10-month old Arg-61 apoE mice versus C57BL/6J mice. While the number of newborn calretinin-positive neurons was greater in the sub-granular zone (SGZ) in 5-month old Arg-61 mice, this number dropped significantly in 10-month old Arg-61 mice to a lower level than in age-matched C57BL/6J mice. In addition, the amyloid β species was significantly higher in 5-month old Arg-61 mice versus age-matched C57BL/6J mice. In conclusion, impaired cognitive functions in female Arg-61 apoE mice appear correlated with larger GCL volume and higher calretinin-positive cell number and suggest a compensatory cellular response that may be related to amyloid beta perturbations early in life. Therefore this study suggests a novel cyto-architectural mechanism of apoE4-dependent pathologies and increased susceptibility of APOEε4 subjects to Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "mouse Arg-61 apoE (domain interaction) raises Aβ species early, impairs hippocampus"
+}
+},
+{
+"pmid": "31058310",
+"title": "Apolipoprotein E associated with reconstituted high-density lipoprotein-like particles is protected from aggregation.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (APOE) genotype determines Alzheimer's disease (AD) susceptibility, with the APOE ε4 allele being an established risk factor for late-onset AD. The ApoE lipidation status has been reported to impact amyloid-beta (Aβ) peptide metabolism. The details of how lipidation affects ApoE behavior remain to be elucidated. In this study, we prepared lipid-free and lipid-bound ApoE particles, mimicking the high-density lipoprotein particles found in vivo, for all three isoforms (ApoE2, ApoE3, and ApoE4) and biophysically characterized them. We find that lipid-free ApoE in solution has the tendency to aggregate in vitro in an isoform-dependent manner under near-physiological conditions and that aggregation is impeded by lipidation of ApoE.",
+"first_reader": {
+"apoe_variable": "Lipidation",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "lipidation on HDL-like particles prevents apoE's own aggregation; step is apoE aggregation"
+}
+},
+{
+"pmid": "31071995",
+"title": "Hidden Aggregation Hot-Spots on Human Apolipoprotein E: A Structural Study.",
+"system": "Test tube",
+"abstract": "Human apolipoprotein E (apoE) is a major component of lipoprotein particles, and under physiological conditions, is involved in plasma cholesterol transport. Human apolipoprotein E found in three isoforms (E2; E3; E4) is a member of a family of apolipoproteins that under pathological conditions are detected in extracellular amyloid depositions in several amyloidoses. Interestingly, the lipid-free apoE form has been shown to be co-localized with the amyloidogenic Aβ peptide in amyloid plaques in Alzheimer's disease, whereas in particular, the apoE4 isoform is a crucial risk factor for late-onset Alzheimer's disease. Evidence at the experimental level proves that apoE self-assembles into amyloid fibrilsin vitro, although the misfolding mechanism has not been clarified yet. Here, we explored the mechanistic insights of apoE misfolding by testing short apoE stretches predicted as amyloidogenic determinants by AMYLPRED, and we computationally investigated the dynamics of apoE and an apoE-Αβ complex. Our in vitro biophysical results prove that apoE peptide-analogues may act as the driving force needed to trigger apoE aggregation and are supported by the computational apoE outcome. Additional computational work concerning the apoE-Αβ complex also designates apoE amyloidogenic regions as important binding sites for oligomeric Αβ; taking an important step forward in the field of Alzheimer's anti-aggregation drug development.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE amyloidogenic stretches drive apoE aggregation and bind oligomeric Aβ"
+}
+},
+{
+"pmid": "31113487",
+"title": "APOE genotype and sex affect microglial interactions with plaques in Alzheimer's disease mice.",
+"system": "Animal",
+"abstract": "Microglia affect Alzheimer's disease (AD) pathogenesis in opposing manners, by protecting against amyloid accumulation in early phases of the disease and promoting neuropathology in advanced stages. Recent research has identified specific microglial interactions with amyloid plaques that exert important protective functions including attenuation of early pathology. It is unknown how these protective microglial interactions with plaques are affected by apolipoprotein E (APOE) genotype and sex, two well-established AD risk factors that modulate microglial function. We investigated this question using quantitative confocal microscopy to compare microglial interactions with amyloid plaques in male and female EFAD mice across APOE3 and APOE4 genotypes at 6 months of age. We observed that microglial coverage of plaques is highest in male APOE3 mice with significant reductions in coverage observed with both APOE4 genotype and female sex. Plaque compaction, a beneficial consequence of microglial interactions with plaques, showed a similar pattern in which APOE4 genotype and female sex were associated with significantly lower values. Within the plaque environment, microglial expression of triggering receptor expressed on myeloid cells 2 (TREM2), a known regulator of microglial plaque coverage, was highest in male APOE3 mice and reduced by APOE4 genotype and female sex. These differences in plaque interactions were unrelated to the number of microglial processes in the plaque environment across groups. Interestingly, the pattern of amyloid burden across groups was opposite to that of microglial plaque coverage, with APOE4 genotype and female sex showing the highest amyloid levels. These findings suggest a possible mechanism by which microglia may contribute to the increased AD risk associated with APOE4 genotype and female sex.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 reduces microglial plaque coverage, TREM2 and compaction, raising amyloid"
+}
+},
+{
+"pmid": "31130847",
+"title": "Phagocytosis of Apoptotic Cells Is Specifically Upregulated in ApoE4 Expressing Microglia in vitro.",
+"system": "Cells",
+"abstract": "Alzheimer's disease (AD) is characterized by intracellular tau aggregates and extracellular deposition of amyloid-β (Aβ). The major genetic risk factor to develop AD is the Apolipoprotein E isoform 4 (ApoE4). ApoE4 may directly affect Aβ pathology, yet the exact role of ApoE4 in the progression of AD remains unclear. Although astrocytes are the main source of ApoE in brain tissue, other cell types might contribute to ApoE isotype-dependent effects. While ApoE expression does not play a relevant role in homeostatic microglia, we and others could recently show that ApoE expression is significant upregulated in disease-associated microglia including AD-mouse models and human AD. ApoE has been supposed to have an anti-inflammatory effect, with ApoE4 being less effective than ApoE3. However, ApoE-isotype specific effects on microglia function in disease have not been thoroughly investigated to date. In contrast to this, the role of ApoE2, the third most common major ApoE isoform, in neurodegeneration has not been characterized in detail, but it has been shown to delay the onset of disease in familial AD. To elucidate the differential roles of the three-major human ApoE isoforms on microglia function we each expressed the human ApoE isoforms in murine N9 microglia cells. We could show that ApoE4 specifically influences actin cytoskeleton rearrangement and morphology. In migration assays, ApoE4 significantly promotes cell motility. To quantify phagocytosis by microglia we established an uptake assay based on imaging flow cytometry. Although expression of ApoE4 led to significantly reduced uptake of Aβ in contrast to the other isoforms, we could show that ApoE4 specifically increased phagocytosis of apoptotic neuronal cells. Our findings show that ApoE4 intrinsically affects microglia physiology by upregulating motility and phagocytic behavior in vitro and may therefore specifically contribute to microglia dysregulation in AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE4 microglia take up less Aβ but more apoptotic cells"
+}
+},
+{
+"pmid": "31287614",
+"title": "High-affinity multivalent interactions between apolipoprotein E and the oligomers of amyloid-β.",
+"system": "Test tube",
+"abstract": "Although the interaction of apoE isoforms with amyloid-β (Aβ) peptides plays a critical role in the progression of Alzheimer's disease, how they interact with each other remains poorly understood. Here, we investigate the molecular mechanism of apoE-Aβ interactions by comparing the effects of the different domains of apoE on Aβ. The kinetics of aggregation of Aβ1-42 are delayed dramatically in the presence of substoichiometric, nanomolar concentrations of N-terminal fragment (NTF), C-terminal fragment (CTF) and full-length apoE both in lipid-free and in lipidated forms. However, interactions between apoE and Aβ as measured by intermolecular Förster resonance energy transfer (FRET) analysis were found to be minimal at t = 0 but to increase in a time-dependent manner. Thus, apoE must interact with one or more 'intermediates' rather than the monomers of Aβ. Kinetics of FRET between full-length apoE4 labelled with EDANS at position 62 or 139 or 210 or 247 or 276, and tetramethylrhodamine-labelled Aβ (TMR-Aβ), further support an involvement of all the three domains of apoE in the interactions. However, the above-mentioned residues do not appear to form a single pocket in the 3-dimensional structure of apoE. A competitive binding assay examining the effects of unlabelled fragments or full-length apoE on the FRET between EDANS-apoE and TMR-Aβ show that binding affinity of the full-length apoE to Aβ is much higher than that of the fragments. Furthermore, apoE4 is found to interact more strongly than apoE3. We hypothesize that high affinity of the apoE-Aβ interaction is attained due to multivalent binding mediated by multiple interactions between oligomeric Aβ and full-length apoE.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "full-length apoE binds Aβ oligomer intermediates multivalently and delays aggregation"
+}
+},
+{
+"pmid": "31315437",
+"title": "Apolipoprotein E4 Expression Causes Gain of Toxic Function in Isogenic Human Induced Pluripotent Stem Cell-Derived Endothelial Cells.",
+"system": "Cells",
+"abstract": "The ApoE (apolipoprotein) allele epsilon 4 is a major genetic risk factor for Alzheimer disease, cardiovascular disorders, and stroke, indicating that it significantly impacts cerebral and vascular systems. However, very little is known about how APOE genotype affects brain endothelial cells, which form a network of tight junctions to regulate communication between the brain and circulating blood factors. Approach and Results: Here, we present a novel model of endothelial dysfunction using isogenic human induced pluripotent stem cell-derived cells harboring different alleles of the APOE gene, specifically ApoE 3/3, 3/4, and 4/4. We show for the first time that ApoE4 expression by endothelial cells is sufficient to cause a toxic gain of cellular dysfunction. Using RNAseq, we found significant effects of ApoE4 on signaling pathways involved in blood coagulation and barrier function. These changes were associated with altered cell function, including increased binding of platelets to ECs with the 3/4 or 4/4 genotype. ApoE4-positive cells exhibited a proinflammatory state and prothrombotic state, evidenced by higher secretion of Aβ (amyloid-β) 40 and 42, increased release of cytokines, and overexpression of the platelet-binding protein VWF (vonWillebrand factor). Immunohistochemistry of human brain Alzheimer disease brains also showed increased VWF expression with the ApoE4/4 genotype. Finally, pharmacological inhibition of inflammation in ECs by celastrol rescued overexpression of VWF in cells expressing ApoE4. These cells provide novel insight into ApoE4-mediated endothelial dysfunction and provide a new platform to test potential therapies for vascular disorders.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 endothelial cells secrete more Aβ and are proinflammatory, prothrombotic"
+}
+},
+{
+"pmid": "31623648",
+"title": "Lack of hepatic apoE does not influence early Aβ deposition: observations from a new APOE knock-in model.",
+"system": "Animal",
+"abstract": "The apolipoprotein E (APOE) gene is the strongest genetic risk factor for late-onset Alzheimer disease (AD). ApoE is produced by both astrocytes and microglia in the brain, whereas hepatocytes produce the majority of apoE found in the periphery. Studies using APOE knock-in and transgenic mice have demonstrated a strong isoform-dependent effect of apoE on the accumulation of amyloid-β (Aβ) deposition in the brain in the form of both Aβ-containing amyloid plaques and cerebral amyloid angiopathy. However, the specific contributions of different apoE pools to AD pathogenesis remain unknown. We have begun to address these questions by generating new lines of APOE knock-in (APOE-KI) mice (ε2/ε2, ε3/ε3, and ε4/ε4) where the exons in the coding region of APOE are flanked by loxP sites, allowing for cell type-specific manipulation of gene expression. We assessed these mice both alone and after crossing them with mice with amyloid deposition in the brain. Using biochemical and histological methods. We also investigated how removal of APOE expression from hepatocytes affected cerebral amyloid deposition. As in other APOE knock-in mice, apoE protein was present predominantly in astrocytes in the brain under basal conditions and was also detected in reactive microglia surrounding amyloid plaques. Primary cultured astrocytes and microglia from the APOE-KI mice secreted apoE in lipoprotein particles of distinct size distribution upon native gel analysis with microglial particles being substantially smaller than the HDL-like particles secreted by astrocytes. Crossing of APP/PS1 transgenic mice to the different APOE-KI mice recapitulated the previously described isoform-specific effect (ε4 > ε3) on amyloid plaque and Aβ accumulation. Deletion of APOE in hepatocytes did not alter brain apoE levels but did lead to a marked decrease in plasma apoE levels and changes in plasma lipid profile. Despite these changes in peripheral apoE and on plasma lipids, cerebral accumulation of amyloid plaques in APP/PS1 mice was not affected. Altogether, these new knock-in strains offer a novel and dynamic tool to study the role of APOE in AD pathogenesis in a spatially and temporally controlled manner.",
+"first_reader": {
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "hepatocyte apoE deletion lowers plasma apoE but leaves brain plaques unchanged"
+}
+},
+{
+"pmid": "31641056",
+"title": "ApoE4 Alters ABCA1 Membrane Trafficking in Astrocytes.",
+"system": "Cells",
+"abstract": "The APOE ε4 allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD). ApoE protein aggregation plays a central role in AD pathology, including the accumulation of β-amyloid (Aβ). Lipid-poor ApoE4 protein is prone to aggregate and lipidating ApoE4 protects it from aggregation. The mechanisms regulating ApoE4 aggregation in vivo are surprisingly not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). ABCA1 recycling and degradation is regulated by ADP-ribosylation factor 6 (ARF6). We found that ApoE4 promoted greater expression of ARF6 compared with ApoE3, trapping ABCA1 in late-endosomes and impairing its recycling to the cell membrane. This was associated with lower ABCA1-mediated cholesterol efflux activity, a greater percentage of lipid-free ApoE particles, and lower Aβ degradation capacity. Human CSF from APOE ε4/ε4 carriers showed a lower ability to induce ABCA1-mediated cholesterol efflux activity and greater percentage of aggregated ApoE protein compared with CSF from APOE ε3/ε3 carriers. Enhancing ABCA1 activity rescued impaired Aβ degradation in ApoE4-treated cells and reduced both ApoE and ABCA1 aggregation in the hippocampus of male ApoE4-targeted replacement mice. Together, our data demonstrate that aggregated and lipid-poor ApoE4 increases ABCA1 aggregation and decreases ABCA1 cell membrane recycling. Enhancing ABCA1 activity to reduce ApoE and ABCA1 aggregation is a potential therapeutic strategy for the prevention of ApoE4 aggregation-driven pathology.SIGNIFICANCE STATEMENT ApoE protein plays a key role in the formation of amyloid plaques, a hallmark of Alzheimer's disease (AD). ApoE4 is more aggregated and hypolipidated compared with ApoE3, but whether enhancing ApoE lipidation in vivo can reverse ApoE aggregation is not known. ApoE lipidation is controlled by the activity of the ATP binding cassette A1 (ABCA1). In this study, we demonstrated that the greater propensity of lipid-poor ApoE4 to aggregate decreased ABCA1 membrane recycling and its ability to lipidate ApoE. Importantly, enhancing ABCA1 activity to lipidate ApoE reduced ApoE and ABCA1 aggregation. This work provides critical insights into the interactions among ABCA1, ApoE lipidation and aggregation, and underscores the promise of stabilizing ABCA1 activity to prevent ApoE-driven aggregation pathology.",
+"first_reader": {
+"apoe_variable": "Lipidation",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE4 raises ARF6, traps ABCA1, lowers lipidation and Aβ degradation"
+}
+},
+{
+"pmid": "31829176",
+"title": "Morphological analysis of Apolipoprotein E binding to Aβ Amyloid using a combination of Surface Plasmon Resonance, Immunogold Labeling and Scanning Electron Microscopy.",
+"system": "Test tube",
+"abstract": "Immunogold labeling in combination with transmission electron microscopy analysis is a technique frequently used to correlate high-resolution morphology studies with detailed information regarding localization of specific antigens. Although powerful, the methodology has limitations and it is frequently difficult to acquire a stringent system where unspecific low-affinity interactions are removed prior to analysis. We here describe a combinatorial strategy where surface plasmon resonance and immunogold labeling are used followed by a direct analysis of the sensor-chip surface by scanning electron microscopy. Using this approach, we have probed the interaction between amyloid-β fibrils, associated to Alzheimer's disease, and apolipoprotein E, a well-known ligand frequently found co-deposited to the fibrillar form of Aβ in vivo. The results display a lateral binding of ApoE along the amyloid fibrils and illustrates how the gold-beads represent a good reporter of the binding. This approach exposes a technique with generic features which enables both a quantitative and a morphological evaluation of a ligand-receptor based system. The methodology mediates an advantage compared to traditional immunogold labeling since all washing steps can be monitored and where a high stringency can be maintained throughout the experiment.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE binds laterally along Aβ fibrils on sensor chip"
+}
+},
+{
+"pmid": "31853523",
+"title": "Clusterin accumulates in synapses in Alzheimer's disease and is increased in apolipoprotein E4 carriers.",
+"system": "Human tissue",
+"abstract": "One of the major challenges in developing effective therapeutic strategies for Alzheimer's disease is understanding how genetic risk factors contribute to neurodegeneration. The apolipoprotein epsilon 4 isoform (APOE4) and variants in the Clusterin (CLU) gene (also known as apolipoprotein J) are associated with increased risk of developing Alzheimer's. Our previous work demonstrated that APOE4 exacerbates synapse degeneration and synaptic accumulation of toxic oligomeric amyloid beta in human Alzheimer's and mouse models of disease. Here, we observe clusterin in synapses in human Alzheimer's disease brain. The percentage of synapses containing clusterin is higher in APOE4 carriers than APOE3 carriers. Furthermore, we observe oligomeric amyloid beta accumulation within synapses containing clusterin which is also higher in APOE4 carriers. These data link two genetic risk factors with synapse degeneration in Alzheimer's and support a potential role for clusterin working with APOE in causing synaptic damage.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "clusterin and oligomeric Aβ accumulate at synapses more in apoE4 carriers"
+}
+},
+{
+"pmid": "31571352",
+"title": "Apolipoprotein E impairs amyloid-β fibril elongation and maturation.",
+"system": "Test tube",
+"abstract": "Alzheimer's disease (AD) is strongly linked to amyloid depositions of the Aβ peptide (Aβ). The lipid-binding protein apolipoprotein E (ApoE) has been found to interfere with Aβ amyloid formation and to exert a strong clinical impact to the pathology of AD. The APOE gene exists in three allelic isoforms represented by APOE ε2, APOE ε3, and APOE ε4. Carriers of the APOE ε4 variant display a gene dose-dependent increased risk of developing the disease. Aβ amyloids are formed via a nucleation-dependent mechanism where free monomers are added onto a nucleus in a template-dependent manner. Using a combination of surface plasmon resonance and thioflavin-T assays, we here show that ApoE can target the process of fibril elongation and that its interference effectively prevents amyloid maturation. We expose a complex equilibrium where the concentration of ApoE, Aβ monomers, and the amount of already formed Aβ fibrils will affect the relative proportion and formation rate of mature amyloids versus alternative assemblies. The result illustrates a mechanism which may affect both the clearance rate of Aβ assemblies in vivo and the population of cytotoxic Aβ assemblies.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE blocks Aβ fibril elongation and maturation in thioflavin assays"
+}
+},
+{
+"pmid": "31953617",
+"title": "Reduced Influence of apoE on Aβ43 Aggregation and Reduced Vascular Aβ43 Toxicity as Compared with Aβ40 and Aβ42.",
+"system": "Test tube",
+"abstract": "The amyloid-β 43 (Aβ43) peptide has been shown to be abundantly expressed in Alzheimer's disease plaques, whereas only relatively low levels have been demonstrated in cerebral amyloid angiopathy (CAA). To better understand this discrepant distribution, we studied various biochemical properties of Aβ43, in comparison with Aβ40 and Aβ42. We assessed the interaction of Aβ43 with the three apoE isoforms (apoE2, apoE3, and apoE4) using SDS-PAGE/Western blotting and ELISA, aggregation propensity using thioflavin T assays, and cytotoxicity towards cerebrovascular cells using MTT assays. We found that Aβ43 did not differ from Aβ42 in its interaction with apoE, whereas Aβ40 had a significantly lower degree of interaction with apoE. At a molar ratio of 1:100 (apoE:Aβ), all apoE isoforms were comparably capable of inhibiting aggregation of Aβ40 and Aβ42, but not Aβ43. All Aβ variants had a concentration-dependent negative effect on metabolic activity of cerebrovascular cells. However, the degree of this effect differed for the three Aβ isoforms (Aβ40 > Aβ42 > Aβ43), with Aβ43 being the least cytotoxic peptide towards cerebrovascular cells. We conclude that Aβ43 has different biochemical characteristics compared with Aβ40 and Aβ42. Aggregation of Aβ43 is not inhibited by apoE, in contrast to the aggregation of Aβ40 and Aβ42. Furthermore, cerebrovascular cells are less sensitive towards Aβ43, compared with Aβ40 and Aβ42. In contrast, Aβ43 neither differed from Aβ42 in its aggregation propensity (in the absence of apoE) nor in its apoE-binding capacity. Altogether, our findings may provide an explanation for the lower levels of Aβ43 accumulation in cerebral vessel walls.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding",
+"Toxicity or downstream"
+],
+"mechanism": "apoE inhibits Aβ40 and Aβ42 but not Aβ43 aggregation"
+}
+},
+{
+"pmid": "31991844",
+"title": "Associative Interactions among Zinc, Apolipoprotein E, and Amyloid-β in the Amyloid Pathology.",
+"system": "Animal",
+"abstract": "Zinc and apolipoprotein E (apoE) are reportedly involved in the pathology of Alzheimer's disease. To investigate the associative interaction among zinc, apoE, and amyloid-β (Aβ) and its role in amyloid pathogenesis, we performed various biochemical and immunoreactive analyses using brain tissues of Tg2576 mice and synthetic Aβ and apoE peptides. On amyloid plaques or in brain lysates of Tg2576 mice, apoE and Aβ immunoreactivities increased after zinc chelation and were restored by its subsequent replacement. Zinc depletion dissociated apoE/Aβ complexes or larger-molecular sizes of Aβ oligomers/aggregates into smaller-molecular sizes of apoE and/or Aβ monomers/complexes. In the presence of zinc, synthetic apoE and/or Aβ peptides aggregated into larger-molecular sizes of oligomers or complexes. Endogenous proteases or plasmin in brain lysates degraded apoE and/or Aβ complexes, and their proteolytic activity increased with zinc depletion. These biochemical findings suggest that zinc associates with apoE and Aβ to encourage the formation of apoE/Aβ complexes or large aggregates, raising the deposition of zinc-rich amyloid plaques. In turn, the presence of abundant zinc around and within apoE/Aβ complexes may block the access or activity of Aβ-degrading antibodies or proteases. These results support the plausibility of chelation strategy aiming at reducing amyloid pathology in Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue",
+"Breakdown by enzymes"
+],
+"mechanism": "zinc promotes apoE–Aβ complexes and aggregates, shielding them from proteases"
+}
+},
+{
+"pmid": "32007397",
+"title": "ApoE mimetic improves pathology and memory in a model of Alzheimer's disease.",
+"system": "Animal",
+"abstract": "Alzheimer's disease (AD) is the most common form of dementia and is characterized pathologically by Aβ plaques. Current treatments are purely symptomatic despite decades of intensive research interest. Notably, patients with the APOE4 allele are at increased risk for developing AD. One hypothesis regarding the mechanism by which the APOE4 allele might increase AD risk is loss of adaptive function, raising the possibility that the exogenous administration of apoE mimetics would have therapeutic effects. In this study, we utilized a previously characterized murine model of AD containing human APP, PS1 and APOE4TR, the APP/PS1/APOETR mouse. We treated male APP/PS1/APOETR mice with the apoE mimetic CN-105 or vehicle for 40d, beginning either at 14-18 or 25-28 weeks of age. After termination of treatment we tested animals in both Morris water maze and contextual fear conditioning, and examined soluble Aβ by biochemistery and Aβ deposition in cortex by unbiased stereology. We found that transient treatment with CN-105 for 40d beginning at 14-18 weeks reduced Aβ pathology and rescued memory deficits in male APP/PS1/APOETR mice. Notably, delaying treatment onset to 25-28 weeks did not produce as robust an effect. These results suggest CN-105 treatment in a mouse model of AD results in a reduction in AD pathology and improved behavioral outcomes when administered early in the course of disease. As CN-105 has an excellent safety profile and is already in clinical trials, these findings raise the possibility that CN-105 represents a novel and translatable therapeutic strategy for AD.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE mimetic peptide CN-105 reduces Aβ deposition in apoE4 mice"
+}
+},
+{
+"pmid": "32141089",
+"title": "Brain region-specific amyloid plaque-associated myelin lipid loss, APOE deposition and disruption of the myelin sheath in familial Alzheimer's disease mice.",
+"system": "Animal",
+"abstract": "There is emerging evidence that amyloid beta (Aβ) aggregates forming neuritic plaques lead to impairment of the lipid-rich myelin sheath and glia. In this study, we examined focal myelin lipid alterations and the disruption of the myelin sheath associated with amyloid plaques in a widely used familial Alzheimer's disease (AD) mouse model; 5xFAD. This AD mouse model has Aβ42 peptide-rich plaque deposition in the brain parenchyma. Matrix-assisted laser desorption/ionization imaging mass spectrometry of coronal brain tissue sections revealed focal Aβ plaque-associated depletion of multiple myelin-associated lipid species including sulfatides, galactosylceramides, and specific plasmalogen phopshatidylethanolamines in the hippocampus, cortex, and on the edges of corpus callosum. Certain phosphatidylcholines abundant in myelin were also depleted in amyloid plaques on the edges of corpus callosum. Further, lysophosphatidylethanolamines and lysophosphatidylcholines, implicated in neuroinflammation, were found to accumulate in amyloid plaques. Double staining of the consecutive sections with fluoromyelin and amyloid-specific antibody revealed amyloid plaque-associated myelin sheath disruption on the edges of the corpus callosum which is specifically correlated with plaque-associated myelin lipid loss only in this region. Further, apolipoprotein E, which is implicated in depletion of sulfatides in AD brain, is deposited in all the Aβ plaques which suggest apolipoprotein E might mediate sulfatide depletion as a consequence of an immune response to Aβ deposition. This high-spatial resolution matrix-assisted laser desorption/ionization imaging mass spectrometry study in combination with (immuno) fluorescence staining of 5xFAD mouse brain provides new understanding of morphological, molecular and immune signatures of Aβ plaque pathology-associated myelin lipid loss and myelin degeneration in a brain region-specific manner. Read the Editorial Highlight for this article on page 7.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE deposits in all plaques with local myelin lipid loss"
+}
+},
+{
+"pmid": "32213187",
+"title": "Cerebrovascular amyloid Angiopathy in bioengineered vessels is reduced by high-density lipoprotein particles enriched in Apolipoprotein E.",
+"system": "Cells",
+"abstract": "Several lines of evidence suggest that high-density lipoprotein (HDL) reduces Alzheimer's disease (AD) risk by decreasing vascular beta-amyloid (Aβ) deposition and inflammation, however, the mechanisms by which HDL improve cerebrovascular functions relevant to AD remain poorly understood. Here we use a human bioengineered model of cerebral amyloid angiopathy (CAA) to define several mechanisms by which HDL reduces Aβ deposition within the vasculature and attenuates endothelial inflammation as measured by monocyte binding. We demonstrate that HDL reduces vascular Aβ accumulation independently of its principal binding protein, scavenger receptor (SR)-BI, in contrast to the SR-BI-dependent mechanism by which HDL prevents Aβ-induced vascular inflammation. We describe multiple novel mechanisms by which HDL acts to reduce CAA, namely: i) altering Aβ binding to collagen-I, ii) forming a complex with Aβ that maintains its solubility, iii) lowering collagen-I protein levels produced by smooth-muscle cells (SMC), and iv) attenuating Aβ uptake into SMC that associates with reduced low density lipoprotein related protein 1 (LRP1) levels. Furthermore, we show that HDL particles enriched in apolipoprotein (apo)E appear to be the major drivers of these effects, providing new insights into the peripheral role of apoE in AD, in particular, the fraction of HDL that contains apoE. The findings in this study identify new mechanisms by which circulating HDL, particularly HDL particles enriched in apoE, may provide vascular resilience to Aβ and shed new light on a potential role of peripherally-acting apoE in AD.",
+"first_reader": {
+"apoe_variable": "Cell source",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Binding"
+],
+"mechanism": "apoE-enriched HDL keeps Aβ soluble and cuts smooth-muscle Aβ uptake"
+}
+},
+{
+"pmid": "32256335",
+"title": "Midlife Lifestyle Activities Moderate APOE ε4 Effect on in vivo Alzheimer's Disease Pathologies.",
+"system": "Living people",
+"abstract": "This study aimed to investigate whether the midlife cognitive activity and physical activity moderate the relationship between apolipoprotein Eε4 (APOE4) and in vivo Alzheimer's disease (AD) pathologies. In total, 287 non-demented older adults (mean age 72 years) from the Korean Brain Aging Study for the Early diagnosis and prediction of Alzheimer's disease cohort were included. Participants underwent a comprehensive clinical assessment including the evaluation for midlife CA and physical activity, [11C]-Pittsburgh-Compound-B-positron emission tomography (PET), [18F]-fluorodeoxyglucose PET, structural magnetic resonance imaging (MRI), and APOE genotyping. We used linear regression and regression-based mediated-moderation models for statistical analyses. Neither midlife cognitive activity nor physical activity moderated the effect of APOE4 on β-amyloid (Aβ) retention itself. Midlife cognitive activity significantly moderated the effect of APOE4 on hippocampal volume [B (SE) = - 627.580 (252.327), t = -2.488, p = 0.014]: APOE4 carriers had smaller hippocampal volume than non-carriers at relatively high cognitive activity state (p = 0.004), but not at relatively low cognitive activity condition (p = 0.937). Midlife physical activity significantly moderated the effect of Aβ retention, which was closely related to APOE4, on AD-signature region cerebral glucose metabolism [AD-CM; B (SE) = 0.004 (0.002), t = 2.030, p = 0.043]: higher Aβ accumulation was associated with lower AD-CM in relatively low physical activity condition (p < 0.001), whereas no such association was observed in relatively high physical activity state (p = 0.791). The findings suggest that high midlife cognitive activity may accelerate hippocampal atrophy induced by APOE4, whereas high midlife physical activity may delay AD-related cerebral hypometabolism by weakening the influence of APOE4-associated Aβ retention.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "midlife activity does not change apoE4 effect on PET amyloid"
+}
+},
+{
+"pmid": "32514169",
+"title": "Reconstruction of the human blood-brain barrier in vitro reveals a pathogenic mechanism of APOE4 in pericytes.",
+"system": "Cells",
+"abstract": "In Alzheimer's disease, amyloid deposits along the brain vasculature lead to a condition known as cerebral amyloid angiopathy (CAA), which impairs blood-brain barrier (BBB) function and accelerates cognitive degeneration. Apolipoprotein (APOE4) is the strongest risk factor for CAA, yet the mechanisms underlying this genetic susceptibility are unknown. Here we developed an induced pluripotent stem cell-based three-dimensional model that recapitulates anatomical and physiological properties of the human BBB in vitro. Similarly to CAA, our in vitro BBB displayed significantly more amyloid accumulation in APOE4 compared to APOE3. Combinatorial experiments revealed that dysregulation of calcineurin-nuclear factor of activated T cells (NFAT) signaling and APOE in pericyte-like mural cells induces APOE4-associated CAA pathology. In the human brain, APOE and NFAT are selectively dysregulated in pericytes of APOE4 carriers, and inhibition of calcineurin-NFAT signaling reduces APOE4-associated CAA pathology in vitro and in vivo. Our study reveals the role of pericytes in APOE4-mediated CAA and highlights calcineurin-NFAT signaling as a therapeutic target in CAA and Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "apoE4 pericytes via calcineurin-NFAT raise vascular amyloid in BBB model"
+}
+},
+{
+"pmid": "32703241",
+"title": "Trem2 deficiency differentially affects phenotype and transcriptome of human APOE3 and APOE4 mice.",
+"system": "Animal",
+"abstract": "Alzheimer's Disease (AD) is a neurodegenerative disorder influenced by aging and genetic risk factors. The inheritance of APOEε4 and variants of Triggering Receptor Expressed on Myeloid cells 2 (TREM2) are major genetic risk factors for AD. Recent studies showed that APOE binds to TREM2, thus raising the possibility of an APOE-TREM2 interaction that can modulate AD pathology. The aim of this study was to investigate this interaction using complex AD model mice - a crossbreed of Trem2ko and APP/PSEN1dE9 mice expressing human APOE3 or APOE4 isoforms (APP/E3 and APP/E4 respectively), and their WT littermates (E3 and E4), and evaluate cognition, steady-state amyloid load, plaque compaction, plaque growth rate, glial response, and brain transcriptome. In both, APP/E3 and APP/E4 mice, Trem2 deletion reduced plaque compaction but did not significantly affect steady-state plaque load. Importantly, the lack of TREM2 increased plaque growth that negatively correlated to the diminished microglia barrier, an effect most pronounced at earlier stages of amyloid deposition. We also found that Trem2 deficiency significantly decreased plaque-associated APOE protein in APP/E4 but not in APP/E3 mice in agreement with RNA-seq data. Interestingly, we observed a significant decrease of Apoe mRNA expression in plaque-associated microglia of APP/E4/Trem2ko vs APP/E4 mice. The absence of TREM2, worsened cognitive performance in APP transgenic mice but not their WT littermates. Gene expression analysis identified Trem2 signature - a cluster of highly connected immune response genes, commonly downregulated as a result of Trem2 deletion in all genotypes including APP and WT littermates. Furthermore, we identified sets of genes that were affected in TREM2- and APOE isoform-dependent manner. Among them were Clec7a and Csf1r upregulated in APP/E4 vs APP/E3 mice, a result further validated by in situ hybridization analysis. In contrast, Tyrobp and several genes involved in the C1Q complement cascade had a higher expression level in APP/E3 versus their APP/E4 counterparts. Our data demonstrate that lack of Trem2 differentially impacts the phenotype and brain transcriptome of APP mice expressing human APOE isoforms. The changes probably reflect the different effect of APOE isoforms on amyloid deposition.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "Trem2 loss alters plaque compaction and growth differently in apoE3 and apoE4 mice"
+}
+},
+{
+"pmid": "32941599",
+"title": "Multi-omic comparison of Alzheimer's variants in human ESC-derived microglia reveals convergence at APOE.",
+"system": "Cells",
+"abstract": "Variations in many genes linked to sporadic Alzheimer's disease (AD) show abundant expression in microglia, but relationships among these genes remain largely elusive. Here, we establish isogenic human ESC-derived microglia-like cell lines (hMGLs) harboring AD variants in CD33, INPP5D, SORL1, and TREM2 loci and curate a comprehensive atlas comprising ATAC-seq, ChIP-seq, RNA-seq, and proteomics datasets. AD-like expression signatures are observed in AD mutant SORL1 and TREM2 hMGLs, while integrative multi-omic analysis of combined epigenetic and expression datasets indicates up-regulation of APOE as a convergent pathogenic node. We also observe cross-regulatory relationships between SORL1 and TREM2, in which SORL1R744X hMGLs induce TREM2 expression to enhance APOE expression. AD-associated SORL1 and TREM2 mutations also impaired hMGL Aβ uptake in an APOE-dependent manner in vitro and attenuated Aβ uptake/clearance in mouse AD brain xenotransplants. Using this modeling and analysis platform for human microglia, we provide new insight into epistatic interactions in AD genes and demonstrate convergence of microglial AD genes at the APOE locus.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "SORL1 and TREM2 variants raise APOE, impairing microglial Aβ uptake"
+}
+},
+{
+"pmid": "33044176",
+"title": "Interaction Between BDNF Val66Met and APOE4 on Biomarkers of Alzheimer's Disease and Cognitive Decline.",
+"system": "Living people",
+"abstract": "Whether brain-derived neurotrophic factor (BDNF) Met carriage impacts the risk or progression of Alzheimer's disease (AD) is unknown. To evaluate the interaction of BDNF Met and APOE4 carriage on cerebral metabolic rate for glucose (CMRgl), amyloid burden, hippocampus volume, and cognitive decline among cognitively unimpaired (CU) adults enrolled in the Arizona APOE cohort study. 114 CU adults (mean age 56.85 years, 38% male) with longitudinal FDG PET, magnetic resonance imaging, and cognitive measures were BDNF and APOE genotyped. A subgroup of 58 individuals also had Pittsburgh B (PiB) PET imaging. We examined baseline CMRgl, PiB PET amyloid burden, CMRgl, and hippocampus volume change over time, and rate of change in cognition over an average of 15 years. Among APOE4 carriers, BDNF Met carriers had significantly increased amyloid deposition and accelerated CMRgl decline in regions typically affected by AD, but without accompanying acceleration of cognitive decline or hippocampal volume changes and with higher baseline frontal CMRgl and slower frontal decline relative to the Val/Val group. The BDNF effects were not found among APOE4 non-carriers. Our preliminary studies suggest that there is a weak interaction between BDNF Met and APOE4 on amyloid-β plaque burden and longitudinal PET measurements of AD-related CMRgl decline in cognitively unimpaired late-middle-aged and older adults, but with no apparent effect upon rate of cognitive decline. We suggest that cognitive effects of BDNF variants may be mitigated by compensatory increases in frontal brain activity-findings that would need to be confirmed in larger studies.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "BDNF Met raises PET amyloid in apoE4 carriers only"
+}
+},
+{
+"pmid": "33129364",
+"title": "Effect of APOE ε4 genotype on amyloid-β and tau accumulation in Alzheimer's disease.",
+"system": "Living people",
+"abstract": "To assess the effects of apolipoprotein E (ApoE) ε4 genotype on amyloid-β (Aβ) and tau burden and their longitudinal changes in Alzheimer's disease (AD) spectrum. Among 272 individuals who underwent PET scans (18F-florbetaben for Aβ and 18F-flortaucipir for tau) and ApoE genotyping, 187 individuals completed 2-year follow-up PET scans. After correcting for the partial volume effect, we compared the standardized uptake value ratio (SUVR) for Aβ and tau burden between the ε4+ and ε4- groups. By using a linear mixed-effect model, we measured changes in SUVR in the ApoE ε4+ and ε4- groups. The ε4+ group showed greater baseline Aβ burden in the diffuse cortical regions and greater tau burden in the lateral, and medial temporal, cingulate, and insula cortices. Tau accumulation rate was higher in the parietal, occipital, lateral, and medial temporal cortices in the ε4+ group. In Aβ+ individuals, baseline tau burden was greater in the medial temporal cortex, while Aβ burden was conversely greater in the ε4- group. Tau accumulation rate was higher in the ε4+ group in a small region in the lateral temporal cortex. The effect of ApoE ε4 on enhanced tau accumulation persisted even after adjusting for the global cortical Aβ burden. Progressive tau accumulation may be more prominent in ε4 carriers, particularly in the medial and lateral temporal cortices. ApoE ε4 allele has differential effects on the Aβ burden depending on the existing amyloidosis and may enhance vulnerability to progressive tau accumulation in the AD spectrum independent of Aβ.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 carriers have higher PET amyloid and faster tau accumulation"
+}
+},
+{
+"pmid": "33148816",
+"title": "Associations of APOE e2 genotype with cerebrovascular pathology: a postmortem study of 1275 brains.",
+"system": "Human tissue",
+"abstract": "We assessed the association of apolipoprotein E (APOE) genotype with cerebrovascular disease (CVD) in a large neuropathological database maintained by the National Alzheimer's Coordinating Center (NACC). Such a comprehensive investigation of APOE and CVD pathology has not heretofore been conducted. We focused on APOE e2, an established neuroprotective genetic variant against Alzheimer's disease. To implement these objectives APOE associations in the NACC database of 1275 brains with 11 CVD pathologies, including old and recent infarcts, haemorrhages, cerebral amyloid angiopathy (CAA) and arteriosclerosis, were examined. These pathologies were uniformly and semiquantitatively measured across 39 Alzheimer's Disease Center sites. We used χ2 statistics and ordinal regression to assess the significance of associations and Bonferroni corrected for multiple comparisons. Of the cases, 98 were e2/e3 or e2/e2 genotypes ('e2' carriers), 621 were e3 homozygotes ('e3' group), and 556 were e4/e3 (442) or e4/e4 (114) genotypes ('e4' group). Results indicated that the APOE e4 allele significantly increased risk for CAA. After stratification by CAA presence/absence, we found that in those cases in which CAA was present, APOE e2 significantly increased risk for gross haemorrhage. All other associations were negative. In this, the largest study of APOE e2 effects on pathologically verified CVD, e2 was not protective against any CVD pathology compared with e3 homozygotes, including CAA. Regarding the latter pathology, e4 was associated with increases in its severity. Furthermore, and perhaps unexpectedly, e2 significantly increased risk of acute/subacute gross haemorrhage in the presence of CAA. Thus, there were limits to e2 neuroprotection against amyloidosis, despite its known and large protective effects against diffuse and neuritic amyloid plaques compared with e3/e3 and e4 carriers in this very collection.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "apoE4 raises CAA severity; apoE2 not protective against CAA"
+}
+},
+{
+"pmid": "32580638",
+"title": "Alzheimer's disease: unraveling APOE4 binding to amyloid-beta peptide and lipids with molecular dynamics and quantum mechanics.",
+"system": "Test tube",
+"abstract": "The apolipoprotein E (APOE) involved in lipid metabolism participates in the clearance and deposition of the amyloid-beta peptide of the Alzheimer's disease (AD). The isoform APOE4 with the ARG112 mutation is the main genetic risk for the late-onset AD. Herein, using both molecular dynamics and quantum mechanics, the binding mechanisms of APOE4 leading to the AD are unraveled and now available for drug design. The binding affinities of APOE4 compared to the normal APOE3 are computed for the four cases: the bare APOE, APOE bound to the amyloid-beta peptide, APOE bound to a lipid nanoparticle mimicking the lipid effects and APOE bound to both amyloid-beta peptide and lipid nanoparticle. When APOE4 is bound to the amyloid-beta peptide, its structure becomes misfolded. Its binding free energy is higher than that of APOE3 in complex with the amyloid-beta peptide. Salt bridges for the APOE correct folding are missing in APOE4, resulting in an increased deposition of the amyloid-beta peptide, compared to APOE3, which can lead to the AD. When both amyloid-beta peptide and lipid nanoparticle are bound to APOE4, there is a detrimental cooperativity between the two misfolding effects, and amyloid-beta peptide deposition is even more significant. Immunotherapies with anti-APOE4 antibodies are promising for drug design against APOE4, but only non-lipidated APOE4 can be targeted. Gene editing is an interesting research alternative, because the genes APOε4 and APOε3 differ by only one nucleotide.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "computed apoE4 misfolds and binds Aβ more strongly than apoE3"
+}
+},
+{
+"pmid": "33403386",
+"title": "Reversal of apolipoprotein E4-dependent or chemical-induced accumulation of APP degradation products by vitamin C-induced release of heparan sulfate from glypican-1.",
+"system": "Cells",
+"abstract": "The Apolipoprotein E4 (ApoE4) genotype is the most influential risk factor for sporadic Alzheimer's disease. It appears to be associated with retarded endosome-to-autophagosome trafficking. The amyloid precursor protein (APP) and the heparan sulfate (HS)-containing proteoglycan glypican-1 (Gpc-1) are both processed in endosomes, and mutually regulated by the APP degradation products and the released HS. We have investigated APP and Gpc-1 processing in ApoE3 and ApoE4 expressing human fibroblasts, in human neural stem cells (NSC) exposed to the cholesterol transport inhibitor U18666A and in induced neurons obtained by reprogramming of ApoE fibroblasts (ApoE-iN). We have used immunofluorescence microscopy, flow cytometry, and sodium dodecyl sulfate-polyacrylamide gel electrophoresis western blotting with antibodies recognizing the released HS, APP, amyloid β(Aβ), late endosomes (Rab7), autophagosomes (LC3) and neurons (Tuj1). We found that the capacity to release HS was not fully utilized in ApoE4 expressing fibroblasts and that HS-Aβ complexes accumulated in the nuclei. In ApoE3 fibroblasts, the β-cleaved APP C-terminal fragment (β-CTF) and Aβ were primarily present in late endosomes and autophagosomes. When HS release from Gpc-1 was enhanced by ascorbate in ApoE4/4 fibroblasts, there was efficient transfer of Aβ and HS from the nuclei to autophagosomes. In U18666A-treated NSC as well as in ApoE4/4-iN we repeatedly found accumulation of APP degradation products (β-CTF/Aβ). This was reversed by subsequent exposure to ascorbate or dehydroascorbic acid.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Production"
+],
+"mechanism": "apoE4 slows endosome-to-autophagosome transfer of Aβ; ascorbate frees heparan sulfate"
+}
+},
+{
+"pmid": "33569570",
+"title": "Amyloid and APOE Status of Screened Subjects in the Elenbecestat MissionAD Phase 3 Program.",
+"system": "Living people",
+"abstract": "Elenbecestat, an oral BACE-1 inhibitor that has been shown to reduce Aβ levels in cerebrospinal fluid, was investigated in two global phase 3 studies in early AD. Here we report on differences observed in characteristics of APOE ε4 and amyloid positive subjects in the large screening cohort. Screening was performed in 5 sequential tiers over a maximum of 80 days, as part of placebo controlled, double blind phase 3 studies. Subjects were evaluated at sites in 7 regions (29 countries). Overall, 9758 subjects were screened. All screened subjects that were eligible received either placebo or 50 mg QID elenbecestat post randomisation. Gender, disease staging, APOE ε4 status, amyloid status, amyloid positron emission tomography (PET) standard uptake value ratio (SUVr) and amyloid PET Centiloid (CL) values were determined for screened subjects; by country and region. In this program, 44% of subjects were APOE ε4 positive. Frequency of females was similar in both APOE ε4 positive and negative groups. However, early mild AD subjects were slightly higher in the APOE ε4 positive group compared with the APOE ε4 negative group. 56% of subjects were amyloid positive. The mean age in the amyloid positive group was slightly higher than the amyloid negative group. The gender distribution was similar between amyloid groups. A lower number of mild cognitive impairment was observed in the amyloid positive group along with a higher number of early mild AD. APOE ε4 positive subjects were higher in amyloid positive group compared to the amyloid negative group. China had the lowest APOE ε4 and amyloid positivity rates with Western Europe and Oceania performing best. Subjects received florbetapir, florbetaben or flutemetamol amyloid PET tracer. Amyloid negative and positive subjects CL values were normally distributed around their respective means of 1.5 CL and 83 CL. However, there was an appreciable overlap in the 20-40 CL range. In this large cohort of cognitively impaired subjects, subject demographics characteristics were comparable regardless of APOE genotype or amyloid positivity. APOE ε4 positivity and amyloid positivity varied by country and by geographical region.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE4 and amyloid PET positivity rates in trial screening cohort"
+}
+},
+{
+"pmid": "33597265",
+"title": "APOE immunotherapy reduces cerebral amyloid angiopathy and amyloid plaques while improving cerebrovascular function.",
+"system": "Animal",
+"abstract": "The ε4 allele of the apolipoprotein E (APOE) gene is the strongest genetic risk factor for late-onset Alzheimer's disease (AD) and greatly influences the development of amyloid-β (Aβ) pathology. Our current study investigated the potential therapeutic effects of the anti-human APOE antibody HAE-4, which selectively recognizes human APOE that is co-deposited with Aβ in cerebral amyloid angiopathy (CAA) and parenchymal amyloid pathology. In addition, we tested whether HAE-4 provoked brain hemorrhages, a component of amyloid-related imaging abnormalities (ARIA). ARIA is an adverse effect secondary to treatment with anti-Aβ antibodies that can occur in blood vessels with CAA. We used 5XFAD mice expressing human APOE4 +/+ (5XE4) that have prominent CAA and parenchymal plaque pathology to assess the efficacy of HAE-4 compared to an Aβ antibody that removes parenchymal Aβ but increases ARIA in humans. In chronically treated 5XE4 mice, HAE-4 reduced Aβ deposition including CAA compared to a control antibody, whereas the anti-Aβ antibody had no effect on CAA. Furthermore, the anti-Aβ antibody exacerbated microhemorrhage severity, which highly correlated with reactive astrocytes surrounding CAA. In contrast, HAE-4 did not stimulate microhemorrhages and instead rescued CAA-induced cerebrovascular dysfunction in leptomeningeal arteries in vivo. HAE-4 not only reduced amyloid but also dampened reactive microglial, astrocytic, and proinflammatory-associated genes in the cortex. These results suggest that targeting APOE in the core of both CAA and plaques could ameliorate amyloid pathology while protecting cerebrovascular integrity and function.",
+"first_reader": {
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "anti-human apoE antibody HAE-4 lowers CAA and plaques without microhemorrhage"
+}
+},
+{
+"pmid": "33716161",
+"title": "ApoE4 activates C/EBPβ/δ-secretase with 27-hydroxycholesterol, driving the pathogenesis of Alzheimer's disease.",
+"system": "Cells",
+"abstract": "ApoE4, an apolipoprotein implicated in cholesterol transport and amyloid-β (Aβ) metabolism, is a major genetic risk determinant for Alzheimer's Disease (AD) and drives its pathogenesis via Aβ-dependent and -independent pathways. C/EBPβ, a proinflammatory cytokines-activated transcription factor, is upregulated in AD and mediates cytokines and δ-secretase expression. However, how ApoE4 contributes to AD pathogenesis remains incompletely understood. Here we show that ApoE4 and 27-hydroxycholesterol (27-OHC) co-activate C/EBPβ/δ-secretase signaling in neurons, mediating AD pathogenesis, and this effect is dependent on neuronal secreted Aβ and inflammatory cytokines. Inhibition of cholesterol metabolism with lovastatin diminishes neuronal ApoE4's stimulatory effects. Furthermore, ApoE4 and 27-OHC also mediate lysosomal δ-secretase leakage, activation, secretion and endocytosis. Notably, 27-OHC strongly activates C/EBPβ/δ-secretase pathway in human ApoE4-TR mice and triggers AD pathologies and cognitive deficits, which is blocked by C/EBPβ depletion. Hence, our findings demonstrate that ApoE4 and 27-OHC additively trigger AD pathogenesis via activating C/EBPβ/δ-secretase pathway. Lowering cholesterol levels with statins should benefit the ApoE4 AD carriers.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 with 27-hydroxycholesterol activates C/EBPβ and δ-secretase in neurons"
+}
+},
+{
+"pmid": "33837271",
+"title": "APOE2 mitigates disease-related phenotypes in an isogenic hiPSC-based model of Alzheimer's disease.",
+"system": "Cells",
+"abstract": "Genome-wide association studies (GWAS) have identified polymorphism in the Apolipoprotein E gene (APOE) to be the most prominent risk factor for Alzheimer's disease (AD). Compared to individuals homozygous for the APOE3 variant, individuals with the APOE4 variant have a significantly elevated risk of AD. On the other hand, longitudinal studies have shown that the presence of the APOE2 variant reduces the lifetime risk of developing AD by 40 percent. While there has been significant research that has identified the risk-inducing effects of APOE4, the underlying mechanisms by which APOE2 influences AD onset and progression have not been extensively explored. In this study, we utilize an isogenic human induced pluripotent stem cell (hiPSC)-based system to demonstrate that conversion of APOE3 to APOE2 greatly reduced the production of amyloid-beta (Aβ) peptides in hiPSC-derived neural cultures. Mechanistically, analysis of pure populations of neurons and astrocytes derived from these neural cultures revealed that mitigating effects of APOE2 are mediated by cell autonomous and non-autonomous effects. In particular, we demonstrated the reduction in Aβ is potentially driven by a mechanism related to non-amyloidogenic processing of amyloid precursor protein (APP), suggesting a gain of the protective function of the APOE2 variant. Together, this study provides insights into the risk-modifying effects associated with the APOE2 allele and establishes a platform to probe the mechanisms by which APOE2 enhances neuroprotection against AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE2 lowers Aβ production through non-amyloidogenic APP processing"
+}
+},
+{
+"pmid": "33962245",
+"title": "Sex influences the effects of APOE genotype and Alzheimer's diagnosis on neuropathology and memory.",
+"system": "Living people",
+"abstract": "Alzheimer's disease (AD) is characterized by severe cognitive decline and pathological changes in the brain (brain atrophy, hyperphosphorylation of tau, and deposition of amyloid-beta protein). Females have greater neuropathology (AD biomarkers and brain atrophy rates) and cognitive decline than males, however these effects can depend on diagnosis (amnestic mild cognitive impairment (aMCI) or AD) and APOE genotype (presence of ε4 alleles). Using the ADNI database (N = 630 females, N = 830 males), we analyzed the effect of sex, APOE genotype (non-carriers or carriers of APOEε4 alleles), and diagnosis (cognitively normal (CN), early aMCI (EMCI), late aMCI (LMCI), probable AD) on cognition (memory and executive function), hippocampal volume, and AD biomarkers (CSF levels of amyloid beta, tau, and ptau). Regardless of APOE genotype, memory scores were higher in CN, EMCI, and LMCI females compared to males but this sex difference was absent in probable AD, which may suggest a delay in the onset of cognitive decline or diagnosis and/or a faster trajectory of cognitive decline in females. We found that, regardless of diagnosis, CSF tau-pathology was disproportionately elevated in female carriers of APOEε4 alleles compared to males. In contrast, male carriers of APOEε4 alleles had reduced levels of CSF amyloid beta compared to females, irrespective of diagnosis. We also detected sex differences in hippocampal volume but the direction was dependent on the method of correction. Altogether results suggest that across diagnosis females show greater memory decline compared to males and APOE genotype affects AD neuropathology differently in males and females which may influence sex differences in incidence and progression of aMCI and AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 male carriers have lower CSF Aβ than females; tau higher in females"
+}
+},
+{
+"pmid": "34002480",
+"title": "Plasma amyloid β levels are driven by genetic variants near APOE, BACE1, APP, PSEN2: A genome-wide association study in over 12,000 non-demented participants.",
+"system": "Living people",
+"abstract": "There is increasing interest in plasma amyloid beta (Aβ) as an endophenotype of Alzheimer's disease (AD). Identifying the genetic determinants of plasma Aβ levels may elucidate important biological processes that determine plasma Aβ measures. We included 12,369 non-demented participants from eight population-based studies. Imputed genetic data and measured plasma Aβ1-40, Aβ1-42 levels and Aβ1-42/Aβ1-40 ratio were used to perform genome-wide association studies, and gene-based and pathway analyses. Significant variants and genes were followed up for their association with brain positron emission tomography Aβ deposition and AD risk. Single-variant analysis identified associations with apolipoprotein E (APOE) for Aβ1-42 and Aβ1-42/Aβ1-40 ratio, and BACE1 for Aβ1-40. Gene-based analysis of Aβ1-40 additionally identified associations for APP, PSEN2, CCK, and ZNF397. There was suggestive evidence for interaction between a BACE1 variant and APOE ε4 on brain Aβ deposition. Identification of variants near/in known major Aβ-processing genes strengthens the relevance of plasma-Aβ levels as an endophenotype of AD.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Deposition in tissue",
+"Production"
+],
+"mechanism": "APOE locus variants associate with plasma Aβ42 in genome-wide scan"
+}
+},
+{
+"pmid": "34019932",
+"title": "Mechanistic insight into the capacity of natural polar phenolic compounds to abolish Alzheimer's disease-associated pathogenic effects of apoE4 forms.",
+"system": "Cells",
+"abstract": "Polar phenols found in plant foods have been suggested to act protectively against pathogenic processes underlying Alzheimer's disease (AD), such as oxidative stress. The major risk factor for AD is apolipoprotein E4 (apoE4) and apoE4 forms can affect AD-related processes. It was shown previously that the hereditary apoE4 mutant apoE4[L28P], as well as the apoE4 fragment apoE4-165, induce neuronal oxidative stress. The effect of polar phenols on AD-related pathogenic functions of apoE4 forms is largely unexplored. The aim was to examine the effect of Corinthian currant polar phenolic extract and specific polar phenols resveratrol, quercetin, kaempferol and epigallocatechin gallate on AD-related functions of apoE4 forms. The polar phenolic extract and the individual compounds restored the viability of human neuroblastoma SK-N-SH cells in the presence of lipoprotein-associated apoE4[L28P] and prevented changes in cellular redox status. Furthermore, resveratrol, quercetin, kaempferol and epigallocatechin gallate prevented redox status changes induced by Aβ42 uptake in SK-N-SH cells treated with lipid-free apoE4[L28P] or apoE4-165. Investigation of the molecular mechanism of action of these polar phenols showed that resveratrol prevented cellular Aβ42 uptake via changes in cell membrane fluidity. Interestingly, kaempferol prevented cellular Aβ42 uptake by apoE4[L28P], but not by apoE4-165, due to a modulating effect on apoE4[L28P] secondary structure and stability. The action of quercetin and epigallocatechin gallate could be attributed to free radical-scavenging or other protective activity. Overall, it is shown for the first time that natural compounds could modify the structure of apoE4 forms and ameliorate AD-related pathogenic effects of apoE4 forms.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "polyphenols alter apoE4 mutant structure and block cellular Aβ42 uptake and oxidative stress"
+}
+},
+{
+"pmid": "34099706",
+"title": "Phospholipids of APOE lipoproteins activate microglia in an isoform-specific manner in preclinical models of Alzheimer's disease.",
+"system": "Animal",
+"abstract": "APOE and Trem2 are major genetic risk factors for Alzheimer's disease (AD), but how they affect microglia response to Aβ remains unclear. Here we report an APOE isoform-specific phospholipid signature with correlation between human APOEε3/3 and APOEε4/4 AD brain and lipoproteins from astrocyte conditioned media of APOE3 and APOE4 mice. Using preclinical AD mouse models, we show that APOE3 lipoproteins, unlike APOE4, induce faster microglial migration towards injected Aβ, facilitate Aβ uptake, and ameliorate Aβ effects on cognition. Bulk and single-cell RNA-seq demonstrate that, compared to APOE4, cortical infusion of APOE3 lipoproteins upregulates a higher proportion of genes linked to an activated microglia response, and this trend is augmented by TREM2 deficiency. In vitro, lack of TREM2 decreases Aβ uptake by APOE4-treated microglia only, suggesting TREM2-APOE interaction. Our study elucidates phenotypic and transcriptional differences in microglial response to Aβ mediated by APOE3 or APOE4 lipoproteins in preclinical models of AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE3 lipoprotein phospholipids drive faster microglial migration and Aβ uptake than apoE4"
+}
+},
+{
+"pmid": "34450034",
+"title": "APOE4-carrying human astrocytes oversupply cholesterol to promote neuronal lipid raft expansion and Aβ generation.",
+"system": "Cells",
+"abstract": "The ε4 allele of APOE-encoding apolipoprotein (ApoE) is one of the strongest genetic risk factors for Alzheimer's disease (AD). One of the overarching questions is whether and how this astrocyte-enriched risk factor initiates AD-associated pathology in neurons such as amyloid-β (Aβ) accumulation. Here, we generate neurons and astrocytes from isogenic human induced pluripotent stem cells (hiPSCs) carrying either APOE ε3 or APOE ε4 allele and investigate the effect of astrocytic ApoE4 on neuronal Aβ production. Secretory factors in conditioned media from ApoE4 astrocytes significantly increased amyloid precursor protein (APP) levels and Aβ secretion in neurons. We further found that increased cholesterol secretion from ApoE4 astrocytes was necessary and sufficient to induce the formation of lipid rafts that potentially provide a physical platform for APP localization and facilitate its processing. Our study reveals the contribution of ApoE4 astrocytes to amyloidosis in neurons by expanding lipid rafts and facilitating Aβ production through an oversupply of cholesterol.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE4 astrocyte cholesterol expands neuronal lipid rafts, raising APP processing"
+}
+},
+{
+"pmid": "34541285",
+"title": "Risk of dementia in APOE ε4 carriers is mitigated by a polygenic risk score.",
+"system": "Living people",
+"abstract": "We investigated relationships among genetic determinants of Alzheimer's disease (AD), amyloid/tau/neurodegenaration (ATN) biomarkers, and risk of dementia. We studied cognitively normal individuals with subjective cognitive decline (SCD) from the Amsterdam Dementia Cohort and SCIENCe project. We examined associations between genetic variants and ATN biomarkers, and evaluated their predictive value for incident dementia. A polygenic risk score (PRS) was calculated based on 39 genetic variants. The APOE gene was not included in the PRS and was analyzed separately. The PRS and APOE ε4 were associated with amyloid-positive ATN profiles, and APOE ε4 additionally with isolated increased tau (A-T+N-). A high PRS and APOE ε4 separately predicted AD dementia. Combined, a high PRS increased while a low PRS attenuated the risk associated with ε4 carriers. Genetic variants beyond APOE are clinically relevant and contribute to the pathophysiology of AD. In the future, a PRS might be used in individualized risk profiling.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "none stated"
+}
+},
+{
+"pmid": "34617884",
+"title": "NHE6 depletion corrects ApoE4-mediated synaptic impairments and reduces amyloid plaque load.",
+"system": "Animal",
+"abstract": "Apolipoprotein E4 (ApoE4) is the most important and prevalent risk factor for late-onset Alzheimer's disease (AD). The isoelectric point of ApoE4 matches the pH of the early endosome (EE), causing its delayed dissociation from ApoE receptors and hence impaired endolysosomal trafficking, disruption of synaptic homeostasis, and reduced amyloid clearance. We have shown that enhancing endosomal acidification by inhibiting the EE-specific sodium-hydrogen exchanger 6 (NHE6) restores vesicular trafficking and normalizes synaptic homeostasis. Remarkably and unexpectedly, loss of NHE6 (encoded by the gene Slc9a6) in mice effectively suppressed amyloid deposition even in the absence of ApoE4, suggesting that accelerated acidification of EEs caused by the absence of NHE6 occludes the effect of ApoE on amyloid plaque formation. NHE6 suppression or inhibition may thus be a universal, ApoE-independent approach to prevent amyloid buildup in the brain. These findings suggest a novel therapeutic approach for the prevention of AD by which partial NHE6 inhibition reverses the ApoE4-induced endolysosomal trafficking defect and reduces plaque load.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "NHE6 loss speeds endosome acidification, cutting plaque load independent of apoE"
+}
+},
+{
+"pmid": "34643971",
+"title": "Microglia-specific ApoE knock-out does not alter Alzheimer's disease plaque pathogenesis or gene expression.",
+"system": "Animal",
+"abstract": "Previous studies suggest that microglial-expressed Apolipoprotein E (ApoE) is necessary to shift microglia into a neurodegenerative transcriptional state in Alzheimer's disease (AD) mouse models. On the other hand, elimination of microglia shifts amyloid beta (Aβ) accumulation from parenchymal plaques to cerebral amyloid angiopathy (CAA), mimicking the effects of global APOE*4 knock-in. Here, we specifically knock-out microglial-expressed ApoE while keeping astrocytic-expressed ApoE intact. When microglial-specific ApoE is knocked-out of a 5xFAD mouse model of AD, we found a ~35% increase in average Aβ plaque size, but no changes in plaque load, microglial number, microglial clustering around Aβ plaques, nor the formation of CAA. Immunostaining revealed ApoE protein present in plaque-associated microglia in 5xFAD mice with microglial-specific ApoE knockout, suggesting that microglia can take up ApoE from other cellular sources. Mice with Apoe knocked-out of microglia had lower synaptic protein levels than control mice, indicating that microglial-expressed ApoE may have a role in synapse maintenance. Surprisingly, microglial-specific ApoE knock-out resulted in few differentially expressed genes in both 5xFAD and control mice; however, some rescue of 5xFAD associated neuronal networks may occur with microglial-specific ApoE knock-out as shown by weighted gene co-expression analysis. Altogether, our data indicates that microglial-expressed ApoE may not be necessary for plaque formation or for the microglial transcriptional shift into a Disease Associated Microglia state that is associated with reactivity to plaques but may be necessary for plaque homeostasis in disease and synaptic maintenance under normal conditions.",
+"first_reader": {
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "microglial apoE deletion enlarges plaques but leaves load and CAA unchanged"
+}
+}
+]

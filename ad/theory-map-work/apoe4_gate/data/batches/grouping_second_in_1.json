@@ -1,0 +1,749 @@
+[
+{
+"pmid": "2029618",
+"title": "Apolipoprotein E immunoreactivity in cerebral amyloid deposits and neurofibrillary tangles in Alzheimer's disease and kuru plaque amyloid in Creutzfeldt-Jakob disease.",
+"system": "Human tissue",
+"abstract": "During the course of our immunohistochemical studies on the change of lipids in Alzheimer's disease brains by using antibody to apolipoprotein E, a protein having a special relevance to nervous tissue, we unexpectedly found that apo E immunoreactivity was associated with amyloid in both senile plaques and cerebral vessels and neurofibrillary tangles. The immunoreactivity was also found in amyloid of kuru plaques in Creutzfeldt-Jakob disease. Pretreatment of the sections with formic acid greatly enhanced immunoreactivity of senile and kuru plaques to antibody to apo E.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "none stated"
+}
+},
+{
+"pmid": "1625800",
+"title": "Apolipoprotein E: a pathological chaperone protein in patients with cerebral and systemic amyloid.",
+"system": "Human tissue",
+"abstract": "Many biochemically diverse proteins can give rise to amyloid fibrils; however, they are all accompanied by P component and glucosaminoglycans. With antibodies specific to apolipoprotein E (apo E) we used immunohistochemical techniques to test for the presence of this protein in both cerebral and systemic amyloid. We found apo E immunoreactivity in all tested types of cerebral and systemic amyloid. In amyloid deposits apo E P, component and glucosaminoglycans may be acting as 'pathological molecular chaperones'. The latter we define as a group of unrelated proteins that induce beta-pleated conformation in amyloidogenic polypeptides.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE acts as pathological chaperone inducing beta-sheet in amyloid"
+}
+},
+{
+"pmid": "8367470",
+"title": "Binding of human apolipoprotein E to synthetic amyloid beta peptide: isoform-specific effects and implications for late-onset Alzheimer disease.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (apoE), a plasma apolipoprotein that plays a central role in lipoprotein metabolism, is localized in the senile plaques, congophilic angiopathy, and neurofibrillary tangles of Alzheimer disease. Late-onset familial and sporadic Alzheimer disease patients have an increased frequency of one of the three common apoE alleles, epsilon 4, suggesting apoE4 is associated with increased susceptibility to disease. To follow up on this suggestion, we compared the binding of synthetic amyloid beta (beta/A4) peptide to purified apoE4 and apoE3, the most common isoform. Both isoforms bound synthetic beta/A4 peptide, the primary constituent of the plaque and angiopathy, forming a complex that resisted dissociation by boiling in SDS. Oxygen-mediated complex formation was implicated because binding was increased in oxygenated buffer, reduced in nitrogen-purged buffer, and prevented by reduction with dithiothreitol or 2-mercaptoethanol. Binding of beta/A4 peptide was saturable at 10(-4) M peptide and required residues 12-28. Examination of apoE fragments revealed that residues 244-272 are critical for complex formation. Both oxidized apoE4 and apoE3 bound beta/A4 peptide; however, binding to apoE4 was observed in minutes, whereas binding to apoE3 required hours. In addition, apoE4 did not bind beta/A4 peptide at pH < 6.6, whereas apoE3 bound beta/A4 peptide from pH 7.6 to 4.6. Together these results indicate differences in the two isoforms in complexing with the beta/A4 peptide. Binding of beta/A4 peptide by oxidized apoE may determine the sequestration or targeting of either apoE or beta/A4 peptide, and isoform-specific differences in apoE binding or oxidation may be involved in the pathogenesis of the intra- and extracellular lesions of Alzheimer disease.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "oxidized apoE4 binds Abeta faster than apoE3 via residues 244-272"
+}
+},
+{
+"pmid": "8446617",
+"title": "Apolipoprotein E: high-avidity binding to beta-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E is immunochemically localized to the senile plaques, vascular amyloid, and neurofibrillary tangles of Alzheimer disease. In vitro, apolipoprotein E in cerebrospinal fluid binds to synthetic beta A4 peptide (the primary constituent of the senile plaque) with high avidity. Amino acids 12-28 of the beta A4 peptide are required. The gene for apolipoprotein E is located on chromosome 19q13.2, within the region previously associated with linkage of late-onset familial Alzheimer disease. Analysis of apolipoprotein E alleles in Alzheimer disease and controls demonstrated that there was a highly significant association of apolipoprotein E type 4 allele (APOE-epsilon 4) and late-onset familial Alzheimer disease. The allele frequency of the APOE-epsilon 4 in 30 random affected patients, each from a different Alzheimer disease family, was 0.50 +/- 0.06; the allele frequency of APOE-epsilon 4 in 91 age-matched unrelated controls was 0.16 +/- 0.03 (Z = 2.44, P = 0.014). A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of late-onset familial Alzheimer disease is suggested.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "CSF apoE binds Abeta 12-28 with high avidity; APOE4 enriched in familial AD"
+}
+},
+{
+"pmid": "8484748",
+"title": "Apolipoprotein E: binding to soluble Alzheimer's beta-amyloid.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (apo E) is associated with Alzheimer's beta-amyloid (A beta) in senile plaques. A beta is now known to be a normal soluble peptide (sA beta) found in the cerebrospinal fluid (CSF) and other biological fluids. We have used synthetic A beta peptides bound to affinity membranes in order to determine whether apo E or any other amyloid associated protein will bind to these membranes, when they are bathed in CSF. Under these conditions apo E, as well as another apolipoprotein, apolipoprotein J (Apo J), bound to the membranes. Using ELISA and ligand binding studies, we found a high avidity binding of A beta peptides to apo E. This suggests that apo E, as well as other related proteins may bind not only amyloid A beta but also sA beta. This interaction may be critical in amyloid formation.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE binds soluble Abeta in CSF with high avidity; no apoE variation"
+}
+},
+{
+"pmid": "7818636",
+"title": "Apolipoprotein E4 and Alzheimer's disease pathology in Lewy body disease and in other beta-amyloid-forming diseases.",
+"system": "Human tissue",
+"abstract": "",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "none stated"
+}
+},
+{
+"pmid": "7824054",
+"title": "Apolipoprotein E-immunoreactivity in aged rhesus monkey cortex: colocalization with amyloid plaques.",
+"system": "Animal",
+"abstract": "In the present study, we examined the relationship between ApoE and amyloid containing profiles within the cerebral cortex of young, middle aged, and aged Rhesus monkeys. Polymerase chain reaction analysis revealed a pattern consistent with the ApoE e4 phenotype in the rhesus monkey similar to that reported in humans. We found numerous ApoE immunoreactive plaques within the temporal neocortex and amygdala, whereas the hippocampus contained only a few such plaques. Although virtually all ApoE-immunoreactive plaques coexpressed beta-amyloid, most plaques were beta A4 positive/ApoE immunonegative within the aged monkey cortex. Moreover, we observed a close correspondence between ApoE and thioflavin-positive (i.e., amyloid) plaques suggesting that ApoE may play a critical role in the conversion of beta A4 to its beta-pleated form. Because ApoE, beta A4 and amyloid are expressed in plaques within the aged Rhesus macaque cortex, this species may provide an in vivo model for investigations aimed at clarifying the interactions between these proteins in normal and pathologic aging.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE in thioflavin plaques may convert Abeta to beta-pleated form"
+}
+},
+{
+"pmid": "7937774",
+"title": "Neuropathology and apolipoprotein E profile of aged chimpanzees: implications for Alzheimer disease.",
+"system": "Animal",
+"abstract": "Neuropathological findings in three aged chimpanzees were compared with those in rhesus monkeys and individuals with Alzheimer disease. Senile plaques and blood vessels were immunoreactive for amyloid beta-protein and apolipoprotein E (apoE) in the nonhuman primates, recapitulating findings in human aging and Alzheimer disease. Neurofibrillary tangles, another hallmark of Alzheimer disease, were absent. PCR/restriction-enzyme analysis in chimpanzees revealed an APOE profile similar to the human APOE type 4 allele associated with an increased risk of Alzheimer disease. These findings militate against the hypothesis that the absence of APOE type 3 allele predisposes to neurofibrillary tangle formation and support the value of aged primates for exploring mechanisms of amyloid processing and the role of apoE.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "none stated"
+}
+},
+{
+"pmid": "7969426",
+"title": "Amyloid-associated proteins alpha 1-antichymotrypsin and apolipoprotein E promote assembly of Alzheimer beta-protein into filaments.",
+"system": "Test tube",
+"abstract": "The protease inhibitor alpha 1-antichymotrypsin and the lipid transport protein apolipoprotein E (apoE) are intimately associated with the 42-amino-acid beta-peptide (A beta) in the filamentous amyloid deposits of Alzheimer's disease. We report here that these two amyloid-associated proteins serve a strong stimulatory role in the polymerization of A beta into amyloid filaments. Addition of either alpha 1-anti-chymotrypsin or apoE to the A beta peptide promoted a 10- to 20-fold increase in filament formation, with apoE-4, the isoform recently linked to the development of late-onset Alzheimer's disease, showing the highest catalytic activity. These and other experiments suggest that Alzheimer amyloid deposits arise when A beta is induced to form filaments by amyloid-promoting factors (pathological chaperones) expressed in certain brain regions.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE, most strongly apoE4, catalyzes Abeta filament assembly as pathological chaperone"
+}
+},
+{
+"pmid": "7977635",
+"title": "Acceleration of Alzheimer's fibril formation by apolipoprotein E in vitro.",
+"system": "Test tube",
+"abstract": "Numerous studies have established a linkage between the apolipoprotein (apo) E4 allele and late-onset Alzheimer's disease. It remains unclear if apo E plays a direct role in the pathogenesis of Alzheimer's disease and what, if any, are its significant interactions with amyloid beta (A beta) and tau. Apo E has been found immunohistochemically in all types of amyloid deposits and apo E fragments have been isolated from amyloid. Furthermore, apo E has been shown to bind soluble A beta. It has been proposed that apo E acts to promote and/or modulate A beta fibril formation. It is well established that peptides homologous to A beta will form amyloid-like fibrils in solution. With the use of electron microscopy and a thioflavin T assay for fibril formation we found that apo E and apo E4 in particular enhance this spontaneous fibrillogenesis of A beta peptides under the in vitro conditions used. These in vitro data suggest that the apo E4 isoform is a risk factor for Alzheimer's disease that acts to accelerate a process that can occur in its absence.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE4 accelerates Abeta fibril formation in thioflavin T assay"
+}
+},
+{
+"pmid": "8040342",
+"title": "Apolipoprotein E associates with beta amyloid peptide of Alzheimer's disease to form novel monofibrils. Isoform apoE4 associates more efficiently than apoE3.",
+"system": "Test tube",
+"abstract": "Late-onset and sporadic Alzheimer's disease are associated with the apolipoprotein E (apoE) type 4 allele expressing the protein isoform apoE4. Apolipoprotein E binds avidly to beta amyloid (A beta) peptide, a major component of senile plaque of Alzheimer's disease, in an isoform-specific manner. The apoE4 isoform binds to A beta peptide more rapidly than apoE3. We observed that soluble SDS-stable complexes of apoE3 or apoE4, formed by coincubation with A beta peptide, precipitated after several days of incubation at 37 degrees C with apoE4 complexes precipitating more rapidly than apoE3 complexes. A beta(1-28) and A beta(1-40) peptides were incubated in the presence or absence of apoE3, apoE4, or bovine serum albumin for 4 d at 37 degrees C (pH 7.3). Negative stain electron microscopy revealed that the A beta peptide alone self-assembled into twisted ribbons containing two or three strands but occasionally into multistranded sheets. The apoE/A beta coincubates yielded monofibrils 7 nm in diameter. ApoE4/A beta coincubates yielded a denser matrix of monofibrils than apoE3/A beta coincubates. Unlike purely monofibrillar apoE4/A beta coincubates, apoE3/A beta coincubates also contained double- and triple-stranded structures. Both apoE isoforms were shown by immunogold labeling to be uniformly distributed along the A beta peptide monofibrils. Monofibrils appeared earlier in apoE4/A beta than in apoE3/A beta in time-course experiments. Thus apoE3 and apoE4 each interact with beta amyloid peptide to form novel monofibrillar structures, apoE4 more avidly, a finding consistent with the biochemical and genetic association between apoE4 and Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE4-Abeta complexes form monofibrils faster than apoE3 complexes"
+}
+},
+{
+"pmid": "8089103",
+"title": "Isoform-specific binding of apolipoprotein E to beta-amyloid.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (apoE), particularly the e4 allele, is genetically linked to the incidence of Alzheimer's disease. ApoE is present in the extracellular senile plaques and intracellular neurofibrillary tangles associated with Alzheimer's disease. In vitro, apoE has been shown to bind beta-amyloid (A beta), an amyloidogenic proteolytic product of amyloid precursor protein. To analyze the interaction of A beta and apoE, we used Western immunoblotting of human A beta-(1-40)-peptide incubated with conditioned medium from HEK-293 cells transfected with either human apoE3 or apoE4 (products of the e3 and e4 alleles, respectively) cDNA. Nonreducing SDS-polyacrylamide gel electrophoresis revealed the presence of an approximately 45-kDa complex with both A beta and apoE immunoreactivity. The level of the apoE3.A beta complex was approximately 20-fold greater than that of the apoE4.A beta complex. This apoE isoform-specific binding pattern was maintained from pH 5.0 to 9.0, from 2 min to 24 h of peptide incubation, and at concentrations of apoE from 5 to 100 micrograms/ml and of A beta from 10 microM to 1 mM. The higher level of apoE3 binding to A beta is in contrast to previously published data using purified apoE (Strittmatter, W. J., Weisgraber, K.H., Huang, D. Y., Dong, L.-M., Salvesen, G. S., Pericak-Vance, M., Schmechel, D., Saunders, A. M., Goldgaber, D., and Roses, A.D. (1993) Proc. Natl. Acad. Sci. U. S. A. 90, 8098-8102). Factors responsible for the isoform-specific interactions between apoE and A beta will require further study before the apparent discrepancy between these data can be reconciled.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE3 from cell medium forms 20-fold more SDS-stable Abeta complex than apoE4"
+}
+},
+{
+"pmid": "8203459",
+"title": "Apolipoprotein E4 and beta amyloid in senile plaques and cerebral blood vessels of aged rhesus monkeys.",
+"system": "Animal",
+"abstract": "Recent studies of late onset familial and sporadic Alzheimer's disease (AD) show a genetic disequilibrium between inheritance of the epsilon 4 allele of the apolipoprotein E (ApoE) gene and development of AD. beta-Amyloid (A beta)-positive senile plaques and blood vessels in AD are immunoreactive for ApoE, suggesting that ApoE plays a role in amyloid deposition. We examined the brains of nine rhesus monkeys (Macaca mulatta) to determine the immunohistochemical distribution of ApoE and to investigate the association of ApoE with A beta in this species. Antibodies to ApoE and A beta labeled senile plaques and vessels in the brains of aged monkeys, indicating cross-species homogeneity of the association of these two proteins. Polymerase chain reaction/restriction enzyme analysis of the ApoE epsilon 3/epsilon 4 allelic site (residue 112) in the rhesus monkey revealed that the rhesus has an arginine at this site like the human epsilon 4 allele, the cynomolgus monkey, baboon, cow, pig, mouse, and rat but unlike the human epsilon 3 allele and the rabbit. These results emphasize the value of aged nonhuman primates as animal models for A beta deposition and ApoE4-A beta interactions in AD and aging.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE colocalizes with Abeta in monkey plaques and vessels"
+}
+},
+{
+"pmid": "7531418",
+"title": "Multiple, diverse senile plaque-associated proteins are ligands of an apolipoprotein E receptor, the alpha 2-macroglobulin receptor/low-density-lipoprotein receptor-related protein.",
+"system": "Human tissue",
+"abstract": "Both apolipoprotein E and its receptor, the low-density-lipoprotein receptor-related protein (LRP), are associated with senile plaques in Alzheimer's disease. We examined the relationship of other LRP-related molecules to senile plaques. LRP is a multifunctional receptor that binds and rapidly internalizes at least seven ligands: apolipoprotein E, activated alpha 2-macroglobulin, tissue and urokinase-type plasminogen activators, plasminogen activator inhibitor-1, lipoprotein lipase, and lactoferrin. Using immunohistochemistry, we showed that all of these ligands, representing a diverse group of otherwise apparently unrelated proteins, accumulate on senile plaques. We also studied expression of the receptor-associated protein, a physiological inhibitor of LRP, in the hippocampal formation from normal subjects and Alzheimer's disease patients. Receptor-associated protein colocalizes with LRP on neuronal soma, but not on neuronal processes or reactive astrocytes. It is not present on senile plaques. These results suggest that senile plaque-associated LRP can bind its ligands, but clearance of these compounds may be impaired in the vicinity of senile plaques.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "LRP ligands accumulate on plaques; LRP clearance may be impaired there"
+}
+},
+{
+"pmid": "7534068",
+"title": "Fibrillogenesis in Alzheimer's disease of amyloid beta peptides and apolipoprotein E.",
+"system": "Test tube",
+"abstract": "A central event in Alzheimer's disease is the conformational change from normally circulating soluble amyloid beta peptides (A beta) and tau proteins into amyloid fibrils, in the form of senile plaques and neurofibrillary tangles respectively. The apolipoprotein E (apoE) gene locus has recently been associated with late-onset Alzheimer's disease. It is not know whether apoE plays a direct role in the pathogenesis of the disease. In the present work we have investigated whether apoE can affect the known spontaneous in vitro formation of amyloid-like fibrils by synthetic A beta analogues using a thioflavine-T assay for fibril formation, electron microscopy and Congo Red staining. Our results show that, under the conditions used, apoE directly promotes amyloid fibril formation, increasing both the rate of fibrillogenesis and the total amount of amyloid formed. ApoE accelerated fibril formation of both wild-type A beta-(1-40) and A beta-(1-40A), an analogue created by the replacement of valine with alanine at residue 18, which alone produces few amyloid-like fibrils. However, apoE produced only a minimal effect on A beta-(1-40Q), found in the Dutch variant of Alzheimer's disease. When recombinant apoE isoforms were used, apoE4 was more efficient than apoE3 at enhancing amyloid formation. These in vitro observations support the hypothesis that apoE acts as a pathological chaperone, promoting the beta-pleated-sheet conformation of soluble A beta into amyloid fibres, and provide a possible explanation for the association of the apoE4 genetic isoform with Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE promotes beta-sheet fibril formation in vitro, apoE4 more than apoE3"
+}
+},
+{
+"pmid": "7619525",
+"title": "Characterization of stable complexes involving apolipoprotein E and the amyloid beta peptide in Alzheimer's disease brain.",
+"system": "Human tissue",
+"abstract": "Genetic evidence suggests a role for apolipoprotein E (apoE) in Alzheimer's disease (AD) amyloidogenesis. Here, amyloid-associated apoE from 32 AD patients was purified and characterized. We found that brain amyloid-associated apoE apparently exists not as free molecules but as complexes with polymers of the amyloid beta peptide (A beta). Brain A beta-apoE complexes were detected irrespective of the apoE genotype, and similar complexes could be mimicked in vitro. The fine structure of purified A beta-apoE complexes was fibrillar, and immunogold labeling revealed apoE immunoreactivity along the fibrils. Thus, we conclude that A beta-apoE complexes are principal components of AD-associated brain amyloid and that the data presented here support a role for apoE in the pathogenesis of AD.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding"
+],
+"mechanism": "brain amyloid apoE exists as complexes with Abeta polymers"
+}
+},
+{
+"pmid": "7695621",
+"title": "Apolipoprotein E interaction with the neurofibrillary tangles and senile plaques in Alzheimer disease: implications for disease pathogenesis.",
+"system": "Human tissue",
+"abstract": "Apolipoprotein E (ApoE) genotype is a significant risk factor for the development of Alzheimer disease (AD) and the ApoE protein is associated with senile plaques (SP) and neurofibrillary tangles (NFT), the pathological lesions of AD. Despite this data, the relevance of ApoE to the disease pathogenesis is unknown. In this study we sought to understand the role that ApoE protein could play in the pathogenesis of AD. Using an in situ binding technique, we showed that ApoE bound avidly to SP and NFT in diseased brain. Molecular characterization of ApoE binding suggested that binding to NFT was mediated by tau, the main protein component of NFT, and that ApoE binding to SP was mediated by amyloid-beta, the main protein component of SP. There was no significant difference in binding or binding characteristics between the different ApoE isoforms, ApoE3 and ApoE4. These findings suggest that the interaction of ApoE with tau and amyloid-beta proteins in AD could play a important role in the formation of NFT and SP, respectively, contributing to the pathogenesis of AD.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE binds plaque Abeta in situ, no isoform difference"
+}
+},
+{
+"pmid": "7715296",
+"title": "Is Alzheimer's disease an apolipoprotein E amyloidosis?",
+"system": "Human tissue",
+"abstract": "The presence of the apolipoprotein E4 allele has been identified as a major risk factor for late-onset Alzheimer's disease. Apolipoprotein E has also been found immunohistochemically in Alzheimer's disease lesions. We biochemically isolated amyloid beta from senile plaques and found that a carboxyl-terminal fragment (residues 216-299) of apolipoprotein E co-purified. In vitro this fragment from recombinant apolipoprotein E could form amyloid-like fibrils, which were Congo-red positive. Thus senile plaques may contain both amyloid beta and apolipoprotein E amyloid fibrils.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE C-terminal fragment 216-299 co-purifies with plaques and forms fibrils"
+}
+},
+{
+"pmid": "7721816",
+"title": "Purification of apolipoprotein E attenuates isoform-specific binding to beta-amyloid.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (apoE), particularly the e4 allele, is genetically linked to the incidence of Alzheimer's disease. In vitro, apoE has been shown to bind beta-amyloid (A beta), an amyloidogenic peptide that aggregates to form the primary component of senile plaques. In previous work, we demonstrated that apoE3 from tissue culture medium binds to A beta with greater avidity than apoE4 (LaDu, M. J., Falduto, M. T., Manelli, A. M., Reardon, C. A., Getz, G. S., and Frail, D. E. (1994) J. Biol. Chem. 269, 23403-23406). This is in contrast to data using purified apoE isoforms as substrate for A beta (Strittmatter, W. J., Weisgraber, K. H., Huang, D. Y., Dong, L.-M., Salvesen, G. S., Pericak-Vance, M., Schmechel, D., Saunders, A. M., Goldgaber, D., and Roses, A. D. (1993) Proc. Natl. Acad. Sci. U. S. A. 90, 8098-8102). Here we resolve this apparent discrepancy by demonstrating that the preferential binding of A beta to apoE3 is attenuated and even abolished with purification, a process that includes delipidation and denaturation. We compared the A beta binding capacity of unpurified apoE isoforms from both tissue culture medium and intact human very low density lipoproteins with that of apoE purified from these two sources. The interaction of human A beta-(1-40)-peptide and apoE was analyzed by nonreducing SDS-polyacrylamide gel electrophoresis followed by Western immunoblotting for either A beta or apoE immunoreactivity. While the level of the apoE3.A beta complex was approximately 20-fold greater compared with the apoE4.A beta complex in unpurified conditioned medium, apoE3 and apoE4 purified from this medium bound to A beta with comparable avidity. Moreover, using endogenous apoE on very low density lipoproteins from plasma of apoE3/3 and apoE4/4 homozygotes, apoE3 was again a better substrate for A beta than apoE4. However, apoE purified from these plasma lipoproteins exhibited little isoform specificity in binding to A beta. These results suggest that native preparations of apoE may be a more physiologically relevant substrate for A beta binding than purified apoE and further underscore the importance of subtle differences in apoE conformation to its biological activity.",
+"first_reader": {
+"apoe_variable": "Lipidation",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "delipidation and denaturation during purification erase apoE3 preference for Abeta binding"
+}
+},
+{
+"pmid": "7846048",
+"title": "Apolipoprotein E is a kinetic but not a thermodynamic inhibitor of amyloid formation: implications for the pathogenesis and treatment of Alzheimer disease.",
+"system": "Test tube",
+"abstract": "The apolipoprotein E4 (APOE4) allele is associated with an early age of onset of the nonfamilial form of Alzheimer disease (AD) and with increased beta protein amyloid deposition in the brain. These two observations may both arise from an effect of the apoE family of proteins on the rate of in vivo amyloidogenesis. We report here that apoE3, the common apoE isoform, is an in vitro amyloid nucleation inhibitor at physiological concentrations. A significant delay in the onset of amyloid fibril formation by the beta-amyloid protein of AD (beta 1-40) was observed at a low apoE3 concentration (40 nM), corresponding to an apoE3/beta protein molar ratio of 1:1000. The inhibitory activity of a proteolytic fragment of apoE3, containing the N-terminal 191 amino acids, is comparable to the native protein, whereas the C-terminal fragment has no activity. ApoE4 is equipotent or slightly less potent than apoE3, which may be due to its inability to form a disulfide dimer, since the apoE3 dimer is a significantly more potent nucleation inhibitor than apoE4. Neither apoE3 nor apoE4 inhibits the seeded growth of amyloid or affects the solubility or structure of the amyloid fibrils, indicating that apoE is not a thermodynamic amyloid inhibitor. We propose that the linkage between the APOE4 allele and AD reflects the reduced ability of APOE4 homozygotes to suppress in vivo amyloid formation.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE3 delays Abeta nucleation; apoE4 equal or weaker; N-terminal fragment active"
+}
+},
+{
+"pmid": "8525799",
+"title": "Apolipoprotein E genotype and neuropathological phenotype in two members of a German family with chromosome 14-linked early onset Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "Molecular genetic analysis was performed in two autopsy-confirmed cases of early-onset Alzheimer's disease belonging to a large German pedigree [FAD2, according to the nomenclature of St. George-Hyslop, et al. (1987) Science 235:885-890]. The disease in this family has been linked to chromosome 14. As gene interactions are considered to influence the age of onset and tissue pathology in Alzheimer's disease, we have studied three candidate genes that could modify disease progression. In this study a new polymerase chain reaction (PCR) assay was established for apolipoprotein E genotyping in archival neuropathological tissue, exon 17 of the amyloid precursor protein gene was directly sequenced, and a candidate mutation site at nucleotide (nt) 5460 of the mitochondrial NADH dehydrogenase subunit gene ND2 was analyzed employing PCR followed by HphI digestion. Whereas no sequence variations were detected in exon 17APP or at nt5460 of mitochondrial DNA, the apolipoprotein E genotypes of the two cases differed. Neuropathological examination revealed a higher number of beta A4-positive amyloid plaques and a larger total tissue area covered by beta A4 deposits in the epsilon 3/epsilon 3 homozygote. In contrast, the number of cortical neurofibrillary tangles and the number of plaques with tau-positive neurites appeared to be higher in the epsilon 3/epsilon 4 heterozygote. Our findings support the view that the chromosome 14 genetic defect, rather than apolipoprotein E genotype, is the preeminent factor determining Alzheimer's disease pathology in this family.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "APOE genotype versus chromosome 14 mutation on plaque load in one family"
+}
+},
+{
+"pmid": "9174000",
+"title": "Identification of a unique apolipoprotein E allele in Microcebus murinus; ApoE brain distribution and co-localization with beta-amyloid and tau proteins.",
+"system": "Animal",
+"abstract": "This report is devoted to the characterization of the apolipoprotein E (ApoE) in Microcebus murinus. Only one allele homologous to the human ApoE4 allele was evidenced. The distribution of the corresponding ApoE protein in the brain was found in association with the pathological proteins characteristic of Alzheimer's disease (AD). Immunocytochemistry revealed brain deposits of ApoE in: (1) the cortical amyloid plaques; (2) the neurones of the various cortical lobes, the hippocampus and the brainstem; (3) the glial cells, astrocytes of the cortical parenchym and oligodendrocytes of the corpus callosum; and (4) the vessel walls. Most ApoE, beta-amyloid protein, abnormally phosphorylated Tau proteins and gliofilament acid proteins were seen in the same cortical areas. These findings for ApoE report the view that Microcebus murinus, in captivity, presents a pathological profile very similar to that observed in AD.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE colocalizes with amyloid, tau and vessels in mouse lemur brain"
+}
+},
+{
+"pmid": "9174001",
+"title": "Co-expression of beta-amyloid precursor protein (betaAPP) and apolipoprotein E in cell culture: analysis of betaAPP processing.",
+"system": "Cells",
+"abstract": "Apolipoprotein E (ApoE) is the major genetic risk factor for Alzheimer's disease (AD). The ApoE4 allele is associated with earlier disease onset and greater cerebral deposition of the amyloid beta peptide (Abeta), the major constituent of senile (amyloid) plaques. The molecular mechanism underlying these effects of ApoE4 remains unclear; ApoE alleles could have different influences on Abeta production, extracellular aggregation, or clearance. Because the missense mutations on chromosomes 14 and 21 that cause familial forms of AD appear to lead to increased secretion of Abeta, it is important to determine whether ApoE4 has a similar effect. Here, we have examined the effects of all three ApoE alleles on the processing of betaAPP and the secretion of Abeta in intact cells. We established neural (HS683 human glioma) and non-neural (Chinese hamster ovary) cell culture systems that constitutively secrete both ApoE and Abeta at concentrations like those in human cerebrospinal fluid. betaAPP metabolites, generated in the presence of each ApoE allele, were analysed and quantified by two methods: immunoprecipitation and phosphorimaging, and ELISA. We detected no consistent allele-specific effects of ApoE on betaAPP processing in either cell type. Our data suggest that the higher amyloid burden found in AD subjects expressing ApoE4 is not due to increased amyloidogenic processing of betaAPP, in contrast to findings in AD linked to chromosome 14 or 21. These co-expressing cell lines will be useful in the further search for the effects of ApoE on Abeta aggregation or clearance under physiologically relevant conditions.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE alleles do not change betaAPP processing or Abeta secretion in cells"
+}
+},
+{
+"pmid": "8602762",
+"title": "Abeta-peptide length and apolipoprotein E genotype in Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "Apolipoprotein E (ApoE) epsilon4 allele, a risk factor for the development of Alzheimer's disease (AD), is associated with increased amyloid deposition. We examined cerebral cortex in 68 AD cases using antibodies to beta-amyloid (Abeta) peptides of different length (Abeta1-40 and Abeta1-42) and found that the increased plaque frequency observed with epsilon4 genotypes may be largely attributed to an increase in Abeta1-40-positive plaques. Indeed, both the number of Abeta1-40-positive plaques, as well as the ratio of Abeta1-40/Abeta1-42-positive plaques, increased with epsilon4 dosage. In contrast, the frequency of Abeta1-42-immunoreactive plaques was similar for epsilon3/epsilon3, epsilon3/epsilon4, and epsilon4/epsilon4 genotypes. ApoE may influence Abeta1 length by facilitating Abeta1-40 deposition onto Abeta1-42-seeded plaques or by modulating the activity of a putative carboxypeptidase that forms Abeta1-40 from Abeta1-42 in situ.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "epsilon4 dose raises Abeta40-positive plaques, not Abeta42, possibly via deposition onto seeds"
+}
+},
+{
+"pmid": "8624080",
+"title": "Apolipoprotein E, plaques, tangles and cholinergic dysfunction in Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "Apolipoprotein E is a plasma cholesterol and phospholipid transporter which plays a central role in lipoprotein metabolism in the brain. Apolipoprotein E is a polymorphic protein with three common alleles in the general population, designated epsilon 2, epsilon 3 and epsilon 4 coding for proteins ApoE2, ApoE3 and ApoE4, respectively. Recent findings have demonstrated a significant relationship between the epsilon 4 allele and late onset familial and sporadic Alzheimer's disease. We examined several classical neuropathological hallmarks of Alzheimer's disease to determine whether they might be related to apolipoprotein E genotype: the presence of intracellular neurofibrillary tangles, extracellular senile plaques, and the attenuation of choline acetyltransferase activity. Significant correlations were found between epsilon 4 allele copy number and senile plaque density in the frontal, parietal and fusiform cortical areas. Similarly, significant correlations were also found with increased neurofibrillary tangle number in the frontal and fusiform cortex. Interestingly, there was an inverse correlation between the epsilon 4 allele with temporal cortical choline acetyltransferase activity. To further define the specific function of ApoE4, cultured rat hippocampal neurons were used to investigate interactions involving beta-amyloid protein. In this model, ApoE4 (but not ApoE2) was able to reverse the neuroprotective effects of beta-amyloid. ApoE3 was demonstrated to increase the internalization of beta-amyloid peptide into these neurons. Taken together, these results support the involvement of ApoE4 in the pathogenesis of Alzheimer's disease and also provide some explanations for the possible function of this protein.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream",
+"Uptake and breakdown by cells"
+],
+"mechanism": "epsilon4 copy number tracks plaque density; apoE4 reverses Abeta neuroprotection"
+}
+},
+{
+"pmid": "8624107",
+"title": "Differential regulation of APP secretion by apolipoprotein E3 and E4.",
+"system": "Cells",
+"abstract": "The apolipoprotein E isozyme, apolipoprotein E4, has been implicated as a risk factor for Alzheimer's disease. One reason for the increased risk may be that apolipoprotein E binds to the A beta peptide, but there may be other factors as well. We show that apolipoprotein E is a potent regulator of the secretion of amyloid precursor protein. In cultures of PC12 cells, nanomolar levels of apolipoprotein E3 induce a rapid decrease in the secretion of APP, being observable in 30 min. and stable over 24 hours. Apolipoprotein E4, in contrast, increases secretion of APP over a similar time course. Reciprocal changes occur in cellular amyloid precursor protein. Differential characteristics are also seen in apo E binding to the cells, where apo E4 binds over a slower time course than apo E3. These results suggest a novel mechanism by which apolipoprotein E may be influencing the metabolism of amyloid precursor protein.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE3 lowers and apoE4 raises APP secretion in PC12 cells"
+}
+},
+{
+"pmid": "8631862",
+"title": "The interaction between apolipoprotein E and Alzheimer's amyloid beta-peptide is dependent on beta-peptide conformation.",
+"system": "Test tube",
+"abstract": "An important feature of Alzheimer's disease (AD) is the cerebral deposition of amyloid. The main component of the amyloid is a 39-44-amino acid residue protein called amyloid beta (A beta), which also exists as a normal protein in biological fluids, known as soluble A beta. A major risk factor for late-onset AD is the inheritance of the apolipoprotein (apo) E4 isotype of apoE. How apoE is involved in the pathogenesis of AD is unclear; however, evidence exists for a direct apoE/A beta interaction. We and others have shown that apoE copurifies with A beta from AD amyloid plaques and that under certain in vitro conditions apoE promotes a beta-sheet structure in A beta peptides. Currently we document the high affinity binding of A beta peptides to both human recombinant apoE3 and -E4 with a KD of 20 nM. This interaction is greatly influenced by the conformational state of the A beta peptide used. Furthermore, we show that the fibril modulating effect of apoE is also influenced by the initial secondary structure of the A beta peptide. The preferential binding of apoE to A beta peptides with a beta-sheet conformation can in part explain the copurification of A beta and apoE from AD amyloid plaques.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE binds beta-sheet Abeta preferentially; binding depends on Abeta conformation"
+}
+},
+{
+"pmid": "8679539",
+"title": "Native complex formation between apolipoprotein E isoforms and the Alzheimer's disease peptide A beta.",
+"system": "Test tube",
+"abstract": "To explore whether the genetic linkage between apolipoprotein E (ApoE) alleles and susceptibility to Alzheimer's disease might be attributable to a direct molecular interaction between ApoE and the amyloid peptide A beta, we have produced ApoE variants in Escherichia coli and studied their interactions with A beta under native conditions. When incubated with A beta at 20-40 microM concentrations, all three isoforms of ApoE (2, 3, and 4) readily form complexes with A beta which can be isolated by gel filtration in native buffer. Freshly mixed ApoE and A beta generate a complex that co-migrates in gel filtration with the main A280 peak, which migrates identically to the ApoE tetramer alone. After several hours incubation, an additional, high molecular weight, soluble aggregate appears which also contains both ApoE and A beta. Neither ApoE nor A beta incubated by themselves produces high molecular weight aggregates under these conditions. Incubation of A beta with control proteins bovine serum albumin and immunoglobulin generates negligable binding in the gel filtration assay. Similar results were obtained whether A beta (1-40) or A beta (1-42) was used, and plasma-derived ApoE gave similar results to E. coli-produced material. The data are consistent with a role for ApoE-A beta interactions in modulating the development of AD. Since no major differences were observed in the behavior of the three ApoE isotypes, however, the molecular basis of the genetic trend between ApoE alleles and AD cannot be attributed to specific activity differences between the molecular forms of ApoE characterized in this study.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "all three apoE isoforms form native complexes with Abeta, no difference"
+}
+},
+{
+"pmid": "8726460",
+"title": "Alzheimer amyloid-beta peptide forms denaturant-resistant complex with type epsilon 3 but not type epsilon 4 isoform of native apolipoprotein E.",
+"system": "Test tube",
+"abstract": "The apolipoprotein E (apoE) type epsilon 4 isoform specifies increased cerebral and cerebrovascular accumulation of amyloid-beta protein (A beta) and contributes to the genetic susceptibility underlying a large proportion (approximately 60%) of typical, sporadic Alzheimer disease. Unfortunately, in vitro biochemical studies of direct apoE isoform-specific interactions with A beta have been inconsistent, perhaps due to the use by different research groups of apoE isoform preparations in different conformational states (purified denatured versus native). In the current study, we have investigated the possibility that synthetic A beta(1-40) preferentially associates with native apoE of either the type epsilon 3 or the type epsilon 4 isoform. Here, we demonstrate the preferential association of synthetic A beta(1-40) with native apoE epsilon 3. The complex between apoE epsilon 3 and A beta(1-40) could not be disrupted by sodium dodecyl sulfate. In a parallel assay, no denaturant-resistant association of A beta(1-40) with apoE epsilon 4 was detectable. These results support the notion that the apoE epsilon 4 isoform may foster beta-amyloidogenesis because apoE epsilon 4 is inefficient in forming complexes with A beta.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "native apoE3 forms SDS-resistant Abeta complex; apoE4 does not"
+}
+},
+{
+"pmid": "8733730",
+"title": "Alzheimer's beta-amyloid peptide is conformationally modified by apolipoprotein E in vitro.",
+"system": "Test tube",
+"abstract": "Amyloid beta-peptide (A beta) is a major component of neuritic plaques, a feature of Alzheimer's disease (AD) brains. Recently, we showed that A beta adopts two major conformational states in solution, which differ in their abilities to form amyloid. These are highly amyloidogenic conformer (A beta ac) with a high content of beta-sheet and a slowly amyloidogenic conformer (A beta nac) with a random coil conformation. Apolipoprotein E (apoE), particularly the E4 isoform, which is genetically associated with AD, binds to A beta and modulates fibrillogenesis in vitro. In the present work, the influence of apoE on the conformation of A beta peptides was studied. The results suggest that, under the conditions used, apoE enhances amyloid formation by inducing the conformational transition from A beta nac into A beta ac. We propose that an important step in A beta fibrillogenesis is the transformation induced by apoE of the soluble non-amyloidogenic into the pathological amyloidogenic conformer of A beta.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE converts random-coil Abeta into beta-sheet amyloidogenic conformer"
+}
+},
+{
+"pmid": "8762193",
+"title": "Expression of apolipoprotein E inhibits aggregation of the C-terminal fragments of beta-amyloid precursor protein.",
+"system": "Cells",
+"abstract": "An important role of apolipoprotein E in the amyloidogenesis of Alzheimer's disease is suggested by an accumulation of apolipoprotein E in beta-amyloid plaques and a genetic association between Alzheimer's disease and one of the allelic variants (APOE4) of apolipoprotein E. Overexpression of a C-terminal region of beta-amyloid precursor protein brings about aggregation of the C-terminal fragments in COS cells. This COS cell culture system was used to study effects of apolipoprotein E on aggregation of the C-terminal fragments. When both apolipoprotein E and the C-terminal fragments were overexpressed in COS cells, Western blot analyses revealed significant inhibition of aggregation of the C-terminal fragments. No significant differences between apolipoprotein E3 and E4 in the inhibitory activities were found by this method. Apolipoprotein E may inhibit formation of amyloid fibrils.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE expression inhibits aggregation of APP C-terminal fragments in COS cells"
+}
+},
+{
+"pmid": "8823200",
+"title": "Seeding of A beta fibril formation is inhibited by all three isotypes of apolipoprotein E.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E is immunochemically localized to amyloid plaque in Alzheimer's brains, and the allelic distribution of ApoE in individuals is associated with a disposition toward Alzheimer's disease. We show here that all three ApoE isotypes exhibit a strong and specific ability to inhibit both nucleation and seeding of fibril formation by the A beta peptide in vitro. A beta (1-40) depleted of aggregates requires long incubation times before the onset of fibril formation, but addition of very low levels of A beta fibrils to such reactions is sufficient to reduce or eliminate this lag time. ApoE added to such seeded reactions extends the lag time in a dose-dependent manner, so that higher levels of seeding require higher levels of ApoE to achieve a given delay time to reaction onset. This effect is observed with all three isotypes produced in Escherichia coli, as well as with plasma-derived ApoE and the N-terminal domain of ApoE3 produced in E. coli. In contrast, bovine serum albumin and the four-helix bundle protein interleukin-4 are poor inhibitors of seeding. ApoE3 can also inhibit fibril formation by A beta (1-42). The three full-length isotypes of ApoE produced in E. coli are equipotent at inhibition. It is therefore possible that the genetics of ApoE and AD may fundamentally depend on the ability of ApoE to inhibit seeding but that the trends in the genetics must be related to something other than the specific activities of the native ApoE isoforms used in these studies. The data show ApoE to be the first member of a new class of fibril formation inhibitor that acts by blocking the seeding of fibril growth.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "all apoE isoforms equally block seeding and nucleation of Abeta fibrils"
+}
+},
+{
+"pmid": "8892351",
+"title": "Alzheimer A beta neurotoxicity: promotion by antichymotrypsin, ApoE4; inhibition by A beta-related peptides.",
+"system": "Test tube",
+"abstract": "Two inflammation-associated proteins found in the Alzheimer amyloid deposits-alpha 1-antichymotrypsin (ACT) and apolipoprotein E4 (apoE4)-have been shown to be genetic risk factors for the development of Alzheimer's disease and to promote the polymerization of the A beta peptide into amyloid filaments in vitro. In the present study, we show that ACT and apoE4 increase the neurotoxicity of the A beta peptide in parallel with their promotion of filament formation. Preincubation of ACT or apoE4 with small A beta-related peptides, or of apoE4 with apoE2, abrogated their subsequent ability to promote both the formation and the neurotoxicity of A beta filaments. These results indicate that ACT and apoE4 may play a stimulatory role in the formation of neurotoxic amyloid in Alzheimer's disease, and that their amyloid promoting activity can be blocked by inhibitory peptides.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE4 increases Abeta neurotoxicity in parallel with filament promotion"
+}
+},
+{
+"pmid": "8939715",
+"title": "An ApoE-Abeta inhibition complex in Abeta fibril extension.",
+"system": "Test tube",
+"abstract": "Literature reports differ dramatically in showing that apolipoprotein E either facilitates or inhibits Abeta aggregate formation in vitro. Resolution of the nature of the ApoE-Abeta interaction is critical for progress towards understanding its possible role in the modulation of Alzheimer's disease. Here, we show that purified ApoE-Abeta co-aggregate is a poor seed of fibril formation. We also demonstrate ApoE inhibition of Abeta fibril growth in four independent aggregation assays, arguing that the poor fibril formation observed under these conditions is real and not an analytical artifact. We also directly show ApoE binding to immobilized Abeta fibrils by surface plasmon resonance. The results suggest a unifying model in which ApoE binds to Abeta fibril seeds and nascent nuclei to generate stable complexes that inhibit the rapid extension of mono-component Abeta fibrils but at the same time can foster continued slow growth of mixed ApoE-Abeta aggregates. In vivo co-aggregate formation may be important in many examples of pathological protein misassembly.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE binds Abeta seeds and nuclei, inhibiting rapid fibril extension"
+}
+},
+{
+"pmid": "9116241",
+"title": "Accumulation of apolipoprotein E and beta-amyloid-like protein in a trace of the hippocampal CA1 pyramidal cell layer after ischaemic delayed neuronal death.",
+"system": "Animal",
+"abstract": "We found that apolipoprotein E (apo E) accumulates in a trace of the hippocampal CA1 pyramidal cell layer within 6 months after 5 min ischaemia. Intense methenamine-silver (M-S) stainings were seen in the entire CA1 subfield 3 months after ischaemia. The M-S staining pattern may imply the appearance of soluble A beta-like proteins. The apo E-positive trace was also positively stained with anti-beta-amyloid (A beta) protein antibodies, but not with anti-beta-amyloid protein precursor (APP) antibodies. These results suggest that A beta-like protein accumulates in ischaemic brain after neuronal cell death. Adjacent reactive astrocytes showed both apo E- and A beta-immunoreactivities. These astrocytes may be involved in the clearance of apo E- and A beta-positive material. We presume that the coincident distribution pattern for apo E- and A beta-immunoreactivity implies formation of the insoluble and stable A beta-apo E complex which is known to exist in the brain of individuals with Alzheimer's disease. The ischaemic model may be useful in studying apo E and A beta deposition in the brain.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE and Abeta-like protein accumulate in ischaemic hippocampal CA1 after neuron death"
+}
+},
+{
+"pmid": "9003062",
+"title": "Characterization of the binding of amyloid-beta peptide to cell culture-derived native apolipoprotein E2, E3, and E4 isoforms and to isoforms from human plasma.",
+"system": "Test tube",
+"abstract": "The epsilon 4 allele of apolipoprotein E (apoE, protein; APOE, gene) is a major risk factor for Alzheimer's disease (AD). Genetically, the frequency of the epsilon 4 allele is enriched in early-onset sporadic, late-onset familial, and common late-onset sporadic AD. ApoE is found in the extracellular amyloid-beta (A beta) deposits that are characteristic features of AD. In this study, we examined the interaction between A beta and apoE isoforms. The apoE isoforms used in this study were either produced by stably transfected Chinese hamster ovary cells (CHO) or were from human plasma. We report that when similar concentrations of the apoE isoforms were used, native nonpurified apoE3 from recombinant CHO-derived sources bound A beta, but apoE4 did not. In fact, in our system, binding of recombinant apoE4 to A beta was never detectable, even after incubation for 4 days. Furthermore, using the same assay conditions, native apoE2, like apoE3, binds A beta avidly. Furthermore, when human plasma apoE isoforms are tested in A beta binding experiments, apoE3 bound A beta more avidly than apoE4, and a major apoE/A beta complex (the 40-kDa form) was observed with plasma apoE3 but not apoE4. These data extend our understanding of apoE isoform-dependent binding of A beta by associating apoE2 with efficient apoE/A beta complex formation and demonstrate that native apoE3 (whether recombinant or derived from human plasma) forms sodium dodecyl sulfate-stable apoE/A beta complexes more readily than native apoE4. The different A beta-binding properties of native apoE4 versus native apoE3 provide insight into the molecular mechanisms by which the APOE epsilon 4 allele exerts its risk factor effects in AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "native apoE2 and apoE3 bind Abeta; apoE4 binding undetectable"
+}
+},
+{
+"pmid": "9057828",
+"title": "Specific modulation of the fusogenic properties of the Alzheimer beta-amyloid peptide by apolipoprotein E isoforms.",
+"system": "Test tube",
+"abstract": "C-terminal fragments of the Alzheimer amyloid peptide (amino acids 29-40 and 29-42) have physico-chemical properties related to those of the fusion peptides of viral proteins and they are able to induce the fusion of liposomes in vitro. We proposed that these properties could mediate a direct interaction of the amyloid peptide with cell membranes and account for part of the cytotoxicity of the amyloid peptide. In view of the epidemiologic and biochemical linkages between the pathology of Alzheimer's disease and apolipoprotein E (apoE) polymorphism, we examined the potential interaction between the three common apoE isoforms and the C-terminal fragments of the amyloid peptide. We show that, at low concentration, only apoE2 and apoE3 are potent inhibitors of the amyloid peptide fusogenic and aggregational properties, whereas the apoE4 isoform has no effect. We further show that the protective effect of apoE is mediated by the formation of stable apoE/amyloid peptide complexes, as determined by tryptophan emission fluorescence measurements and by gel electrophoresis. The interaction specificity between apoE2 and apoE3 and the amyloid fragments is demonstrated here, since other apolipoproteins (e.g. apolipoprotein A-I and A-II), with similar amphipathic structures, do not interact with the amyloid C-terminal fragments. Finally, we show that, reciprocally, the amyloid peptide can interact directly with the apoE2 and apoE3 isoforms to decrease or perturb their normal association with lipids. These data suggest that the 29-40 and 29-42 domains of the amyloid peptide could be critical for the amyloid-apoE interaction, and that apoE2 and apoE3 isoforms, but not apoE4, could play a protective role against the formation of amyloid aggregates and/or against their interaction with cellular membranes.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE2 and E3, not E4, form complexes that block Abeta fusogenic aggregation"
+}
+},
+{
+"pmid": "9099821",
+"title": "Co-localization of beta-amyloid peptides, apolipoprotein E and glial markers in senile plaques in the prefrontal cortex of old rhesus monkeys.",
+"system": "Animal",
+"abstract": "Based on the homology of human and monkey amyloid precursor proteins and the derived beta-amyloid peptides (A beta) the investigation of brains from old monkeys might be useful for the understanding of beta-amyloidosis in the aetiology of Alzheimer's disease. In the present study, the prefrontal cortex, which is known to be highly susceptible to the deposition of A beta, was screened for the occurrence of senile plaques in perfused tissue of aged rhesus monkeys (Macaca mulatta). A beta deposits were immunocytochemically detected in five of six macaques aged about 28 years. Differently N-terminal truncated A beta species in the senile plaques were simultaneously detected by a carbocyanine double fluorescence method applying the bright red fluorescent Cy3 and the novel green fluorescent Cy2. In a few cases, immunoreactivity for the shortened fragment containing the amino acids 17-42 (A beta(17-42); p3 fragment with a molecular weight of 3 kDa) was demonstrated in deposits apparently devoid of A beta(8-17). Senile plaques were further characterized by carbocyanine double labelling of A beta and astrocytes, microglia and apolipoprotein E.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE, glia and truncated Abeta colocalize in monkey plaques"
+}
+},
+{
+"pmid": "9166797",
+"title": "Concentration-dependent inhibitory effects of apolipoprotein E on Alzheimer's beta-amyloid fibril formation in vitro.",
+"system": "Test tube",
+"abstract": "Recently, many research groups have examined the effect of apolipoprotein E (apoE) on beta-amyloid fibril (betaAf) formation in vitro. However, their data were somewhat controversial and no exact kinetic assessment of the role of apoE has thus far been available. We examined the effect of human apoE on betaAf formation in vitro, starting with various concentrations of freshly prepared beta-amyloid(1-40) (beta1-40) and using fluorescence spectroscopy with thioflavine T. When 50 microM of beta1-40 was incubated with a 1:1000 to 1:100 molar ratio of apoE, a dose-dependent inhibitory effect of apoE was observed. Both the nucleation and extension phases of betaAf formation in vitro were inhibited by apoE. On the other hand, when 300 microM of beta1-40 was incubated with a 1:100 molar ratio of apoE, the inhibitory effect of apoE was completely abolished. We then focused our study on the kinetics of the inhibitory effect of apoE on the extension phase of betaAf formation in vitro, utilizing the recently established first-order kinetic model of betaAf extension in vitro [Naiki, H., & Nakakuki, K. (1996) Lab. Invest. 74, 374-383]. The mathematical treatment of the data suggests that apoE inhibits the extension of betaAf in vitro, by making a complex with beta1-40, thus eliminating free beta1-40 from the reaction mixture. The equilibrium association constant with beta1-40 was practically the same among the three major recombinant apoE isoforms. These results indicate that the effects of apoE on betaAf formation in vitro is differential and could settle some of the controversy about beta-amyloid-apoE interaction in vitro.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE complexes with Abeta1-40, removing free peptide and slowing fibril extension"
+}
+},
+{
+"pmid": "9211985",
+"title": "Association of human, rat, and rabbit apolipoprotein E with beta-amyloid.",
+"system": "Test tube",
+"abstract": "In humans, apolipoprotein E (apoE) has three major isoforms, E2 (Cys112, Cys158), E3 (Cys112, Arg158), and E4 (Arg112, Arg158). While epsilon4 is a genetic risk factor for Alzheimer's disease (AD), epsilon2 may protect against late-onset AD. Using native preparations of apoE from conditioned tissue culture media or plasma lipoproteins, we have previously shown that when equivalent amounts of apoE3 or E4 were incubated with beta-amyloid (A beta), apoE3 formed 20 times as much SDS-stable complex with the peptide as apoE4. This preferential binding of A beta to apoE3 was abolished when apoE was purified by a process which includes delipidation and denaturation. Here we expand these observations to include A beta binding to lipoprotein-associated and purified apoE2. Lipoproteins isolated from the plasma of individuals homozygous for either epsilon2 or epsilon3 were incubated with A beta(1-40). SDS-stable complex formation was analyzed by a non-reducing gel shift assay, followed by immunoblotting with either A beta or apoE antibodies. ApoE2:A beta complex formation was comparable to apoE3:A beta in both native and purified preparations of apoE. In addition, lipoprotein-associated rat apoE (Arg112, Arg158), like human apoE4, did not form complex with A beta, while lipoprotein-associated rabbit apoE (Cys112, Arg158) did bind the peptide. These binding studies provide one possible explanation for protective effects of both apoE2 and E3 against the development of Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE2 and E3 form SDS-stable Abeta complex; apoE4 and rat apoE do not"
+}
+},
+{
+"pmid": "9218507",
+"title": "Neuronal cell death in Alzheimer's disease correlates with apoE uptake and intracellular Abeta stabilization.",
+"system": "Human tissue",
+"abstract": "The brains of individuals with Alzheimer's disease (AD) are characterized by extracellular deposition of beta-amyloid protein (Abeta), intracellular neurofibrillary tangles, and loss of neurons. To study molecular markers associated with dying cells in the AD brain, in situ DNA labeling techniques were used to visualize cells with DNA fragmentation. We observed that intracellular accumulation of apolipoprotein E (apoE) is correlated with the detection of intracellular Abeta-like immunoreactivity within the same cytoplasmic granules, suggesting that uptake of lipids may have stabilized the hydrophobic Abeta protein within the cell. These apoE-containing neurons also exhibit high expression of a cell surface receptor, gp330, which is known to bind apoE. Cells containing significant nuclear DNA fragmentation express the highest level of cell surface gp330. Extracellular deposition of Abeta is detected only upon neuronal cell death, initially as halos of Abeta immunoreactivity around individual dying neurons, and subsequently as Abeta plaques containing numerous neuronal cell ghosts. Based on our in situ analysis of nuclear DNA fragmentation, we conclude that neuronal cell death likely occurs before the extracellular deposition of Abeta in AD brains.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Receptor transport",
+"Toxicity or downstream",
+"Deposition in tissue"
+],
+"mechanism": "neurons take up apoE via gp330, stabilizing intracellular Abeta before death"
+}
+},
+{
+"pmid": "9224643",
+"title": "Apolipoprotein E forms stable complexes with recombinant Alzheimer's disease beta-amyloid precursor protein.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (apoE), a protein genetically linked to the incidence of Alzheimer's disease, forms SDS-stable complexes in vitro with beta-amyloid peptide (Abeta), the primary component of senile plaques. In the present study, we investigated whether apoE was able to bind full-length Abeta precursor protein (APP). Using a maltose-binding-protein-APP fusion protein and human very-low-density lipoprotein (VLDL), we detected an interaction of apoE with APP that was inhibited by Abeta or anti-apoE antibody. Saturation-binding experiments indicated a single binding equilibrium with an apparent 1:1 stoichiometry and a dissociation constant of 15 nM. An interaction was also observed using apoE from cerebrospinal fluid or delipidated VLDL, as well as recombinant apoE. APP.apoE complexes were SDS-stable, and their formation was not inhibited by reducing conditions; however, they were dissociated by SDS under reducing conditions. ApoE.APP complexes formed high-molecular-mass aggregates, and competition experiments suggested that amino acids 14-23 of Abeta are responsible for complex-formation. Finally, no differences were found when studying the interaction of APP with apoE3 or apoE4. Taken together, our results demonstrate that apoE may form stable complexes with the Abeta moiety of APP with characteristics similar to those of complexes formed with isolated Abeta, and suggest the intriguing possibility that apoE-APP interactions may be pathologically relevant in vivo.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE binds full-length APP through its Abeta region; no isoform difference"
+}
+},
+{
+"pmid": "9265639",
+"title": "Interaction of nascent ApoE2, ApoE3, and ApoE4 isoforms expressed in mammalian cells with amyloid peptide beta (1-40). Relevance to Alzheimer's disease.",
+"system": "Test tube",
+"abstract": "Population studies have established that one of the common isoforms of apolipoprotein E, the apoE4, is associated with higher incidence and earlier age of onset of late onset familial Alzheimer's disease (AD), whereas apoE2 may have the opposite effect. The apoE3 and apoE4 isoforms were shown to display different binding reactivities with amyloid beta peptide (Abeta) and tau protein in vitro. On the basis of these findings, it has been proposed that the apoE isoforms may modulate positively or negatively the formation of either the neurofibrillary tangles or the amyloid deposits in the brain of patients with AD. To study the interaction of Abeta with nascent apoE isoforms we have expressed their cDNAs in baby hamster kidney (BHK-21) cells using the Semliki Forest Virus expression system. Analysis of the secreted apoE by one- and two-dimensional gel electrophoresis and immunoblotting showed that the nascent apoE is heavily modified with carbohydrate chains containing sialic acid. A dimeric form of apoE is formed with apoE2 and apoE3 but not with apoE4 isoforms. Analysis of the interaction of nascent apoE2, apoE3, and apoE4 produced by BHK-21 cells with Abeta (1-40) under physiological conditions (pH 7.4, 37 degrees C) showed that the efficiency of the apoE monomer-Abeta complex formation follows the order apoE2 > apoE3 >> apoE4. In addition, the apoE2 dimer formed a complex with Abeta more efficiently than the apoE3 dimer. The isoform-specific differences in binding were temperature-dependent and are attenuated upon decrease of the temperature. The binding behavior of the monomeric apoE is different from that reported for plasma apoE3 and apoE4 or commercially available apoE3 and apoE4 preparations and similar to that described for apoE3 and apoE4 produced by human embryonic kidney (HEK-293) cells. It appears that the efficiency of binding between each of three main apoE isoforms and Abeta correlates inversely with the risk of developing late-onset familial AD and may indicate possible involvement of apoE in the binding and clearance of Abeta in vivo.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "nascent apoE binds Abeta in order E2 > E3 >> E4"
+}
+},
+{
+"pmid": "9292695",
+"title": "Differential pattern of beta-amyloid, amyloid precursor protein and apolipoprotein E expression in cortical senile plaques.",
+"system": "Human tissue",
+"abstract": "Regional differences in senile plaques immunostained by antibodies against beta-amyloid A4 (beta-A4), amyloid precursor protein 695 (APP) and apolipoprotein E (apo E) were studied in the hippocampus and the entorhinal, temporal and occipital cortices both quantitatively and semiquantitatively with respect to the laminar cortical distribution of the plaques. These patterns were related to the staging of Alzheimer's disease in regard to the distribution of neurofibrillary tangles (Braak and Braak (1991) Acta Neuropathol 82: 239-259). In the hippocampus and especially in sector CA 1, no significant differences in the number of plaques visualized by the different antibodies were found. In contrast, there was a striking difference in neocortical regions. Here, significantly higher numbers of plaques positive for beta-A4 than that for APP and apo E were present in all stages, except in the stages I and VI, and for apo E in stage II. The highest densities of beta-A4-positive plaques were found in the isocortical layers III and V and in the entorhinal pre-alpha, pre-gamma, pri-alpha and pri-beta layers. The preferentially affected area, showing plaques positive for all three antibodies, was the entorhinal-hippocampal circuit with early affection of CA 1, which represents the direct and indirect target of the entorhinal neurons of the upper layers. Therefore, we suggest that plaques with dystrophic neurites, positive for APP, seem to be generated secondarily in afferent areas such as the hippocampus, which is the main afferent target of the entorhinal region. Diffuse plaques, negative for APP and apo E, are virtually absent in the CA 1 and seem to originate independently of afferent neuronal dysfunction, as indicated by neurofibrillary tangles.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "regional and staging pattern of Abeta, APP and apoE positive plaques"
+}
+},
+{
+"pmid": "9354781",
+"title": "Lack of apolipoprotein E dramatically reduces amyloid beta-peptide deposition.",
+"system": "Not stated",
+"abstract": "",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "none stated"
+}
+},
+{
+"pmid": "9369317",
+"title": "Amino-terminus truncated apolipoprotein E is the major species in amyloid deposits in Alzheimer's disease-affected brains: a possible role for apolipoprotein E in Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "Amyloid deposits in Alzheimer's disease (AD) are composed of amyloid beta protein (A beta) and many other components called amyloid-associated proteins. Apolipoprotein E (apoE) is one of the most important amyloid-associated proteins. The role apoE plays in AD, however, is yet to be determined. In this study, we present the biochemical and histochemical nature of apoE in AD-affected brains using four monoclonal antibodies (mAbs) against apoE and newly established antibodies against the amino-terminal (anti-apoE-N), and carboxyl-terminal regions (anti-apoE-C) of apoE. Competitive ELISA and Western-blot analysis combined with thrombolytic digestion of apoE indicated that our four mAbs recognized at least two different epitopes within a 22-kDa amino-terminal domain of apoE. Using these mAbs and an anti-A beta mAb, double immunostaining showed that the majority of amyloid deposits were stained by both anti-apoE and anti-A beta mAbs, but the minority of them were detected only by either anti-apoE or anti-A beta mAbs. Differences in staining properties between anti-apoE-N and anti-apoE-C were that anti-apoE-C recognized both amyloid deposits and astrocytes similar to anti-apoE mAbs, but anti-apoE-N strongly stained only astrocytes. Preliminary semi-quantitative determinations of apoE in CSF and brain homogenate showed that the amount of apoE increased in AD and Creutzfeldt-Jakob disease brains compared to normal samples. Our immunological data, using antibodies specific for the amino and carboxyl termini of apoE, suggest that apoE may, in some circumstances, initiate plaque formation, and that apoE in amyloid deposits has at least part of its amino termini cleaved out.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "N-terminally truncated apoE predominates in amyloid deposits; may initiate plaques"
+}
+},
+{
+"pmid": "9370233",
+"title": "Apolipoprotein E accumulates with the progression of A beta deposition in transgenic mice.",
+"system": "Animal",
+"abstract": "To study the role of apolipoprotein E (apoE) in vivo in deposits of amyloid beta protein (A beta), a major component of senile plaque amyloid in the brain of patients with Alzheimer disease, the transgenic mice were examined by apoE immunostaining. The mice were systemically overexpressing signal peptide and 99 amino acid residues of the carboxy-terminal fragment of human amyloid beta protein precursor (betaAPP) under control of the powerful cytomegalovirus enhancer/chicken beta-actin promotor. A beta deposits appeared at 4 months and increased with aging in the acinar cells of the transgenic pancreas. Similarly, apoE deposits appeared in the pancreatic acinar cells at 4 months old. The number and size of apoE deposits increased with aging and correlated with the progression of A beta deposits. Interstitial macrophages labeled by apoE immunostaining appeared at 8 months after birth and their number increased with aging. On serial section of the pancreata of 24-month-old mice, approximately 70% of A beta deposits were labeled with the apoE antiserum. ApoE was detected in the highly insoluble formic acid fraction of the transgenic pancreas by an immunoblot study. The Northern blot study revealed no increase in synthesis of endogenous apoE mRNA. These findings indicate that apoE is closely related to progression of A beta deposits with aging and suggest that A beta deposition in the transgenic pancreas is similar to that in the senile plaque of Alzheimer brains. Therefore, our experimental system using transgenic mice will provide a useful tool to analyze the molecular mechanism of A beta deposition in association with apoE in vivo.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE deposits accumulate with Abeta deposits in transgenic mouse pancreas"
+}
+},
+{
+"pmid": "9398632",
+"title": "Detection of apolipoprotein E/dimeric soluble amyloid beta complexes in Alzheimer's disease brain supernatants.",
+"system": "Human tissue",
+"abstract": "The inheritance of the apolipoprotein (apo) E4 allele is an important risk factor for late-onset Alzheimer's disease (AD). A major component of the Alzheimer's disease neuritic plaques is amyloid beta (A beta). We previously identified apoE/A beta complexes within neuritic plaques (1). It was not known if this interaction takes place before or after A beta peptides become incorporated into neuritic plaques. To address this question we sought evidence of apoE complexes with brain soluble A beta peptides in AD and control patients. In addition, numerous proteins have been shown to bind A beta peptides in vitro. It is not know if any of these bind brain sA beta in vivo. We found evidence for the presence of apoE/dimeric sA beta complexes in the AD brain and could not detect complexes with other A beta peptide binding proteins. The binding of sA beta to apoE may be one factor influencing its clearance from the brain and/or its conformational state.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Binding",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE forms complexes with dimeric soluble Abeta in AD brain"
+}
+},
+{
+"pmid": "9412500",
+"title": "Isoform-specific effect of apolipoprotein E on cell survival and beta-amyloid-induced toxicity in rat hippocampal pyramidal neuronal cultures.",
+"system": "Cells",
+"abstract": "Although the genetic link between the epsilon4 allele of apolipoprotein E (apoE) and Alzheimer's disease is well established, the isoform-specific activity of apoE underlying this correlation remains unclear. To determine whether apoE influences the neurotoxic actions of beta-amyloid (Abeta), we examined the effect of native preparations of apoE3 and E4 on Abeta-induced toxicity in primary cultures of rat hippocampal pyramidal neurons. The source of apoE was conditioned medium from HEK-293 cells stably transfected with human apoE3 or E4 cDNA. ApoE4 (10 microg/ml) alone was toxic to the cultures, whereas apoE3 had no effect. ApoE3 treatment prevented the toxicity induced by 10 microM Abeta(1-40) or Abeta(25-35). The apoE3 protective effect appears to be specific to Abeta-induced toxicity, because apoE3 did not protect against the cytotoxicity produced by NMDA or staurosporine, nor did apoE3 affect the increase in intracellular calcium induced by either NMDA or KCl. ApoE3 had no effect on the toxicity produced by Abeta in the presence of receptor-associated protein, an inhibitor of apoE receptors, particularly the LDL-receptor-related protein. Interaction with apoE receptors may not mediate the toxic actions of apoE4, because receptor-associated protein did not affect apoE4-induced neurotoxicity. Consistent with our previous biochemical experiments, analysis of the culture medium revealed that SDS-stable apoE3:Abeta complex is present in greater abundance than apoE4:Abeta complex. Thus, the protection from Abeta-induced neurotoxicity afforded by apoE3 treatment may result from clearance of the peptide by apoE3:Abeta complex formation and uptake by apoE receptors.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Binding",
+"Receptor transport"
+],
+"mechanism": "apoE3 protects neurons from Abeta toxicity via complex formation and receptor uptake"
+}
+},
+{
+"pmid": "9483513",
+"title": "Age-related congophilic inclusions in the brains of apolipoprotein E-deficient mice.",
+"system": "Animal",
+"abstract": "The hippocampal region of apolipoprotein E-deficient mice of varying ages was examined for any morphological changes by light and electron microscopy. Unusual periodic acid-Schiff-positive granules were seen in the hippocampal area of these animals as early as the fourth week of life and their numbers increased gradually with age. These granules were never found in control C57BL/6J (B6) mice before six months-of-age and their numbers were invariable low. They were strongly congophilic when stained with a modified Congo Red technique and reacted with a monoclonal antibody specific to amino acids 17-24 and 35-43 of the beta-amyloid peptide. The immunostaining of these granules with the beta-amyloid peptide was lost after specific adsorption with the appropriate synthetic peptide. These granules were identified ultrastructurally as non-membrane-bound fibrillogranular material in the cytoplasm of protoplasmic astrocytes. The data indicate that an amyloid-like protein accumulates in the protoplasmic astrocytes of the hippocampus of apolipoprotein E-deficient mice, especially in the brains of old animals.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE-deficient mice accumulate congophilic Abeta-reactive granules in astrocytes"
+}
+},
+{
+"pmid": "9523562",
+"title": "Beta-amyloid peptides increase the binding and internalization of apolipoprotein E to hippocampal neurons.",
+"system": "Cells",
+"abstract": "The frequency of the epsilon4 allele of apolipoprotein E (apoE) is increased in late-onset and sporadic forms of Alzheimer's disease (AD). ApoE also binds to beta-amyloid (A beta) and both proteins are found in AD plaques. To further investigate the potential interaction of apoE and A beta in the pathogenesis of AD, we have determined the binding, internalization, and degradation of human apoE isoforms in the presence and absence of A beta peptides to rat primary hippocampal neurons. We demonstrate that the lipophilic A beta peptides, in particular A beta(1-42), A beta(1-40), and A beta(25-35), increase significantly apoE-liposome binding to hippocampal neurons. For each A beta peptide, the increase was significantly greater for the apoE4 isoform than for the apoE3 isoform. The most effective of the A beta peptides to increase apoE binding, A beta(25-35), was further shown to increase significantly the internalization of both apoE3- and apoE4-liposomes, without affecting apoE degradation. Conversely, A beta(1-40) uptake by hippocampal neurons was shown to be increased in the presence of apoE-liposomes, more so in the presence of the apoE4 than the apoE3 isoform. These results provide evidence that A beta peptides interact directly with apoE lipoproteins, which may then be transported together into neuronal cells through apoE receptors.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Receptor transport",
+"Binding"
+],
+"mechanism": "Abeta increases apoE4 more than apoE3 binding and neuronal uptake via apoE receptors"
+}
+},
+{
+"pmid": "9593736",
+"title": "Physical interaction of ApoE with amyloid precursor protein independent of the amyloid Abeta region in vitro.",
+"system": "Cells",
+"abstract": "Variation at the APOE gene locus has been shown to affect the risk for Alzheimer's disease. To gain deeper insight into the postulated apoE-mediated amyloid formation, we have characterized the three common apoE isoforms (apoE2, apoE3, and apoE4) regarding their binding to amyloid precursor protein (APP). We employed the yeast two-hybrid system and co-immunoprecipitation experiments in cell culture supernatants of COS-1 cells, ectopically expressing apoE isoforms and APP751 holoprotein or a COOH-terminal Abeta deletion mutant protein, designated APPtrunc. We found that all three apoE isoforms were able to bind APP751 holoprotein in an Abeta-independent fashion. The interacting domains could be mapped to the NH2 termini of APP (amino acids 1-207) and apoE (amino acids 1-191). As a functional consequence of this novel APP751 ectodomain-mediated apoE binding, the secretion of soluble APP751 is differentially affected by distinct apoE isoforms in vitro, suggesting a new \"chaperon-like\" mechanism by which apoE isoforms may modulate APP metabolism and consequently the risk for Alzheimer's disease.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE binds APP ectodomain, isoform-dependently changing soluble APP secretion"
+}
+},
+{
+"pmid": "9651008",
+"title": "Expression of differential immune factors in temporal cortex and cerebellum: the role of alpha-1-antichymotrypsin, apolipoprotein E, and reactive glia in the progression of Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "A variety of factors and processes have been implicated in the development and progression of the pathology of Alzheimer's Disease (AD), including amyloid fragment deposition, reactive gliosis, alpha-1-antichymotrypsin (ACT), and apolipoprotein E (APOE). Carriers of the APOE 4 allele have been shown to have an enhanced risk of developing AD, and the ACT signal peptide A/A genotype may modify the APOEepsilon4 risk. The protein products of these genes have been shown to enhance conversion of diffuse beta amyloid (Abeta) fibrils, which are found in diffuse plaques, to the fibrillar form found in neuritic plaques. In affected regions of AD brain, ACT and APOE colocalize with Abeta deposits and reactive microglia and astrocytes. We examined the regional distribution of ACT, APOE, and reactive glia in temporal cortex, where neuritic plaques are abundant, and cerebellum (in areas where diffuse plaques but not neuritic plaques accumulate) to examine the relationship of these markers to the deposition of Abeta. In temporal cortex, ACT and APOE staining was localized to plaque-like profiles, reactive astrocytes, and blood vessels; human leukocyte antigen-DR (HLA-DR) and glial fibrillary acidic protein (GFAP) staining revealed focal clusters of reactive microglia and astrocytes. In cerebellum, ACT and APOE immunoreactivity was never localized to plaque-like profiles but was weakly localized to unreactive astrocytes; weak HLA-DR and GFAP immunoreactivity was present on quiescent microglia throughout the cerebellum. The lack of fibrillar amyloid deposits in cerebellum, despite the presence of well-characterized markers thought to mediate the production of Abeta, suggests that this brain region may be lacking certain factors necessary for fibril formation or that the cerebellum responds differently to stimuli that successfully mediate inflammation in affected cortex.",
+"first_reader": {
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE and ACT colocalize with plaques in cortex but not cerebellum"
+}
+},
+{
+"pmid": "9689467",
+"title": "Laminin inhibits A beta 40 fibril formation promoted by apolipoprotein E4 in vitro.",
+"system": "Test tube",
+"abstract": "The aggregation of soluble A beta into insoluble amyloid fibrils is believed to be an important step in the pathogenesis of Alzheimer's disease (AD) and the prevention of this process therefore seems to be a promising strategy for the treatment of AD. Both apolipoprotein E(apoE) and laminin are known to play important roles in the regeneration of the central nervous system and both are known to accumulate in the senile plaques of the AD brains. In the present study, we therefore investigated whether or not laminin has any effect on A beta 40 fibril formation promoted by apoE4 in vitro. A thioflavine-T fluorometric assay and electron microscopic observations using negative staining together demonstrated that laminin inhibits A beta 40 fibril formation in vitro while it also inhibits A beta 40 fibril formation promoted by apoE4. These results suggested that either laminin or its derivatives may thus be effective as therapeutic agents for AD.",
+"first_reader": {
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "laminin blocks apoE4-promoted Abeta40 fibril formation"
+}
+},
+{
+"pmid": "9831470",
+"title": "ApoE associated with lipid has a reduced capacity to inhibit beta-amyloid fibril formation.",
+"system": "Test tube",
+"abstract": "Apolipoprotein E (apoE) and the beta-amyloid peptide are both found in the senile plaques associated with Alzheimer's disease. Several studies have recently determined that apoE can prevent beta-amyloid fibril (Abetaf) formation in vitro. In vivo, apoE is normally associated with a lipid source. We show that both recombinant and purified plasma apoE inhibit Abetaf formation in a dose-dependent manner. The three major apoE isoforms were equipotent at inhibiting Abetaf formation. ApoE associated with either cholesterol-containing liposomes or very low density lipoproteins displayed less potent inhibition of Abetaf formation than their unlipidated counterparts. These results indicate that the presence of associated lipids reduce the ability of apoE to inhibit the formation of Abetaf in vitro.",
+"first_reader": {
+"apoe_variable": "Lipidation",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "lipid-bound apoE inhibits Abeta fibril formation less than lipid-free apoE"
+}
+},
+{
+"pmid": "9861015",
+"title": "Opposite roles of apolipoprotein E in normal brains and in Alzheimer's disease.",
+"system": "Human tissue",
+"abstract": "We have characterized the interaction between apolipoprotein E (apoE) and amyloid beta peptide (Abeta) in the soluble fraction of the cerebral cortex of Alzheimer's disease (AD) and control subjects. Western blot analysis with specific antibodies identified in both groups a complex composed of the full-length apoE and Abeta peptides ending at residues 40 and 42. The apoE-Abeta soluble aggregate is less stable in AD brains than in controls, when treated with the anionic detergent SDS. The complex is present in significantly higher quantity in control than in AD brains, whereas in the insoluble fraction an inverse correlation has previously been reported. Moreover, in the AD subjects the Abeta bound to apoE is more sensitive to protease digestion than is the unbound Abeta. Taken together, our results indicate that in normal brains apoE efficiently binds and sequesters Abeta, preventing its aggregation. In AD, the impaired apoE-Abeta binding leads to the critical accumulation of Abeta, facilitating plaque formation.",
+"first_reader": {
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "soluble apoE-Abeta complex higher in controls; impaired binding in AD favors plaques"
+}
+},
+{
+"pmid": "9922155",
+"title": "Apolipoprotein E and antioxidants have different mechanisms of inhibiting Alzheimer's beta-amyloid fibril formation in vitro.",
+"system": "Test tube",
+"abstract": "We compared the mechanisms of apolipoprotein E- (apoE-) and antioxidant- (AO-) mediated inhibition of beta-amyloid fibril (fA beta) formation in vitro, based on a nucleation-dependent polymerization model using fluorescence spectroscopy with thioflavin T. We first applied a kinetic plot to transform a sigmoidal time-course curve of fA beta formation from freshly prepared amyloid beta-peptides (A beta) into a straight line. Mathematical treatment of this plot demonstrated that the above-described sigmoidal curve is a logistic curve and provided us with a kinetic parameter t(1/2), the time when the rate of fA beta formation is maximum. t(1/2) of beta-amyloids (A beta) (1-42) and (1-40) were 18.7 +/- 1.7 min and 6.3 +/- 0.2 h, respectively (mean +/- SD, n = 3) and were independent of the initial A beta concentration examined. Although apoE extended t(1/2) of both A betas in a dose-dependent manner, AO did not. On the other hand, the final amount of fA beta formed was decreased by both apoE and AO dose-dependently. We then analyzed the effect of apoE and AO on the extension reaction of fA beta, based on a first-order kinetic model. Although apoE extended the time to proceed to equilibrium in a dose-dependent manner, AO did not. On the other hand, both apoE and AO dose-dependently decreased the final amount of fA beta formed. These results indicate that apoE and AO inhibit fA beta formation in vitro by different mechanisms and suggest the existence of multiple pharmacological targets for the prevention of fA beta formation.",
+"first_reader": {
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE delays Abeta nucleation and extension, unlike antioxidants"
+}
+},
+{
+"pmid": "9886074",
+"title": "Beta-amyloid peptide interacts specifically with the carboxy-terminal domain of human apolipoprotein E: relevance to Alzheimer's disease.",
+"system": "Test tube",
+"abstract": "Growing evidence indicates the involvement of apolipoprotein E (apoE) in the development of late-onset and sporadic forms of Alzheimer's disease, although its exact role remains unclear. We previously demonstrated that beta-amyloid peptide (Abeta) displays membrane-destabilizing properties and that only apoE2 and E3 isoforms inhibit these properties. In this study, we clearly demonstrate that the carboxy-terminal lipid-binding domain of apoE (e.g., residues 200-299) is responsible for the Abeta-binding activity of apoE and that this interaction involves pairs of apoE amphipathic alpha-helices. We further demonstrate that Abeta is able to inhibit the association of the C-terminal domain of apoE with lipids due to the formation of Abeta/apoE complexes resistant to sodium dodecyl sulfate-polyacrylamide gel electrophoresis. On the contrary, the amino-terminal receptor-binding domain of apoE (e.g., residues 129-169) is not able to form stable complexes with Abeta. These data extend our understanding of human apoE-dependent binding of Abeta by involving the C-terminal domain of apoE in the efficient formation of apoE/Abeta complex.",
+"first_reader": {
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE C-terminal lipid-binding domain 200-299 binds Abeta; N-terminal domain does not"
+}
+}
+]

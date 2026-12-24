@@ -1,0 +1,89 @@
+{
+ "name": "PSEN2",
+ "file": "psen2_candidates_screened.csv",
+ "search_words": "PSEN2, presenilin 2 or PS2",
+ "gene": {
+  "name": "PSEN2",
+  "title": "How do PSEN2 mutations lead to more amyloid?",
+  "routes": "Routes from PSEN2 mutations to amyloid",
+  "source": "PSEN2 mutation",
+  "claim": "a disease mutation in PSEN2 does this compared with normal PSEN2",
+  "compare": "mutant PSEN2 with normal PSEN2",
+  "result": "What the paper found for PSEN2, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison",
+  "subject": "a PSEN2 mutation"
+ },
+ "claims": {
+  "Production": "A PSEN2 mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal PSEN2.",
+  "Aggregation in solution": "Aβ aggregates more or faster with mutant PSEN2 than with normal PSEN2.",
+  "Deposit formation": "Deposits start earlier or build up more with mutant PSEN2 than with normal PSEN2.",
+  "Breakdown by cells": "Cells take up or break down less Aβ with mutant PSEN2 than with normal PSEN2.",
+  "Export to blood": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant PSEN2.",
+  "Clearance from brain": "Aβ leaves the brain's fluid more slowly with mutant PSEN2."
+ },
+ "claim_text": "For PSEN2 the comparison is a disease-linked mutation against normal PSEN2. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42, because presenilin mutations are known to shift the mix of Aβ lengths. A knockout or knockdown of PSEN2, or PSEN2 compared only with PSEN1, makes no such comparison.",
+ "limits": "Papers that do not name PSEN2 in the title are missing; many papers on presenilins study PSEN1 and PSEN2 together and name neither in the title. Papers left out by the country rule are missing too.",
+ "phases": [
+  [
+   1997,
+   1,
+   "Mutations and Aβ42",
+   "The first PSEN2 mutations are put into cells and mice. Each raises the longer form of Aβ, Aβ42, compared with normal PSEN2."
+  ],
+  [
+   2004,
+   1,
+   "Inside the cell",
+   "Attention moves to Aβ made inside the cell, where PSEN2's cutting enzyme turns out to work."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how PSEN2 came into the picture",
+  "items": [
+   [
+    "1995",
+    "A second gene for inherited early-onset Alzheimer's is found on chromosome 1, in families descended from Germans who settled on the Volga. It is a close relative of PSEN1, found on chromosome 14 the same year.",
+    [
+     [
+      "Levy-Lahad 1995",
+      "7638622"
+     ],
+     [
+      "Rogaev 1995",
+      "7651536"
+     ]
+    ]
+   ],
+   [
+    "1996–1997",
+    "People and mice carrying presenilin mutations have more of the longer form of Aβ, Aβ42, in blood, in cells and in brain.",
+    [
+     [
+      "Scheuner 1996",
+      "8705854"
+     ],
+     [
+      "Citron 1997",
+      "8986743"
+     ]
+    ]
+   ],
+   [
+    "1999–2000",
+    "The presenilins turn out to be the cutting core of γ-secretase, the enzyme that makes the last cut releasing Aβ. Without them no Aβ is made.",
+    [
+     [
+      "Wolfe 1999",
+      "10206644"
+     ],
+     [
+      "Herreman 2000",
+      "10878813"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below ask what a disease mutation in PSEN2 does to Aβ, compared with normal PSEN2."
+ }
+}

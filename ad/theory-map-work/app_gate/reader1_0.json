@@ -1,0 +1,502 @@
+[
+ {
+  "pmid": "2460367",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation studied; APP-695 mRNA fell 65% in Alzheimer cortex, APP-751 mRNA little changed.",
+  "finding": "In postmortem Alzheimer cortex, mRNA for APP lacking the Kunitz inhibitor domain was selectively reduced, doubling the APP-751/APP-695 mRNA ratio.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "2973063",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation or Aβ result; the APP gene was mapped near the 21q21/21q22 border.",
+  "finding": "Hybrid-cell panels, in situ hybridization and field electrophoresis placed the APP gene near 21q21/21q22, probably within the Down syndrome region.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "2527801",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation or Aβ result; the APP gene was mapped to 21q21.105-q21.05.",
+  "finding": "Quantitative Southern blots of aneuploid cell lines refined APP to 21q21.105-q21.05, outside the minimal Down syndrome region.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "2729915",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation identified; familial AD fibroblasts had less APP mRNA and less secreted APP than controls.",
+  "finding": "Alzheimer fibroblasts adhered less to plastic than controls, and familial but not sporadic AD fibroblasts showed reduced APP mRNA and secreted APP.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1971458",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP gene polymorphisms were tightly linked to Dutch hereditary cerebral hemorrhage with amyloidosis; no mutation identified or tested.",
+  "finding": "Linkage analysis showed the APP gene is tightly linked to HCHWA-Dutch and cannot be excluded as the mutation site.",
+  "mutation": "Dutch (linkage only; mutation not identified)"
+ },
+ {
+  "pmid": "2123351",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No own result on APP mutations and Aβ; overview of open questions on APP and familial AD.",
+  "finding": "Overview of unresolved questions about APP processing, amyloid toxicity and the familial Alzheimer gene defect on chromosome 21.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1671712",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP Val-to-Ile mutation near the Aβ carboxy terminus segregated with familial AD in two families; no Aβ test.",
+  "finding": "A missense Val-to-Ile mutation in APP cosegregated with early-onset familial Alzheimer's disease in a chromosome 21-linked kindred and a second family.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1686309",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "No difference",
+  "result": "E693Q and V717I APP showed apparently the same processing as wild-type APP in transfected COS-1 cells.",
+  "finding": "APP carrying Glu693Gln or Val717Ile, expressed in COS-1 cells, was processed like wild-type APP, suggesting no direct effect on processing.",
+  "mutation": "E693Q, V717I"
+ },
+ {
+  "pmid": "1716043",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation studied; APP and ubiquitin immunoreactivity marked dystrophic axons in many non-Alzheimer conditions.",
+  "finding": "Dystrophic axons in several non-Alzheimer conditions immunoreacted for APP and ubiquitin, so this staining is not unique to Alzheimer's disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1768858",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP mRNA distribution and quantity were unchanged in familial AD brains, including one APP-mutation case.",
+  "finding": "In situ hybridization found no difference in APP transcript distribution or amount between three familial AD brains and controls.",
+  "mutation": "not stated (one case with an unspecified APP mutation)"
+ },
+ {
+  "pmid": "1791986",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No mutations in APP exons 16 and 17 in 14 early-onset families lacking the codon 717 mutation.",
+  "finding": "Sequencing exons 16 and 17 of APP in 14 early-onset familial AD families found no further mutations in the Aβ sequence.",
+  "mutation": "none found (codon 717 as background)"
+ },
+ {
+  "pmid": "1902089",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Familial AD lymphoblastoid cells showed slower APP processing and more 16 kD C-terminal fragment; no APP mutation stated.",
+  "finding": "Lymphoblastoid lines from familial AD showed a protease-APP complex in media, slower APP processing and increased 16 kD C-terminal preamyloid fragment.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1908231",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I APP mutation found in a Japanese patient and cosegregated with AD in his family; no Aβ test.",
+  "finding": "The Val717Ile APP mutation was found in a Japanese family and cosegregated with Alzheimer's disease, as in a Caucasian family.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1922963",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I was absent from five further early-onset families and 100 normal individuals; no Aβ test.",
+  "finding": "Screening found no further APP717 Val-to-Ile carriers in five early-onset families or 100 controls; exons 16-17 were normal in pedigree FAD4.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1925564",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A Val-to-Phe substitution in the APP transmembrane domain correlated with AD in one family; no Aβ test.",
+  "finding": "Sequencing in a family with autopsy-proven Alzheimer's disease found a Val-to-Phe APP substitution that correlated with disease.",
+  "mutation": "V717F"
+ },
+ {
+  "pmid": "1930205",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered cleavage-site and deletion mutants of APP were secretase-cleaved like wild-type APP; no disease mutation tested.",
+  "finding": "APP with mutated or deleted secretase site was still cleaved in COS-1 cells, so secretase depends on distance from membrane, not sequence.",
+  "mutation": "engineered (Gln686/Lys687 site mutants, deletion 676-694), not disease-linked"
+ },
+ {
+  "pmid": "1944558",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A Val-to-Gly change at APP codon 717 was found in an APP-linked family; no Aβ test.",
+  "finding": "A second codon 717 variant, Val-to-Gly, was found in a family showing linkage to APP, supporting pathogenicity of codon 717 mutations.",
+  "mutation": "V717G"
+ },
+ {
+  "pmid": "2017431",
+  "call": "not relevant",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease APP mutation or Aβ result; a homology model of the APP protease inhibitor domain.",
+  "finding": "A modelled three-dimensional structure of the APP Kunitz protease inhibitor domain places variable residues on the surface and conserved residues in the core.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1281162",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "No difference",
+  "result": "Dutch E693Q mutation left secretion of the amino-terminal APP fragment and cleavage kinetics unaltered in cultured cells.",
+  "finding": "An APP reporter and mutated derivatives, including Dutch and a secretase-site deletion, released amino-terminal fragments with similar kinetics in cultured cells.",
+  "mutation": "E693Q (Dutch); engineered juxtamembrane deletion"
+ },
+ {
+  "pmid": "1302033",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Double mutation at APP codons 670/671 cosegregated with early-onset AD in two Swedish families; no Aβ test.",
+  "finding": "A Lys670Asn/Met671Leu double mutation at the amino terminus of Aβ cosegregated with early-onset Alzheimer's disease in two Swedish families.",
+  "mutation": "Swedish (K670N/M671L)"
+ },
+ {
+  "pmid": "1303172",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Screening found one more V717I family and no new APP mutations; APP mutations in 3 of 21 families.",
+  "finding": "Conformation-analysis screening of APP exons and promoter in early-onset AD families found one further V717I family and no new mutations.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1303239",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "An Ala-to-Gly mutation at APP codon 692 cosegregated with presenile dementia and cerebral haemorrhage; no Aβ test.",
+  "finding": "A novel APP codon 692 Ala-to-Gly mutation cosegregated in one family with presenile dementia and cerebral haemorrhage from amyloid angiopathy.",
+  "mutation": "A692G (Flemish)"
+ },
+ {
+  "pmid": "1307241",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "An Ala-to-Val change at APP codon 713 was found in one chronic schizophrenic; no Aβ test.",
+  "finding": "Screening exon 17 in 105 patients found a single codon 713 Ala-to-Val variant in a schizophrenic with cognitive defects.",
+  "mutation": "A713V"
+ },
+ {
+  "pmid": "1354785",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A symptomatic APP point-mutation carrier had low CSF soluble APP; symptom-free carriers had near-normal levels. Aβ not measured.",
+  "finding": "In a family with an APP point mutation, low cerebrospinal-fluid soluble APP was seen in the affected carrier, as in sporadic Alzheimer's disease.",
+  "mutation": "not stated (APP point mutation)"
+ },
+ {
+  "pmid": "1380960",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease APP mutation or Aβ result; a nuclear factor binding site in the APP promoter was defined.",
+  "finding": "A 96-base-pair APP promoter region suffices for cell-type-specific activity and contains a 12-base-pair nuclear factor binding sequence.",
+  "mutation": "not stated (engineered promoter mutations)"
+ },
+ {
+  "pmid": "1389179",
+  "call": "not relevant",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease APP mutation or Aβ result; human APP rescued a behavioural defect in Appl-deleted flies.",
+  "finding": "Flies deleted for Appl show a phototaxis deficit that is partly rescued by fly APPL or human APP transgenes.",
+  "mutation": "wild-type only (fly Appl deletion)"
+ },
+ {
+  "pmid": "1409745",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No abstract; review of APP mutations and their role in β-amyloid deposition.",
+  "finding": "Review, without abstract, of mutations in APP and their role in β-amyloid deposition.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1426605",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No abstract; review of molecular pathology in sporadic and APP-mutation familial Alzheimer's disease.",
+  "finding": "Review, without abstract, of molecular pathology in sporadic Alzheimer's disease and familial disease with APP mutations.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "1436712",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In V717I patients' CSF, the ratio of Aβ-N-terminal-reactive to total secreted APP was not decreased.",
+  "finding": "Western blots of cerebrospinal fluid from V717I familial AD suggested the APP secretory pathway is not altered to yield full-length Aβ.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1436713",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A silent variant at APP codon 153 in exon 4 did not segregate with disease; no Aβ test.",
+  "finding": "A rare conservative sequence variant in APP exon 4 found in a familial AD pedigree is likely non-pathogenic.",
+  "mutation": "silent variant at codon 153 (exon 4)"
+ },
+ {
+  "pmid": "1465129",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Swedish APP made cells produce about 6-8-fold more Aβ than normal APP; Met-to-Leu change mainly responsible.",
+  "finding": "Cultured cells expressing APP with the Swedish double mutation produced about 6-8-fold more Aβ than cells expressing normal APP.",
+  "mutation": "Swedish (K670N/M671L)"
+ },
+ {
+  "pmid": "1465214",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Brain from a V717G case had abundant PHF-tau indistinguishable from sporadic AD; Aβ not measured.",
+  "finding": "Brain tissue from a familial AD case with APP Val717Gly contained abundant PHF-tau like that of sporadic AD and V717I cases.",
+  "mutation": "V717G"
+ },
+ {
+  "pmid": "1482372",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation or Aβ result; only Asn467 of APP695 carries an N-linked sugar.",
+  "finding": "Deleting the two potential N-glycosylation sites of APP695 showed that only Asn467 is glycosylated, with a complex-type oligosaccharide in CHO cells.",
+  "mutation": "engineered glycosylation-site mutants (Asn467, Asn496), not disease-linked"
+ },
+ {
+  "pmid": "1508403",
+  "call": "people only",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No mutation result; a faster direct-sequencing procedure for APP exons 16 and 17.",
+  "finding": "Sample preparation for direct sequencing of APP exons 16 and 17 was shortened from 11 hours to 3.5 hours.",
+  "mutation": "codon 717 mutations (background)"
+ },
+ {
+  "pmid": "1510361",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch-mutation patients had markedly lower CSF soluble APP (0.7 vs 3.0 µg/ml in controls); Aβ not measured.",
+  "finding": "Cerebrospinal-fluid soluble APP was markedly decreased in symptomatic HCHWA-Dutch carriers and in probable Alzheimer patients compared with age-matched controls.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "1520398",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I cosegregated with familial AD (lod 3.49); brains showed amyloid plaques and amyloid angiopathy.",
+  "finding": "A pedigree with APP Val717Ile showed perfect cosegregation with familial AD, early memory deficits and typical Alzheimer neuropathology.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1584463",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A V717I case showed moderately extensive Aβ deposits in brain and vessels, not different from sporadic AD.",
+  "finding": "A familial AD case with APP Val717Ile had amyloid and cytoskeletal pathology, including A68 tau, matching sporadic AD, plus Lewy bodies.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "1584464",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A V717G patient's brain showed entirely typical Alzheimer pathology with no unusual features.",
+  "finding": "Postmortem brain of a patient with APP Val717Gly showed pathological features entirely typical of Alzheimer's disease.",
+  "mutation": "V717G"
+ },
+ {
+  "pmid": "1611485",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Three carriers showed many plaques, mild vascular Aβ, subpial and cerebellar deposits; no mutation-specific changes.",
+  "finding": "Three patients with a G-to-T APP mutation at base pair 1924 had classic presenile Alzheimer pathology with no mutation-specific features.",
+  "mutation": "G-to-T at bp 1924 (APP695 transcript), codon 717"
+ },
+ {
+  "pmid": "1619445",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A silent codon 716 variant was clinically silent, suggesting codon 717 mutations act through the amino-acid change.",
+  "finding": "A clinically silent mutation at APP codon 716 that should disrupt the putative iron-responsive element argues codon 717 mutations act via protein sequence.",
+  "mutation": "silent variant at codon 716; codon 717 as background"
+ },
+ {
+  "pmid": "1625772",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation studied; platelets and lymphocytes carry full-length APP and platelets release soluble APP on stimulation.",
+  "finding": "Human platelets and lymphocytes show distinct APP isoform patterns; activated platelets release soluble APP but not full-length APP on microparticles.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "1634237",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A silent C-to-T change at bp 2124 in exon 17 occurred in 2 of 12 AD patients and some controls.",
+  "finding": "A novel silent C-to-T variant in APP exon 17 was found in AD patients and controls and may serve as a linkage marker.",
+  "mutation": "silent variant at bp 2124 (exon 17)"
+ },
+ {
+  "pmid": "1642228",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutations found in many familial and sporadic AD cases; APP mutations are a rare cause.",
+  "finding": "Sequencing and linkage analysis in large sets of familial and sporadic AD found no APP mutations, indicating they explain few families.",
+  "mutation": "none found (V717I screened)"
+ },
+ {
+  "pmid": "1731777",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No mutant tested; overexpressing an APP portion yielded four C-terminal fragments and cytotoxicity in P19 cells.",
+  "finding": "Overexpression of part of APP in P19 cells produced novel C-terminal fragments, suggesting altered proteolysis, and toxicity related to 16 and 14 kD fragments.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "1738847",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No disease mutation tested; potentially amyloidogenic C-terminal APP fragments arise in the endosomal-lysosomal system.",
+  "finding": "Deletion mutants and lysosomal inhibitors showed secretory cleavage occurs within Aβ, while endosomal-lysosomal processing yields potentially amyloidogenic C-terminal derivatives.",
+  "mutation": "engineered deletion mutants, not disease-linked"
+ },
+ {
+  "pmid": "7504356",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No own data; APP mutations may favour Aβ accumulation and reduce neuroprotective secreted APP.",
+  "finding": "Review linking altered APP processing to loss of neuronal calcium homeostasis, with Aβ destabilizing and secreted APP stabilizing calcium.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "7678698",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No mutant tested; much secreted APP from human brain cultures and CSF is cut at the Aβ amino terminus.",
+  "finding": "A substantial portion of APP secreted by human brain cell cultures and in CSF is cleaved precisely at the amino terminus of Aβ.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "8102836",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "The codon 713 C-to-T variant was absent from 86 schizophrenics and 156 controls; no Aβ test.",
+  "finding": "The APP codon 713 variant was not found in 86 familial schizophrenics or 156 controls, so is unlikely to cause schizophrenia.",
+  "mutation": "A713V (codon 713 C-to-T)"
+ },
+ {
+  "pmid": "8117412",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I was absent from 34 Swedish AD families, 16 sporadic cases and five Down's patients.",
+  "finding": "Screening Swedish familial and sporadic AD cases and Down's syndrome patients found no APP 717 Val-to-Ile mutation.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "8121639",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No linkage disequilibrium at APP in five Japanese V717I pedigrees, arguing against a founder effect.",
+  "finding": "Five Japanese familial AD pedigrees with APP Val717Ile showed no significant linkage disequilibrium, making a founder effect unlikely.",
+  "mutation": "V717I"
+ }
+]

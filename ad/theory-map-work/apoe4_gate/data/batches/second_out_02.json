@@ -1,0 +1,546 @@
+[
+ {
+  "pmid": "16401069",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "32580638",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "26510953",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "10920030",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "30918495",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "11070505",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "30760557",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "16140289",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "12393935",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "35236958",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "11732920",
+  "call": "partial",
+  "agree": false,
+  "reason": "Melatonin is the manipulated variable; apoE4's profibrillogenic effect is cited background, isoform-specific fibril inhibition is a secondary result.",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "9398632",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "11848621",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "35109920",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "36597122",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "36357168",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "CSF ferritin biomarker study; apoE tracked tau positivity (A-T+ and A+T+), with no result of its own relating apoE to amyloid.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "40307479",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "10320795",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "9057828",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "15195085",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "19295164",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "26582141",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "28140404",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "36399096",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "24368217",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "22159114",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "9218507",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "15271579",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "22130662",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "30182053",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "36002891",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "30714958",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "25871773",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "7824054",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "35466940",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "29067298",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "25482438",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "39995873",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "31287614",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "28164773",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "17504266",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "9174001",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "38912292",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "31991844",
+  "call": "partial",
+  "agree": false,
+  "reason": "Zinc is the manipulated variable; apoE-Abeta complexes are an outcome, with no apoE manipulation or isoform comparison.",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "42982855",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "34875506",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "37572524",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "18023277",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "22967844",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "28143566",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "9523562",
+  "call": "partial",
+  "agree": false,
+  "reason": "Central aim is Abeta's effect on apoE binding and internalization; isoform-dependent Abeta40 uptake is a secondary result.",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "10656299",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "37221560",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "29632371",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "36436561",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "The amyloid is Danish amyloid (ADan), not amyloid-beta; no Abeta result of its own.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "8446617",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "28899010",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "36457019",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "33569570",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "27567858",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "30617257",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "11709540",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "36775930",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Abeta staining reported only as nonsignificant age trends; no result relating APOE genotype to amyloid; iron and tau are the outcomes.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "35061102",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "16207713",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "10413465",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "39273325",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "9265639",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ }
+]

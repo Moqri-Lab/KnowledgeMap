@@ -1,0 +1,5226 @@
+[
+{
+"pmid": "2029618",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "none stated",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "1625800",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE acts as pathological chaperone inducing beta-sheet in amyloid",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8367470",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "oxidized apoE4 binds Abeta faster than apoE3 via residues 244-272",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8446617",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "CSF apoE binds Abeta 12-28 with high avidity; APOE4 enriched in familial AD",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8484748",
+"apoe_variable": "Presence only",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE binds soluble Abeta in CSF with high avidity; no apoE variation",
+"deposition_role": "",
+"agree": false,
+"reason": "apoE shown binding soluble Abeta; nothing about apoE is varied, no isoform or amount compared"
+},
+{
+"pmid": "7818636",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "none stated",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7824054",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE in thioflavin plaques may convert Abeta to beta-pleated form",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7937774",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "none stated",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7969426",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE, most strongly apoE4, catalyzes Abeta filament assembly as pathological chaperone",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7977635",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE4 accelerates Abeta fibril formation in thioflavin T assay",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8040342",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE4-Abeta complexes form monofibrils faster than apoE3 complexes",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8089103",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE3 from cell medium forms 20-fold more SDS-stable Abeta complex than apoE4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8203459",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE colocalizes with Abeta in monkey plaques and vessels",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7531418",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "LRP ligands accumulate on plaques; LRP clearance may be impaired there",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7534068",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE promotes beta-sheet fibril formation in vitro, apoE4 more than apoE3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7619525",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding"
+],
+"mechanism": "brain amyloid apoE exists as complexes with Abeta polymers",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7695621",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE binds plaque Abeta in situ, no isoform difference",
+"deposition_role": "",
+"agree": false,
+"reason": "\"no significant difference between the different ApoE isoforms, ApoE3 and ApoE4\" shows isoforms were compared"
+},
+{
+"pmid": "7715296",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE C-terminal fragment 216-299 co-purifies with plaques and forms fibrils",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7721816",
+"apoe_variable": "Lipidation",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "delipidation and denaturation during purification erase apoE3 preference for Abeta binding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "7846048",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE3 delays Abeta nucleation; apoE4 equal or weaker; N-terminal fragment active",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8525799",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "APOE genotype versus chromosome 14 mutation on plaque load in one family",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9174000",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE colocalizes with amyloid, tau and vessels in mouse lemur brain",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9174001",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE alleles do not change betaAPP processing or Abeta secretion in cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8602762",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "epsilon4 dose raises Abeta40-positive plaques, not Abeta42, possibly via deposition onto seeds",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8624080",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream",
+"Uptake and breakdown by cells"
+],
+"mechanism": "epsilon4 copy number tracks plaque density; apoE4 reverses Abeta neuroprotection",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8624107",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE3 lowers and apoE4 raises APP secretion in PC12 cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8631862",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE binds beta-sheet Abeta preferentially; binding depends on Abeta conformation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8679539",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "all three apoE isoforms form native complexes with Abeta, no difference",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8726460",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "native apoE3 forms SDS-resistant Abeta complex; apoE4 does not",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8733730",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE converts random-coil Abeta into beta-sheet amyloidogenic conformer",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8762193",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE expression inhibits aggregation of APP C-terminal fragments in COS cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8823200",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "all apoE isoforms equally block seeding and nucleation of Abeta fibrils",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8892351",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE4 increases Abeta neurotoxicity in parallel with filament promotion",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "8939715",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE binds Abeta seeds and nuclei, inhibiting rapid fibril extension",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9116241",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE and Abeta-like protein accumulate in ischaemic hippocampal CA1 after neuron death",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9003062",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "native apoE2 and apoE3 bind Abeta; apoE4 binding undetectable",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9057828",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE2 and E3, not E4, form complexes that block Abeta fusogenic aggregation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9099821",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE, glia and truncated Abeta colocalize in monkey plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9166797",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE complexes with Abeta1-40, removing free peptide and slowing fibril extension",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9211985",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE2 and E3 form SDS-stable Abeta complex; apoE4 and rat apoE do not",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9218507",
+"apoe_variable": "Presence only",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Receptor transport",
+"Toxicity or downstream",
+"Deposition in tissue"
+],
+"mechanism": "neurons take up apoE via gp330, stabilizing intracellular Abeta before death",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9224643",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE binds full-length APP through its Abeta region; no isoform difference",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9265639",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "nascent apoE binds Abeta in order E2 > E3 >> E4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9292695",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "regional and staging pattern of Abeta, APP and apoE positive plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9354781",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "none stated",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9369317",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "N-terminally truncated apoE predominates in amyloid deposits; may initiate plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9370233",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE deposits accumulate with Abeta deposits in transgenic mouse pancreas",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9398632",
+"apoe_variable": "Presence only",
+"abeta_step": "Binding",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE forms complexes with dimeric soluble Abeta in AD brain",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9412500",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Binding",
+"Receptor transport"
+],
+"mechanism": "apoE3 protects neurons from Abeta toxicity via complex formation and receptor uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9483513",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE-deficient mice accumulate congophilic Abeta-reactive granules in astrocytes",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9523562",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Receptor transport",
+"Binding"
+],
+"mechanism": "Abeta increases apoE4 more than apoE3 binding and neuronal uptake via apoE receptors",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9593736",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE binds APP ectodomain, isoform-dependently changing soluble APP secretion",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9651008",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE and ACT colocalize with plaques in cortex but not cerebellum",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9689467",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "laminin blocks apoE4-promoted Abeta40 fibril formation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9831470",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "lipid-bound apoE inhibits Abeta fibril formation less than lipid-free apoE",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9861015",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "soluble apoE-Abeta complex higher in controls; impaired binding in AD favors plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9922155",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE delays Abeta nucleation and extension, unlike antioxidants",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "9886074",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE C-terminal lipid-binding domain 200-299 binds Abeta; N-terminal domain does not",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10064733",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [],
+"mechanism": "Aβ competes with apoE for shared heparan sulfate proteoglycan uptake via common epitope",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10079115",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "human apoE3 and apoE4 equally suppress early plaque deposition versus mouse apoE",
+"deposition_role": "Readout",
+"agree": false,
+"reason": "similar levels of human apo E3 and apo E4 suppressed deposition even compared with no apo E; result is presence, not isoform"
+},
+{
+"pmid": "10194381",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE4 most enhances zinc and copper induced Aβ aggregation, chaperone-like",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10197820",
+"apoe_variable": "Amount",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Production"
+],
+"mechanism": "added apoE makes vascular smooth muscle cells accumulate Aβ, perhaps by binding it",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10320795",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "neuronal apoE lowers extracellular Aβ by isoform-specific receptor-mediated uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10338292",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [],
+"mechanism": "apoE2 and E3, not E4, promote Aβ uptake into cells via LRP",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10413465",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE cysteine 158 and both terminal domains needed for SDS-stable Aβ binding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10428074",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "hydrophobic residues of apoE C-terminal helices bind Aβ 29-42 fusogenic fragment",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10502286",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE-apoAII disulfide complex binds Aβ with higher affinity than apoE monomer",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10611368",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE gene dose drives amyloid deposition and fibrillization in APP mice",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10656299",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE4 oxidizes most easily, reducing its incorporation into phospholipid discs",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10686395",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "heparin binds apoE and weakens apoE-Aβ binding; apoE blocks heparin-driven fibrils",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10694577",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 yields over tenfold more fibrillar deposits than apoE3, apoE needed for neuritic plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10816430",
+"apoe_variable": "Lipidation",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "lipid-associated apoE3 binds Aβ better than apoE4; delipidation removes isoform difference",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10818507",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE4 pericytes die most from Dutch Aβ, apoE and Aβ accumulate at cell surface",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10842709",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "radiolabeled apoE binds preformed Aβ40 fibrils, competed by other plaque proteins",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10852539",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE needed for fibrillar neuritic plaques and vascular amyloid in APPsw mice",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10861213",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "one apoE site binds Aβ, gelsolin and prion amyloid fragments, raising thioflavin signal",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10920030",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "N-terminal receptor-binding domain of apoE3 forms SDS-resistant complex with Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "10952022",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Deposition in tissue",
+"Vessel-wall amyloid"
+],
+"mechanism": "brain apoE rises with Aβ in tg2576 mice, linked to impaired clearance",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11045665",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE removal shifts Aβ deposit distribution and blocks thioflavin-positive deposits",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11070505",
+"apoe_variable": "Other",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Binding",
+"Toxicity or downstream"
+],
+"mechanism": "apoAII-apoE3 complexes strengthen Aβ binding and reduce its neuroblastoma uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11123940",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "native apoE3 binds Aβ residues 13-28 plus C-terminus, also modified plaque Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12214086",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "APOE4 allele frequency tracks plaques, tangles and angiopathy in autopsy brains",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11145984",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Binding",
+"Aggregation in solution"
+],
+"mechanism": "apoE2 and E3 bind Aβ C-terminal domain and block neuronal apoptosis; apoE4 does not",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11290387",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE and Aβ shift PKC-alpha translocation without major change to APP processing",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11325345",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE deposits with reactive astrocytes during plaque maturation in Tg2576 mice",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11338204",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "insoluble apoE rises with insoluble Aβ as plaques form, apoE transcription up",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11343827",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "APOE4 carriers show more Aβ plaques in frontotemporal degeneration brains",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11523796",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "intracellular apoE interacts with APP in ER/Golgi, apoE4 raises Aβ production",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11553277",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE4 astrocytes in contact with neurons raise Aβ production, lower sAPPalpha",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11601499",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE4 brain expression accelerates Aβ deposition in APPsw mice, apoE3 does not",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11709540",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE4 hyper-expression does not change Aβ deposit onset, burden or distribution",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11732920",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "melatonin with apoE blocks fibril formation and apoE-dependent Aβ neurotoxicity",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12214069",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [],
+"mechanism": "Aβ clearance across blood-brain barrier unaffected by apoE absence or isoform",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11848621",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE3 and E4 raise Aβ endocytosis; Aβ degraded quickly only with apoE3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "11930162",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "epsilon4/epsilon4 vascular muscle cells suffer more iron-induced protein oxidation and Aβ buildup",
+"deposition_role": "",
+"agree": false,
+"reason": "oxidative stress induced by Fe2+ ions raised protein carbonyls; damage is iron-induced, not caused by Aβ"
+},
+{
+"pmid": "11950276",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "human apoE isoforms delay fibrillar Aβ deposition E2 > E3 > E4, shift soluble Aβ",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12000192",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE4 allows faster Aβ fibril nucleation than apoE3, via oligomeric intermediates",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12015813",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE3 residue 112 cysteine and domain salt bridges allow SDS-stable Aβ complex",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12117549",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "LRP colocalizes with apoE in cored plaques and plaque-surrounding astrocyte processes",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12128082",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE2, not apoE4, competes with Aβ at phosphatidylserine site, blocking cytotoxicity",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12393935",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "CSF apoE3 forms SDS-resistant Aβ complexes poorly; CSF factors interfere",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12419536",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE absence raises beta-CTFs and Aβ, altering APP processing in mice",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12451108",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "after brain injury apoE4 mice form more thioflavin-positive amyloid than apoE3",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12486146",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE3, not apoE4, delays Aβ-dependent synaptic deficits independent of plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12498970",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Production"
+],
+"mechanism": "TGFbeta1 with apoE4 drives Aβ/apoE deposits and APP retention in vascular myocytes",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12573540",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "cholesterol and apoE colocalize in fibrillar plaque cores in transgenic mice",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12590160",
+"apoe_variable": "Amount",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE-dependent peripheral Aβ sequestration by liver and kidney after injection",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12614344",
+"apoe_variable": "Amount",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE increases soluble Aβ uptake into synaptic terminals through LRP",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12914965",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 accumulates longer in lysosomes of iron-stressed vascular cells, forming apoE-Aβ deposits",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "12944519",
+"apoe_variable": "Amount",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "apoE needed for vascular amyloid and microhemorrhage, shifting Aβ40:42 ratio",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "14741101",
+"apoe_variable": "Amount",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Deposition in tissue",
+"Aβ level only"
+],
+"mechanism": "apoE and clusterin together lower interstitial Aβ half-life and deposition",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15084661",
+"apoe_variable": "Presence only",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "Aβ dimers build up in lipid rafts, followed by apoE and phospho-tau",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15195085",
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "astrocyte apoE needed to internalize and degrade deposited Aβ, blocked by RAP",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15221339",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "iron stress raises APP C-terminal fragments in lysosomes of epsilon4 vascular cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15225622",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE4 aged synaptosomes carry more GM1 ganglioside, seeding faster Aβ aggregation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15229191",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "human APOE raises brain Aβ regardless of allele, independent of cholesterol level",
+"deposition_role": "",
+"agree": false,
+"reason": "presence of human APOE significantly increases brain Abeta levels, irrespective of genotype; no isoform difference"
+},
+{
+"pmid": "15271579",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "Abeta and apoE4 increase lipoprotein deposition on heparan sulfate surface model",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15287908",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "human apoE3 but not apoE4 prevents age-related rise in mouse brain Abeta",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15312168",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE reduces gamma-secretase cleavage of APP, lowering secreted Abeta",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15312232",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE3 and apoE4 equally promote Abeta42 fibril formation in thioflavin T assay",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15312961",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream",
+"Aβ level only"
+],
+"mechanism": "apoE and ACT promote fibrillar amyloid deposition that drives cognitive impairment",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15331417",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding",
+"Aggregation in solution",
+"Toxicity or downstream"
+],
+"mechanism": "Abeta12-28P peptide blocks apoE-Abeta binding, reducing fibrils and plaques",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15365176",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 enhances nucleation of Abeta deposits after neprilysin inhibition",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15582748",
+"apoe_variable": "Other",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "apoER2 loss raises brain APP and Abeta levels after deafferentation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15657137",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "lentiviral apoE4 raises and apoE2 lowers hippocampal Abeta and amyloid",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15772340",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Aβ level only"
+],
+"mechanism": "apoE4 favors vascular amyloid over plaques and shifts Abeta40:42 ratio",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15837562",
+"apoe_variable": "Cell source",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "astrocyte-secreted apoE3 and E4 bind Abeta equally; SDS-stable complexes E3 more than E4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15880461",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "Abeta42 binds apoE C-terminal domain, shown by FRET",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15888448",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "LDLR endocytoses apoE and sets its brain level without changing plaques",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16011742",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "13 kDa C-terminal apoE fragment stabilizes toxic Abeta hexamers, blocks fibrils",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16118797",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE and apoJ rise after brain injury and colocalize with Abeta",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16131732",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "Abeta changes apoE isoform-specific lipoprotein binding to fibroblasts",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16140289",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "lipidated apoE4 binds intermediate aggregated Abeta more than apoE2 or E3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16195918",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE complexes with Abeta in newly formed plaques, concealing N-terminal epitopes",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16207707",
+"apoe_variable": "Lipidation",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid",
+"Aβ level only"
+],
+"mechanism": "ABCA1 loss lowers soluble apoE yet amyloid load rises or stays",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16207713",
+"apoe_variable": "Lipidation",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "ABCA1 deficiency lowers soluble apoE and increases plaques and angiopathy",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16344478",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE4 stimulates APP recycling via LRP, raising Abeta production",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "15993987",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "iron drives lysosomal Abeta uptake and deposition in e4/e4 vascular muscle cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16400027",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid",
+"Aβ level only"
+],
+"mechanism": "neuronal versus glial apoE4 changes regional plaque and angiopathy load",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16401069",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "lipid-free apoE self-assembly creates ligand for LRP but not LDL receptor",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16566598",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "C-terminal truncation disorganizes apoE4 structure; residues 261-272 bind lipid",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16683250",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "thrombin raises apoE; infused apoE4 causes Abeta deposition and memory deficit",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16890957",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "unstable apoE N-terminal domain speeds apoE aggregation into toxic fibrils",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17012232",
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Receptor transport",
+"Aβ level only"
+],
+"mechanism": "LRP endocytoses Abeta42 directly and via apoE into neuronal lysosomes",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17116874",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid",
+"Clearance from brain",
+"Toxicity or downstream"
+],
+"mechanism": "Abeta12-28P blocks apoE-Abeta binding, favoring clearance over deposition",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "16815595",
+"apoe_variable": "Presence only",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Vessel-wall amyloid",
+"Deposition in tissue"
+],
+"mechanism": "apoE colocalizes with Abeta in perivascular drainage channels",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17077814",
+"apoe_variable": "Lipidation",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Receptor transport",
+"Binding"
+],
+"mechanism": "Abeta exits across blood-brain barrier via LRP1; apoE3 binding slows efflux",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17121837",
+"apoe_variable": "Lipidation",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "ABCA1 and ABCG1 efflux cholesterol to apoE discs, suppressing APP cleavage to Abeta",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17187933",
+"apoe_variable": "Other",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE(133-149) mimetic peptide lowers Abeta42 and inflammation after head injury, genotype-dependent",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17428983",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE binding apoER2 with X11 drives APP and BACE endocytosis, apoE4 most",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17472586",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "apoE isoforms do not differ in Abeta in low-density membrane domains",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17504266",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "folate deficiency raises presenilin and gamma-secretase; apoE absence worsens it",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17666042",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream",
+"Aβ level only"
+],
+"mechanism": "environmental stimulation causes apoE4-specific plaques and intraneuronal oligomeric Abeta",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17916554",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE and its N- and C-domains bind and cross-link Abeta fibrils",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "17935896",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "apoE absence raises baseline Abeta40 and alters apoER2 after deafferentation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18023277",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE3 sialic acid at Thr194 strengthens Abeta42 binding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18297066",
+"apoe_variable": "Amount",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "alpha-synuclein raises apoE; apoE deletion delays neurodegeneration and Abeta accumulation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18359298",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE4 recycles less in neurons but cholesterol efflux is unchanged",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18407659",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "Abeta binds apoE C-terminal helix and impairs its lipid binding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18448646",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [],
+"mechanism": "apoE4 with Abeta buildup causes lysosomal activation and neuron loss",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18480287",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Aβ level only"
+],
+"mechanism": "human apoE shifts Dutch/Iowa amyloid from vessels to parenchymal plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18485101",
+"apoe_variable": "Other",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "sulfatides boost apoE-mediated endocytic uptake of Abeta, favoring Abeta42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18549781",
+"apoe_variable": "Lipidation",
+"abeta_step": "Breakdown by enzymes",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Deposition in tissue"
+],
+"mechanism": "lipidated apoE boosts neprilysin and IDE Abeta degradation; LXR agonist cuts load",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18648325",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "neuronal betaAPP induction depends on apoE level; apoE enriched in plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "18755411",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 knock-in mice have more vascular amyloid and hemorrhage",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "19033669",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Clearance from brain",
+"Binding"
+],
+"mechanism": "apoE4 redirects Abeta blood-brain barrier clearance from fast LRP1 to slow VLDLR",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "19295164",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Breakdown by enzymes",
+"Receptor transport"
+],
+"mechanism": "apoE2 macrophages degrade Abeta better via LDL receptors and MMP-9",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "19457069",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "diet deficiency raises presenilin and gamma-secretase; apoE genotype modifies Abeta rise",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "19474305",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE4 lowers brain apoE protein and raises Abeta levels and amyloid burden",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20034483",
+"apoe_variable": "Cell source",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Vessel-wall amyloid",
+"Toxicity or downstream"
+],
+"mechanism": "pericyte-derived apoE reduces Abeta internalization and toxicity in vessel-wall cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20070866",
+"apoe_variable": "Other",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "altered apoE glycosylation accompanies Abeta42 accumulation in Niemann-Pick C mice",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20140182",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "only apoE4 misfolds when bound to Abeta via salt-bridge rearrangement, in simulation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20170526",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE3 forms disulphide dimers in human brain; apoE4 cannot",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20406479",
+"apoe_variable": "Other",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE receptor-binding peptide repeats raise surface APP and lower Abeta",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20412390",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 166-299 fragment drives neuroblastoma uptake of extracellular Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20555142",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [],
+"mechanism": "apoE4 slows peripheral plasma clearance of Aβ42 by liver and kidney",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20847432",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "rs429358 site alone sets CSF Aβ42 and dementia risk",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20858958",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 drives intraneuronal Aβ oligomers, lysosomal and mitochondrial damage after neprilysin block",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21034469",
+"apoe_variable": "Lipidation",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "LXR agonists raise apoE and lipidation, moving Aβ out to CSF",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "20588316",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE4 worsens age-dependent functional outcome after brain injury in mice",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21069870",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE3 binds toxic Aβ oligomer more tightly than apoE4 via C-terminal domain",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21210284",
+"apoe_variable": "Cell source",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Clearance from brain"
+],
+"mechanism": "astrocyte LRP1 takes up neuronal apoE–Aβ complexes for perivascular drainage",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21219931",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "mouse apoE solubility profile parallels Aβ42 in 5xFAD brain extracts",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21239853",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "Aβ12-28P peptide blocks apoE–Aβ binding, cutting vascular amyloid and microhemorrhages",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21266538",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE4 binds and stabilizes Aβ oligomers, blocking fibril formation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21297948",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "FLIM-FRET shows apoE3 closer to Aβ in plaques; apoE4 more cleaved",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21347323",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE3 versus apoE4 differ in tau phosphorylation under insulin resistance and pioglitazone",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21350674",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 gain of function drives intraneuronal Aβ42 oligomer buildup after neprilysin block",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21368138",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding",
+"Clearance from brain",
+"Toxicity or downstream"
+],
+"mechanism": "C-terminal-truncated apoE4 binds Aβ poorly, clearing less and adding toxicity",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21562267",
+"apoe_variable": "Cell source",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "astrocytic LXRα-induced apoE release makes microglia phagocytose fibrillar Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21593558",
+"apoe_variable": "Other",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE-binding protein TMCC2 with apoE (more with E4) raises Aβ production from APP",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21715678",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Aβ level only",
+"Deposition in tissue",
+"Production"
+],
+"mechanism": "apoE isoforms differ in interstitial fluid Aβ clearance, not synthesis",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "21873229",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "NMR structure of apoE3 domain topology; no Aβ step measured",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22159114",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "halving human apoE gene dose lowers plaque deposition regardless of isoform",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22020632",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Clearance from brain"
+],
+"mechanism": "higher synaptic apoE and cholesterol go with lower synaptic Aβ in apoE2/4 mice",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22130662",
+"apoe_variable": "Other",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE cholesterol efflux speeds microglial Aβ transport to lysosomes via Rab7 recycling",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22138302",
+"apoe_variable": "Cell source",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "astrocyte apoE lipoproteins bind Aβ most strongly in size-exclusion assay",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22323736",
+"apoe_variable": "Amount",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "RXR agonist bexarotene induces apoE, speeding soluble Aβ clearance",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22383525",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "astrocyte LDLR binds Aβ and takes it up without apoE",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22492035",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "lowering apoE gene copy number reduces Aβ and plaque load in aged mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22512932",
+"apoe_variable": "Lipidation",
+"abeta_step": "Clearance from brain",
+"other_steps": [],
+"mechanism": "ABCA1 changes apoE turnover but not Aβ clearance, by isotope labeling",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22635103",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid",
+"Toxicity or downstream"
+],
+"mechanism": "apoE2 and apoE4 both shift Dutch/Iowa Aβ from vessels to parenchymal plaques",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22637583",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 concentrates oligomeric Aβ at synapses, worsening synapse loss near plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22675504",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE isoform turnover rates in CSF measured by isotope labeling; Aβ only compared",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22848551",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Deposition in tissue",
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE4 impairs perivascular drainage of Aβ, with altered basement membrane proteins",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22967844",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "APOE genotype alters vascular LRP1 expression in cerebral amyloid angiopathy",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22993429",
+"apoe_variable": "Lipidation",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Clearance from brain",
+"Toxicity or downstream"
+],
+"mechanism": "Abca1 loss raises plaques and cuts Aβ clearance only in apoE4 mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23060451",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE4 gives more compact plaques and higher soluble oligomeric Aβ in EFAD mice",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23100439",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE raises Aβ oligomer formation in order E2<E3<E4 via C-terminal domain",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23129750",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "anti-apoE antibody HJ6.3 binds plaque apoE and cuts amyloid via microglia",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "22914594",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "LRP1 takes Aβ42 into vascular smooth muscle cells; HDL-apoE3 lowers death",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23283348",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "neuronal sortilin takes up apoE–Aβ complexes; its loss raises plaque burden",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23293020",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "soluble apoE/Aβ complex lower with apoE4, oligomeric Aβ higher",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23349715",
+"apoe_variable": "Lipidation",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "LXR agonist GW3965 aids injury recovery partly through apoE lipidation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23371365",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Production",
+"Breakdown by enzymes"
+],
+"mechanism": "regional astrocyte apoE inversely tracks Aβ; synapses track Aβ positively",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23430745",
+"apoe_variable": "Other",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE binding slows Aβ oligomer growth in single-molecule fluorescence assay",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23499462",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "Aβ12-28P blocks apoE-dependent intraneuronal Aβ buildup and synapse loss",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23554593",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only",
+"Toxicity or downstream"
+],
+"mechanism": "APOE ε4 carriers show more amyloid PET and lower CSF Aβ in early MCI",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23584199",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 worsens axonal injury and tau after brain injury, not Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23601557",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "microdialysis measures brain fluid apoE; bexarotene raises apoE and lowers Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23603398",
+"apoe_variable": "Other",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Toxicity or downstream"
+],
+"mechanism": "apoE mimetic peptide cuts plaques and glial activation, raises Aβ uptake",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23620513",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Binding",
+"Clearance from brain"
+],
+"mechanism": "apoE and Aβ compete for astrocyte LRP1 uptake despite little direct binding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "23684315",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "young apoE4 mice accumulate neuronal Aβ42, hyperphosphorylated tau, synaptic loss",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24066161",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE deficiency and occlusal stress raise Aβ42 and β-secretase in rat hippocampus",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24145446",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Production"
+],
+"mechanism": "apoE4 binds APP, lowers SirT1, raises tau phosphorylation and cell death",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24179803",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "BDNF Met allele raises amyloid PET load only in apoE4 carriers",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24259049",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Clearance from brain",
+"Toxicity or downstream",
+"Aβ level only"
+],
+"mechanism": "viral apoE4 raises oligomers and plaques, apoE2 lowers; Aβ export to plasma differs",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24117759",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "Aβ12-28P blocks apoE–Aβ binding, lowering amyloid and tau in 3xTg mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24368217",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "estrogen lowers Aβ with apoE2/3 but raises amyloid with apoE4",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24446231",
+"apoe_variable": "Other",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "added apoE and apoJ reduce astrocyte or microglial uptake of Aβ forms",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24491019",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE raises Aβ40 cell association via heparan sulfate and LRP1",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24644280",
+"apoe_variable": "Rare variant",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 L28P destabilized structure promotes neuronal Aβ42 uptake and oxidative stress",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24694076",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE4 mice show more Aβ deposits, atrophy and memory loss",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24849360",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "anti-apoE antibody binds aggregates, stops new deposits and plaque growth",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24948358",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 raises microglial reactivity and IL-1β around Aβ plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "24972680",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding",
+"Toxicity or downstream"
+],
+"mechanism": "Aβ12-28P peptide blocks apoE–Aβ binding, cutting plaques and neuritic damage",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25015123",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Clearance from brain"
+],
+"mechanism": "apoE4 fails to limit Aβ-induced LDLR and LRP1 shedding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25058565",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "haptoglobin binds Aβ and promotes apoE–Aβ complex formation in all isoforms",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25207746",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE binds Aβ oligomers and fibrils, slowing aggregation, most for apoE4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25217640",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Binding"
+],
+"mechanism": "RXR agonists raise ABCA1 and apoE4 lipidation, lowering soluble Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25482438",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 binds LR11/SorLA most, boosting cellular Aβ uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25546376",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "cross-linking maps Aβ binding to both apoE domains, blocking fibrillization",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25859282",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "lower plasma apoE tracks higher cerebral amyloid burden on PET",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25871773",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "viral apoE2 raises lipidation and lowers Aβ; apoE4 does the opposite",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25918154",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE3 and apoE2 slow protofibril-to-fibril conversion more than apoE4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25956321",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "microglial elastase-like proteases cleave apoE4; elastase found in plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "25982728",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE4 induces Aβ42 aggregation on gold nanoparticles, read by plasmon shift",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26213366",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE expression slows APP trafficking, stabilizing APP and Alcadein β",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26346625",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE4 binds Aβ42 more and less insulin receptor, impairing insulin signaling",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26510953",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Clearance from brain",
+"Aβ level only"
+],
+"mechanism": "apoE and apoA1 deletion cuts plaques, speeds Aβ clearance, peripheral sink",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26538644",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Production",
+"Uptake and breakdown by cells"
+],
+"mechanism": "miR-33 blocks ABCA1; its inhibition raises apoE lipidation, lowers Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26556230",
+"apoe_variable": "Other",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "mouse apoE co-aggregates in plaques, human apoE4 in vessel amyloid",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26582141",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 raises BACE1 activity; female sex adds BACE1 expression via Sp1",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26582899",
+"apoe_variable": "Amount",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "Idol loss raises brain LDLR, clearing apoE and Aβ, shrinking plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26719695",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "ε4 homozygotes have lower CSF Aβ1-42 in late-onset AD",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27066559",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "low plasma apoE links to high cortical PiB, modulated by BIN1, CD2AP, CR1",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27239500",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "behavioral testing masks apoE4 versus apoE3 differences in brain Aβ and tau",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26327683",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Binding",
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE4/Aβ complexes attach weakly to laminin, impairing perivascular drainage",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26923027",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE4 astrocytes have lower autophagic flux, degrading plaques less well",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27040139",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Breakdown by enzymes",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "anti-apoE4 antibody relieves apoE4 inhibition of neprilysin, lowering neuronal Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27151330",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE particles compete with Aβ for HSPG, reducing cellular Aβ uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27189808",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [],
+"mechanism": "apoE4 plus Aβ42 impairs insulin-driven AMPA receptor signaling and memory",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27297672",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Production"
+],
+"mechanism": "raising apoE4 with bexarotene does not reverse post-injury Aβ40 accumulation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27318144",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "AAV apoE2 delivery lowers soluble Aβ and amyloid burden in mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27330841",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "truncated apoE fragment localizes to neurofibrillary tangles in Down syndrome brain",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27358067",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "ε4 and low CSF Aβ42 linked to reduced DHA transport into CSF",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27372644",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "VEGF upregulation reverses apoE4-driven Aβ42 and tau accumulation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27379525",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "HtrA1 protease degrades apoE4 faster than apoE3; apoE4 blocks tau degradation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27476701",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4-165 fragment of exact length promotes intraneuronal Aβ42 and oxidative stress",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27477018",
+"apoe_variable": "Other",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "TREM2 binds apoE and lipoproteins, driving microglial uptake of Aβ complexes",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27567858",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "ABCA1 agonist CS-6253 raises apoE4 lipidation, lowering neuronal Aβ42 and tau",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27653981",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "CSF lipoprotein particles slow Aβ aggregation, more in ε4 carriers",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "27793990",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "CSF apoE isoform amounts shift with age and amyloid; track CSF Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29067298",
+"apoe_variable": "Amount",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "bexarotene raises CSF apoE 25% but leaves Aβ turnover unchanged in humans",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "26742512",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE fragments track intracellular Aβ; full-length apoE tracks extracellular Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28111074",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE4 raises APP transcription through DLK, MKK7, ERK1/2 and AP-1 signal",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28140404",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Production"
+],
+"mechanism": "airborne particulate matter raises amyloid and APP processing, worse in APOE4",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28143566",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Vessel-wall amyloid"
+],
+"mechanism": "APOE genotype changes microglial phagocytosis and plaque loss during anti-Aβ immunotherapy",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28164773",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE4 lowers ADAM10 α-secretase activity, reducing sAPPα formation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28241068",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "LXR agonist raises ABCA1 and apoE lipidation, lowering Aβ oligomers",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28507298",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "APOE2 carriers accumulate less amyloid on follow-up PiB-PET",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28612048",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "Western diet raises amyloid deposits and gliosis in APOE4 mice only",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28634550",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Binding"
+],
+"mechanism": "APOE4/4 cells show less SORL1 and weakened SORL1–APP binding",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28808293",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Binding",
+"Aggregation in solution",
+"Toxicity or downstream"
+],
+"mechanism": "peptoid blocks apoE–Aβ binding, curbing apoE4 fibrillogenesis and plaque pathology",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28899010",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE ε3/4 neurons alter APP processing, raising Aβ42, via DSG2",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "28994390",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE and HDL together move Aβ across engineered vessels, apoE4 weaker",
+"deposition_role": "",
+"agree": false,
+"reason": "Aβ \"transport across bioengineered human cerebral vessels\" is export across the vessel barrier, a listed clearance step."
+},
+{
+"pmid": "29216448",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE lowering by antisense changes plaque initiation, size and neuritic damage by timing",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29216449",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Clearance from brain",
+"Aggregation in solution"
+],
+"mechanism": "apoE4 at seeding stage lengthens Aβ half-life and enhances deposition",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30480236",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "apoE alleles alter brain glucose metabolism without changing soluble Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29038051",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "high-fat diet raises plaques in APOE4 mice via altered immune network",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29172001",
+"apoe_variable": "Presence only",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE4 and GMF co-localize in plaques and reactive astrocytes",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29450841",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 pulls down more Aβ and less insulin receptor than apoE3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29483128",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE loss reduces plaque compaction and microglial response around plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29600961",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "antibody to aggregated nonlipidated apoE cuts plaques via Fcγ receptors",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29632371",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 conformation raises Aβ secretion in human neurons; corrector reverses",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29743204",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "lipoprotein apoE4 raises neuronal BACE1 and Aβ production, not via cholesterol efflux",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29861287",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Production"
+],
+"mechanism": "apoE4 astrocytes and microglia take up less Aβ; neurons secrete more Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29946028",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 lowers NHE6, acidifies endosomes, traps LRP1, reducing astrocyte Aβ clearance",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "29950521",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE4 forms stronger complexes with Aβ in flow cytometry assay",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30026023",
+"apoe_variable": "Other",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE mimetic peptide combined with anti-Aβ scFv lowers Aβ burden in mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30028014",
+"apoe_variable": "Lipidation",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [],
+"mechanism": "4F peptide boosts astrocyte apoE secretion and lipidation via ABCA1, countering Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30182053",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 carriers' amyloid PET burden differs by sex and disease stage",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30340601",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "pericyte LRP1 clears aggregated Aβ42 with apoE3 but not apoE4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30367942",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "Aβ42 boosts apoE4 oligomers and toxicity; C-terminal mutations reduce both",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30617257",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "Trem2 loss raises seeding; microglia supply plaque-associated apoE",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30714958",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "apoE and PON1 deficiency gives atherosclerosis, plaques, tangles and leaky barrier",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30741718",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 raises Aβ deposition through neuronal LRP1",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30760557",
+"apoe_variable": "Amount",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE removal improves neuronal responses and reduces neuritic plaques and synapse loss in young APP mice",
+"deposition_role": "",
+"agree": false,
+"reason": "Main outcomes are neuronal responses, synapse loss, dystrophies and glia; plaque count is secondary."
+},
+{
+"pmid": "30850702",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE fragments form heteromers with Aβ42 in AD brain, more in apoE4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30918495",
+"apoe_variable": "Presence only",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE and apoJ found in vascular and parenchymal Aβ deposits",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "30954674",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "mouse Arg-61 apoE (domain interaction) raises Aβ species early, impairs hippocampus",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31058310",
+"apoe_variable": "Lipidation",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "lipidation on HDL-like particles prevents apoE's own aggregation; step is apoE aggregation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31071995",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE amyloidogenic stretches drive apoE aggregation and bind oligomeric Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31113487",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE4 reduces microglial plaque coverage, TREM2 and compaction, raising amyloid",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31130847",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE4 microglia take up less Aβ but more apoptotic cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31287614",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "full-length apoE binds Aβ oligomer intermediates multivalently and delays aggregation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31315437",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 endothelial cells secrete more Aβ and are proinflammatory, prothrombotic",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31623648",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "hepatocyte apoE deletion lowers plasma apoE but leaves brain plaques unchanged",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31641056",
+"apoe_variable": "Lipidation",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "apoE4 raises ARF6, traps ABCA1, lowers lipidation and Aβ degradation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31829176",
+"apoe_variable": "Presence only",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "apoE binds laterally along Aβ fibrils on sensor chip",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31853523",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "clusterin and oligomeric Aβ accumulate at synapses more in apoE4 carriers",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31571352",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [],
+"mechanism": "apoE blocks Aβ fibril elongation and maturation in thioflavin assays",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "31953617",
+"apoe_variable": "Amount",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding",
+"Toxicity or downstream"
+],
+"mechanism": "apoE inhibits Aβ40 and Aβ42 but not Aβ43 aggregation",
+"deposition_role": "",
+"agree": false,
+"reason": "\"all apoE isoforms were comparably capable of inhibiting aggregation\"; result depends on apoE presence at set ratio and Aβ type, not isoform."
+},
+{
+"pmid": "31991844",
+"apoe_variable": "Other",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue",
+"Breakdown by enzymes"
+],
+"mechanism": "zinc promotes apoE–Aβ complexes and aggregates, shielding them from proteases",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32007397",
+"apoe_variable": "Other",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE mimetic peptide CN-105 reduces Aβ deposition in apoE4 mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32141089",
+"apoe_variable": "Presence only",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE deposits in all plaques with local myelin lipid loss",
+"deposition_role": "",
+"agree": false,
+"reason": "Main result is plaque-associated \"myelin lipid loss\" and \"myelin sheath disruption\", damage rather than amount of amyloid."
+},
+{
+"pmid": "32213187",
+"apoe_variable": "Cell source",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Binding"
+],
+"mechanism": "apoE-enriched HDL keeps Aβ soluble and cuts smooth-muscle Aβ uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32256335",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "midlife activity does not change apoE4 effect on PET amyloid",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32514169",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "apoE4 pericytes via calcineurin-NFAT raise vascular amyloid in BBB model",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32703241",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "Trem2 loss alters plaque compaction and growth differently in apoE3 and apoE4 mice",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32941599",
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "SORL1 and TREM2 variants raise APOE, impairing microglial Aβ uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33044176",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "BDNF Met raises PET amyloid in apoE4 carriers only",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33129364",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 carriers have higher PET amyloid and faster tau accumulation",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33148816",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "apoE4 raises CAA severity; apoE2 not protective against CAA",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "32580638",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "computed apoE4 misfolds and binds Aβ more strongly than apoE3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33403386",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Production"
+],
+"mechanism": "apoE4 slows endosome-to-autophagosome transfer of Aβ; ascorbate frees heparan sulfate",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33569570",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE4 and amyloid PET positivity rates in trial screening cohort",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33597265",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "anti-human apoE antibody HAE-4 lowers CAA and plaques without microhemorrhage",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33716161",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 with 27-hydroxycholesterol activates C/EBPβ and δ-secretase in neurons",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33837271",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE2 lowers Aβ production through non-amyloidogenic APP processing",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "33962245",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 male carriers have lower CSF Aβ than females; tau higher in females",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34002480",
+"apoe_variable": "Other",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Deposition in tissue",
+"Production"
+],
+"mechanism": "APOE locus variants associate with plasma Aβ42 in genome-wide scan",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34019932",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "polyphenols alter apoE4 mutant structure and block cellular Aβ42 uptake and oxidative stress",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34099706",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE3 lipoprotein phospholipids drive faster microglial migration and Aβ uptake than apoE4",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34450034",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "apoE4 astrocyte cholesterol expands neuronal lipid rafts, raising APP processing",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34541285",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "none stated",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34617884",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "NHE6 loss speeds endosome acidification, cutting plaque load independent of apoE",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34643971",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "microglial apoE deletion enlarges plaques but leaves load and CAA unchanged",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34875506",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "apoE genotype does not change APP expression or cleavage in mouse brain",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34954207",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "apoE aggregates insoluble in amygdala and co-localizes with C4 in plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "34958873",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "neuronal apoE4 activates C/EBPβ, raising APP, BACE1 and δ-secretase cleavage",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35041991",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "sialic acid on apoE2 weakens Aβ17-24 binding and fibrillation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35061102",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 carriers have lower CSF Aβ42 and higher tau in MCI",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35109920",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "removing astrocyte apoE reduces plaque deposition and compaction and microglial activation",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35197846",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "APOE4 carriers accumulate cortical and striatal amyloid PET faster",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35236958",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "APOE4 raises PET Aβ deposition for given CSF Aβ42/40, mainly medial temporal",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35285073",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "anti-apoE antibody HAE-4 reduces plaques and Aβ-driven tau seeding",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35299942",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE isoforms differ in Aβ-induced cognitive impairment and insoluble cortical Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35454088",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "enoxaparin competes for apoE4 Aβ-binding sites in simulations, pH dependent",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35466940",
+"apoe_variable": "Other",
+"abeta_step": "Other",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "lipid aldehydes adduct apoE and ApoER2, disrupting Reelin-ApoER2-Dab1 signaling near plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35483916",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "APOE4 dose impairs blood-brain barrier waste clearance, tracking amyloid and iron",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35702728",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "astrocyte marker myo-inositol links to amyloid and tau only in apoE4 carriers",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35768831",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "imipramine and olanzapine inhibit apoE4-catalyzed Aβ oligomer and fibril formation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35806110",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "APOE4 vascular dysfunction, with greater amyloid and CAA in carriers",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35912087",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "APOE4 linked to microbleeds and small vessel markers with low CSF Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "35915180",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "liver-made apoE4 impairs cerebrovascular function and worsens brain amyloid",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36002891",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "low plasma apoE tracks low CSF Aβ42 and progression to dementia",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36130843",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE4 linked to Aβ pathology, APOE2 to tau pathology in Kii ALS/PDC",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36284363",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "APOE4 expression aggravates Aβ seeding in patient neurons via IGFBP3",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36399096",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE, TOMM40 and APOC1 variants associate with CSF and plasma Aβ42 and tau",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36429044",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 lipid homeostasis changes raise Aβ production and tau in neurons",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36457019",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 and female sex reduce astrocyte coverage and compaction of plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36522743",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "APOE genotype predicts memory decline only when amyloid PET is abnormal",
+"deposition_role": "",
+"agree": false,
+"reason": "Main result is memory and language decline modified by amyloid status; outcome is cognition, not amount of amyloid."
+},
+{
+"pmid": "36688173",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "sleep apnea and APOE4 independently associate with low CSF Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36908879",
+"apoe_variable": "Amount",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE knockout raises APP levels and alters tau, synapses and microglia",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38912292",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE4 accumulates in lysosomes, alters LAMP2A autophagic degradation of apoE; Aβ not measured",
+"deposition_role": "",
+"agree": false,
+"reason": "\"degradation of APOE itself\": the step measured is apoE degradation, no Aβ uptake or breakdown measured."
+},
+{
+"pmid": "36516004",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue",
+"Vessel-wall amyloid"
+],
+"mechanism": "AD and non-AD pathologies mediate APOE effect on cognition",
+"deposition_role": "",
+"agree": false,
+"reason": "Causal mediation of cognition through neuropathologies; outcome is cognition, not amount of amyloid."
+},
+{
+"pmid": "36582176",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [
+"Binding"
+],
+"mechanism": "intracellular apoE4 binds γ-secretase, lowering its activity and Aβ production",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36597122",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "APOE alleles change amyloid PET burden and directly affect regional tau",
+"deposition_role": "",
+"agree": false,
+"reason": "Title and conclusion: direct APOE effects on regional tau, beyond amyloid burden; tau is the main outcome."
+},
+{
+"pmid": "36638682",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Clearance from brain",
+"Aβ level only"
+],
+"mechanism": "apoE isoforms alter brain Aβ42 accumulation with age through gene expression changes",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "36922879",
+"apoe_variable": "Cell source",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "removing astrocyte apoE4 shifts fibrillar Aβ from parenchyma to vessels",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37137431",
+"apoe_variable": "Amount",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Clearance from brain"
+],
+"mechanism": "sleep loss lowers apoE and LRP1 via thyroid hormone T4, impairing Aβ clearance",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37155564",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 binds factor H weakly, allowing Aβ oligomerization and less microglial phagocytosis",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37157042",
+"apoe_variable": "Lipidation",
+"abeta_step": "Production",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "ACAT inhibitor lowers APP processing and Aβ without changing apoE4 lipidation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37211092",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Production",
+"other_steps": [
+"Deposition in tissue",
+"Vessel-wall amyloid"
+],
+"mechanism": "6KApoEp blocks apoE-APP binding, lowering APP transcription and amyloidogenic processing",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37220621",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "APOE4 homozygotes show altered CSF sphingolipids and lower CSF Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37221560",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE glycosylation correlates with CSF Aβ42; desialylated apoE lowers microglial Aβ degradation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37279069",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "sleep loss raises plaques and tau seeding only with apoE4",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37290814",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "astrocyte apoE meets APP/Aβ in neuronal endosomes; apoE4 raises neuronal Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37336366",
+"apoe_variable": "Isoform",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Production"
+],
+"mechanism": "apoE4 cholesterol overload suppresses PKCε, causing cholinergic neuron death",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37488092",
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "Sirt2 inhibition lowers astrocyte and microglia apoE secretion, reducing extracellular Aβ degradation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37496307",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "sex and APOE4 status change amyloid PET burden in early-onset AD",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37569528",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Clearance from brain"
+],
+"mechanism": "APOE dose shifts CSF Aβ42/40; blood-brain barrier leak unaffected",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37572524",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "APOE4 carriers with Parkinson's have lower CSF Aβ42",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37749326",
+"apoe_variable": "Cell source",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "microglial apoE4 induces ITGB8-TGFβ checkpoints that blunt plaque-clearing microglial response",
+"deposition_role": "",
+"agree": false,
+"reason": "Microglial response, astrocyte cross-talk, plaque encapsulation and clearance via LGALS3 is the tested step; plaque load is readout."
+},
+{
+"pmid": "37833781",
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "autologous serum changes apoE and TREM2 in macrophages; Aβ uptake lower in apoE4 carriers",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37857162",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "apoE4 increases plaque pathology and glial activation in APP knock-in mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37857825",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "microglial apoE3 but not apoE4 boosts plaque-surrounding microglia via lipid metabolism",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38010414",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution",
+"Deposition in tissue"
+],
+"mechanism": "apoE opens helices to bind Aβ fibril sides or ends, modeled by docking",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38020764",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE4 and female sex raise plaque deposition and neuroinflammation with age",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38102668",
+"apoe_variable": "Lipidation",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "CS-6253 stabilizes ABCA1, raising lipidated apoE and lowering Aβ and plaques",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38204816",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "flavonoids and fenofibrate lower apoE4-induced APP processing and Aβ production",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37653269",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "apoE4 links to lower CSF Aβ42 in Lewy body dementia",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "37759100",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE4 lowers CSF Aβ42 and raises tau over time, differing by race",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38280459",
+"apoe_variable": "Amount",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "SphK2/S1P blocks RXR binding at APOE promoter, lowering apoE and astrocyte Aβ uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38301647",
+"apoe_variable": "Rare variant",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "APOE loss-of-function carriers show no plaques and normal CSF amyloid",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38306049",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "APOE2 dosage lowers hippocampal soluble Aβ42 in EFAD mice",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38336940",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE4 raises insoluble Aβ and pTau, effect lost with AGD tau",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38375983",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "siRNA silencing of brain Apoe cuts APOE-rich amyloid cores, activates immunity",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38421952",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Binding"
+],
+"mechanism": "intracellular apoE binds Aβ oligomers, changing their stoichiometry and toxicity",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38468308",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "APOE4 lowers microglial P2RY12, slowing process movement toward Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38504517",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "gene-delivered APOE2 reduces plaques and microglial activation despite APOE4",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38675451",
+"apoe_variable": "Lipidation",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "glucose activates LXR, raising ABCA1/ABCG1 and apoE4 lipidation in astrocytes; no Aβ measured",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38742194",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "estradiol effect on Aβ and memory depends on APOE genotype",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "38824138",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding",
+"Uptake and breakdown by cells",
+"Toxicity or downstream"
+],
+"mechanism": "apoE co-aggregates with Aβ; non-lipidated apoE4 complexes impair glial clearance",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39114318",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "liver enzyme ratios link to amyloid PET only in APOE4 carriers",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39273325",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "radiation, travel and sex effects on fibrillar amyloid and memory differ by apoE genotype",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39334477",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "humanized APOE rats differ in Aβ43, cytokines, LTP and serum lipids",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39345217",
+"apoe_variable": "Lipidation",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "miR-33 loss raises ABCA1 and apoE lipidation, lowering plaques, boosting microglial phagocytosis",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39394110",
+"apoe_variable": "Isoform",
+"abeta_step": "Receptor transport",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "apoE4 impairs LRP1 and P-gp dependent brain-to-blood Aβ transport across endothelial cells",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39419029",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Uptake and breakdown by cells"
+],
+"mechanism": "apoE fibrillar aggregates in microglial endolysosomes seed Aβ plaque formation",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39506961",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Deposition in tissue",
+"Toxicity or downstream"
+],
+"mechanism": "APOE2 gene delivery raises soluble Aβ oligomers, possibly by dissociating them from aggregates",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39511891",
+"apoe_variable": "Rare variant",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "AAV-delivered APOE2-Christchurch lowers Aβ and aggregates and tau tangles in APOE4 mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39528861",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "astrocyte-expressed APOE restores fibrillar plaques and plaque-associated microglial responses",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39658587",
+"apoe_variable": "Isoform",
+"abeta_step": "Clearance from brain",
+"other_steps": [
+"Aβ level only"
+],
+"mechanism": "CSF-to-plasma Aβ oligomer correlation shows impaired brain clearance in ε4 carriers",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39744521",
+"apoe_variable": "Amount",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "Apoe knockout alters miRNAs, glial markers and APP/Aβ accumulation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39844286",
+"apoe_variable": "Rare variant",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "Christchurch variant enhances plaque-associated microglia and lowers plaque load",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "39995873",
+"apoe_variable": "Isoform",
+"abeta_step": "Production",
+"other_steps": [],
+"mechanism": "astrocyte apoE4 increases APP on neuronal lipid rafts, raising Aβ42 synthesis",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40005250",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "flavonoid isobavachin stabilizes apoE4 structure; no Aβ step measured",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40019771",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "Aβ peptides speed plasmin degradation of apoE4 but not apoE3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40109561",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "apoE genotype and microdialysate Aβ peptide levels after brain injury; none stated beyond association",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40164781",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "APOE4 reduces microglial autophagic flux and mitochondrial function, impairing Aβ plaque uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40307424",
+"apoe_variable": "Amount",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "APOE deficiency blocks amyloid-driven tau and DAM conversion, reduces dense-core plaques",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40307479",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE4 binds Aβ42 fibril ends weakly, inhibiting elongation less than apoE3",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40813385",
+"apoe_variable": "Isoform",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "primed astrocytes promote microglial Aβ uptake; APOE4 astrocytes prime poorly",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40892789",
+"apoe_variable": "Structure or fragment",
+"abeta_step": "Binding",
+"other_steps": [],
+"mechanism": "receptor-domain nsSNP L122P predicted to bind Aβ more tightly in docking",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "40962157",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Vessel-wall amyloid"
+],
+"mechanism": "APOE4 raises plaque, diffuse and vascular Aβ amount without changing plaque type",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41022324",
+"apoe_variable": "Other",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE binds GM1 and LDLR carries it into cells; GM1 promotes Aβ aggregation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41185093",
+"apoe_variable": "Isoform",
+"abeta_step": "Aggregation in solution",
+"other_steps": [
+"Binding"
+],
+"mechanism": "apoE4 N-domain binds Aβ more, slows aggregation at low and speeds at high Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41288387",
+"apoe_variable": "Lipidation",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "CRISPR editing of miR-33 in astrocytes restores apoE lipidation and lowers pathology",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41384508",
+"apoe_variable": "Amount",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Receptor transport"
+],
+"mechanism": "neuronal Idol deletion raises LDLR, alters APOE level and reduces amyloid",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41522467",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "none stated",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41588232",
+"apoe_variable": "Cell source",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "none stated (no abstract); lower microglial APOE expression linked to less CAA",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41726734",
+"apoe_variable": "Isoform",
+"abeta_step": "Binding",
+"other_steps": [
+"Aggregation in solution"
+],
+"mechanism": "apoE isoforms bind Aβ at micromolar affinity and inhibit Aβ42 fibrillization",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41768790",
+"apoe_variable": "Isoform",
+"abeta_step": "Other",
+"other_steps": [],
+"mechanism": "apoE4 carries less ethanolamine plasmalogen than apoE3 in CSF; no Aβ measured",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41890209",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "liver fibrosis stage modifies APOE4 association with amyloid PET SUVR",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "41916957",
+"apoe_variable": "Rare variant",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "astrocytic APOE3-Christchurch lowers oligomeric Aβ and favors compact fibrillar plaques",
+"deposition_role": "Mechanism",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42100472",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE4 with sex and diet alters brain Aβ and mitochondrial pathways",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42277961",
+"apoe_variable": "Blocking the apoE–Aβ contact",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "anti-apoE4 antibody shrinks plaques but not vascular fibrillar Aβ",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42467931",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "prime editing converts APOE4 to APOE3, lowering Aβ42, tau phosphorylation and ERK1/2",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42570239",
+"apoe_variable": "Cell source",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "transplanted human APOE4 astrocytes increase plaque burden and plaque-clustering microglia",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42660456",
+"apoe_variable": "Lipidation",
+"abeta_step": "Binding",
+"other_steps": [
+"Uptake and breakdown by cells",
+"Toxicity or downstream"
+],
+"mechanism": "unlipidated apoE binds Aβ oligomers and blocks astrocyte uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42785300",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [],
+"mechanism": "APOE4 pericytes turn into fibronectin-secreting myofibroblasts via TGF-β, promoting vascular amyloid",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42807347",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "ε4 dose raises amyloid PET burden and, after adjustment, regional tau",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42889177",
+"apoe_variable": "Rare variant",
+"abeta_step": "Production",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE3ch shifts APP processing toward non-amyloidogenic cleavage in APP-duplication neurons",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "42982855",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [
+"Toxicity or downstream"
+],
+"mechanism": "APOE2 in heterozygotes lessens APOE4-driven plaques and microglial activation",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "43004463",
+"apoe_variable": "Isoform",
+"abeta_step": "Deposition in tissue",
+"other_steps": [],
+"mechanism": "perinatal masculinization changes plaque numbers in APOE4 female mice",
+"deposition_role": "Readout",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "43007869",
+"apoe_variable": "Rare variant",
+"abeta_step": "Toxicity or downstream",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "APOE Christchurch limits Aβ-induced tau and α-synuclein aggregation",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "43011205",
+"apoe_variable": "Isoform",
+"abeta_step": "Aβ level only",
+"other_steps": [],
+"mechanism": "CSF Aβ42 statistically mediates APOE4 effect on clinical decline",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "43132746",
+"apoe_variable": "Cell source",
+"abeta_step": "Uptake and breakdown by cells",
+"other_steps": [],
+"mechanism": "microglial Apoe loss raises apoC1, which suppresses synaptic Aβ uptake",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+},
+{
+"pmid": "43185658",
+"apoe_variable": "Isoform",
+"abeta_step": "Vessel-wall amyloid",
+"other_steps": [
+"Deposition in tissue"
+],
+"mechanism": "anti-Aβ antibody clears plaques but raises vascular amyloid in APOE4 mice",
+"deposition_role": "",
+"agree": true,
+"reason": ""
+}
+]

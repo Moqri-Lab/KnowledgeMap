@@ -1,0 +1,422 @@
+[
+ {
+  "pmid": "18499745",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "BACE1 inhibitors lowered brain Aβ40 only in P-glycoprotein knockout mice; no APP mutation was tested.",
+  "finding": "Three BACE1 inhibitors cut Aβ in cells and plasma but not brain of wild-type mice because P-glycoprotein pumps them out of brain.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "18535156",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Neurons lacking APP and APLP2 had less VGLUT2 and weaker glutamate transmission; Aβ was not measured.",
+  "finding": "Stem-cell-derived neurons lacking APP and APLP2 show reduced VGLUT2 and defective glutamatergic transmission, restored by the APP intracellular domain.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "18570439",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "Swedish APP, said to overproduce Aβ, gave less pyroglutamate Aβ3(pE)-40/42 than normal APP in cells.",
+  "finding": "Glutaminyl cyclase forms pyroglutamate-modified Aβ after APP processing in cells, and its inhibitor PBD150 blocks Aβ3(pE)-42 formation.",
+  "mutation": "Swedish; E599Q (engineered, Aβ position 3)"
+ },
+ {
+  "pmid": "18575606",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "In flies X11 did not alter γ-secretase cleavage of APP and ubiquilin changed APP levels; no mutation tested.",
+  "finding": "Drosophila reporters identify X11L as a regulator of the APP intracellular domain and ubiquilin as a regulator of APP steady-state levels.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "18597778",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Simulations: E22 mutants (Italian, Arctic, Dutch) kept the 24-28 bend of Aβ21-30; Iowa D23N formed a turn instead.",
+  "finding": "Molecular dynamics simulations suggest E22 and D23 familial mutations affect folding and aggregation of Aβ by fundamentally different structural mechanisms.",
+  "mutation": "E22K (Italian), E22G (Arctic), E22Q (Dutch), D23N (Iowa)"
+ },
+ {
+  "pmid": "18602473",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Breakdown by cells",
+  "verdict": "Mixed",
+  "result": "Flemish A21G Aβ was degraded more slowly by neprilysin than normal Aβ; other mutants and enzymes showed no difference.",
+  "finding": "Intra-Aβ mutations change fibril nucleation and extension differently, and only the Flemish peptide resists neprilysin while IDE and plasmin degrade all peptides alike.",
+  "mutation": "A21G (Flemish), E22G (Arctic), E22K (Italian), E22Q (Dutch), D23N (Iowa)"
+ },
+ {
+  "pmid": "18675254",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Overexpressing SUMO-1 and ubc9 lowered Aβ aggregate levels in cells expressing V642F mutant APP; no normal-APP comparison stated.",
+  "finding": "APP is sumoylated at lysines 587 and 595 beside the β-secretase site, and sumoylation is associated with decreased Aβ aggregate levels.",
+  "mutation": "V642F (V717F in APP770 numbering)"
+ },
+ {
+  "pmid": "18678563",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch E22Q Aβ40, like normal Aβ40, impaired hippocampal plasticity in rats without changing local blood flow.",
+  "finding": "Injected soluble Aβ inhibits hippocampal synaptic plasticity in rats at doses that do not alter resting or activity-evoked cerebral blood flow.",
+  "mutation": "E22Q (Dutch)"
+ },
+ {
+  "pmid": "18679696",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice showed phospho-tau in plaque-associated neurites; Aβ was not compared with normal APP.",
+  "finding": "Combining Swedish APP with mutant tau in mice brings earlier and stronger tau phosphorylation at the 12E8 epitope and AD-like neuritic plaques.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "18687920",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Three APP transgenic lines responded similarly to γ-secretase inhibition regardless of their familial APP mutations.",
+  "finding": "γ-Secretase inhibition in APP transgenic mice reveals a rapidly turning-over soluble brain Aβ pool and lowers plaque formation without removing existing plaques.",
+  "mutation": "familial APP mutations (not named)"
+ },
+ {
+  "pmid": "18691390",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Tg2576 mutant-APP mice accumulated insoluble Aβ40 in retina compared with non-transgenic mice; no normal-APP transgene control.",
+  "finding": "Mutant APP and APP/PS1 mice accumulate retinal Aβ and show reduced NMDA-receptor signalling, less NMDA-induced damage and slowed retinal responses.",
+  "mutation": "mutant APP in Tg2576 (mutation not named)"
+ },
+ {
+  "pmid": "18694898",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Adding mutant PS1 to mutant APP raised Aβ42/Aβ40 and deposition yet suppressed APP-induced axonal transport defects.",
+  "finding": "APP-induced axonal transport defects in flies and mice are not worsened by raising Aβ, suggesting they are independent of Aβ.",
+  "mutation": "FAD mutant APP (not named)"
+ },
+ {
+  "pmid": "18752644",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered phenylalanine substitutions at Aβ 43-52 mostly lowered total Aβ and raised Aβ42/Aβ40; not disease mutations.",
+  "finding": "Phenylalanine scanning of the γ-secretase cleavage region shows a three-residue periodicity in Aβ reduction, supporting sequential cleavage starting at the ε site.",
+  "mutation": "engineered phenylalanine substitutions at Aβ positions 43-52"
+ },
+ {
+  "pmid": "18762245",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mutant APP/PS1 knock-in mice had more brain protein oxidation and lipid peroxidation than wild-type; Aβ not measured.",
+  "finding": "Brains of human mutant APP/PS1 knock-in mice show raised oxidative damage from one month of age, increasing further with age compared with wild-type mice.",
+  "mutation": "human mutant APP (not named)"
+ },
+ {
+  "pmid": "18765285",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In SDS micelles Arctic E22G Aβ11-28 adopted partly 3(10)-helical structure, where the normal peptide was partly α-helical.",
+  "finding": "CD, NMR and molecular dynamics show the Arctic mutation changes helix length and type in the Aβ 11-28 fragment in a micelle.",
+  "mutation": "E22G (Arctic)"
+ },
+ {
+  "pmid": "18776935",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Halving RAP raised amyloid deposition 30-40% by 9 months in Swedish APP/PS1dE9 mice; no normal-APP comparison.",
+  "finding": "Partial loss of the chaperone RAP reduces LRP and SorLA maturation and enhances amyloid deposition in APPswe/PS1dE9 mice.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "18784809",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP Tg2576 mice, with or without fmr-1 knockout, had high mortality and lower seizure thresholds; Aβ not measured.",
+  "finding": "Mice over-expressing Swedish APP, alone or crossed with fmr-1 knockouts, show increased early mortality and greater susceptibility to drug-induced seizures.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "18840503",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mice with Swedish plus Austrian APP had less intraneuronal Aβ than Austrian-only mice despite five-fold more transgene.",
+  "finding": "Reduced brain volume in Austrian APP mice is not developmental and tracks intraneuronal Aβ, which adding the Swedish mutation lowers.",
+  "mutation": "T714I (Austrian); Swedish"
+ },
+ {
+  "pmid": "18845544",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Mice lacking X11 and X11L showed more β-site cleavage of APP and more brain Aβ; no mutation tested.",
+  "finding": "X11 proteins keep APP out of detergent-resistant membranes where BACE is active, so their loss increases β-cleavage and Aβ accumulation in brain.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "18854169",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered Y687A APP gave less C83 and less AICD than normal APP in cells; Aβ not measured.",
+  "finding": "Tyrosine phosphorylation of APP at Tyr687 regulates its processing by α- and γ-secretase and the level of the APP intracellular domain.",
+  "mutation": "Y687A (engineered, not disease-linked)"
+ },
+ {
+  "pmid": "18855586",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "U18666a reduced Aβ40 secretion and C99 and raised sAPPα in Swedish APP cells; no normal-APP comparison.",
+  "finding": "The cholesterol transport inhibitor U18666a keeps APP at the cell surface, favouring α-secretase processing and lowering β-cleavage and Aβ40 secretion.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "18926877",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Twenty weeks of nicotine did not change brain Aβ40 or Aβ42 in J20 Swedish/Indiana APP mice.",
+  "finding": "Chronic oral nicotine raised nicotinic receptor activity and lowered cortical GFAP but had no effect on Aβ levels in J20 mice.",
+  "mutation": "Swedish + V717F (Indiana)"
+ },
+ {
+  "pmid": "18973685",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Coexpression with an affibody allowed recombinant Arctic E22G Aβ42 to be purified in mainly monomeric form.",
+  "finding": "Coexpressing the aggregation-inhibiting affibody ZAβ3 in bacteria yields milligram amounts of pure Aβ40, Aβ42 and Arctic Aβ42 without tags.",
+  "mutation": "E22G (Arctic)"
+ },
+ {
+  "pmid": "18974993",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In APP/PS1KI mice neuron loss occurred where intraneuronal Aβ accumulated, not in thalamus with plaques only.",
+  "finding": "Neuron loss in APP/PS1KI mouse frontal cortex coincides with transient intraneuronal Aβ, while abundant thalamic plaques cause no neuron loss.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "19053400",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Simulations: Arctic E22G destabilised the A21-A30 fold and gave Aβ40 an Aβ42-like N-terminal β-hairpin.",
+  "finding": "Discrete molecular dynamics predicts the Arctic mutation makes folded Aβ40 and Aβ42 monomers resemble normal Aβ42 at the N-terminus.",
+  "mutation": "E22G (Arctic)"
+ },
+ {
+  "pmid": "19074028",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Tg2576 mutant-APP mice had impaired vessel reactivity when young and more with vessel amyloid; Aβ depletion improved it.",
+  "finding": "Both soluble Aβ and vessel-wall amyloid impair cerebrovascular function in Tg2576 mice, and γ-secretase inhibition partly restores it.",
+  "mutation": "mutant APP in Tg2576 (mutation not named)"
+ },
+ {
+  "pmid": "19096113",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "CoQ10 lessened hemisphere and hippocampal atrophy on MRI in mutant APP and APP/PS1 mice; Aβ not measured.",
+  "finding": "Sixty days of CoQ10 reduced MRI-measured brain atrophy in APP/PS1, APP, PS1 and wild-type mice, most in APP/PS1 mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17561313",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mutant APP mice had raised IGF-II/M6P receptor and cathepsins B and D, with plaques positive for both enzymes.",
+  "finding": "IGF-II/M6P receptor and lysosomal enzymes are increased in hippocampus and cortex of mutant APP and APP+PS1 mice but not PS1 mice.",
+  "mutation": "Swedish + V717F"
+ },
+ {
+  "pmid": "17629591",
+  "call": "partial",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Hsp20, HspB8 and HspB2 were found in vessel amyloid of Dutch-type patients; Aβ did not change their expression in cells.",
+  "finding": "Small heat shock proteins present in HCHWA-D vessel amyloid induce interleukin-6 secretion from cultured human brain pericytes and astrocytes.",
+  "mutation": "Dutch (HCHWA-D patients, mutation not named)"
+ },
+ {
+  "pmid": "18192084",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Deposited Aβ in Arctic+Swedish mice was SDS-insoluble and densely packed, unlike Swedish-only mice; no normal-APP comparison.",
+  "finding": "Arctic APP transgenic mice deposit a highly insoluble Aβ similar to Alzheimer brain, with patchy plaques and possibly reduced brain-to-plasma efflux.",
+  "mutation": "E693G (Arctic) + Swedish; Swedish alone"
+ },
+ {
+  "pmid": "18304698",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Both Swedish and normal human APP overexpression enlarged cortical neurons in mice; Aβ was not measured.",
+  "finding": "Overexpression of Swedish or wild-type APP, but not mutant PS1 alone, causes hypertrophy of cortical neurons in transgenic mice.",
+  "mutation": "Swedish; wild-type"
+ },
+ {
+  "pmid": "19012248",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review: mutant APP transgenic mice accumulate Aβ plaques early with gliosis and phospho-tau but little neuron loss.",
+  "finding": "A review of APP transgenic mouse pathology concludes the mice show, to some degree, many pathological features of Alzheimer's disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "19023881",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Not compared",
+  "result": "Aβ11-28 and its A21G, E22K, E22G, E22Q and D23N variants aggregated via a helical intermediate; no rate difference stated.",
+  "finding": "FTIR shows aggregation of Aβ11-28 and its disease-linked variants proceeds through a helical intermediate, possibly preceded by 3(10)-helix structures.",
+  "mutation": "A21G, E22K, E22G, E22Q, D23N"
+ },
+ {
+  "pmid": "19049493",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "p53 lowered APP levels and repressed the APP promoter in neuroblastoma cells; no mutation or Aβ result.",
+  "finding": "p53 represses APP gene expression in neuronal cells by reducing binding of the transcription factor Sp1 to the APP promoter.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "19061884",
+  "call": "direct",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch E22Q Aβ40 was strongly anti-angiogenic on brain endothelial cells, like normal Aβ; Arctic E22G had little effect.",
+  "finding": "Dutch and normal Aβ40 suppress FGF-2 signalling and angiogenesis in brain endothelial cells, whereas the Arctic peptide barely does.",
+  "mutation": "E22Q (Dutch), E22G (Arctic)"
+ },
+ {
+  "pmid": "19097908",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP variants I718L, L720S and V710G were found in 11 of 50 Taiwanese AD patients and no controls.",
+  "finding": "Sequencing APP exons 15-18 in 50 Chinese/Taiwanese Alzheimer patients found novel substitutions at codons 718, 720 and 710 absent from controls.",
+  "mutation": "I718L, L720S, V710G"
+ },
+ {
+  "pmid": "19101630",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Mutant human APP mice had high hippocampal Aβ42; normal human APP mice had barely detectable Aβ42 and non-amyloidogenic processing.",
+  "finding": "Mice overexpressing wild-type human APP develop memory deficits, tau phosphorylation, synaptic protein loss and neurodegeneration despite barely detectable Aβ42.",
+  "mutation": "mutant human APP (not named); wild-type"
+ },
+ {
+  "pmid": "19110058",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "miR-20a family microRNAs lowered APP expression in neuronal cell lines; no mutation or Aβ result.",
+  "finding": "miR-20a, miR-17-5p and miR-106b regulate APP expression in neuronal cells, and miR-106b is decreased in sporadic Alzheimer brain.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "19126228",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Contradicts",
+  "result": "Arctic E22G Aβ formed less intracellular amyloid than normal Aβ in muscle cells of transgenic worms.",
+  "finding": "In Aβ-transgenic C. elegans, copper accelerates intracellular amyloid formation, and the aggregates appear to protect against copper toxicity.",
+  "mutation": "E22G (Arctic); V18A (engineered)"
+ },
+ {
+  "pmid": "19150380",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "DNA vaccine encoding normal Aβ cut plaque, insoluble Aβ42 and vessel amyloid in TgCRND8 mice; Arctic immunogen worked less well.",
+  "finding": "Immunising TgCRND8 mice with a plasmid encoding Aβ alone reduced plaques, vascular amyloid and Aβ oligomers through a modest antibody response.",
+  "mutation": "TgCRND8 (mutations not named); E22G (Arctic) as immunogen"
+ },
+ {
+  "pmid": "19164507",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "E693Δ APP showed increased β- and γ-cleavage but markedly less secreted Aβ, which accumulated inside cells as oligomers.",
+  "finding": "The E693Δ mutation causes intracellular accumulation of Aβ oligomers in transfected cells, inducing ER stress and apoptosis.",
+  "mutation": "E693Δ"
+ },
+ {
+  "pmid": "19164538",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered mutations extending the APP transmembrane helix inhibited ε-cleavage and lowered Aβ; no disease mutation tested.",
+  "finding": "Solid-state NMR shows the APP transmembrane domain is a GxxxG-mediated helical dimer whose unwinding at the ε-site is required for γ-secretase cleavage.",
+  "mutation": "engineered helix-extending mutations (not disease-linked)"
+ }
+]

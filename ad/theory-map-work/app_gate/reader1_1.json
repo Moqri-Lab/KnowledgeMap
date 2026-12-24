@@ -1,0 +1,502 @@
+[
+ {
+  "pmid": "8186418",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No codon 713 or 717 APP mutation found in 39 schizophrenic patients; Aβ not measured.",
+  "finding": "Screening of 39 Japanese schizophrenic patients found neither the codon 713 nor the codon 717 APP mutation.",
+  "mutation": "codon 713 and codon 717 (screened, none found)"
+ },
+ {
+  "pmid": "8220435",
+  "call": "not relevant",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation or Aβ result; the paper isolates the APP homologue APLP2.",
+  "finding": "Human APLP2 was isolated and shown to be a close relative of APP with a similar expression pattern.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "8223557",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Familial Alzheimer lymphoblastoid cells made more 16-kDa Aβ-containing C-terminal fragment than normal cells; APP mutation status not stated.",
+  "finding": "Lymphoblastoid cells from familial Alzheimer patients showed raised APP expression and abnormal accumulation of a 16-kDa amyloid-bearing C-terminal fragment.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "8239266",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Swedish APP cells released six-fold more Aβ and had five-fold more Aβ-bearing C-terminal fragment than wild-type.",
+  "finding": "Cultured cells normally release Aβ, and neuroblastoma cells expressing Swedish mutant APP release six-fold more of it than cells expressing wild-type APP.",
+  "mutation": "Swedish; V717I (no result stated for V717I)"
+ },
+ {
+  "pmid": "8239283",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Families with APP 717 mutations showed early-onset dementia; autopsies showed extensive Aβ deposits and amyloid angiopathy.",
+  "finding": "Clinical, imaging and autopsy features are described for families carrying APP 717 Val-Ile and Val-Gly mutations, with onset around age 50.",
+  "mutation": "V717I, V717G (V717F and Swedish mentioned)"
+ },
+ {
+  "pmid": "8247223",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I co-segregated with early-onset Alzheimer's disease in five pedigrees; Aβ not measured.",
+  "finding": "Clinical features and limited neuropathology are reported for five families in which APP V717I co-segregates with early-onset Alzheimer's disease.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "8287193",
+  "call": "not relevant",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation or Aβ result; APP mRNA mapped in weaver mutant mice.",
+  "finding": "APP, GAP-43 and MAP2 transcripts fall in weaver mouse substantia nigra with dopamine neuron loss and are expressed in mesencephalic grafts.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "8291566",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP transmembrane-domain mutation found in 100 demented patients; Aβ not measured.",
+  "finding": "Sequencing of the APP transmembrane region in 91 Alzheimer patients, 9 other dementia patients and 14 controls found no coding mutation.",
+  "mutation": "none found (transmembrane domain screened)"
+ },
+ {
+  "pmid": "8321254",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No new mutation in APP exons 7, 16 or 17 among 176 Alzheimer patients; Aβ not measured.",
+  "finding": "Denaturing gradient gel screening of APP exons 7, 16 and 17 in 176 Alzheimer patients found no new mutations.",
+  "mutation": "none found (exons 7, 16, 17 screened)"
+ },
+ {
+  "pmid": "8364541",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No abstract; title reports no new mutation in APP exons 16 and 17 in Swedish patients.",
+  "finding": "By its title, sequencing of APP exons 16 and 17 in Swedish Alzheimer patients found no new mutations.",
+  "mutation": "none found (exons 16 and 17 screened)"
+ },
+ {
+  "pmid": "8379923",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Not compared",
+  "result": "C109 fragments with V717G or Swedish mutations were expressed in bacteria; no mutant-versus-normal Aβ result stated.",
+  "finding": "A bacterially expressed 109-residue APP C-terminal fragment precipitates, forms a minor fibrillar component and yields a small Aβ-reactive 4-5 kDa species.",
+  "mutation": "V717G, Swedish"
+ },
+ {
+  "pmid": "8410047",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I found in one of nine early-onset familial cases and no late-onset or sporadic cases; Aβ not measured.",
+  "finding": "Among 41 Japanese Alzheimer cases, V717I was present in one of nine early-onset familial patients and absent from late-onset familial and sporadic cases.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "8424174",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Swedish APP cells released six times more Aβ and held five times more Aβ-bearing C-terminal fragment than wild-type.",
+  "finding": "Neuroblastoma cells expressing Swedish mutant APP release six times more Aβ than cells expressing wild-type APP.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "8461968",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717G co-segregated with Alzheimer's disease with mean onset at 52 years; Aβ not measured.",
+  "finding": "Ten affected members of a kindred with APP V717G showed a homogeneous early-onset Alzheimer phenotype with myoclonus and seizures.",
+  "mutation": "V717G"
+ },
+ {
+  "pmid": "8468348",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Only wild-type and artificial mouse APP mutants studied; Aβ not measured and no disease mutation tested.",
+  "finding": "APP secretase acts in a late compartment of the secretory pathway, and artificial Arg609Asp/Lys612Glu substitutions make APP a poorer secretase substrate.",
+  "mutation": "engineered (cytoplasmic truncation, R609D/K612E); no disease mutation"
+ },
+ {
+  "pmid": "8474686",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Cortical Aβ load in one V717I case exceeded the Alzheimer mean but not the most severe sporadic cases.",
+  "finding": "Quantified Aβ load in cortex and hippocampus was similar in familial and sporadic Alzheimer's disease, including one APP V717I case.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "8515269",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Only engineered Lys724-726 substitutions tested; Aβ not measured and no disease mutation studied.",
+  "finding": "The lysine triplet after the APP membrane domain is needed for membrane anchorage; the EEE mutant is neither secreted nor cleaved by secretase.",
+  "mutation": "engineered (Lys724-726 substitutions); no disease mutation"
+ },
+ {
+  "pmid": "8515875",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "No difference",
+  "result": "Familial Alzheimer and Dutch APP mutants were processed like wild-type, with no change in potentially amyloidogenic fragments.",
+  "finding": "In stably transfected cells, familial Alzheimer and Dutch-type APP mutations did not alter amyloidogenic or non-amyloidogenic processing compared with wild-type.",
+  "mutation": "familial AD mutation (not specified), Dutch (E693Q), engineered N-terminal mutation"
+ },
+ {
+  "pmid": "7584064",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I was inserted into a human APP yeast artificial chromosome; Aβ not measured.",
+  "finding": "A pathogenic APP V717I mutation was introduced into an APP-containing yeast artificial chromosome by the pop-in, pop-out procedure for transgenic modelling.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "7700569",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "C-100 expression was compared with wild-type and Swedish full-length APP by Western blot; no result stated.",
+  "finding": "The C-terminal 100 residues of APP were expressed transiently in 293 cells and compared with transfected wild-type and Swedish full-length APP.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "7710672",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No confirmed APP exon 17 mutation in Finnish familial Alzheimer patients or controls; Aβ not measured.",
+  "finding": "Screening of APP exon 17 in Finnish familial Alzheimer patients and controls confirmed no mutations, only two probable PCR errors.",
+  "mutation": "none found (exon 17 screened)"
+ },
+ {
+  "pmid": "7819339",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; no own data on disease APP mutations and Aβ.",
+  "finding": "Protein kinase C activation shifts APP towards alpha-secretase cleavage, probably through secretases or trafficking components rather than APP tail phosphorylation.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "7847692",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; suggests APP mutations may raise the ratio of Aβ to secreted APP, without own data.",
+  "finding": "Loss of neuronal calcium homeostasis, driven by Aβ, reduced secreted APP and metabolic compromise, is proposed to underlie neuronal degeneration in Alzheimer's disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "7849528",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; says analyses of APP missense mutations support accelerated Aβ deposition as pivotal, without own data.",
+  "finding": "Recent work on APP processing, secreted APP functions, constitutive Aβ secretion and APP missense mutations supports a central role for Aβ deposition.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "7854049",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation studied and Aβ not measured; a wild-type C-terminal APP fusion protein was cytotoxic.",
+  "finding": "Conditional expression of a C-terminal 99-residue APP fusion protein caused pronounced cytotoxicity in one human neuroblastoma cell line.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "7897398",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; no result on APP mutations and Aβ.",
+  "finding": "Aβ worsens excitotoxic and metabolic injury to neurons through calcium destabilisation, while secreted APP is neuroprotective.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "7913487",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation or Aβ result; concerns binding of secreted APP to neuron-like cells.",
+  "finding": "Secreted APP binds B103 cells at heparinase-sensitive and insensitive sites, and only the latter, via residues 319-335, mediates neurite-promoting activity.",
+  "mutation": "engineered deletion (residues 319-335); no disease mutation"
+ },
+ {
+  "pmid": "7929051",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation or Aβ result; concerns APP mRNA stability.",
+  "finding": "A 29-base element in the APP mRNA 3'-untranslated region destabilises the mRNA in resting cells and is counteracted by induced binding proteins.",
+  "mutation": "engineered deletion of 3'-UTR element; no disease mutation"
+ },
+ {
+  "pmid": "7957938",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Fibroblasts from Swedish mutation carriers released about three-fold more Aβ than control fibroblasts.",
+  "finding": "Fibroblasts carrying the Swedish APP670/671 mutation release about three times more Aβ than controls, with unchanged APP mRNA.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "7983032",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Swedish APP cells had elevated Aβ-containing C-terminal fragment and beta-secretase-cleaved soluble APP, unlike wild-type cells.",
+  "finding": "In polarised kidney cells, Swedish APP undergoes intracellular beta-secretase cleavage, with products secreted apically and Aβ released basolaterally.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "7986173",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mutation traced through eight generations with mean onset at 53 years; Aβ not measured.",
+  "finding": "A large Swedish family with the APP 670/671 mutation shows autosomal dominant Alzheimer's disease with high penetrance and no anticipation or imprinting.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "7997077",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; states APP point mutations cause abnormal processing leading to Aβ deposits, without own data.",
+  "finding": "Molecular findings on APP mutations, Aβ toxicity and apolipoprotein E are assembled into a cascade theory to guide drug development.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "8001115",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mouse APP gene was disrupted, leaving low levels of shortened APP; Aβ not measured.",
+  "finding": "Mice homozygous for a disrupted APP gene express little, shortened APP and show impaired spatial learning, reduced exploration and corpus callosum agenesis.",
+  "mutation": "knockout (exon 2 disruption, hypomorph)"
+ },
+ {
+  "pmid": "8012386",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Swedish mutation shifted cleavage from within Aβ to near its N-terminus; total secreted product matched wild-type.",
+  "finding": "In a recombinant reporter system, Swedish APP is cleaved near the Aβ N-terminus in the secretory pathway rather than within Aβ.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "8021287",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "A692G APP gave relatively more secreted Aβ and less p3 peptide; conservative substitutions did not.",
+  "finding": "The disease-linked A692G mutation and similar glycine or proline substitutions nearby increase Aβ secretion relative to p3 and produce truncated Aβ peptides.",
+  "mutation": "A692G (plus engineered substitutions at 690 and 692)"
+ },
+ {
+  "pmid": "8049900",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No further mutation in APP exons 7, 16 or 17 among 250 schizophrenic patients; Aβ not measured.",
+  "finding": "Screening of 250 chronic schizophrenic patients found no further APP mutations beyond the earlier single codon 713 case.",
+  "mutation": "A713V (earlier case); none found in screen"
+ },
+ {
+  "pmid": "8080251",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Apolipoprotein E4 did not alter onset, dementia or strokes in codon 693 or 692 carriers; Aβ not measured.",
+  "finding": "The apolipoprotein E epsilon 4 allele does not influence the clinical expression of APP codon 693 or 692 mutations.",
+  "mutation": "codon 693 (Dutch), codon 692 (Flemish)"
+ },
+ {
+  "pmid": "8084541",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A second V717I family member had plaques, tangles and Lewy bodies at autopsy.",
+  "finding": "Two members of the original APP V717I family both showed cortical and brainstem Lewy bodies alongside severe Alzheimer pathology.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "8154870",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A novel codon 665 APP substitution was found in one late-onset patient; no functional test.",
+  "finding": "A novel APP codon 665 substitution was found in one late-onset Alzheimer patient and was absent in 40 controls and 127 dementia patients.",
+  "mutation": "codon 665 (665Asp)"
+ },
+ {
+  "pmid": "8163522",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered deletions in the Aβ domain, wrong isoform or excess APP raised Aβ; no disease mutation tested.",
+  "finding": "Aberrant APP molecules, including Aβ-domain deletion mutants and overexpressed APP, are diverted from the secretory pathway and yield more Aβ.",
+  "mutation": "engineered deletions in Aβ domain; no disease mutation"
+ },
+ {
+  "pmid": "8168817",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717I found in three of eleven Japanese familial Alzheimer patients; Aβ not measured.",
+  "finding": "Sequencing the whole APP coding region in 11 Japanese familial Alzheimer patients found V717I in three and no other mutation.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "8191290",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "APP717 mutants raised the percentage of longer Aβ (Aβ1-42) 1.5- to 1.9-fold over wild-type APP.",
+  "finding": "Neuroblastoma cells expressing familial APP717 mutants secrete a higher proportion of long Aβ than cells expressing wild-type APP.",
+  "mutation": "codon 717 mutants (V717I, V717F, V717G not individually named)"
+ },
+ {
+  "pmid": "8206219",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No abstract; title concerns the Swedish APP 670/671 mutation in familial Alzheimer's disease.",
+  "finding": "By its title, the paper describes the APP codon 670/671 mutation in Swedish familial Alzheimer's disease.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "8276862",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Only wild-type APP and engineered deletions studied; Aβ not measured and no disease mutation tested.",
+  "finding": "Secretory cleavage of APP occurs at several sites within the Aβ domain, varying with cell type and shifting in deletion mutants.",
+  "mutation": "engineered deletions near Lys16; no disease mutation"
+ },
+ {
+  "pmid": "8290042",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717F segregated with early-onset Alzheimer's disease (lod 3.25); autopsies showed amyloid deposits and tangles.",
+  "finding": "A five-generation kindred with early-onset Alzheimer's disease carries an APP valine-to-phenylalanine substitution linked to the disease.",
+  "mutation": "V717F"
+ },
+ {
+  "pmid": "7478160",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation studied; APP mRNA levels in blood cells were similar in patients and controls.",
+  "finding": "APP mRNA abundance in peripheral blood mononuclear cells did not differ between Alzheimer patients, Down's syndrome patients and controls.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "7559414",
+  "call": "not relevant",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation or Aβ result; concerns protease inhibition by an engineered Kunitz domain.",
+  "finding": "A lysine-for-arginine reactive-centre mutant of the APP Kunitz domain inhibits plasmin better and factor XIa worse than the native domain.",
+  "mutation": "engineered KPI Arg17Lys; no disease mutation"
+ },
+ {
+  "pmid": "7585068",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Tau bound APP residues 714-723, a region containing the codon 717 sites; no mutant tested, Aβ not measured.",
+  "finding": "Tau directly interacts with a conformation-dependent domain of APP spanning residues 714-723, which includes the familial 717 mutation sites.",
+  "mutation": "wild-type only (codon 717 sites mentioned)"
+ },
+ {
+  "pmid": "7585189",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Swedish mutation carriers with Alzheimer's had lower cerebrospinal fluid alpha-secretase-cleaved APP than non-carriers; Aβ not measured.",
+  "finding": "Cerebrospinal fluid alpha-secretase-cleaved soluble APP was lower in demented Swedish mutation carriers than in non-carriers, with no overlap.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "7588622",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Two Alzheimer-linked APP mutants dramatically raised amyloid-containing fragments in neurons compared with wild-type human APP.",
+  "finding": "In rat hippocampal neurons, clinical APP mutants increase and mouse APP decreases amyloid-containing fragments, and humanising rodent APP restores Aβ production.",
+  "mutation": "two AD-linked mutants (not named)"
+ }
+]

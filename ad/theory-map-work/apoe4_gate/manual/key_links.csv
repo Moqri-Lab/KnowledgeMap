@@ -1,0 +1,24 @@
+PMID,Relation,Target PMID,Note
+1625800,Extends,2029618,the same stain in every kind of amyloid tested
+8367470,Follow-up of,8446617,same group; now purified apoE3 against apoE4
+8089103,Contradicts,8367470,apoE3 is the stronger binder when apoE comes from cells
+7969426,Tests,1625800,the chaperone idea in the test tube
+7721816,Explains,8089103,the difference depends on how apoE is prepared
+7721816,Explains,8367470,purified apoE had lost its lipid
+10816430,Confirms,7721816,lipid decides the binding difference
+10079115,Builds on,9354781,the same mice lacking apoE; human apoE added back
+10694577,Follow-up of,10079115,the same mice at 15 months
+10852539,Confirms,9354781,a second mouse model
+18549781,Builds on,15195085,from astrocytes to enzymes
+19474305,Builds on,10694577,adds the amount of apoE protein
+21715678,Explains,19474305,slower clearance with apoE4
+21715678,Explains,10694577,slower clearance with apoE4
+23620513,Contradicts,10816430,little apoE-Aβ binding in fluid
+23620513,Contradicts,8089103,little apoE-Aβ binding in fluid
+23620513,Builds on,21715678,asks how clearance differs
+28111074,Contradicts,21715678,finds a difference in production
+30340601,Extends,19033669,the same receptor on vessel cells
+35109920,Builds on,31623648,brain apoE narrowed to astrocytes
+35109920,Extends,29483128,removal after birth and by cell type
+39995873,Follow-up of,34450034,same group; the raft step imaged
+42660456,Revisits,10816430,lipid again; variant makes no difference

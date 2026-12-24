@@ -1,0 +1,35 @@
+[
+ {
+  "pmid": "16344478",
+  "paper": "Ye 2005, Proc Natl Acad Sci U S A",
+  "file": "~/ai/work/ft/text/16344478_Ye_2005.md",
+  "route": "More Aβ production",
+  "claim": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "lipid-poor apoE4 raised Aβ production 60%, apoE3 30%",
+  "abstract_finding": "Lipid-poor apoE4 raised Abeta production more than apoE3 in neuronal cells by stimulating APP recycling via LRP.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "28994390",
+  "paper": "Robert 2017, Elife",
+  "file": "~/ai/work/ft/text/28994390_Robert_2017.md",
+  "route": "Slower Aβ exit to blood",
+  "claim": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE4 promoted Aβ transport across engineered human vessels less than apoE2",
+  "abstract_finding": "In engineered human vessels apoE and HDL aided Aβ transport, Aβ42 more than Aβ40, and apoE4 was less effective than apoE2.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "30340601",
+  "paper": "Ma 2018, Mol Neurodegener",
+  "file": "~/ai/work/ft/text/30340601_Ma_2018.md",
+  "route": "Weaker Aβ breakdown by cells",
+  "claim": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE3, not apoE4, restored pericyte clearance of aggregated Aβ42 via LRP1",
+  "abstract_finding": "Pericytes cleared aggregated Aβ42 via LRP1 and apoE; lipidated apoE3 restored clearance but apoE4 did not.",
+  "system_tag": "Cells"
+ }
+]
