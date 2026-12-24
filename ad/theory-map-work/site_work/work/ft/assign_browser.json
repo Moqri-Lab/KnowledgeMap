@@ -1,0 +1,57 @@
+[
+ {
+  "pmid": "19033669",
+  "paper": "Deane 2008, J Clin Invest",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2582453/",
+  "route": "Slower Aβ exit to blood",
+  "claim": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "Aβ-apoE4 complexes cleared across the blood-brain barrier more slowly than apoE2 or apoE3 complexes",
+  "abstract_finding": "ApoE4 disrupted Abeta clearance across the mouse blood-brain barrier more than apoE3 or apoE2, shifting it from LRP1 to slower VLDLR.",
+  "system_tag": "Animal"
+ },
+ {
+  "pmid": "19295164",
+  "paper": "Zhao 2009, J Neurosci",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6665249/",
+  "route": "Weaker Aβ breakdown by cells",
+  "claim": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE2 macrophages degraded plaque Aβ better than apoE4; apoE3 no better than apoE4",
+  "abstract_finding": "Macrophages with apoE2 degraded Abeta plaques best, E3 and E4 less; anti-apoE antibody and receptor blockade reduced degradation, MMP-9 differed.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "23100439",
+  "paper": "Hashimoto 2012, J Neurosci",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3493562/",
+  "route": "Faster Aβ aggregation",
+  "claim": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE increased Aβ oligomers in the order apoE2 < apoE3 < apoE4",
+  "abstract_finding": "ApoE raised Abeta oligomer formation in order E2<E3<E4, via its C-terminal domain; APOE4/4 AD brains had 2.7-fold more oligomers.",
+  "system_tag": "Test tube"
+ },
+ {
+  "pmid": "25918154",
+  "paper": "Hori 2015, J Biol Chem",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4463458/",
+  "route": "Faster Aβ aggregation",
+  "claim": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+  "abstract_verdict": "Supports",
+  "abstract_result": "protofibril-to-fibril conversion was slower with apoE2 or apoE3 than apoE4",
+  "abstract_finding": "ApoE3 but not apoE4 slowed Abeta protofibril-to-fibril conversion and reduced deposition after protofibril injection in mice.",
+  "system_tag": "Animal"
+ },
+ {
+  "pmid": "29946028",
+  "paper": "Prasad 2018, Proc Natl Acad Sci U S A",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6048470/",
+  "route": "Weaker Aβ breakdown by cells",
+  "claim": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE4 astrocytes lost surface LRP1 and cleared less Aβ than apoE3 astrocytes",
+  "abstract_finding": "ApoE4 astrocytes had acidic endosomes trapping LRP1 and impaired Abeta clearance; HDAC inhibitors restored NHE6, pH and clearance.",
+  "system_tag": "Cells"
+ }
+]

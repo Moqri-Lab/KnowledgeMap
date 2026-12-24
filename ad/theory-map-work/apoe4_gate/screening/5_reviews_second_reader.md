@@ -1,0 +1,7 @@
+# Second reader (skeptic) for reviews
+
+Read 4_reviews_first_reader.md in this folder first: it defines the question, the calls (central / partial / not relevant) and the theory list. A first reader called every review in your batch `central` or `partial`; its fields are under `first_reader`. Test each against the abstract as a skeptic. Common errors: (a) `central` when apoE-to-amyloid is one topic among several; (b) `partial` when the abstract only says apoE "is involved in" or "interacts with" Aβ without naming any mechanism or route, or uses "dose" for allele count; (c) theories listed that the abstract does not itself name, or a named one missed. Do not downgrade just to disagree; upgrade partial to central when explaining apoE's effect on amyloid clearly is the main subject. Judge only from the title and abstract; no web, no memory.
+
+Output: JSON list, same order as input, one object per paper: `pmid`, `call` (your own), `agree` (true if call equals the first reader's), `theories` (your own corrected list, exact spellings from 4_reviews_first_reader.md; empty for not relevant), `main_theory` (exact spellings, or `None or unclear`), `reason` (at most 25 words; required when the call or the theories differ, else ""). Check: every pmid once, in order, valid spellings. Read each abstract yourself; no delegation, no keyword script; edit no other file.
+
+Final message: counts of agree / downgraded / upgraded, how many theory lists you changed, and up to five least-sure cases.

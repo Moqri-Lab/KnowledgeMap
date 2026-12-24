@@ -1,0 +1,633 @@
+[
+ {
+  "pmid": "2029618",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Vessel-wall amyloid"
+  ],
+  "mechanism": "none stated",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "1625800",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Vessel-wall amyloid"
+  ],
+  "mechanism": "apoE acts as pathological chaperone inducing beta-sheet in amyloid",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8367470",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "oxidized apoE4 binds Abeta faster than apoE3 via residues 244-272",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8446617",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "CSF apoE binds Abeta 12-28 with high avidity; APOE4 enriched in familial AD",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8484748",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "apoE binds soluble Abeta in CSF with high avidity; no apoE variation",
+  "deposition_role": "",
+  "agree": false,
+  "reason": "apoE shown binding soluble Abeta; nothing about apoE is varied, no isoform or amount compared"
+ },
+ {
+  "pmid": "7818636",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "none stated",
+  "deposition_role": "Readout",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7824054",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "apoE in thioflavin plaques may convert Abeta to beta-pleated form",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7937774",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Vessel-wall amyloid"
+  ],
+  "mechanism": "none stated",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7969426",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE, most strongly apoE4, catalyzes Abeta filament assembly as pathological chaperone",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7977635",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE4 accelerates Abeta fibril formation in thioflavin T assay",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8040342",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [
+   "Binding"
+  ],
+  "mechanism": "apoE4-Abeta complexes form monofibrils faster than apoE3 complexes",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8089103",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "apoE3 from cell medium forms 20-fold more SDS-stable Abeta complex than apoE4",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8203459",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Vessel-wall amyloid"
+  ],
+  "mechanism": "apoE colocalizes with Abeta in monkey plaques and vessels",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7531418",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Receptor transport"
+  ],
+  "mechanism": "LRP ligands accumulate on plaques; LRP clearance may be impaired there",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7534068",
+  "apoe_variable": "Amount",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE promotes beta-sheet fibril formation in vitro, apoE4 more than apoE3",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7619525",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Binding"
+  ],
+  "mechanism": "brain amyloid apoE exists as complexes with Abeta polymers",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7695621",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [
+   "Deposition in tissue"
+  ],
+  "mechanism": "apoE binds plaque Abeta in situ, no isoform difference",
+  "deposition_role": "",
+  "agree": false,
+  "reason": "\"no significant difference between the different ApoE isoforms, ApoE3 and ApoE4\" shows isoforms were compared"
+ },
+ {
+  "pmid": "7715296",
+  "apoe_variable": "Structure or fragment",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Aggregation in solution"
+  ],
+  "mechanism": "apoE C-terminal fragment 216-299 co-purifies with plaques and forms fibrils",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7721816",
+  "apoe_variable": "Lipidation",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "delipidation and denaturation during purification erase apoE3 preference for Abeta binding",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "7846048",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE3 delays Abeta nucleation; apoE4 equal or weaker; N-terminal fragment active",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8525799",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "APOE genotype versus chromosome 14 mutation on plaque load in one family",
+  "deposition_role": "Readout",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9174000",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Vessel-wall amyloid"
+  ],
+  "mechanism": "apoE colocalizes with amyloid, tau and vessels in mouse lemur brain",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9174001",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Production",
+  "other_steps": [],
+  "mechanism": "apoE alleles do not change betaAPP processing or Abeta secretion in cells",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8602762",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "epsilon4 dose raises Abeta40-positive plaques, not Abeta42, possibly via deposition onto seeds",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8624080",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [
+   "Toxicity or downstream",
+   "Uptake and breakdown by cells"
+  ],
+  "mechanism": "epsilon4 copy number tracks plaque density; apoE4 reverses Abeta neuroprotection",
+  "deposition_role": "Readout",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8624107",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Production",
+  "other_steps": [],
+  "mechanism": "apoE3 lowers and apoE4 raises APP secretion in PC12 cells",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8631862",
+  "apoe_variable": "Other",
+  "abeta_step": "Binding",
+  "other_steps": [
+   "Aggregation in solution"
+  ],
+  "mechanism": "apoE binds beta-sheet Abeta preferentially; binding depends on Abeta conformation",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8679539",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [
+   "Aggregation in solution"
+  ],
+  "mechanism": "all three apoE isoforms form native complexes with Abeta, no difference",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8726460",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "native apoE3 forms SDS-resistant Abeta complex; apoE4 does not",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8733730",
+  "apoe_variable": "Amount",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE converts random-coil Abeta into beta-sheet amyloidogenic conformer",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8762193",
+  "apoe_variable": "Amount",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE expression inhibits aggregation of APP C-terminal fragments in COS cells",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8823200",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "all apoE isoforms equally block seeding and nucleation of Abeta fibrils",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8892351",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Toxicity or downstream",
+  "other_steps": [
+   "Aggregation in solution"
+  ],
+  "mechanism": "apoE4 increases Abeta neurotoxicity in parallel with filament promotion",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "8939715",
+  "apoe_variable": "Amount",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [
+   "Binding"
+  ],
+  "mechanism": "apoE binds Abeta seeds and nuclei, inhibiting rapid fibril extension",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9116241",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "apoE and Abeta-like protein accumulate in ischaemic hippocampal CA1 after neuron death",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9003062",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "native apoE2 and apoE3 bind Abeta; apoE4 binding undetectable",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9057828",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [
+   "Binding"
+  ],
+  "mechanism": "apoE2 and E3, not E4, form complexes that block Abeta fusogenic aggregation",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9099821",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "apoE, glia and truncated Abeta colocalize in monkey plaques",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9166797",
+  "apoe_variable": "Amount",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [
+   "Binding"
+  ],
+  "mechanism": "apoE complexes with Abeta1-40, removing free peptide and slowing fibril extension",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9211985",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "apoE2 and E3 form SDS-stable Abeta complex; apoE4 and rat apoE do not",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9218507",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Uptake and breakdown by cells",
+  "other_steps": [
+   "Receptor transport",
+   "Toxicity or downstream",
+   "Deposition in tissue"
+  ],
+  "mechanism": "neurons take up apoE via gp330, stabilizing intracellular Abeta before death",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9224643",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "apoE binds full-length APP through its Abeta region; no isoform difference",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9265639",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "nascent apoE binds Abeta in order E2 > E3 >> E4",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9292695",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "regional and staging pattern of Abeta, APP and apoE positive plaques",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9354781",
+  "apoe_variable": "Amount",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "none stated",
+  "deposition_role": "Readout",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9369317",
+  "apoe_variable": "Structure or fragment",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "N-terminally truncated apoE predominates in amyloid deposits; may initiate plaques",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9370233",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "apoE deposits accumulate with Abeta deposits in transgenic mouse pancreas",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9398632",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Binding",
+  "other_steps": [
+   "Aβ level only"
+  ],
+  "mechanism": "apoE forms complexes with dimeric soluble Abeta in AD brain",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9412500",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Toxicity or downstream",
+  "other_steps": [
+   "Binding",
+   "Receptor transport"
+  ],
+  "mechanism": "apoE3 protects neurons from Abeta toxicity via complex formation and receptor uptake",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9483513",
+  "apoe_variable": "Amount",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "apoE-deficient mice accumulate congophilic Abeta-reactive granules in astrocytes",
+  "deposition_role": "Readout",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9523562",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Uptake and breakdown by cells",
+  "other_steps": [
+   "Receptor transport",
+   "Binding"
+  ],
+  "mechanism": "Abeta increases apoE4 more than apoE3 binding and neuronal uptake via apoE receptors",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9593736",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Production",
+  "other_steps": [
+   "Binding"
+  ],
+  "mechanism": "apoE binds APP ectodomain, isoform-dependently changing soluble APP secretion",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9651008",
+  "apoe_variable": "Presence only",
+  "abeta_step": "Deposition in tissue",
+  "other_steps": [],
+  "mechanism": "apoE and ACT colocalize with plaques in cortex but not cerebellum",
+  "deposition_role": "Mechanism",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9689467",
+  "apoe_variable": "Isoform",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "laminin blocks apoE4-promoted Abeta40 fibril formation",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9831470",
+  "apoe_variable": "Lipidation",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "lipid-bound apoE inhibits Abeta fibril formation less than lipid-free apoE",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9861015",
+  "apoe_variable": "Other",
+  "abeta_step": "Binding",
+  "other_steps": [
+   "Aggregation in solution"
+  ],
+  "mechanism": "soluble apoE-Abeta complex higher in controls; impaired binding in AD favors plaques",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9922155",
+  "apoe_variable": "Amount",
+  "abeta_step": "Aggregation in solution",
+  "other_steps": [],
+  "mechanism": "apoE delays Abeta nucleation and extension, unlike antioxidants",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ },
+ {
+  "pmid": "9886074",
+  "apoe_variable": "Structure or fragment",
+  "abeta_step": "Binding",
+  "other_steps": [],
+  "mechanism": "apoE C-terminal lipid-binding domain 200-299 binds Abeta; N-terminal domain does not",
+  "deposition_role": "",
+  "agree": true,
+  "reason": ""
+ }
+]

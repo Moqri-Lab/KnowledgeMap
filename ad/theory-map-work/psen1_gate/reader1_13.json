@@ -1,0 +1,442 @@
+[
+ {
+  "pmid": "27861127",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Aggregation in solution",
+  "verdict": "Not compared",
+  "result": "Necrostatin-1 lowered Aβ oligomers and plaques in APP/PS1 mice without changing Aβ production.",
+  "finding": "Necrostatin-1 reduced Aβ oligomers, plaques, hyperphosphorylated tau and cell death and improved cognition in APP/PS1 mice without affecting Aβ production.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "27911305",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP/PS1 mice used only as a model; Aβ was not measured.",
+  "finding": "Nitrosylation of vesicular transporters VAChT and VGLUT1 was increased in frontal cortex of 9- and 12-month-old APP/PS1 mice with memory deficits.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "27958708",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plaques in APP/PS1 hippocampus held more zinc than surrounding neuropil after density correction; iron and copper did not.",
+  "finding": "X-ray fluorescence mapping of APP/PS1 plaques showed metal load mirrors surrounding neuropil, with only zinc remaining elevated after tissue density correction.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28003153",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Breakdown by cells",
+  "verdict": "Not compared",
+  "result": "NLRP3 inhibitor MCC950 raised microglial Aβ phagocytosis in vitro and reduced Aβ accumulation in APP/PS1 mice.",
+  "finding": "MCC950 blocked inflammasome and microglial activation, stimulated Aβ phagocytosis, lowered Aβ accumulation and improved cognition in APP/PS1 mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28004107",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Humulus japonicus extract reduced cortical Aβ area in APP/PS1 mice.",
+  "finding": "Humulus japonicus extract improved cognition and reduced Aβ area, tangles and gliosis in APP/PS1 mice and dampened microglial inflammatory gene expression.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28025127",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In APP/PS1 mice glucose intolerance appeared at 2 months, before Aβ1-42 deposition.",
+  "finding": "Male APP/PS1 mice show impaired glucose tolerance and insulin sensitivity from 2 months, before Aβ deposition and cognitive decline.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28034781",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "PSEN1-A246E iPSC-derived neurons were more vulnerable to added Aβ1-42 oligomers than control or sporadic-AD neurons; Aβ output not measured.",
+  "finding": "Neurons derived from a PSEN1-A246E patient's iPSCs showed higher susceptibility to Aβ1-42 oligomer toxicity than neurons from healthy and sporadic AD individuals.",
+  "mutation": "A246E"
+ },
+ {
+  "pmid": "28108292",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Switching high-fat-fed APP/PSEN1 mice to low-fat diet lowered insoluble Aβ.",
+  "finding": "Reversing high fat diet in APP/PSEN1 mice corrected glucose intolerance, reduced inflammation, insoluble Aβ and tau phosphorylation, and improved behaviour.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28191738",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "In APP/PS1 mice plaques first appeared at 3 months and increased linearly to 22 months.",
+  "finding": "In APP/PS1 mice plaques and glial activation appear at 3 months and memory deficits at 5 months; gliosis and memory decline plateau from 12 months while Aβ keeps rising.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28193235",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Blocking PS1-synaptotagmin 1 binding in neurons shifted PS1 to a pathogenic conformation and raised the Aβ42/40 ratio.",
+  "finding": "PS1 binds synaptotagmin 1 at the synapse; disrupting the interaction raises the Aβ42/40 ratio and impairs exocytosis, and the interaction is reduced in sporadic AD brain.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "28220046",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Title only: osmotin reduced Aβ burden in APP/PS1 mice via SREBP2 inhibition.",
+  "finding": "No abstract; the title states osmotin reduced Aβ burden in APP/PS1 mice by inhibiting SREBP2 expression.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28285172",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP/PS1 mice used only to test amyloid-targeting liposomes; Aβ was not measured.",
+  "finding": "Curcumin-decorated multifunctional liposomes gave higher head signals than BBB-only liposomes, with APP/PS1 versus wild-type differences seen only at a low dose.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28350801",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Of 53 mutation carriers with CSF data, 87% had abnormal Aβ42, tau and phospho-tau; no functional tests.",
+  "finding": "French genetic screening found APP, PSEN1 or PSEN2 mutations in 53 new families and PSEN1 mutations in 17 of 129 sporadic early-onset cases, several de novo.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28449688",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Ginkgo extract YY-1224 reduced Aβ deposition in APPswe/PS1dE9 mice.",
+  "finding": "YY-1224 attenuated Aβ(1-42)-induced memory impairment in a COX-2-dependent way and reduced learning impairment, Aβ deposition and microglial activation in APP/PS1 mice.",
+  "mutation": "ΔE9"
+ },
+ {
+  "pmid": "28461249",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Long-term paroxetine reduced hippocampal amyloidosis in APPswe/PS1dE9 mice.",
+  "finding": "Aged APPswe/PS1dE9 mice had fewer neuroblasts but normal granular neuron numbers; paroxetine reduced hippocampal amyloidosis without changing neuron numbers or working memory.",
+  "mutation": "ΔE9"
+ },
+ {
+  "pmid": "28461250",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "Exon 9-10 deletion strongly cut γ-secretase endopeptidase and trimming activity, leaving long Aβ and more Aβ43.",
+  "finding": "A novel PSEN1 exon 9-10 deletion in an early-onset patient severely impairs γ-secretase endopeptidase and carboxypeptidase-like activity, enhancing Aβ43 production.",
+  "mutation": "deletion of exons 9 and 10"
+ },
+ {
+  "pmid": "28490448",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Ethanol withdrawal raised cortical PS1 protein, Aβ40 and Aβ42 in rats; intermittent hypoxia training blunted all three.",
+  "finding": "Intermittent hypoxia training attenuated ethanol-withdrawal-induced increases in p38 phosphorylation, PS1, Aβ40, Aβ42 and protein carbonyls in rat prefrontal cortex.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "28503509",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Nicotinamide lowered brain APP and PS1 gene expression in Aβ42-injected mice; endogenous Aβ not measured.",
+  "finding": "High-dose nicotinamide pre-treatment reduced brain APP and presenilin 1 expression and raised sirtuin 1 in mice injected intravenously with Aβ42.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "28505967",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Deleting NFATc2 in AβPP/PS1 mice did not change plaque load.",
+  "finding": "NFATc2 deletion in AβPP/PS1 mice attenuated cytokine levels, microgliosis and astrogliosis without affecting plaque load.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28533369",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "PS1 phosphorylated at Ser367 binds Annexin A2, promoting autophagosome-lysosome fusion and βCTF degradation, lowering Aβ.",
+  "finding": "Ser367-phosphorylated PS1 interacts with Annexin A2 to facilitate Vamp8-Syntaxin 17 binding and autophagosome-lysosome fusion, increasing βCTF degradation and decreasing Aβ.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "28533411",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "PS1 S367A knock-in mice had more βCTF, Aβ and plaques through impaired autophagic βCTF degradation; γ-secretase activity unchanged.",
+  "finding": "CK1γ2 phosphorylation of PS1 at Ser367 lowers Aβ by promoting autophagic degradation of βCTF, independent of γ-secretase activity.",
+  "mutation": "S367A (phosphorylation-site mutant, not disease-linked)"
+ },
+ {
+  "pmid": "28566429",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "C3-deficient APPswe/PS1dE9 mice had more Aβ plaques at 16 months yet better cognition.",
+  "finding": "Complement C3 deficiency in aged APP/PS1 mice increased plaque burden but reduced plaque-associated glia, cytokines, synapse and neuron loss and improved memory.",
+  "mutation": "ΔE9"
+ },
+ {
+  "pmid": "28620801",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Breakdown by cells",
+  "verdict": "Not compared",
+  "result": "Infection raised plaques and soluble Aβ in APP/PS1 mice; FTY720 attenuated this, apparently via astrocytic Aβ phagocytosis.",
+  "finding": "FTY720 attenuated Bordetella pertussis-induced astrocyte activation, blood-brain barrier permeability and Aβ accumulation in APP/PS1 mice, probably by increasing astrocytic Aβ phagocytosis.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28623607",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Morpholino disruption of psen1 exon 8 splicing increased Aβ1-42 in zebrafish larvae.",
+  "finding": "A psen1 splice-blocking morpholino producing a dominant negative protein caused cognitive deficits, Notch-like phenotypes, increased Aβ1-42 and decreased PSD-95 in zebrafish larvae.",
+  "mutation": "exon 8 splice disruption (morpholino, not disease-linked)"
+ },
+ {
+  "pmid": "28760945",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Blocking nitric oxide synthesis with L-NAME increased amyloid burden and cortical amyloid angiopathy in APPPS1 mice.",
+  "finding": "L-NAME worsened amyloid burden, amyloid angiopathy, microvascular density and memory in APPPS1 mice; only the angiopathy depended on hypertension.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28874832",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Early post-natal antibiotic treatment reduced brain Aβ deposition in aged APPSWE/PS1ΔE9 mice.",
+  "finding": "Antibiotics given at P14-P21 caused lasting gut microbiome changes, more Foxp3+ regulatory T cells, and less Aβ deposition and plaque-localised gliosis in aged APPSWE/PS1ΔE9 mice.",
+  "mutation": "ΔE9"
+ },
+ {
+  "pmid": "28919280",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "γ-Secretase modulator SGSM-36 preferentially lowered Aβ42 in FAD-mutant cells and animals and changed PS1 conformation.",
+  "finding": "SGSM-36 preferentially reduced Aβ42 without affecting α-, β-secretase or Notch processing, acting through an allosteric site in the γ-secretase complex.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "28963050",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In APP/PS1 mice the frequency of epileptiform discharges correlated with Aβ plaque number.",
+  "finding": "APP/PS1 mice show more epileptiform-like discharges and greater seizure susceptibility than controls, correlating with Aβ plaque number.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29118109",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Modulator E2012 binds PS1 hydrophilic loop 1 and moves transmembrane domain 1, changing γ-secretase trimming of Aβ.",
+  "finding": "Photoaffinity labelling and cysteine accessibility mapping show E2012 induces a piston-like motion of PS1 transmembrane domain 1 that modulates γ-secretase trimming activity.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "28994238",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "In presenilin-null murine cells PS1 γ-secretase dominated APP processing over PS2; human PS1 re-expression restored it.",
+  "finding": "PS1-dependent γ-secretase plays the predominant role in APP and Notch processing compared with PS2, and inhibitors differ in their preference for murine and human presenilins.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "29269117",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mild brain injury transiently changed Aβ deposits in APP/PS1 mice without altering total soluble or insoluble Aβ.",
+  "finding": "Age at injury and APP/PS1 genotype modified inflammatory and neurofilament-light responses to mild traumatic brain injury, with minimal effects on Aβ metabolism.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29463001",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Erinacine A and S reduced plaque load by inhibiting plaque growth in APPswe/PS1dE9 mice; erinacine A also lowered insoluble Aβ.",
+  "finding": "Erinacines A and S from Hericium erinaceus reduced plaque growth and gliosis, raised insulin degrading enzyme and promoted neurogenesis in APPswe/PS1dE9 mice.",
+  "mutation": "ΔE9"
+ },
+ {
+  "pmid": "29468564",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP/PS1 mice used as a model for proteomics; Aβ was not measured.",
+  "finding": "Proteomics of mitochondria-associated membrane from 3-month-old APP/PS1 cortex found 77 increased and 49 decreased proteins, with Abcg1 the most changed.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29491368",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Early life stress raised hippocampal Aβ40, Aβ42 and BACE1 in APPswe/PS1dE9 mice; glucocorticoid receptor blockade reversed this.",
+  "finding": "Early life stress increased Aβ, BACE1 and cognitive deficits in APPswe/PS1dE9 mice, and three days of glucocorticoid receptor blockade at 12 months reversed them.",
+  "mutation": "ΔE9"
+ },
+ {
+  "pmid": "29545118",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Clearance from brain",
+  "verdict": "Not compared",
+  "result": "Brain clearance of injected 125I-Aβ42 was 27.8% lower in APP/PS1 than wild-type mice; lithium restored it.",
+  "finding": "Lithium chloride restored spatial memory and brain Aβ42 clearance and halved soluble Aβ42 in APP/PS1 mice, with raised microvascular LRP1 and CSF bulk flow.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29579687",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Deuterated PUFA diet lowered hippocampal Aβ40 and Aβ38 in APP/PS1 mice, with a trend for Aβ42.",
+  "finding": "A deuterated polyunsaturated fatty acid diet reduced brain lipid peroxidation products and hippocampal Aβ in APP/PS1 mice without improving learning and memory.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29641600",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "APP+PS1 transgenic rats showed extensive Aβ plaques and cerebral amyloid angiopathy; plaque comparison with APP-only rats not stated.",
+  "finding": "APP+PS1 double transgenic rats showed impaired memory, hippocampal and cortical Aβ plaques, cerebral amyloid angiopathy and other vascular changes.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29699479",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Repeat propofol anaesthesia did not change Aβ plaque deposition in APP/PS1 mice.",
+  "finding": "Three monthly propofol exposures did not alter plaque deposition, plaque-associated synapse loss or synaptic marker levels in APP/PS1 mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29777753",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In 5xFAD mice, vessel damage and reduced GLUT1 and ZO-1 accompanied Aβ plaque buildup.",
+  "finding": "5xFAD mouse brains show damaged vessels and reduced endothelial GLUT1 and ZO-1, associated with reactive astrocytes, neuronal loss and Aβ plaques.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29880815",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "PS1 binds glutamate transporter GLT-1 independently of γ-secretase activity; Aβ was not measured.",
+  "finding": "Endogenous PS1 interacts with glutamate transporter GLT-1 in neurons and astrocytes, independently of PS1 autoproteolysis and γ-secretase activity.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "29889072",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "AβPP/PS1 mice used as a model for a vitamin E treatment; Aβ not measured in this study.",
+  "finding": "Ten months of tocotrienol-rich fraction improved behaviour and partly normalised hippocampal metabolic pathway perturbations in AβPP/PS1 mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "29955659",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Trial design only: crenezumab versus placebo in preclinical PSEN1 E280A carriers; no Aβ results reported.",
+  "finding": "Describes the design and enrolment of 252 participants in a prevention trial of crenezumab in preclinical PSEN1 E280A carriers in Colombia.",
+  "mutation": "E280A"
+ },
+ {
+  "pmid": "30138766",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP/PS1 mice used as an amyloid model for EEG recordings; Aβ was not measured.",
+  "finding": "APP/PS1 mice show increased cortical 8-60 Hz power, over five-fold more spike-wave discharges and augmented auditory evoked potentials, independent of age.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "30459560",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Repeated systemic LPS reduced neocortical amyloid pathology in APPSWE/PS1ΔE9 mice.",
+  "finding": "Repeated LPS injections ameliorated amyloid pathology in APPSWE/PS1ΔE9 mice, and myeloid cell proteomics showed elevated cathepsin Z and Aβ clearance pathways.",
+  "mutation": "ΔE9"
+ }
+]

@@ -1,0 +1,15 @@
+[
+ {"pmid": "10079115", "theory": "None or unclear", "reason": "Human apoE3 and apoE4 at similar levels both suppressed early deposition versus no apoE; authors cannot separate less aggregation from more clearance."},
+ {"pmid": "11601499", "theory": "None or unclear", "reason": "ApoE4 accelerated Aβ deposition in APPsw mice while apoE3 did not; no step of any route was measured or manipulated."},
+ {"pmid": "12451108", "theory": "Aggregation state", "reason": "After brain injury, thioflavine-S-positive fibrillar amyloid appeared only in apoE4 mice, while apoE3 and apoE-null mice had only diffuse deposits."},
+ {"pmid": "15657137", "theory": "None or unclear", "reason": "Lentiviral apoE4 raised and apoE2 lowered hippocampal Aβ burden; the abstract reports no measurement of how."},
+ {"pmid": "16400027", "theory": "None or unclear", "reason": "Results turn on neuronal versus glial source of apoE4, with mixed plaque and angiopathy outcomes and unchanged APP processing; no single listed route tested."},
+ {"pmid": "20412390", "theory": "None or unclear", "reason": "A truncated apoE4 fragment increased neuroblastoma cell uptake of Aβ with membrane lipid changes; no receptor, lysosomal or other listed route was tested."},
+ {"pmid": "21350674", "theory": "None or unclear", "reason": "Neprilysin was inhibited in all groups as a trigger; the comparison shows apoE4 gain of function for intraneuronal Aβ42, not a listed route."},
+ {"pmid": "21715678", "theory": "None or unclear", "reason": "Microdialysis showed isoform-dependent clearance of soluble Aβ with unchanged synthesis, but no clearance route was identified."},
+ {"pmid": "24259049", "theory": "None or unclear", "reason": "ApoE4 raised interstitial oligomeric Aβ and plaques, and Aβ egress to plasma fell with apoE3 and apoE4; data span several routes."},
+ {"pmid": "27476701", "theory": "None or unclear", "reason": "Intraneuronal Aβ42 accumulation required a specific apoE4 fragment length and fold; fragment structure is not one of the listed routes."},
+ {"pmid": "36284363", "theory": "None or unclear", "reason": "Inducing APOE4 in patient-derived neurons worsened Aβ pathology and transcriptomics pointed to IGFBP3, which is not a listed route."},
+ {"pmid": "37857162", "theory": "None or unclear", "reason": "APOE genotype-dependent increase in Aβ pathology and glial activation in knock-in mice; a model description with no route tested."},
+ {"pmid": "40962157", "theory": "Aggregation state", "reason": "Tested whether APOE4 shifts deposits from diffuse to dense-cored, including after seeding; it changed amount only, not morphology or compaction."}
+]

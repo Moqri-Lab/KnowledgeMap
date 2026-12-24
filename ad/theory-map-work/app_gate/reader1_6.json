@@ -1,0 +1,442 @@
+[
+ {
+  "pmid": "10783238",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; PS1 aspartate-257 variants still secreted Aβ, aspartate-385 mutant sharply reduced it.",
+  "finding": "PS1 lacking aspartate 257 still supports Aβ generation but not Notch endoproteolysis, while the aspartate 385 mutant blocks both.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10797560",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP C-terminal fragment lacking the Aβ domain still killed neuronal cells.",
+  "finding": "APP-CT105 deletion mutants lacking the Aβ and transmembrane domains or the NPTY motif remained toxic to differentiated PC12 cells and cortical neurons.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10799711",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; notes familial APP and presenilin mutations are associated with increased Aβ42 generation.",
+  "finding": "Review of factors influencing APP processing and the functions of secreted APP and Aβ as possible therapeutic targets.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10818140",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Supports",
+  "result": "FAD-mutant hAPP mice had higher Aβ1-42 and formed plaques; expression-matched wild-type hAPP mice formed none.",
+  "finding": "In expression-matched mice, FAD-mutant hAPP raised Aβ1-42 and gave plaques while wild-type hAPP did not, yet both lost presynaptic terminals in proportion to Aβ levels.",
+  "mutation": "FAD-linked APP mutations (not specified); experimental M671I"
+ },
+ {
+  "pmid": "10833311",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; mutant human APP mice showed reduced glutamate transporter activity versus nontransgenic mice.",
+  "finding": "Mutant human APP transgenic mice had decreased aspartate uptake and lower EAAT1 and EAAT2 protein without mRNA change.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10837914",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation or Aβ result; mapped positive and negative regulatory regions of the APP promoter.",
+  "finding": "Deletion analysis in NGF-differentiated PC12 cells identified positive and negative regulatory elements controlling APP promoter activity.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10860782",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aged APP/London mice had plaques with acetylcholinesterase-positive dystrophic fibres; Aβ itself was not tested.",
+  "finding": "Aged APP/London mice showed hippocampal cholinergic fibre reorganisation and shrinkage of medial septal cholinergic cells besides amyloid plaques.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "10867787",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "New APP V717L mutation found in a family with dementia onset in the mid to late 30s; no Aβ data.",
+  "finding": "A novel APP V717L mutation was identified by sequencing in a proband and two siblings of an early-onset Alzheimer family.",
+  "mutation": "V717L"
+ },
+ {
+  "pmid": "10869803",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP-null mice had reduced CA1 LTP that normalised under GABA-A receptor blockade.",
+  "finding": "The LTP deficit of APP-null mice disappeared when GABA-A receptors were blocked, suggesting LTP itself is intact without APP.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "10873463",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Structural model shows BACE pocket accommodating P1 Met of normal APP or Leu of Swedish APP; no Aβ measured.",
+  "finding": "Comparative modelling of BACE with its APP substrate identified residues, notably Arg296, that explain its substrate specificity.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "10880403",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "PSAPP mice deposited Aβ from 3 months, 20- to 40-fold more than Swedish APP mice at 12 months.",
+  "finding": "Mutant PS1 plus Swedish APP mice developed marked age-dependent Aβ deposition without significant neuronal or synaptophysin loss.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "10899430",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; states FAD APP mutations can enhance Aβ generation or aggregability.",
+  "finding": "Review of APP trafficking and metabolism and of how estradiol might lower Alzheimer risk by inhibiting Aβ accumulation.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10913280",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation comparison; L-685,458 inhibited Aβ40 and Aβ42 formation with similar potency.",
+  "finding": "L-685,458, an aspartyl protease transition-state mimic, was identified as a potent and specific γ-secretase inhibitor.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10924275",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; CLN3 raised lysosomal pH and altered intracellular processing of APP.",
+  "finding": "CLN3 protein regulates lysosomal pH in human cells and thereby modifies processing of APP and cathepsin D; the R334C CLN3 mutant was inactive.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10928965",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Proline endopeptidase inhibitors did not change Aβ40 or Aβ42 in cells expressing wild-type or Swedish APP.",
+  "finding": "Proline endopeptidase neither degrades synthetic Aβ nor contributes to Aβ40/42 formation in HEK293 cells expressing wild-type or Swedish APP.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "10931940",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "Flemish APP markedly increased Aβ production by BACE2 but not by BACE.",
+  "finding": "BACE2 cleaves APP at the β site and more efficiently within Aβ, and the adjacent Flemish mutation raises BACE2-mediated Aβ production.",
+  "mutation": "A692G"
+ },
+ {
+  "pmid": "10934205",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; V717I and Swedish APP were toxic at low expression, wild-type only at higher expression.",
+  "finding": "Different FAD APP mutations killed neuronal cells through different cytoplasmic domains and mechanisms depending on expression level.",
+  "mutation": "V717I, Swedish, E693Q"
+ },
+ {
+  "pmid": "10959033",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; no APP mutation result; PS1 deletion or aspartate mutation reduces Aβ production.",
+  "finding": "Review arguing that presenilin 1 is either γ-secretase itself or an essential diaspartyl cofactor for it.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10961428",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; apoE4 but not apoE3 raised secreted APP from neuroblastoma cells.",
+  "finding": "ApoE4 dose-dependently and isoform-specifically increased secreted APP levels in N2a neuroblastoma cells.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10962005",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; loss of PS1 function reduced Aβ and accumulated APP C-terminal fragments.",
+  "finding": "In PS1-deficient cells APP C-terminal fragments accumulated in ER, Golgi and lysosomes without general trafficking defects, consistent with a γ-secretase role for PS1.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10963361",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Four siblings with APP V717I had severe Alzheimer pathology, three with Lewy bodies; Aβ not measured.",
+  "finding": "Autopsies in a V717I family showed severe Alzheimer pathology frequently accompanied by Lewy bodies.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "10964951",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "In aging V717I mice Aβ40 and Aβ42 rose without altered α- or β-secretase cleavage; no normal-APP control.",
+  "finding": "Aging raised brain Aβ in APP/V717I mice without changing APP processing, unlike mutant PS1 which raised Aβ42, suggesting failed clearance.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "10965118",
+  "call": "not relevant",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation or Aβ data; describes cloning of the BACE2 gene on chromosome 21.",
+  "finding": "BACE2, a new aspartyl protease gene on 21q22.3 highly similar to BACE, was isolated and characterised.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "10973821",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Rab11 overexpression did not change sAPPα or Aβ secretion in cells expressing wild-type or Swedish APP.",
+  "finding": "Overexpressed Rab11 or constitutively active Rab11 does not influence APP processing in HEK293 cells.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "10993067",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; nicastrin missense mutations raised Aβ42 and Aβ40 secretion, deletions inhibited Aβ production.",
+  "finding": "Nicastrin binds presenilins and APP C-terminal fragments and modulates Aβ production and Notch signalling.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11004129",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP692 carriers presented with haemorrhage, dementia or both; presymptomatic carriers had more white matter lesions.",
+  "finding": "Clinical, pathological and MRI study of APP692 mutation carriers showing Alzheimer-type dementia, haemorrhage and early white matter lesions.",
+  "mutation": "A692G"
+ },
+ {
+  "pmid": "11008166",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "V717F mice had neuropeptide-containing neurites in plaques and variable plaque load; Aβ steps not tested.",
+  "finding": "Aged V717F APP mice showed neuropeptide changes in hippocampus and ventral cortex, notably galanin, neuropeptide Y, cholecystokinin and enkephalin.",
+  "mutation": "V717F"
+ },
+ {
+  "pmid": "11010978",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "X11α and PDZ-containing fragments inhibited Aβ40 and Aβ42 secretion from Swedish APP cells; no normal-APP comparison.",
+  "finding": "Deletion analysis showed distinct X11α domains stabilise Swedish APP, stimulate sAPP secretion and inhibit Aβ secretion.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11021833",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "APP/London mice developed age-increasing vessel-wall amyloid rich in Aβ40; no normal-APP control.",
+  "finding": "APP/London mice develop prominent cerebral amyloid angiopathy, apparently through perivascular drainage of neuron-derived Aβ, increased by mutant PS1.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "11033334",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; no APP mutation result; platelet APP forms differ in Alzheimer patients.",
+  "finding": "Review proposing altered platelet APP isoform levels as a peripheral marker of Alzheimer disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11045665",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "In V717F mice, removing apoE reduced and redistributed Aβ deposits and prevented thioflavin-S-positive plaques.",
+  "finding": "ApoE deletion in homozygous V717F APP mice changed the amount, form and anatomical distribution of Aβ deposition without changing soluble Aβ.",
+  "mutation": "V717F"
+ },
+ {
+  "pmid": "11050115",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; combined knockouts showed redundancy between APP, APLP1 and APLP2.",
+  "finding": "APLP2 double knockouts with APLP1 or APP were lethal postnatally, whereas APLP1/APP double knockouts were viable.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "11053674",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; in aging APP/London mice Aβ rose without changed secretase processing, suggesting failed clearance.",
+  "finding": "Review of APP/London transgenic mice, the effects of age and mutant PS1 on amyloid, and related ApoE4 and tau mice.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "11083922",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Asp1 cleaved both wild-type and Swedish APP peptides at the β site; cellular Aβ secretion fell.",
+  "finding": "Asp1 (BACE2) shows β-secretase activity on APP and raises β-cleaved products in cells while paradoxically lowering secreted Aβ.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11113538",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered epitope-tagged APP was processed like wild-type and its tagged Aβ secretion was blocked by a γ-secretase inhibitor.",
+  "finding": "An epitope-tagging approach around the α-secretase site gives an assay for amyloidogenic APP processing and secretase inhibitor screening.",
+  "mutation": "engineered epitope tag (not disease-linked)"
+ },
+ {
+  "pmid": "11114265",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "A γ-secretase inhibitor lowered Aβ less effectively in cells with FAD APP or PS1 mutations than wild-type.",
+  "finding": "FAD mutations in PS1 or APP reduced the efficacy of a peptidomimetic γ-secretase inhibitor, suggesting PS1 participates directly in the cleavage complex.",
+  "mutation": "FAD-linked APP mutation (not specified)"
+ },
+ {
+  "pmid": "11119687",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; argues FAD APP mutations act by disrupting APP signalling rather than through Aβ production.",
+  "finding": "Review proposing that Alzheimer disease arises from disrupted cell-surface signalling function of APP causing neuronal cell cycle abnormalities.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11124892",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; antibodies to cell-surface wild-type APP induced apoptosis in neuronal cells.",
+  "finding": "Anti-APP antibodies triggered pertussis toxin-sensitive apoptosis in neuronal cells overexpressing wild-type APP via cell-surface APP.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "11129782",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; exogenous Aβ1-40, not Aβ1-42, impaired endothelium-dependent cerebrovascular responses.",
+  "finding": "Superfused Aβ1-40 reproduced the superoxide-dependent cerebrovascular dysfunction seen in APP-overexpressing mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11144355",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP binds kinesin light chain and its axonal transport fell in KLC1 mutant mice.",
+  "finding": "APP binds directly to the kinesin light chain TPR domain and depends on KLC1 for axonal transport.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "21318511",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No data in abstract; Swedish mutation cited only as raising β-secretase processing.",
+  "finding": "Methods chapter on producing and assaying recombinant secreted APPα, motivated by its possible role in Alzheimer disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "21318530",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation result; background notes presenilin mutations raise Aβ1-42 and presenilins bind APP.",
+  "finding": "Methods chapter on detecting the interaction of presenilins with APP, with background on presenilin mutations and Aβ42.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11084038",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "MG132 blocked maturation and β-secretase cleavage of Swedish APP; no normal-APP comparison.",
+  "finding": "MG132 decreases β-secretase cleavage of Swedish APP by blocking APP maturation, explaining reduced Aβ secretion with peptide aldehydes.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11085987",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; overexpressed APP kept Fe65 out of the nucleus.",
+  "finding": "APP anchors the adaptor Fe65 in the cytosol, preventing its WW domain-dependent nuclear translocation.",
+  "mutation": "wild-type only"
+ }
+]

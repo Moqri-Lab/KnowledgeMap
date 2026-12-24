@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-23",
+ "excluded": [
+  {
+   "pmid": "29187699",
+   "first": "Tanaka",
+   "year": "2018",
+   "journal": "Exp Anim",
+   "title": "Establishment of an Alzheimer's disease model with latent herpesvirus infection using PS2 and Tg2576 double transgenic mice.",
+   "rate": 1.47,
+   "h": 73
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-23",
+ "work_source": {
+  "23467355": "S5555990",
+  "27030769": "S5555990",
+  "26260791": "S140251998",
+  "29401741": "S122317144",
+  "18429932": "S135837084",
+  "27472885": "S25155249",
+  "31690660": "S125754415",
+  "22254144": "S147542015",
+  "30010117": "S25155249",
+  "26517904": "S137670264",
+  "39880319": "S35878148",
+  "41494406": "S284573",
+  "38506634": "S108427512",
+  "16607034": "S11400418",
+  "27314524": "S25155249",
+  "35620166": "S4210235363",
+  "37946268": "S140755874",
+  "41388821": "S108427512",
+  "30400101": "S25155249"
+ },
+ "sources": {
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S125754415": {
+   "name": "Proceedings of the National Academy of Sciences",
+   "type": "journal",
+   "rate": 10.79,
+   "h": 1290,
+   "works": {
+    "2024": 3954,
+    "2025": 4362
+   }
+  },
+  "S108427512": {
+   "name": "Alzheimer's & Dementia",
+   "type": "journal",
+   "rate": 1.48,
+   "h": 240,
+   "works": {
+    "2024": 6060,
+    "2025": 7181
+   }
+  },
+  "S5555990": {
+   "name": "Journal of Neuroscience",
+   "type": "journal",
+   "rate": 4.99,
+   "h": 710,
+   "works": {
+    "2024": 729,
+    "2025": 761
+   }
+  },
+  "S135837084": {
+   "name": "Journal of Neurochemistry",
+   "type": "journal",
+   "rate": 4.75,
+   "h": 374,
+   "works": {
+    "2024": 265,
+    "2025": 356
+   }
+  },
+  "S137670264": {
+   "name": "Biochemical Society Transactions",
+   "type": "journal",
+   "rate": 5.96,
+   "h": 217,
+   "works": {
+    "2024": 209,
+    "2025": 124
+   }
+  },
+  "S284573": {
+   "name": "Neurobiology of Aging",
+   "type": "journal",
+   "rate": 3.84,
+   "h": 286,
+   "works": {
+    "2024": 155,
+    "2025": 147
+   }
+  },
+  "S25155249": {
+   "name": "Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 3.87,
+   "h": 242,
+   "works": {
+    "2024": 793,
+    "2025": 917
+   }
+  },
+  "S11400418": {
+   "name": "Journal of Lipid Research",
+   "type": "journal",
+   "rate": 4.96,
+   "h": 348,
+   "works": {
+    "2024": 226,
+    "2025": 214
+   }
+  },
+  "S122317144": {
+   "name": "Brain Sciences",
+   "type": "journal",
+   "rate": 5.34,
+   "h": 137,
+   "works": {
+    "2024": 1289,
+    "2025": 1378
+   }
+  },
+  "S35878148": {
+   "name": "Neurobiology of Disease",
+   "type": "journal",
+   "rate": 6.72,
+   "h": 243,
+   "works": {
+    "2024": 359,
+    "2025": 454
+   }
+  },
+  "S4210235363": {
+   "name": "Brain Communications",
+   "type": "journal",
+   "rate": 4.94,
+   "h": 74,
+   "works": {
+    "2024": 514,
+    "2025": 431
+   }
+  },
+  "S140755874": {
+   "name": "Alzheimer's Research & Therapy",
+   "type": "journal",
+   "rate": 10.82,
+   "h": 161,
+   "works": {
+    "2024": 279,
+    "2025": 292
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}

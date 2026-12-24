@@ -1,6 +1,6 @@
 {
  "schema_version": "0.2-ad",
- "built": "2026-12-21",
+ "built": "2026-12-23",
  "disease": {
   "id": "MONDO:0004975",
   "label": "Alzheimer disease",
@@ -2443,9 +2443,9 @@
     "ap_edg6"
    ],
    "deep_dive": {
-    "title": "Why APOE4 carriers have more amyloid",
+    "title": "Genetic risks of Alzheimer's and their mechanisms",
     "href": "apoe4-amyloid-theory-map/index.html",
-    "summary": "The experimental literature on this one step, sorted by the step in the life of amyloid-β that each paper tests: 461 relevant papers, 271 of them on one of eight routes, with the key studies on each."
+    "summary": "Experimental papers on PSEN1, PSEN2, APP, SORL1, ABCA7, APOE4, CLU and TREM2, scored by the route from gene to amyloid-β that each supports or contradicts."
    }
   },
   {

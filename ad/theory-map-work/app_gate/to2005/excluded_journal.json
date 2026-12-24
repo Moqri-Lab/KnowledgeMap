@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "excluded": [
+  {
+   "pmid": "16908990",
+   "first": "da Cruz E Silva",
+   "year": "2004",
+   "journal": "Neurodegener Dis",
+   "title": "A model system to study intracellular trafficking and processing of the Alzheimer's amyloid precursor protein.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "7761987",
+   "first": "Younkin",
+   "year": "1994",
+   "journal": "Tohoku J Exp Med",
+   "title": "The amyloid beta protein precursor mutations linked to familial Alzheimer's disease alter processing in a way that fosters amyloid deposition.",
+   "rate": 1.54,
+   "h": 97
+  },
+  {
+   "pmid": "8971863",
+   "first": "Bornebroek",
+   "year": "1996",
+   "journal": "Nucl Med Commun",
+   "title": "Potential for imaging cerebral amyloid deposits using 123I-labelled serum amyloid P component and SPET.",
+   "rate": 1.46,
+   "h": 99
+  },
+  {
+   "pmid": "1717406",
+   "first": "Oner",
+   "year": "1991",
+   "journal": "Hemoglobin",
+   "title": "The G----A mutation at position +22 3' to the Cap site of the beta-globin gene as a possible cause for a beta-thalassemia.",
+   "rate": 1.3,
+   "h": 64
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+[
+ {
+  "pmid": "2029618",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE found in plaque and vessel amyloid; variants not compared"
+ },
+ {
+  "pmid": "1625800",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE found in all cerebral and systemic amyloid deposits; variants not compared"
+ },
+ {
+  "pmid": "8367470",
+  "verdict": "Mixed",
+  "apoe_effect": "",
+  "result": "apoE4 bound Aβ in minutes, apoE3 in hours; apoE4 lost binding below pH 6.6"
+ },
+ {
+  "pmid": "8446617",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "CSF apoE bound Aβ with high avidity; variants not compared for binding"
+ },
+ {
+  "pmid": "7969426",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE raised Aβ filament formation 10–20 fold, apoE4 the most"
+ },
+ {
+  "pmid": "7977635",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE, and apoE4 in particular, enhanced Aβ fibril formation"
+ },
+ {
+  "pmid": "8040342",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4/Aβ monofibrils appeared earlier and denser than apoE3/Aβ"
+ },
+ {
+  "pmid": "8089103",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE3 formed about 20 times more complex with Aβ than apoE4"
+ },
+ {
+  "pmid": "7534068",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 enhanced amyloid fibril formation more than apoE3"
+ },
+ {
+  "pmid": "7695621",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "apoE3 and apoE4 bound plaque Aβ equally in tissue sections"
+ },
+ {
+  "pmid": "7721816",
+  "verdict": "Mixed",
+  "apoe_effect": "",
+  "result": "native apoE3 bound Aβ 20-fold more than apoE4; purified forms bound equally"
+ },
+ {
+  "pmid": "7846048",
+  "verdict": "Mixed",
+  "apoe_effect": "",
+  "result": "apoE4 equipotent or slightly weaker inhibitor than apoE3; apoE3 dimer clearly stronger"
+ },
+ {
+  "pmid": "9174001",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "no consistent allele-specific effect on APP processing or Aβ secretion"
+ },
+ {
+  "pmid": "8631862",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "apoE3 and apoE4 both bound Aβ with the same KD, 20 nM"
+ },
+ {
+  "pmid": "8679539",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "apoE2, E3 and E4 formed complexes with Aβ with no major differences"
+ },
+ {
+  "pmid": "8726460",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "native apoE3 formed SDS-resistant complex with Aβ; apoE4 formed none detectable"
+ },
+ {
+  "pmid": "8733730",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "apoE enhanced amyloid formation by converting Aβ to its amyloidogenic conformer"
+ },
+ {
+  "pmid": "8823200",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "all three apoE isotypes inhibited Aβ fibril seeding equally"
+ },
+ {
+  "pmid": "8939715",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE inhibited Aβ fibril growth; apoE-Aβ co-aggregate seeded poorly"
+ },
+ {
+  "pmid": "9003062",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "native apoE2 and apoE3 bound Aβ avidly; apoE4 bound little or none"
+ },
+ {
+  "pmid": "9057828",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE2 and apoE3 inhibited Aβ fragment aggregation; apoE4 had no effect"
+ },
+ {
+  "pmid": "9166797",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "apoE inhibited fibril extension; association constant the same for three isoforms"
+ },
+ {
+  "pmid": "9211985",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE2 bound Aβ like apoE3; no apoE4 arm in this paper"
+ },
+ {
+  "pmid": "9265639",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE-Aβ complex formation followed apoE2 > apoE3 >> apoE4"
+ },
+ {
+  "pmid": "9354781",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "title only: lack of apoE dramatically reduced Aβ deposition"
+ },
+ {
+  "pmid": "9831470",
+  "verdict": "No difference",
+  "apoe_effect": "",
+  "result": "three apoE isoforms inhibited Aβ fibril formation equally"
+ },
+ {
+  "pmid": "9922155",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE delayed Aβ fibril formation and lowered final fibril amount"
+ },
+ {
+  "pmid": "10194381",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "metal-induced Aβ aggregation was highest with apoE4"
+ },
+ {
+  "pmid": "10197820",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "apoE3 and apoE4 both induced Aβ accumulation in vessel muscle cells; amounts not compared"
+ },
+ {
+  "pmid": "10320795",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE reduced extracellular Aβ in neuron cultures; isoform direction not given"
+ },
+ {
+  "pmid": "10338292",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE2 and apoE3 gave more LRP-dependent cell association of Aβ than apoE4"
+ },
+ {
+  "pmid": "10413465",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 bound Aβ less than apoE2; adding Cys158 raised it to apoE2 level"
+ },
+ {
+  "pmid": "10502286",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "Kd for Aβ42: apoE2 48, apoE3 64, apoE4 76 nM; apoE4 weakest"
+ },
+ {
+  "pmid": "10611368",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "mice without apoE had no amyloid deposits; deposition rose with apoE gene dose"
+ },
+ {
+  "pmid": "10686395",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "heparin cut apoE-Aβ affinity 3-fold; apoE abolished heparin-promoted fibril formation"
+ },
+ {
+  "pmid": "10694577",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 mice had over 10-fold more fibrillar Aβ deposits than apoE3 mice"
+ },
+ {
+  "pmid": "10816430",
+  "verdict": "Mixed",
+  "apoe_effect": "",
+  "result": "lipidated apoE3 bound Aβ 2–3 fold tighter than apoE4; delipidated forms equal"
+ },
+ {
+  "pmid": "10842709",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE isoforms had different affinities for Aβ fibrils; direction not given"
+ },
+ {
+  "pmid": "10852539",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "without apoE no fibrillar Aβ deposits formed in plaques or vessels"
+ },
+ {
+  "pmid": "10920030",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "N-terminal domain of apoE3 bound Aβ; only apoE3 tested"
+ },
+ {
+  "pmid": "11045665",
+  "verdict": "Not compared",
+  "apoe_effect": "More amyloid",
+  "result": "removing apoE cut cortical deposition and prevented thioflavin-S-positive deposits"
+ },
+ {
+  "pmid": "11070505",
+  "verdict": "Contradicts",
+  "apoe_effect": "",
+  "result": "apoE2 inhibited Aβ uptake; apoAII lowered uptake with apoE3 but not apoE4"
+ },
+ {
+  "pmid": "11523796",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "Aβ production induced specifically by apoE4; apoE3 only when ER-targeted"
+ },
+ {
+  "pmid": "11553277",
+  "verdict": "Supports",
+  "apoe_effect": "",
+  "result": "apoE4 astrocytes in contact with neurons raised Aβ production; apoE2 astrocytes protective"
+ },
+ {
+  "pmid": "11709540",
+  "verdict": "Not compared",
+  "apoe_effect": "No effect",
+  "result": "over-expressing human apoE4 did not change age, burden or character of deposits"
+ }
+]

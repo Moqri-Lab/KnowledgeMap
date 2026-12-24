@@ -1,0 +1,482 @@
+[
+ {
+  "pmid": "15186505",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch E22Q Aβ peptide was a more immunogenic vaccine than normal peptide; no Aβ step tested.",
+  "finding": "Circulating human Aβ masks anti-Aβ antibodies in APP transgenic mice, and virus-like-particle vaccines overcome the Aβ self-tolerance seen with peptide vaccines.",
+  "mutation": "E22Q peptide as vaccine; APP transgene mutation not stated"
+ },
+ {
+  "pmid": "15197182",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Added β-secretase ectodomain raised Aβ in cells with normal or Swedish APP; the two were not contrasted.",
+  "finding": "Exogenous memapsin 2 ectodomain binds the APP ectodomain at the cell surface and is internalised by APP's endocytosis signal, increasing Aβ production.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "15198121",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ load in Swedish APP/PS1 mice rose from 2.5% to 17.4% between 8 and 22 months; no normal-APP control.",
+  "finding": "APP/PS1 mice develop spatial memory loss and reduced hippocampal glucose use alongside rising Aβ load, unlike PS1 mice with similar CA1 neuron loss.",
+  "mutation": "Swedish (with PS1 M146L)"
+ },
+ {
+  "pmid": "15198667",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Mixed",
+  "result": "Arctic Aβ formed fibrils markedly faster than normal, Dutch or Flemish Aβ in SDS or GM1 ganglioside.",
+  "finding": "Membrane-mimicking environments suffice for Aβ fibril formation, and Dutch, Flemish and Arctic variant peptides each aggregate differently in them.",
+  "mutation": "Dutch E693Q, Flemish A692G, Arctic E693G"
+ },
+ {
+  "pmid": "15201367",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "New APP D678N variant found in two affected sisters with probable familial Alzheimer's; no functional test.",
+  "finding": "A novel APP missense mutation, D678N, was found in a Japanese pedigree with probable familial Alzheimer's disease.",
+  "mutation": "D678N"
+ },
+ {
+  "pmid": "15207269",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "High-cholesterol diet lowered detergent-soluble Aβ40 and raised AICD in Tg2576 mice; no normal-APP comparison.",
+  "finding": "Diet-induced hypercholesterolaemia in aged Tg2576 mice increased the APP intracellular domain, reduced sAPPα and reduced detergent-extracted Aβ40.",
+  "mutation": "Swedish (Tg2576)"
+ },
+ {
+  "pmid": "15212842",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice with one PS1 allele formed no deposits at ages when mutant-PS1 crosses do; no normal-APP control.",
+  "finding": "Loss of one PS1 allele or low mutant PS1 expression does not accelerate amyloid deposition in APPswe mice, arguing against PS1 haplo-insufficiency.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "15254013",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma Aβ in Swedish APP backcross mice showed no linkage to the loci controlling early death.",
+  "finding": "Loci on mouse chromosomes 14 and 9 determine susceptibility to premature death from Swedish APP overexpression, an effect apparently independent of Aβ.",
+  "mutation": "Swedish (Tg2576)"
+ },
+ {
+  "pmid": "15261108",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Swedish APP x PS1 M146V mice had Aβ deposits from 3 months, increasing with age; no normal-APP control.",
+  "finding": "In TASTPM mice Aβ deposition begins at 3 months, but object-recognition deficits appear at 6 months, when mature neuritic plaques are first seen.",
+  "mutation": "Swedish (with PS1 M146V)"
+ },
+ {
+  "pmid": "15262269",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; Swedish APP/PS1dE9 mice lost hippocampal serotonin and noradrenaline after amyloid deposition.",
+  "finding": "APPswe/PS1dE9 mice show late loss of hippocampal serotonin and noradrenaline with increased BDNF protein, possibly a compensatory response.",
+  "mutation": "Swedish (with PS1dE9)"
+ },
+ {
+  "pmid": "15277614",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation was found in a family with dementia, haemorrhage and vascular Aβ; APP linkage not excluded.",
+  "finding": "A Finnish family has autosomal dominant dementia with lobar haemorrhages and cerebral amyloid angiopathy, with no causative mutation in APP or other amyloid genes.",
+  "mutation": "none identified"
+ },
+ {
+  "pmid": "15311281",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Mixed",
+  "result": "Dutch APP mice deposited amyloid in vessels, normal APP mice in parenchyma; Dutch had higher Aβ40/Aβ42 ratio.",
+  "finding": "Neuronal Dutch APP causes vascular amyloid with haemorrhage in mice, and shifting Aβ toward Aβ42 with mutant presenilin-1 moves the amyloid to parenchyma.",
+  "mutation": "Dutch E693Q"
+ },
+ {
+  "pmid": "15314256",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; no APP-mutation result of its own.",
+  "finding": "Minireview arguing that ACAT activity and intracellular cholesterol distribution regulate Aβ generation, and that ACAT inhibitors lower Aβ in cell models.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15314262",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Blocking constitutive α-secretase did not raise Aβ in neuroblastoma cells; APP mutations only background.",
+  "finding": "Constitutive α-secretase inhibition does not divert APP to BACE-1, but inhibiting phorbol ester-induced α-cleavage raises Aβ, implying separate compartments for the two enzymes.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15342738",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Anti-transthyretin antibody raised Aβ, tau phosphorylation and neuron loss in Swedish APP mice; no normal-APP comparison.",
+  "finding": "sAPPα induces transthyretin, which protects Swedish APP mice from Aβ-driven tau phosphorylation and neuronal loss; neutralising transthyretin removes the protection.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "15347684",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "AIDA-1a modulated APP processing; APP mutations mentioned only as background.",
+  "finding": "AIDA-1 isoforms bind the APP cytoplasmic tail in a splicing-dependent manner, and AIDA-1a may modulate APP processing.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15351438",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; mutant APP/PS-1 knock-in mice had more brain protein oxidation and lipid peroxidation.",
+  "finding": "Knock-in mice with mutant human APP and PS-1 show increased brain oxidative stress regardless of dietary cholesterol.",
+  "mutation": "not stated (mutant APP knock-in with PS-1)"
+ },
+ {
+  "pmid": "15465276",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; no APP-mutation result of its own.",
+  "finding": "Review of astrocytic BACE1 expression and of Munc13-1 as a diacylglycerol target that shifts APP processing toward the non-amyloidogenic pathway.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15465814",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; normal APP ectodomain lowered yeast copper, an engineered copper-binding mutant raised it.",
+  "finding": "In yeast, clioquinol raises intracellular copper while APP and APLP2 ectodomains lower it, indicating a copper efflux function for APP.",
+  "mutation": "engineered copper-binding mutant (not disease-linked)"
+ },
+ {
+  "pmid": "15474359",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Some but not all familial APP mutations changed CTFγ; CTFγ changes did not track any Aβ species.",
+  "finding": "Familial APP mutations affect CTFγ/AICD generation independently of Aβ42 production, so the γ40/42 and ε cleavages can be dissociated.",
+  "mutation": "familial APP mutations (not named)"
+ },
+ {
+  "pmid": "15485850",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "A new intracellular Aβ46 revealed a ζ-cleavage site at APP codon 717; no mutant APP tested.",
+  "finding": "APP undergoes a presenilin-dependent ζ-cleavage producing Aβ46, sensitive to transition-state γ-secretase inhibitors, at the position of the APP717 mutations.",
+  "mutation": "not stated (ζ-site lies at codon 717)"
+ },
+ {
+  "pmid": "15488330",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP A713T found in one familial case with stage C amyloid at autopsy, absent in controls; no experiment.",
+  "finding": "The APP A713T change, previously thought silent, was found in a familial Alzheimer patient and not in controls, suggesting pathogenicity.",
+  "mutation": "A713T"
+ },
+ {
+  "pmid": "15489232",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Breakdown by cells",
+  "verdict": "No difference",
+  "result": "Microvessel insulin-degrading enzyme cleaved normal, Flemish, Dutch and Italian Aβ40 alike at the predicted sites.",
+  "finding": "Insulin-degrading enzyme from human brain microvessels degrades normal and variant Aβ, and its activity is reduced in vessels with amyloid angiopathy.",
+  "mutation": "Flemish A21G, Dutch E22Q, Italian E22K"
+ },
+ {
+  "pmid": "15491160",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Truncated CTF1-49 gave mainly Aβ40 and CTF1-48 mainly Aβ42 in CHO cells; no disease mutation tested.",
+  "finding": "Engineered ε-cleaved APP fragments are processed to Aβ, with CTF1-49 favouring Aβ40 and CTF1-48 favouring Aβ42, suggesting ε-cleavage precedes γ-cleavage.",
+  "mutation": "wild-type only (engineered truncations)"
+ },
+ {
+  "pmid": "15522224",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "BACE cleavage-site mutants changed C99 and Aβ species from normal APP; no APP mutation tested.",
+  "finding": "BACE is processed into four fragments at defined sites, and mutating these sites alters C99 levels and the Aβ species produced.",
+  "mutation": "not stated (mutations are in BACE)"
+ },
+ {
+  "pmid": "15534244",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Flemish APP mutation segregated with presenile dementia in a British family; haemorrhage in one of five affected.",
+  "finding": "A new family with the Flemish APP mutation shows dominant presenile dementia with amyloid angiopathy but less frequent cerebral haemorrhage than the original pedigree.",
+  "mutation": "Flemish A692G"
+ },
+ {
+  "pmid": "15571987",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "In Swedish APP/PS1 mice CSF Aβ42 rose early, plateaued, then fell as plaques formed; no normal-APP control.",
+  "finding": "CSF Aβ42 in APPswe/PS1 mice initially reflects Aβ42 production, then plateaus, and declines once plaque formation begins.",
+  "mutation": "Swedish (with PS1 A246E or dE9)"
+ },
+ {
+  "pmid": "15582162",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Rats with Swedish+717 APP and PS1 showed hippocampal protein changes before plaques; Aβ not compared.",
+  "finding": "Transgenic rats with mutant APP and PS1 show altered hippocampal protein expression before plaque formation or cognitive deficits.",
+  "mutation": "Swedish + codon 717 (with PS1 Finnish)"
+ },
+ {
+  "pmid": "15658002",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Active stress kinases and phosphorylated tau surrounded amyloid deposits in Tg2576 Swedish APP mice.",
+  "finding": "Stress kinases SAPK/JNK and p38 are activated with hyperphosphorylated tau in tauopathies and around amyloid deposits in Tg2576 mice and Alzheimer brain.",
+  "mutation": "Swedish (Tg2576)"
+ },
+ {
+  "pmid": "15659808",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Rationale article on APP promoter polymorphisms; no result on coding mutations and Aβ.",
+  "finding": "Describes the rationale and strategy for finding polymorphisms in the APP regulatory region and associating them with Alzheimer's disease.",
+  "mutation": "not stated (regulatory-region variants)"
+ },
+ {
+  "pmid": "15561424",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP knockout lengthened G2 and mitosis in cortical precursor cells.",
+  "finding": "Cortical precursors from APP-deficient mice show prolonged mitosis and more cells in late G2, indicating APP regulates cell cycle progression.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "15582744",
+  "call": "not relevant",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Nothing on disease APP mutations and Aβ; measures rare frameshifted APP and ubiquitin B mRNAs.",
+  "finding": "Dinucleotide-deletion APP and UBB mRNAs occur at very low, unchanged levels in Alzheimer and Down syndrome cortex, cells and mouse brain.",
+  "mutation": "not stated (mRNA dinucleotide deletions)"
+ },
+ {
+  "pmid": "15592359",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; normal APP repressed JNK/c-Jun signalling in PC12 cells, Swedish APP did not.",
+  "finding": "Overexpressed APP represses c-Jun, SPARC and JNK activity and reduces stress-induced death, an effect lost with the Swedish mutant.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "15617777",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; aged Tg2576 mice showed impaired tone-cued fear conditioning.",
+  "finding": "Sixteen-month-old but not four-month-old Tg2576 mice show impaired cued fear conditioning with intact contextual fear.",
+  "mutation": "not stated (Tg2576 mutant human APP)"
+ },
+ {
+  "pmid": "15623526",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP packaging into COPII vesicles was unaffected by presenilin deletion.",
+  "finding": "APP and PS1 are packaged into COPII vesicles from the endoplasmic reticulum with different requirements, and APP export does not depend on presenilins.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15642747",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "High BACE overexpression inhibited amyloid deposition in mice despite more β-cleavage; no mutant-versus-normal APP comparison.",
+  "finding": "Modest BACE overexpression enhances but high overexpression inhibits amyloid deposition, by shifting APP cleavage to the neuronal perikarya.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15664690",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; Swedish APP added to mutant tau raised tau phosphorylation at S262 and S422.",
+  "finding": "Mice expressing Swedish APP and FTDP-17 mutant tau show increased tau phosphorylation and slightly more insoluble, wider tau filaments than single transgenics.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "15671026",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "PAR-4 overexpression increased and its silencing decreased β-secretase cleavage of APP; no APP mutation tested.",
+  "finding": "PAR-4 binds the cytosolic tail of BACE1 and regulates β-secretase cleavage of APP.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15689559",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; mice lacking APP and APLP2 had defective neuromuscular synapses.",
+  "finding": "APP and APLP2 are required for normal structure and function of developing neuromuscular synapses in mice.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "15694266",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "ER-retained normal APP was cleaved by α-secretase in the ER; phorbol ester lowered sAPPβ there.",
+  "finding": "α-Secretase cleaves APP in the endoplasmic reticulum of COS7 cells and competes there with β-secretase.",
+  "mutation": "wild-type only (engineered ER-retrieval mutant)"
+ },
+ {
+  "pmid": "15703276",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP promoter and 5'-UTR fragments drove cell type-specific reporter expression.",
+  "finding": "The APP -46/54 region is essential for basal expression, and a CAGA 'amyloid' box in the 5'-UTR contributes to APP gene regulation.",
+  "mutation": "not stated (engineered promoter mutants)"
+ },
+ {
+  "pmid": "15705569",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Steady-state Aβ depended on relative APP and LRP expression in CHO cells; no APP mutation tested.",
+  "finding": "Rapid LRP endocytosis lowers cell-surface APP, and endocytosis-defective LRP leaves APP at the surface, linking LRP trafficking to Aβ generation.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15709472",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of APP V717I mice, which develop plaques and vascular amyloid late, at 10-15 months.",
+  "finding": "Review of APP V717I transgenic mice, covering their early cognitive defects and late parenchymal and vascular amyloid deposition.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "15709474",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review; states APP and presenilin mutations raise Aβ42 but gives no data of its own.",
+  "finding": "Review of BACE1 as the authentic β-secretase, validated by knockout mice, and as a therapeutic target for lowering Aβ.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "15723413",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In 24-month V717I APP mice MRI detected only iron-positive thalamic plaques; no normal-APP comparison.",
+  "finding": "In vivo T2*-weighted MRI detects amyloid plaques that contain iron in APP V717I mice, mostly in the thalamus.",
+  "mutation": "V717I"
+ },
+ {
+  "pmid": "15772078",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "A soluble LRP tail raised sAPPβ and Aβ in CHO cells, resembling Swedish APP; no mutant APP tested.",
+  "finding": "Expressing the soluble LRP cytoplasmic tail increases β-secretase processing of APP and Aβ production independently of LRP itself.",
+  "mutation": "not stated (Swedish cited for comparison only)"
+ },
+ {
+  "pmid": "15772361",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; familial PS1 mutations changed PS1 conformation and its proximity to APP.",
+  "finding": "Familial PS1 mutations consistently alter presenilin conformation and the configuration of the PS1-APP complex, opposite to Aβ42-lowering NSAIDs.",
+  "mutation": "not stated (mutations are in PS1)"
+ },
+ {
+  "pmid": "15811328",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Tau expression reduced secreted Aβ40 and Aβ42 from Swedish APP cells; no normal-APP comparison.",
+  "finding": "Tau expression in CHO cells with Swedish APP reduces Aβ secretion, lowers γ-secretase activity and raises insulin-degrading enzyme activity.",
+  "mutation": "Swedish"
+ }
+]
