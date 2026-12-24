@@ -1,0 +1,47 @@
+[
+ {
+  "pmid": "27091843",
+  "verdict": "No difference",
+  "result": "Early Aβ accumulation similar with and without TREM2; plaques more diffuse (form)."
+ },
+ {
+  "pmid": "27196974",
+  "verdict": "Not compared",
+  "result": "Only form reported: less compact plaques with reduced or R47H TREM2."
+ },
+ {
+  "pmid": "27710785",
+  "verdict": "Not compared",
+  "result": "No abstract; title reports only decreased amyloid compaction (form)."
+ },
+ {
+  "pmid": "30617257",
+  "verdict": "Supports",
+  "result": "Plaque seeding increased and early amyloid build-up faster without functional Trem2; slower later."
+ },
+ {
+  "pmid": "31980586",
+  "verdict": "Mixed",
+  "result": "Without Trem2, plaques higher in females at 6-7 months, lower at later ages."
+ },
+ {
+  "pmid": "32703241",
+  "verdict": "Supports",
+  "result": "Trem2 deletion increased plaque growth, mostly early; steady-state plaque load unchanged."
+ },
+ {
+  "pmid": "34663480",
+  "verdict": "Not compared",
+  "result": "Altered mix of modified Aβ species in deposits; no direction for amount or timing."
+ },
+ {
+  "pmid": "36107206",
+  "verdict": "Supports",
+  "result": "Extra normal TREM2 reduced early amyloid deposition; R47H variant increased amyloid burden."
+ },
+ {
+  "pmid": "39308178",
+  "verdict": "Mixed",
+  "result": "Trem2 loss sharply reduced vessel amyloid but increased overall brain Aβ load."
+ }
+]

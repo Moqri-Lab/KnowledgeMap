@@ -1,0 +1,546 @@
+[
+ {
+  "pmid": "23129750",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "28241068",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "16400027",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "18407659",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "29946028",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "43011205",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "40164781",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "9174000",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "18755411",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "30367942",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "7721816",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "21239853",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "42785300",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "32575521",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "No Abeta measured: fibronectin and astrocyte morphology by isoform; Abeta only flowed over cells; link to amyloid is inferred.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "24694076",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "17428983",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "26890773",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Genistein is the variable; Abeta fall in mice and apoE release in astrocytes are separate results, never linked.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "23601557",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "41288387",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "10842709",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "18480287",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "11145984",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "32682137",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Only neprilysin expression by APOE genotype; no Abeta measurement and no stated result in the abstract.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "12451108",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "7937774",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "42807347",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "37336366",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "12590160",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "22383525",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "15582748",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "24145446",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "20412390",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "17187933",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "26686669",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Amyloid results are a sex comparison within E4FAD mice; APOE is not varied for any amyloid measure.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "32703241",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "8869295",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Focus is islet and other non-brain amyloid; apoE staining of all amyloid types, no Abeta-specific apoE result.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "16683250",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "41768790",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "14521991",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Outcome is secreted APP after head injury; Abeta not measured, so no amyloid result by isoform.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "42467931",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "17121837",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "20406479",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "34002480",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "32007397",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "9166797",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "35768831",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "27151330",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "37759100",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "38301647",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "33090700",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "TREM2 binding to apoE and to Abeta shown separately; no result relating apoE to Abeta.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "2029618",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "24251389",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Receptor levels (Lrp1, Apoer2) by isoform only; Abeta accumulation is cited from earlier work, not measured here.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "27358067",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "11523796",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "33403386",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "35912087",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "15225622",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "22512932",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "37290814",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "8484748",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "9831470",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "25859282",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "37461318",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Outcome is gene expression around plaques by APOE genotype; plaques are sampling location, no amyloid amount by APOE.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "36429044",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "37137431",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "21715678",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "26327683",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "37653269",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "pmid": "8367470",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "7619525",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "10818507",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "11930162",
+  "call": "partial",
+  "agree": true,
+  "reason": "Kept: genotype comparison is for protein carbonyls, but Abeta accumulation co-localized with apoE is its own apoE-amyloid result.",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "12914965",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "15221339",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "16195918",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "15993987",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "20034483",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "21297948",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "24446231",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "25956321",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "27653981",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "27793990",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "28634550",
+  "call": "partial",
+  "agree": true,
+  "reason": "Kept: single APOE4/4 patient line, SORL1 is the aim, but Abeta/SORL1 localization by genotype is reported.",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "33044176",
+  "call": "partial",
+  "agree": true,
+  "reason": "Kept: BDNF is the main variable, but PiB amyloid differs by an APOE4 interaction.",
+  "system": "Living people",
+  "theory": "None or unclear"
+ }
+]

@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-23",
+ "excluded": [
+  {
+   "pmid": "24192711",
+   "first": "Goll",
+   "year": "2014",
+   "journal": "Neurodegener Dis",
+   "title": "Sustained Alzheimer's amyloid pathology in myeloid differentiation protein-88-deficient APPswe/PS1 mice.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "24192669",
+   "first": "Tagami",
+   "year": "2014",
+   "journal": "Neurodegener Dis",
+   "title": "Relative ratio and level of amyloid-β 42 surrogate in cerebrospinal fluid of familial Alzheimer disease patients with presenilin 1 mutations.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "22882713",
+   "first": "Niwa",
+   "year": "2013",
+   "journal": "Neuropathology",
+   "title": "Clinical and neuropathological findings in a patient with familial Alzheimer disease showing a mutation in the PSEN1 gene.",
+   "rate": 1.14,
+   "h": 88
+  },
+  {
+   "pmid": "22627185",
+   "first": "Gallagher",
+   "year": "2013",
+   "journal": "Neurodegener Dis",
+   "title": "Impaired performance of female APP/PS1 mice in the Morris water maze is coupled with increased Aβ accumulation and microglial activation.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "21212633",
+   "first": "Fortea",
+   "year": "2011",
+   "journal": "Neurodegener Dis",
+   "title": "Cerebrospinal fluid biomarkers in Alzheimer's disease families with PSEN1 mutations.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "20689247",
+   "first": "Hussain",
+   "year": "2011",
+   "journal": "Neurodegener Dis",
+   "title": "TASTPM mice expressing amyloid precursor protein and presenilin-1 mutant transgenes are sensitive to γ-secretase modulation and amyloid-β₄₂ lowering by GSM-10h.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "20370487",
+   "first": "Danielyan",
+   "year": "2010",
+   "journal": "Rejuvenation Res",
+   "title": "Protective effects of intranasal losartan in the APP/PS1 transgenic mouse model of Alzheimer disease.",
+   "rate": 1.92,
+   "h": 93
+  },
+  {
+   "pmid": "20119496",
+   "first": "Cohen",
+   "year": "2009",
+   "journal": "Lett Drug Des Discov",
+   "title": "Anti-Amyloid Effects of Small Molecule Aβ-Binding Agents in PS1/APP Mice.",
+   "rate": 1.65,
+   "h": 44
+  },
+  {
+   "pmid": "17596707",
+   "first": "Herzig",
+   "year": "2007",
+   "journal": "Neurodegener Dis",
+   "title": "BACE1 and mutated presenilin-1 differently modulate Abeta40 and Abeta42 levels and cerebral amyloidosis in APPDutch transgenic mice.",
+   "rate": 1.8,
+   "h": 85
+  }
+ ]
+}

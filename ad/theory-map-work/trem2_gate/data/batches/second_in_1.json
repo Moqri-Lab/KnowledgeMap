@@ -1,0 +1,902 @@
+[
+ {
+  "pmid": "18551625",
+  "title": "TREM2 is upregulated in amyloid plaque-associated microglia in aged APP23 transgenic mice.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is characterized by extracellular deposits of amyloid-beta protein which attract dense clusters of microglial cells. Here, we analyzed amyloid plaque-associated areas in aged APP23 transgenic mice, an animal model of AD, by combining laser microdissection with microarray analysis and quantitative RT-PCR (qPCR). By comparing gene expression profiles, we found that 538 genes (1.3% of a total of 41,234 analyzed genes) were differentially expressed in plaque-associated versus plaque-free tissue of aged APP23 transgenic mice. One of these genes is the microglia-associated triggering receptor expressed on myeloid cells (TREM2) which enhances phagocytosis, but abrogates cytokine production as well as TLR and Fc receptor-mediated induction of TNF secretion. Western Blot analysis demonstrated an upregulation of TREM2 protein in APP23 transgenic compared with nontransgenic mice. Confocal imaging studies, furthermore, confirmed colocalization of TREM2 protein with microglia. Thus, when TREM2 is induced on microglia in plaque-loaded brain areas the respective signaling may prevent inflammation-induced bystander damage of neurons. At the same time, TREM2 signaling may also account for the failure to sufficiently eliminate extracellular amyloid with the help of a systemic immune response.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "TREM2 raised in plaque-associated tissue; no TREM2 comparison on an Aβ step.",
+   "finding": "TREM2 expression is upregulated in microglia around plaques in aged APP23 mice."
+  }
+ },
+ {
+  "pmid": "20640189",
+  "title": "Dual induction of TREM2 and tolerance-related transcript, Tmem176b, in amyloid transgenic mice: implications for vaccine-based therapies for Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Vaccine-based autoimmune (anti-amyloid) treatments are currently being examined for their therapeutic potential in Alzheimer's disease. In the present study we examined, in a transgenic model of amyloid pathology, the expression of two molecules previously implicated in decreasing the severity of autoimmune responses: TREM2 (triggering receptor expressed on myeloid cells 2) and the intracellular tolerance-associated transcript, Tmem176b (transmembrane domain protein 176b). In situ hybridization analysis revealed that both molecules were highly expressed in plaque-associated microglia, but their expression defined two different zones of plaque-associated activation. Tmem176b expression was highest in the inner zone of amyloid plaques, whereas TREM2 expression was highest in the outer zone. Induced expression of TREM2 occurred co-incident with detection of thioflavine-S-positive amyloid deposits. Transfection studies revealed that expression of TREM2 correlated negatively with motility, but correlated positively with the ability of microglia to stimulate CD4(+) T-cell proliferation, TNF (tumour necrosis factor) and CCL2 (chemokine ligand 2) production, but not IFNgamma (interferon gamma) production. TREM2 expression also showed a positive correlation with amyloid phagocytosis in unactivated cells. However, activating cells with LPS (lipopolysaccharide), but not IFNgamma, reduced the correlation between TREM2 expression and phagocytosis. Transfection of Tmem176b into both microglial and macrophage cell lines increased apoptosis. Taken together, these data suggest that, in vivo, Tmem176b(+) cells in closest apposition to amyloid may be the least able to clear amyloid. Conversely, the phagocytic TREM2(+) microglia on the plaque outer zones are positioned to capture and present self-antigens to CNS (central nervous system)-infiltrating lymphocytes without promoting pro-inflammatory lymphocyte responses. Instead, plaque-associated TREM2(+) microglia have the potential to evoke neuroprotective immune responses that may serve to support CNS function during pro-inflammatory anti-amyloid immune therapies.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "TREM2 induced in outer-zone plaque microglia; expression correlated with amyloid phagocytosis in transfected cells.",
+   "finding": "TREM2 is induced in microglia at the outer zone of plaques, and in transfected cells its expression tracks antigen presentation and amyloid phagocytosis."
+  }
+ },
+ {
+  "pmid": "23692967",
+  "title": "Alzheimer's disease risk alleles in TREM2 illuminate innate immunity in Alzheimer's disease.",
+  "type": "review",
+  "abstract": "Genetic studies have provided the best evidence for cause and effect relationships in Alzheimer's disease (AD). Indeed, the identification of deterministic mutations in the APP, PSEN1 and PSEN2 genes and subsequent preclinical studies linking these mutations to alterations in Aβ production and aggregation have provided pivotal support for the amyloid cascade hypothesis. In addition, genetic, pathologic and biological studies of APOE have also indicated that the genetic risk for AD associated with APOE4 can be attributed, at least in part, to its pro-amyloidogenic effect on Aβ. In recent years a number of SNPs that show unequivocal genome-wide association with AD risk have implicated novel genetic loci as modifiers of AD risk. However, the functional implications of these genetic associations are largely unknown. For almost all of these associations, the functional variants have not been identified. Very recently, two large consortiums demonstrated that rare variants in the triggering receptor expressed on myeloid cells 2 (TREM2) gene confer significant risk for AD. TREM2 is a type 1 membrane receptor protein primarily expressed on microglia in the central nervous system that has been shown to regulate phagocytosis and activation of monocytes. Previously it had been shown that homozygous loss of function mutations in TREM2 cause polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy (PLOSL, Nasu Hakola disease) and also a pure form of early-onset dementia. The association of TREM2 variants with AD brings innate immune signaling into the light, affirming innate immunity's role as a significant factor in AD pathogenesis.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review arguing that TREM2 risk variants point to innate immunity in Alzheimer's disease, with Aβ mentioned mainly as background."
+  }
+ },
+ {
+  "pmid": "23778113",
+  "title": "Expression of the phagocytosis-essential protein TREM2 is down-regulated by an aluminum-induced miRNA-34a in a murine microglial cell line.",
+  "type": "research",
+  "abstract": "One of the key classical pathological features of Alzheimer's disease (AD) is the progressive accumulation of amyloid beta (Aβ42) peptides and their coalescence into highly insoluble senile plaque cores. A major factor driving Aβ42 peptide accumulation is the inability of brain cells to effectively clear excessive amounts of Aβ42 via phagocytosis. The trans-membrane spanning, sensor-receptor known as the \"triggering receptor expressed in myeloid cells 2\" (TREM2; chr6p21) is essential in the sensing, recognition, phagocytosis and clearance of noxious cellular debris from brain cells, including neurotoxic Aβ42 peptides. Recently, mutations in the TREM2 gene have been associated with amyloidogenesis in neurodegenerative diseases including AD. In this report, we provide evidence that aluminum-sulfate, when incubated with microglial cells, induces the up-regulation of an NF-кB-sensitive micro RNA-34a (miRNA-34a; chr1p36) that is known to target the TREM2 mRNA 3'-untranslated region (3'-UTR), significantly down-regulating TREM2 expression. The aluminum-induced up-regulation of miRNA-34a and down-regulation of TREM2 expression were effectively quenched using the natural phenolic compound and NF-kB inhibitor CAPE [2-phenylethyl-(2E)-3-(3,4-dihydroxyphenyl) acrylate; caffeic-acid phenethyl ester]. These results suggest, for the first time, that an epigenetic mechanism involving an aluminum-triggered, NF-kB-sensitive, miRNA-34a-mediated down-regulation of TREM2 expression may impair phagocytic responses that ultimately contribute to Aβ42 peptide accumulation, aggregation, amyloidogenesis and inflammatory degeneration in the brain.",
+  "first_reader": {
+   "call": "not relevant",
+   "system": "Cells",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Aluminium lowers TREM2 via miRNA-34a; Aβ handling not measured.",
+   "finding": "Aluminium sulfate induces miRNA-34a that down-regulates TREM2 in a microglial cell line; an effect on Aβ phagocytosis is only inferred."
+  }
+ },
+ {
+  "pmid": "24355566",
+  "title": "TREM2 and the neuroimmunology of Alzheimer's disease.",
+  "type": "review",
+  "abstract": "Late-onset Alzheimer's disease (AD) is a sporadic disorder with increasing prevalence in aging. The ɛ4 allele of Apolipoprotein E(ApoEɛ4) was the only known major risk factor for late onset AD. Recently, two groups of investigators independently identified variants of the TREM2 gene, encoding triggering receptor expressed on myeloid cells 2 as causing increased susceptibility to late onset AD with an odds ratio similar to that of ApoEɛ4. TREM2 is a receptor expressed on innate immune cells. Using a novel technology called Direct RNA Sequencing wedetermined the quantitative transcriptome of microglia, the principal innate neuroimmune cells and confirmed that TREM2 is a major microglia-specific gene in the central nervous system. Over the past several years we have shown that microglia play a dichotomous role in AD. Microglia can be protective and promote phagocytosis, degradation and ultimately clearance of Aβ, the pathogenic protein deposited in the brains of Alzheimer's patients. However, with disease progression, microglia become dysfunctional, release neurotoxins, lose their ability to clear Aβ and produce pro-inflammatory cytokines that promote Aβ production and accumulation. TREM2 has been shown to regulate the phagocytic ability of myeloid cells and their inflammatory response. Here we propose that the mechanism(s) by which TREM2 variants cause Alzheimer's disease are via down regulation of the Aβ phagocytic ability of microglia and by dysregulation of the pro-inflammatory response of these cells. Based on our discussion we propose that TREM2 is a potential therapeutic target for stopping ordelaying progression of AD.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review proposing that TREM2 variants raise risk by lowering microglial Aβ phagocytosis and disturbing inflammation."
+  }
+ },
+ {
+  "pmid": "24744699",
+  "title": "Regulating amyloidogenesis through the natural triggering receptor expressed in myeloid/microglial cells 2 (TREM2).",
+  "type": "research",
+  "abstract": "",
+  "first_reader": {
+   "call": "not relevant",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Abstract empty; no result available.",
+   "finding": "Abstract empty, judged from title only: the title concerns regulating amyloidogenesis through TREM2 but no data can be established."
+  }
+ },
+ {
+  "pmid": "24893973",
+  "title": "Altered microglial response to Aβ plaques in APPPS1-21 mice heterozygous for TREM2.",
+  "type": "research",
+  "abstract": "Recent genome-wide association studies linked variants in TREM2 to a strong increase in the odds of developing Alzheimer's disease. The mechanism by which TREM2 influences the susceptibility to Alzheimer's disease is currently unknown. TREM2 is expressed by microglia and is thought to regulate phagocytic and inflammatory microglial responses to brain pathology. Given that a single allele of variant TREM2, likely resulting in a loss of function, conferred an increased risk of developing Alzheimer's disease, we tested whether loss of one functional trem2 allele would affect Aβ plaque deposition or the microglial response to Aβ pathology in APPPS1-21 mice. There was no significant difference in Aβ deposition in 3-month old or 7-month old APPPS1-21 mice expressing one or two copies of trem2. However, 3-month old mice with one copy of trem2 exhibited a marked decrease in the number and size of plaque-associated microglia. While there were no statistically significant differences in cytokine levels or markers of microglial activation in 3- or 7-month old animals, there were trends towards decreased expression of NOS2, C1qa, and IL1a in 3-month old TREM2+/- vs. TREM2+/+ mice. Loss of a single copy of trem2 had no effect on Aβ pathology, but altered the morphological phenotype of plaque-associated microglia. These data suggest that TREM2 is important for the microglial response to Aβ deposition but that a 50% decrease inTREM2 expression does not affect Aβ plaque burden.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "Yes",
+   "verdict": "No difference",
+   "result": "One Trem2 copy: plaque deposition unchanged at 3 and 7 months.",
+   "finding": "Losing one Trem2 copy in APPPS1-21 mice did not change Aβ deposition but reduced the number and size of plaque-associated microglia."
+  }
+ },
+ {
+  "pmid": "25728668",
+  "title": "TREM2 lipid sensing sustains the microglial response in an Alzheimer's disease model.",
+  "type": "research",
+  "abstract": "Triggering receptor expressed on myeloid cells 2 (TREM2) is a microglial surface receptor that triggers intracellular protein tyrosine phosphorylation. Recent genome-wide association studies have shown that a rare R47H mutation of TREM2 correlates with a substantial increase in the risk of developing Alzheimer's disease (AD). To address the basis for this genetic association, we studied TREM2 deficiency in the 5XFAD mouse model of AD. We found that TREM2 deficiency and haploinsufficiency augment β-amyloid (Aβ) accumulation due to a dysfunctional response of microglia, which fail to cluster around Aβ plaques and become apoptotic. We further demonstrate that TREM2 senses a broad array of anionic and zwitterionic lipids known to associate with fibrillar Aβ in lipid membranes and to be exposed on the surface of damaged neurons. Remarkably, the R47H mutation impairs TREM2 detection of lipid ligands. Thus, TREM2 detects damage-associated lipid patterns associated with neurodegeneration, sustaining the microglial response to Aβ accumulation.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "Yes",
+   "verdict": "Supports",
+   "result": "TREM2 deficiency and haploinsufficiency increased Aβ accumulation in 5XFAD mice.",
+   "finding": "TREM2 loss in 5XFAD mice raises Aβ accumulation because microglia fail to cluster around plaques and die, and TREM2 senses lipids that R47H detects poorly."
+  }
+ },
+ {
+  "pmid": "25904803",
+  "title": "Nuclear receptors license phagocytosis by trem2+ myeloid cells in mouse models of Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is characterized by a robust inflammatory response elicited by the accumulation and subsequent deposition of amyloid (Aβ) within the brain. The brain's immune cells migrate to and invest their processes within Aβ plaques but are unable to efficiently phagocytose and clear plaques from the brain. Previous studies have shown that treatment of myeloid cells with nuclear receptor agonists increases expression of phagocytosis-related genes. In this study, we elucidate a novel mechanism by which nuclear receptors act to enhance phagocytosis in the AD brain. Treatment of murine models of AD with agonists of the nuclear receptors PPARγ, PPARδ, LXR, and RXR stimulated microglial phagocytosis in vitro and rapidly induced the expression of the phagocytic receptors Axl and MerTK. In murine models of AD, we found that plaque-associated macrophages expressed Axl and MerTK and treatment of the cells with an RXR agonist further induced their expression, coincident with the rapid reduction in plaque burden. Further characterization of MerTK(+)/Axl(+) macrophages revealed that they also expressed the phagocytic receptor TREM2 and high levels of CD45, consistent with a peripheral origin of these cells. Importantly, in an ex vivo slice assay, nuclear receptor agonist treatment reversed the AD-related suppression of phagocytosis through a MerTK-dependent mechanism. Thus, nuclear receptor agonists increase MerTK and Axl expression on plaque-associated immune cells, consequently licensing their phagocytic activity and promoting plaque clearance.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Nuclear receptor agonists raised phagocytosis by TREM2-positive cells; TREM2 not manipulated.",
+   "finding": "Nuclear receptor agonists induce MerTK and Axl on plaque-associated TREM2-positive myeloid cells and so promote phagocytosis and plaque clearance."
+  }
+ },
+ {
+  "pmid": "25936935",
+  "title": "The role of TREM2 R47H as a risk factor for Alzheimer's disease, frontotemporal lobar degeneration, amyotrophic lateral sclerosis, and Parkinson's disease.",
+  "type": "review",
+  "abstract": "A rare variant in TREM2 (p.R47H, rs75932628) was recently reported to increase the risk of Alzheimer's disease (AD) and, subsequently, other neurodegenerative diseases, i.e. frontotemporal lobar degeneration (FTLD), amyotrophic lateral sclerosis (ALS), and Parkinson's disease (PD). Here we comprehensively assessed TREM2 rs75932628 for association with these diseases in a total of 19,940 previously untyped subjects of European descent. These data were combined with those from 28 published data sets by meta-analysis. Furthermore, we tested whether rs75932628 shows association with amyloid beta (Aβ42) and total-tau protein levels in the cerebrospinal fluid (CSF) of 828 individuals with AD or mild cognitive impairment. Our data show that rs75932628 is highly significantly associated with the risk of AD across 24,086 AD cases and 148,993 controls of European descent (odds ratio or OR = 2.71, P = 4.67 × 10(-25)). No consistent evidence for association was found between this marker and the risk of FTLD (OR = 2.24, P = .0113 across 2673 cases/9283 controls), PD (OR = 1.36, P = .0767 across 8311 cases/79,938 controls) and ALS (OR = 1.41, P = .198 across 5544 cases/7072 controls). Furthermore, carriers of the rs75932628 risk allele showed significantly increased levels of CSF-total-tau (P = .0110) but not Aβ42 suggesting that TREM2's role in AD may involve tau dysfunction.",
+  "first_reader": {
+   "call": "review",
+   "system": "Living people",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "R47H carriers: CSF Aβ42 unchanged, total tau raised.",
+   "finding": "Listed as a review but reports a genetic meta-analysis: R47H raises Alzheimer's risk and associates with CSF total tau, not CSF Aβ42."
+  }
+ },
+ {
+  "pmid": "26071899",
+  "title": "RNA-sequencing reveals transcriptional up-regulation of Trem2 in response to bexarotene treatment.",
+  "type": "research",
+  "abstract": "We have recently demonstrated that short term bexarotene treatment of APP/PS1 mice significantly improves their cognitive performance. While there were no changes in plaque load, or insoluble Aβ levels in brain, biochemical analysis strongly suggested improved clearance of soluble Aβ, including Aβ oligomers. To get further insight into molecular mechanisms underlying this therapeutic effect, we explored genome-wide differential gene expression in brain of bexarotene and control treated APP/PS1 mice. We performed high throughput massively parallel sequencing on mRNA libraries generated from cortices of bexarotene or vehicle treated APP/PS1 mice and compared the expression profiles for differential gene expression. Gene Ontology (GO) Biological Process categories with the highest fold enrichment and lowest False Discovery Rate (FDR) are clustered in GO terms immune response, inflammatory response, oxidation-reduction and immunoglobulin mediated immune response. Chromatin immunoprecipitation (ChIP) followed by ChIP-QPCR, and RT-QPCR expression assays were used to validate select genes, including Trem2, Tyrobp, Apoe and Ttr, differentially expressed in response to Retinoid X Receptor (RXR) activation. We found that bexarotene significantly increased the phagocytosis of soluble and insoluble Aβ in BV2 cells. The results of our study demonstrate that in AD model mice expressing human APP, gene networks up-regulated in response to RXR activation by the specific, small molecule, ligand bexarotene may influence diverse regulatory pathways that are considered critical for cognitive performance, inflammatory response and Aβ clearance, and may provide an explanation of the bexarotene therapeutic effect at the molecular level. This study also confirms that unbiased massive parallel sequencing approaches are useful and highly informative for revealing brain molecular and cellular mechanisms underlying responses to activated nuclear hormone receptors in AD animal models.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Bexarotene raised Trem2 expression and BV2 Aβ phagocytosis; TREM2 not manipulated.",
+   "finding": "Bexarotene treatment of APP/PS1 mice up-regulates immune genes including Trem2 and increases Aβ phagocytosis in BV2 cells."
+  }
+ },
+ {
+  "pmid": "26854967",
+  "title": "TREM2 Function in Alzheimer's Disease and Neurodegeneration.",
+  "type": "review",
+  "abstract": "Alzheimer's disease (AD), the most common cause of dementia in the elderly, is a complex neurodegenerative disease marked by the appearance of amyloid-β (Aβ) plaques and hyperphosphorylated tau tangles. Alzheimer's disease has a strong genetic component, and recent advances in genome technology have unearthed novel variants in several genes, which could provide insight into the pathogenic mechanisms that contribute to AD. Particularly interesting are variants in the microglial-expressed receptor TREM2 which are associated with a 2-4-fold increased risk of developing AD. Since the discovery of a link between TREM2 and AD, multiple studies have emerged testing whether partial or complete loss of TREM2 function contributed to Aβ deposition or Aβ-associated microgliosis. Although some confounding conflicting data have emerged from these studies regarding the role of TREM2 in regulating Aβ deposition within the hippocampus, the most consistent and striking observation is a strong decrease in microgliosis surrounding Aβ plaques in TREM2 haploinsufficient and TREM2 deficient mice. Interestingly, a similar impairment in microgliosis has been reported in mouse models of prion disease, stroke, and multiple sclerosis, suggesting a critical role for TREM2 in supporting microgliosis in response to pathology in the central nervous system. In this Review, we summarize recent reports on the role of TREM2 in AD pathology and hypothesized mechanisms by which TREM2 function could influence AD-induced microgliosis.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of mouse studies: TREM2 loss consistently lowers microgliosis around plaques while effects on Aβ deposition conflict."
+  }
+ },
+ {
+  "pmid": "26911435",
+  "title": "TREM2 variants: new keys to decipher Alzheimer disease pathogenesis.",
+  "type": "review",
+  "abstract": "Genome-wide association studies have identified rare variants of the gene that encodes triggering receptor expressed on myeloid cells 2 (TREM2) - an immune receptor that is found in brain microglia - as risk factors for non-familial Alzheimer disease (AD). Furthermore, animal studies have indicated that microglia have an important role in the brain response to amyloid-β (Aβ) plaques and that TREM2 variants may have an impact on such a function. We discuss how TREM2 may control the microglial response to Aβ and its impact on microglial senescence, as well as the interaction of TREM2 with other molecules that are encoded by gene variants associated with AD and the hypothetical consequences of the cleavage of TREM2 from the cell surface.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of how TREM2 may control the microglial response to Aβ plaques and of TREM2 shedding."
+  }
+ },
+ {
+  "pmid": "26949937",
+  "title": "microRNA-34a-Mediated Down-Regulation of the Microglial-Enriched Triggering Receptor and Phagocytosis-Sensor TREM2 in Age-Related Macular Degeneration.",
+  "type": "research",
+  "abstract": "The aggregation of Aβ42-peptides and the formation of drusen in age-related macular degeneration (AMD) are due in part to the inability of homeostatic phagocytic mechanisms to clear self-aggregating Aβ42-peptides from the extracellular space. The triggering receptor expressed in myeloid/microglial cells-2 (TREM2), a trans-membrane-spanning, sensor-receptor of the immune-globulin/lectin-like gene superfamily is a critical component of Aβ42-peptide clearance. Here we report a significant deficit in TREM2 in AMD retina and in cytokine- or oxidatively-stressed microglial (MG) cells. RT-PCR, miRNA-array, LED-Northern and Western blot studies indicated up-regulation of a microglial-enriched NF-кB-sensitive miRNA-34a coupled to a down-regulation of TREM2 in the same samples. Bioinformatics/transfection-luciferase reporter assays indicated that miRNA-34a targets the 299 nucleotide TREM2-mRNA-3'UTR, resulting in TREM2 down-regulation. C8B4-microglial cells challenged with Aβ42 were able to phagocytose these peptides, while miRNA-34a down-regulated both TREM2 and the ability of microglial-cells to phagocytose. Treatment of TNFα-stressed MG cells with phenyl-butyl nitrone (PBN), caffeic-acid phenethyl ester (CAPE), the NF-kB - [corrected] inhibitor/resveratrol analog CAY10512 or curcumin abrogated these responses. Incubation of anti-miRNA-34a (AM-34a) normalized miRNA-34a abundance and restored TREM2 back to homeostatic levels. These data support five novel observations: (i) that a ROS- and NF-kB - [corrected] sensitive, miRNA-34a-mediated modulation of TREM2 may in part regulate the phagocytic response; (ii) that gene products encoded on two different chromosomes (miRNA-34a at chr1q36.22 and TREM2 at chr6p21.1) orchestrate a phagocytic-Aβ42-peptide clearance-system; (iii) that this NF-kB-mediated-miRNA-34a-TREM2 mechanism is inducible from outside of the cell; (iv) that when operating normally, this pathway can clear Aβ42 peptide monomers from the extracellular medium; and (v) that anti-NF-kB and/or anti-miRNA (AM)-based therapeutic strategies may be useful against deficits in TREM-2 receptor-based-sensing and -phagocytic signaling that promote pathogenic amyloidogenesis.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "miRNA-34a lowered TREM2 and microglial Aβ42 phagocytosis.",
+   "finding": "In macular degeneration retina and stressed microglial cells, miRNA-34a lowers TREM2 and with it the cells' ability to phagocytose Aβ42."
+  }
+ },
+ {
+  "pmid": "27091843",
+  "title": "TREM2-mediated early microglial response limits diffusion and toxicity of amyloid plaques.",
+  "type": "research",
+  "abstract": "Triggering receptor expressed on myeloid cells 2 (TREM2) is a microglial receptor that recognizes changes in the lipid microenvironment, which may occur during amyloid β (Aβ) accumulation and neuronal degeneration in Alzheimer's disease (AD). Rare TREM2 variants that affect TREM2 function lead to an increased risk of developing AD. In murine models of AD, TREM2 deficiency prevents microglial clustering around Aβ deposits. However, the origin of myeloid cells surrounding amyloid and the impact of TREM2 on Aβ accumulation are a matter of debate. Using parabiosis, we found that amyloid-associated myeloid cells derive from brain-resident microglia rather than from recruitment of peripheral blood monocytes. To determine the impact of TREM2 deficiency on Aβ accumulation, we examined Aβ plaques in the 5XFAD model of AD at the onset of Aβ-related pathology. At this early time point, Aβ accumulation was similar in TREM2-deficient and -sufficient 5XFAD mice. However, in the absence of TREM2, Aβ plaques were not fully enclosed by microglia; they were more diffuse, less dense, and were associated with significantly greater neuritic damage. Thus, TREM2 protects from AD by enabling microglia to surround and alter Aβ plaque structure, thereby limiting neuritic damage.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "Yes",
+   "verdict": "Contradicts",
+   "result": "Without TREM2 early plaques more diffuse and less dense; Aβ accumulation similar.",
+   "finding": "In early 5XFAD pathology TREM2-deficient microglia do not enclose plaques, which are more diffuse, less dense and cause more neuritic damage, with similar Aβ load."
+  }
+ },
+ {
+  "pmid": "27196974",
+  "title": "TREM2 Haplodeficiency in Mice and Humans Impairs the Microglia Barrier Function Leading to Decreased Amyloid Compaction and Severe Axonal Dystrophy.",
+  "type": "research",
+  "abstract": "Haplodeficiency of the microglia gene TREM2 increases risk for late-onset Alzheimer's disease (AD) but the mechanisms remain uncertain. To investigate this, we used high-resolution confocal and super-resolution (STORM) microscopy in AD-like mice and human AD tissue. We found that microglia processes, rich in TREM2, tightly surround early amyloid fibrils and plaques promoting their compaction and insulation. In Trem2- or DAP12-haplodeficient mice and in humans with R47H TREM2 mutations, microglia had a markedly reduced ability to envelop amyloid deposits. This led to an increase in less compact plaques with longer and branched amyloid fibrils resulting in greater surface exposure to adjacent neurites. This was associated with more severe neuritic tau hyperphosphorylation and axonal dystrophy around amyloid deposits. Thus, TREM2 deficiency may disrupt the formation of a neuroprotective microglia barrier that regulates amyloid compaction and insulation. Pharmacological modulation of this barrier could be a novel therapeutic strategy for AD.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "Yes",
+   "verdict": "Contradicts",
+   "result": "Trem2 haplodeficiency or R47H: less compact plaques with longer branched fibrils.",
+   "finding": "With Trem2 haplodeficiency in mice or R47H in humans, microglia envelop deposits poorly, giving less compact plaques and worse axonal dystrophy."
+  }
+ },
+ {
+  "pmid": "27378912",
+  "title": "Over-Expressed Pathogenic miRNAs in Alzheimer's Disease (AD) and Prion Disease (PrD) Drive Deficits in TREM2-Mediated Aβ42 Peptide Clearance.",
+  "type": "research",
+  "abstract": "One prominent and distinguishing feature of progressive, age-related neurological diseases such as Alzheimer's disease (AD) and prion disease (PrD) is the gradual accumulation of amyloids into dense, insoluble end-stage protein aggregates. These polymorphic proteolipid lesions are known to contribute to immunogenic and inflammatory pathology in these insidious and fatal disorders of the human central nervous system (CNS). For example, the evolution of self-aggregating amyloid-beta (Aβ) peptides, such as the 42 amino acid Aβ42 peptide monomer into higher order aggregates are largely due to: (1) the inability of natural processes to clear them from the cellular environment; and/or (2) the overproduction of these amyloid monomers which rapidly mature into higher order oligomers, fibrils and insoluble, end-stage senile plaques. Cells of the CNS such as microglial (MG) cells have evolved essential homeostatic mechanisms to clear Aβ peptides to avoid their accumulation, however, when defective, these clearance mechanisms become overwhelmed and excessive deposition and aggregation of these amyloids result. This 'Perspectives' paper will highlight some emerging concepts on the up-regulation of an inducible microRNA-34a in AD and PrD that drives the down-regulation of the amyloid sensing- and clearance receptor protein TREM2 (the triggering receptor expressed in myeloid/microglial cells). The impairment of this inducible, miRNA-34a-regulated TREM2- and MG-cell based amyloid clearance mechanism may thereby contribute to the age-related amyloidogenesis associated with both AD and PrD.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Perspective; no own comparison.",
+   "finding": "Listed as research but a perspective paper: proposes that miRNA-34a up-regulation lowers TREM2 and so impairs microglial Aβ42 clearance."
+  }
+ },
+ {
+  "pmid": "27402340",
+  "title": "TREM2 deficiency reduces the efficacy of immunotherapeutic amyloid clearance.",
+  "type": "research",
+  "abstract": "Immunotherapeutic approaches are currently the most advanced treatments for Alzheimer's disease (AD). Antibodies against amyloid β-peptide (Aβ) bind to amyloid plaques and induce their clearance by microglia via Fc receptor-mediated phagocytosis. Dysfunctions of microglia may play a pivotal role in AD pathogenesis and could result in reduced efficacy of antibody-mediated Aβ clearance. Recently, heterozygous mutations in the triggering receptor expressed on myeloid cells 2 (TREM2), a microglial gene involved in phagocytosis, were genetically linked to late onset AD Loss of TREM2 reduces the ability of microglia to engulf Aβ. We have now investigated whether loss of TREM2 affects the efficacy of immunotherapeutic approaches. We show that anti-Aβ antibodies stimulate Aβ uptake and amyloid plaque clearance in a dose-dependent manner in the presence or absence of TREM2. However, TREM2-deficient N9 microglial cell lines, macrophages as well as primary microglia showed significantly reduced uptake of antibody-bound Aβ and as a consequence reduced clearance of amyloid plaques. Titration experiments revealed that reduced efficacy of amyloid plaque clearance by Trem2 knockout cells can be compensated by elevating the concentration of therapeutic antibodies.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "TREM2-deficient microglia and macrophages took up less antibody-bound Aβ, cleared fewer plaques.",
+   "finding": "TREM2-deficient microglia take up less antibody-bound Aβ and clear fewer plaques, a deficit overcome by higher antibody doses."
+  }
+ },
+ {
+  "pmid": "27477018",
+  "title": "TREM2 Binds to Apolipoproteins, Including APOE and CLU/APOJ, and Thereby Facilitates Uptake of Amyloid-Beta by Microglia.",
+  "type": "research",
+  "abstract": "Genetic variants of TREM2, a protein expressed selectively by microglia in the brain, are associated with Alzheimer's disease (AD). Starting from an unbiased protein microarray screen, we identified a set of lipoprotein particles (including LDL) and apolipoproteins (including CLU/APOJ and APOE) as ligands of TREM2. Binding of these ligands by TREM2 was abolished or reduced by disease-associated mutations. Overexpression of wild-type TREM2 was sufficient to enhance uptake of LDL, CLU, and APOE in heterologous cells, whereas TREM2 disease variants were impaired in this activity. Trem2 knockout microglia showed reduced internalization of LDL and CLU. β-amyloid (Aβ) binds to lipoproteins and this complex is efficiently taken up by microglia in a TREM2-dependent fashion. Uptake of Aβ-lipoprotein complexes was reduced in macrophages from human subjects carrying a TREM2 AD variant. These data link three genetic risk factors for AD and reveal a possible mechanism by which mutant TREM2 increases risk of AD. VIDEO ABSTRACT.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Trem2 knockout or variant cells took up less Aβ-lipoprotein complex.",
+   "finding": "TREM2 binds apolipoproteins and lipoproteins, and uptake of Aβ-lipoprotein complexes is reduced when TREM2 is absent or carries a disease variant."
+  }
+ },
+ {
+  "pmid": "27710785",
+  "title": "TREM2 Haplodeficiency in Mice and Humans Impairs the Microglia Barrier Function Leading to Decreased Amyloid Compaction and Severe Axonal Dystrophy.",
+  "type": "research",
+  "abstract": "",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "Yes",
+   "verdict": "Contradicts",
+   "result": "Title only: TREM2 haplodeficiency decreases amyloid compaction.",
+   "finding": "Abstract empty, judged from title only: TREM2 haplodeficiency in mice and humans impairs the microglia barrier, decreasing amyloid compaction and worsening axonal dystrophy."
+  }
+ },
+ {
+  "pmid": "28100745",
+  "title": "Disease Progression-Dependent Effects of TREM2 Deficiency in a Mouse Model of Alzheimer's Disease.",
+  "type": "research",
+  "abstract": "Neuroinflammation is an important contributor to Alzheimer's disease (AD) pathogenesis, as underscored by the recent identification of immune-related genetic risk factors for AD, including coding variants in the gene TREM2 (triggering receptor expressed on myeloid cells 2). Understanding TREM2 function promises to provide important insights into how neuroinflammation contributes to AD pathology. However, studies so far have produced seemingly conflicting results, with reports that amyloid pathology can be both decreased and increased in TREM2-deficient AD mouse models. In this study, we unify these previous findings by demonstrating that TREM2 deficiency ameliorates amyloid pathology early, but exacerbates it late in disease progression in the APPPS1-21 mouse model of AD. We also demonstrate that TREM2 deficiency decreases plaque-associated myeloid cell accumulation by reducing cell proliferation, specifically late in pathology. In addition, TREM2 deficiency reduces myeloid cell internalization of amyloid throughout pathology, but decreases inflammation-related gene transcript levels selectively late in disease progression. Together, these results suggest that TREM2 plays distinct functional roles at different stages in AD pathology. Alzheimer's disease (AD) is a devastating neurodegenerative disorder and there are currently no effective treatments that modify disease progression. However, the recent identification of genetic risk factors for AD promises to provide new insight into AD biology and possible new therapeutic targets. Among these risk factors, variants in the gene TREM2 (triggering receptor expressed on myeloid cells 2) confer greatly elevated risk for developing the disease. We demonstrate that TREM2 deficiency has opposing effects on AD-related pathologies at early and late stages of disease progression, unifying previous work in the field. In addition, we examine how TREM2 affects the function of the brain immune cell populations in which it is expressed throughout disease progression to understand possible mechanisms underlying its differential impacts on pathology.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "No",
+   "verdict": "Mixed",
+   "result": "TREM2 deficiency lowered amyloid pathology early, raised it late.",
+   "finding": "In APPPS1-21 mice TREM2 deficiency reduces amyloid pathology early but worsens it late, with less plaque-associated myeloid cells and less amyloid internalization."
+  }
+ },
+ {
+  "pmid": "28197095",
+  "title": "Increase of TREM2 during Aging of an Alzheimer's Disease Mouse Model Is Paralleled by Microglial Activation and Amyloidosis.",
+  "type": "research",
+  "abstract": "Heterozygous missense mutations in the triggering receptor expressed on myeloid cells 2 (TREM2) have been reported to significantly increase the risk of developing Alzheimer's disease (AD). Since TREM2 is specifically expressed by microglia in the brain, we hypothesized that soluble TREM2 (sTREM2) levels may increase together with in vivo biomarkers of microglial activity and amyloidosis in an AD mouse model as assessed by small animal positron-emission-tomography (μPET). In this cross-sectional study, we examined a strong amyloid mouse model (PS2APP) of four age groups by μPET with [18F]-GE180 (glial activation) and [18F]-florbetaben (amyloidosis), followed by measurement of sTREM2 levels and amyloid levels in the brain. Pathology affected brain regions were compared between tracers (dice similarity coefficients) and pseudo-longitudinally. μPET results of both tracers were correlated with terminal TREM2 levels. The brain sTREM2 levels strongly increased with age of PS2APP mice (5 vs. 16 months: +211%, p < 0.001), and correlated highly with μPET signals of microglial activity (R = 0.89, p < 0.001) and amyloidosis (R = 0.92, p < 0.001). Dual μPET enabled regional mapping of glial activation and amyloidosis in the mouse brain, which progressed concertedly leading to a high overlap in aged PS2APP mice (dice similarity 67%). Together, these results substantiate the use of in vivo μPET measurements in conjunction with post mortem sTREM2 in future anti-inflammatory treatment trials. Taking human data into account sTREM2 may increase during active amyloid deposition.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Brain sTREM2 rose with age, correlating with amyloid PET; no TREM2 comparison.",
+   "finding": "In PS2APP mice brain soluble TREM2 rises with age in parallel with PET measures of microglial activation and amyloidosis."
+  }
+ },
+ {
+  "pmid": "28442216",
+  "title": "TREM2, Microglia, and Neurodegenerative Diseases.",
+  "type": "review",
+  "abstract": "Alzheimer's disease (AD) is the most common form of dementia and the 6th leading cause of death in the US. The neuropathological hallmarks of the disease are extracellular amyloid-β (Aβ) plaques and intraneuronal hyperphosphorylated tau aggregates. Genetic variants of TREM2 (triggering receptor expressed on myeloid cells 2), a cell-surface receptor expressed selectively in myeloid cells, greatly increase the risk of AD, implicating microglia and the innate immune system as pivotal factors in AD pathogenesis. Recent studies have advanced our understanding of TREM2 biology and microglial activities in aging and neurodegenerative brains, providing new insights into TREM2 functions in amyloid plaque maintenance, microglial envelopment of plaque, microglia viability, and the identification of novel TREM2 ligands. Our increased understanding of TREM2 and microglia has opened new avenues for therapeutic intervention to delay or prevent the progression of AD.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of TREM2 roles in plaque maintenance, microglial envelopment of plaques, microglial viability and TREM2 ligands."
+  }
+ },
+ {
+  "pmid": "28612290",
+  "title": "Deficiency of TYROBP, an adapter protein for TREM2 and CR3 receptors, is neuroprotective in a mouse model of early Alzheimer's pathology.",
+  "type": "research",
+  "abstract": "Conventional genetic approaches and computational strategies have converged on immune-inflammatory pathways as key events in the pathogenesis of late onset sporadic Alzheimer's disease (LOAD). Mutations and/or differential expression of microglial specific receptors such as TREM2, CD33, and CR3 have been associated with strong increased risk for developing Alzheimer's disease (AD). DAP12 (DNAX-activating protein 12)/TYROBP, a molecule localized to microglia, is a direct partner/adapter for TREM2, CD33, and CR3. We and others have previously shown that TYROBP expression is increased in AD patients and in mouse models. Moreover, missense mutations in the coding region of TYROBP have recently been identified in some AD patients. These lines of evidence, along with computational analysis of LOAD brain gene expression, point to DAP12/TYROBP as a potential hub or driver protein in the pathogenesis of AD. Using a comprehensive panel of biochemical, physiological, behavioral, and transcriptomic assays, we evaluated in a mouse model the role of TYROBP in early stage AD. We crossed an Alzheimer's model mutant APP KM670/671NL /PSEN1 Δexon9 (APP/PSEN1) mouse model with Tyrobp -/- mice to generate AD model mice deficient or null for TYROBP (APP/PSEN1; Tyrobp +/- or APP/PSEN1; Tyrobp -/-). While we observed relatively minor effects of TYROBP deficiency on steady-state levels of amyloid-β peptides, there was an effect of Tyrobp deficiency on the morphology of amyloid deposits resembling that reported by others for Trem2 -/- mice. We identified modulatory effects of TYROBP deficiency on the level of phosphorylation of TAU that was accompanied by a reduction in the severity of neuritic dystrophy. TYROBP deficiency also altered the expression of several AD related genes, including Cd33. Electrophysiological abnormalities and learning behavior deficits associated with APP/PSEN1 transgenes were greatly attenuated on a Tyrobp-null background. Some modulatory effects of TYROBP on Alzheimer's-related genes were only apparent on a background of mice with cerebral amyloidosis due to overexpression of mutant APP/PSEN1. These results suggest that reduction of TYROBP gene expression and/or protein levels could represent an immune-inflammatory therapeutic opportunity for modulating early stage LOAD, potentially leading to slowing or arresting the progression to full-blown clinical and pathological LOAD.",
+  "first_reader": {
+   "call": "not relevant",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "TYROBP, not TREM2, deleted: minor Aβ change, altered deposit morphology.",
+   "finding": "Deleting the TREM2 adapter TYROBP in APP/PSEN1 mice barely changes Aβ levels but alters deposit morphology and lessens tau phosphorylation, dystrophy and behavioural deficits."
+  }
+ },
+ {
+  "pmid": "28894284",
+  "title": "TREM2 promotes Aβ phagocytosis by upregulating C/EBPα-dependent CD36 expression in microglia.",
+  "type": "research",
+  "abstract": "TREM2 plays a critical role in the alleviation of Alzheimer's disease by promoting Aβ phagocytosis by microglia, but the detailed molecular mechanism underlying TREM2-induced direct phagocytic activity of Aβ remains to be revealed. We found that learning and memory functions were improved in aged TREM2 TG mice, with the opposite effects in KO mice. The amount of phagocytosed Aβ was significantly reduced in the primary microglia of KO mice. CD36 expression in primary microglia was greater in TG than in WT mice but was substantially decreased in KO mice. The expression of C/EBPα, an upstream transcriptional activator of CD36, was also elevated in primary microglia of TG mice but decreased in KO mice. The transcription of CD36 was markedly increased by TREM2 overexpression, and this effect was suppressed by a mutation of the C/EBPα binding site on the CD36 promoter. The TREM2-induced expression of CD36 and C/EBPα was inhibited by treatment with PI3K/AKT signaling blockers, and phosphorylation of AKT was elevated in TREM2-overexpressing BV2 cells. The present study provides evidence that TREM2 is required for preventing loss of memory and learning in Alzheimer's disease by regulating C/EBPα-dependent CD36 expression and the consequent Aβ phagocytosis.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Trem2 knockout primary microglia phagocytosed less Aβ.",
+   "finding": "TREM2 promotes microglial Aβ phagocytosis by raising CD36 expression through C/EBPα, and knockout microglia take up less Aβ."
+  }
+ },
+ {
+  "pmid": "29037207",
+  "title": "TREM2 deficiency exacerbates tau pathology through dysregulated kinase signaling in a mouse model of tauopathy.",
+  "type": "research",
+  "abstract": "Genetic variants of the Triggering Receptor Expressed on Myeloid Cells-2 (TREM2) confer increased risk of developing late-onset Alzheimer's Disease (LOAD) and other neurodegenerative disorders. Recent studies provided insight into the multifaceted roles of TREM2 in regulating extracellular β-amyloid (Aβ) pathology, myeloid cell accumulation, and inflammation observed in AD, yet little is known regarding the role of TREM2 in regulating intracellular microtubule associated protein tau (MAPT; tau) pathology in neurodegenerative diseases and in AD, in particular. Here we report that TREM2 deficiency leads to accelerated and exacerbated hyperphosphorylation and aggregation of tau in a humanized mouse model of tauopathy. TREM2 deficiency also results, indirectly, in dramatic widespread dysregulation of neuronal stress kinase pathways. Our results suggest that deficiency of microglial TREM2 leads to heightened tau pathology coupled with widespread increases in activated neuronal stress kinases. These findings offer new insight into the complex, multiple roles of TREM2 in regulating Aβ and tau pathologies.",
+  "first_reader": {
+   "call": "not relevant",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Tau only; no Aβ data.",
+   "finding": "TREM2 deficiency accelerates tau hyperphosphorylation and aggregation and dysregulates neuronal stress kinases in a tauopathy mouse."
+  }
+ },
+ {
+  "pmid": "29611543",
+  "title": "Intracellular trafficking of TREM2 is regulated by presenilin 1.",
+  "type": "research",
+  "abstract": "Genetic mutations in triggering receptor expressed on myeloid cells 2 (TREM2) have been linked to a variety of neurodegenerative diseases including Alzheimer's disease, amyotrophic lateral sclerosis, frontotemporal dementia and Parkinson's disease. In the brain, TREM2 is highly expressed on the cell surface of microglia, where it can transduce signals to regulate microglial functions such as phagocytosis. To date, mechanisms underlying intracellular trafficking of TREM2 remain elusive. Mutations in the presenilin 1 (PS1) catalytic subunit of the γ-secretase complex have been associated with increased generation of the amyloidogenic Aβ (amyloid-β) 42 peptide through cleavage of the Aβ precursor amyloid precursor protein. Here we found that TREM2 interacts with PS1 in a manner independent of γ-secretase activity. Mutations in TREM2 alter its subcellular localization and affects its interaction with PS1. Upregulation of PS1 reduces, whereas downregulation of PS1 increases, steady-state levels of cell surface TREM2. Furthermore, PS1 overexpression results in attenuated phagocytic uptake of Aβ by microglia, which is reversed by TREM2 overexpression. Our data indicate a novel role for PS1 in regulating TREM2 intracellular trafficking and pathophysiological function.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "TREM2 overexpression reversed the PS1-induced fall in microglial Aβ uptake.",
+   "finding": "Presenilin 1 binds TREM2 and lowers its surface level, reducing microglial Aβ uptake, which TREM2 overexpression restores."
+  }
+ },
+ {
+  "pmid": "29169609",
+  "title": "Microglia-Mediated Neuroprotection, TREM2, and Alzheimer's Disease: Evidence From Optical Imaging.",
+  "type": "review",
+  "abstract": "Recent genetic studies have provided overwhelming evidence of the involvement of microglia-related molecular networks in the pathophysiology of Alzheimer's disease (AD). However, the precise mechanisms by which microglia alter the course of AD neuropathology remain poorly understood. Here we discuss current evidence of the neuroprotective functions of microglia with a focus on optical imaging studies that have revealed a role of these cells in the encapsulation of amyloid deposits (\"microglia barrier\"). This barrier modulates the degree of plaque compaction, amyloid fibril surface area, and insulation from adjacent axons thereby reducing neurotoxicity. We discuss findings implicating genetic variants of the microglia receptor, triggering receptor expressed on myeloid cells 2, in the increased risk of late onset AD. We provide evidence that increased AD risk may be at least partly mediated by deficient microglia polarization toward amyloid deposits, resulting in ineffective plaque encapsulation and reduced plaque compaction, which is associated with worsened axonal pathology. Finally, we propose possible avenues for therapeutic targeting of plaque-associated microglia with the goal of enhancing the microglia barrier and potentially reducing disease progression.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of imaging evidence that microglia form a barrier compacting plaques, and that TREM2 variants weaken it."
+  }
+ },
+ {
+  "pmid": "29321225",
+  "title": "Humanized TREM2 mice reveal microglia-intrinsic and -extrinsic effects of R47H polymorphism.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is a neurodegenerative disease that causes late-onset dementia. The R47H variant of the microglial receptor TREM2 triples AD risk in genome-wide association studies. In mouse AD models, TREM2-deficient microglia fail to proliferate and cluster around the amyloid-β plaques characteristic of AD. In vitro, the common variant (CV) of TREM2 binds anionic lipids, whereas R47H mutation impairs binding. However, in vivo, the identity of TREM2 ligands and effect of the R47H variant remain unknown. We generated transgenic mice expressing human CV or R47H TREM2 and lacking endogenous TREM2 in the 5XFAD AD model. Only the CV transgene restored amyloid-β-induced microgliosis and microglial activation, indicating that R47H impairs TREM2 function in vivo. Remarkably, soluble TREM2 was found on neurons and plaques in CV- but not R47H-expressing 5XFAD brains, although in vitro CV and R47H were shed similarly via Adam17 proteolytic activity. These results demonstrate that TREM2 interacts with neurons and plaques duing amyloid-β accumulation and R47H impairs this interaction.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "R47H transgene failed to restore microgliosis; no Aβ step compared.",
+   "finding": "In 5XFAD mice only common-variant human TREM2, not R47H, restores plaque-induced microgliosis, and soluble TREM2 is found on plaques and neurons."
+  }
+ },
+ {
+  "pmid": "29518356",
+  "title": "TREM2 Is a Receptor for β-Amyloid that Mediates Microglial Function.",
+  "type": "research",
+  "abstract": "Mutations in triggering receptor expressed on myeloid cells 2 (TREM2) have been linked to increased Alzheimer's disease (AD) risk. Neurobiological functions of TREM2 and its pathophysiological ligands remain elusive. Here we found that TREM2 directly binds to β-amyloid (Aβ) oligomers with nanomolar affinity, whereas AD-associated TREM2 mutations reduce Aβ binding. TREM2 deficiency impairs Aβ degradation in primary microglial culture and mouse brain. Aβ-induced microglial depolarization, K+ inward current induction, cytokine expression and secretion, migration, proliferation, apoptosis, and morphological changes are dependent on TREM2. In addition, TREM2 interaction with its signaling adaptor DAP12 is enhanced by Aβ, regulating downstream phosphorylation of SYK and GSK3β. Our data demonstrate TREM2 as a microglial Aβ receptor transducing physiological and AD-related pathological effects associated with Aβ.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "TREM2 deficiency impaired Aβ degradation in primary microglia and mouse brain.",
+   "finding": "TREM2 binds Aβ oligomers directly, variants bind less, and TREM2 deficiency impairs microglial Aβ degradation and Aβ-induced microglial responses."
+  }
+ },
+ {
+  "pmid": "29598827",
+  "title": "Integrated biology approach reveals molecular and pathological interactions among Alzheimer's Aβ42, Tau, TREM2, and TYROBP in Drosophila models.",
+  "type": "research",
+  "abstract": "Cerebral amyloidosis, neuroinflammation, and tauopathy are key features of Alzheimer's disease (AD), but interactions among these features remain poorly understood. Our previous multiscale molecular network models of AD revealed TYROBP as a key driver of an immune- and microglia-specific network that was robustly associated with AD pathophysiology. Recent genetic studies of AD further identified pathogenic mutations in both TREM2 and TYROBP. In this study, we systematically examined molecular and pathological interactions among Aβ, tau, TREM2, and TYROBP by integrating signatures from transgenic Drosophila models of AD and transcriptome-wide gene co-expression networks from two human AD cohorts. Glial expression of TREM2/TYROBP exacerbated tau-mediated neurodegeneration and synergistically affected pathways underlying late-onset AD pathology, while neuronal Aβ42 and glial TREM2/TYROBP synergistically altered expression of the genes in synaptic function and immune modules in AD. The comprehensive pathological and molecular data generated through this study strongly validate the causal role of TREM2/TYROBP in driving molecular networks in AD and AD-related phenotypes in flies.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Glial TREM2/TYROBP with Aβ42 altered gene expression in flies; no Aβ step.",
+   "finding": "In Drosophila, glial TREM2/TYROBP worsens tau-driven degeneration and together with neuronal Aβ42 changes synaptic and immune gene expression."
+  }
+ },
+ {
+  "pmid": "30038567",
+  "title": "TREM2-Dependent Effects on Microglia in Alzheimer's Disease.",
+  "type": "review",
+  "abstract": "Alzheimer's disease (AD) is a late-onset dementia characterized by the deposition of amyloid plaques and formation of neurofibrillary tangles (NFTs) which lead to neuronal loss and cognitive deficits. Abnormal protein aggregates in the AD brain are also associated with reactive microglia and astrocytes. Whether this glial response is beneficial or detrimental in AD pathology is under debate. Microglia are the resident innate immune cells in the central nervous system (CNS) that survey the surrounding environment. Genome-wide association studies (GWAS) have identified the R47H variant of triggering receptor expressed on myeloid cell 2 (TREM2) as a risk factor for late-onset AD (LOAD) with an odds ratio of 4.5. TREM2 is an immunoreceptor primarily present on microglia in the CNS that binds to polyanionic molecules. The transmembrane domain of TREM2 signals through DAP12, an adaptor protein that contains an immunoreceptor tyrosine-based activation motif (ITAM), which mediates TREM2 signaling and promotes microglial activation and survival. In mouse models of AD, Trem2 haplodeficiency and deficiency lead to reduced microglial clustering around amyloid β (Aβ) plaques, suggesting TREM2 is required for plaque-associated microglial responses. Recently, TREM2 has been shown to enhance microglial metabolism through the mammalian target of rapamycin (mTOR) pathway. Although aberrant metabolism has long been associated with AD, not much was known regarding how metabolism in microglia might affect disease progression. In this review, we discuss the role of TREM2 and metabolism in AD pathology, highlighting how TREM2-mediated microglial metabolism modulates AD pathogenesis.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of how TREM2-dependent microglial metabolism shapes the plaque-associated microglial response."
+  }
+ },
+ {
+  "pmid": "30266932",
+  "title": "TREM2 - a key player in microglial biology and Alzheimer disease.",
+  "type": "review",
+  "abstract": "Alzheimer disease (AD) is a debilitating dementia believed to result from the deposition of extracellular amyloid-β (Aβ)-containing plaques followed by the formation of neurofibrillary tangles. Familial AD typically results from mutations in the genes encoding amyloid precursor protein (APP), presenilin 1 or presenilin 2. Variations in triggering receptor expressed on myeloid cells 2 (TREM2), one of several genes for which expression is restricted to microglia in the brain, have now been shown to increase the risk of developing late-onset AD. Microglia have been shown to respond to Aβ accumulation and neurodegenerative lesions, progressively acquiring a unique transcriptional and functional signature and evolving into disease-associated microglia (DAM). DAM attenuate the progression of neurodegeneration in certain mouse models, but inappropriate DAM activation accelerates neurodegenerative disease in other models. TREM2 is essential for maintaining microglial metabolic fitness during stress events, enabling microglial progression to a fully mature DAM profile and ultimately sustaining the microglial response to Aβ-plaque-induced pathology. Here, we review the current data detailing the role of TREM2 in microglial biology and AD.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of TREM2 in microglial biology, including sustaining the microglial response to Aβ plaques."
+  }
+ },
+ {
+  "pmid": "30341064",
+  "title": "High-affinity interactions and signal transduction between Aβ oligomers and TREM2.",
+  "type": "research",
+  "abstract": "Rare coding variants in the triggering receptor expressed on myeloid cells 2 (TREM2) are associated with increased risk for Alzheimer's disease (AD), but how they confer this risk remains uncertain. We assessed binding of TREM2, AD-associated TREM2 variants to various forms of Aβ and APOE in multiple assays. TREM2 interacts directly with various forms of Aβ, with highest affinity interactions observed between TREM2 and soluble Aβ42 oligomers. High-affinity binding of TREM2 to Aβ oligomers is characterized by very slow dissociation. Pre-incubation with Aβ is shown to block the interaction of APOE In cellular assays, AD-associated variants of TREM2 reduced the amount of Aβ42 internalized, and in NFAT assay, the R47H and R62H variants decreased NFAT signaling activity in response to Aβ42. These studies demonstrate i) a high-affinity interaction between TREM2 and Aβ oligomers that can block interaction with another TREM2 ligand and ii) that AD-associated TREM2 variants bind Aβ with equivalent affinity but show loss of function in terms of signaling and Aβ internalization.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Disease-associated TREM2 variants reduced Aβ42 internalization in cells.",
+   "finding": "TREM2 binds Aβ42 oligomers with high affinity; risk variants bind equally but internalize less Aβ42 and signal less."
+  }
+ },
+ {
+  "pmid": "30572908",
+  "title": "New insights into the role of TREM2 in Alzheimer's disease.",
+  "type": "review",
+  "abstract": "Alzheimer's disease (AD) is the leading cause of dementia. The two histopathological markers of AD are amyloid plaques composed of the amyloid-β (Aβ) peptide, and neurofibrillary tangles of aggregated, abnormally hyperphosphorylated tau protein. The majority of AD cases are late-onset, after the age of 65, where a clear cause is still unknown. However, there are likely different multifactorial contributors including age, enviornment, biology and genetics which can increase risk for the disease. Genetic predisposition is considerable, with heritability estimates of 60-80%. Genetic factors such as rare variants of TREM2 (triggering receptor expressed on myeloid cells-2) strongly increase the risk of developing AD, confirming the role of microglia in AD pathogenesis. In the last 5 years, several studies have dissected the mechanisms by which TREM2, as well as its rare variants affect amyloid and tau pathologies and their consequences in both animal models and in human studies. In this review, we summarize increases in our understanding of the involvement of TREM2 and microglia in AD development that may open new therapeutic strategies targeting the immune system to influence AD pathogenesis.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of how TREM2 and its rare variants affect amyloid and tau pathologies."
+  }
+ },
+ {
+  "pmid": "30587772",
+  "title": "The Role of APOE and TREM2 in Alzheimer's Disease-Current Understanding and Perspectives.",
+  "type": "review",
+  "abstract": "Alzheimer's disease (AD) is the leading cause of dementia worldwide. The extracellular deposits of Amyloid beta (Aβ) in the brain-called amyloid plaques, and neurofibrillary tangles-intracellular tau aggregates, are morphological hallmarks of the disease. The risk for AD is a complicated interplay between aging, genetic risk factors, and environmental influences. One of the Apolipoprotein E (APOE) alleles-APOEε4, is the major genetic risk factor for late-onset AD (LOAD). APOE is the primary cholesterol carrier in the brain, and plays an essential role in lipid trafficking, cholesterol homeostasis, and synaptic stability. Recent genome-wide association studies (GWAS) have identified other candidate LOAD risk loci, as well. One of those is the triggering receptor expressed on myeloid cells 2 (TREM2), which, in the brain, is expressed primarily by microglia. While the function of TREM2 is not fully understood, it promotes microglia survival, proliferation, and phagocytosis, making it important for cell viability and normal immune functions in the brain. Emerging evidence from protein binding assays suggests that APOE binds to TREM2 and APOE-containing lipoproteins in the brain as well as periphery, and are putative ligands for TREM2, thus raising the possibility of an APOE-TREM2 interaction modulating different aspects of AD pathology, potentially in an isoform-specific manner. This review is focusing on the interplay between APOE isoforms and TREM2 in association with AD pathology.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of the interplay of APOE isoforms and TREM2 in Alzheimer's pathology."
+  }
+ },
+ {
+  "pmid": "30442540",
+  "title": "Human stem cell-derived monocytes and microglia-like cells reveal impaired amyloid plaque clearance upon heterozygous or homozygous loss of TREM2.",
+  "type": "research",
+  "abstract": "Murine microglia expressing the Alzheimer's disease-linked TREM2R47H mutation display variable decrease in phagocytosis, while impaired phagocytosis is reported following loss of TREM2. However, no data exist on TREM2+/R47H human microglia. Therefore, we created human pluripotent stem cell (hPSC) monocytes and transdifferentiated microglia-like cells (tMGs) to examine the effect of the TREM2+/R47H mutation and loss of TREM2 on phagocytosis. We generated isogenic TREM2+/R47H, TREM2+/-, and TREM2-/- hPSCs using CRISPR/Cas9. Following differentiation to monocytes and tMGs, we studied the uptake of Escherichia coli fragments and analyzed amyloid plaque clearance from cryosections of APP/PS1+/- mouse brains. We demonstrated that tMGs resemble cultured human microglia. TREM2+/- and TREM2-/- hPSC monocytes and tMGs phagocytosed significantly less E. coli fragments and cleared less amyloid plaques than wild-type hPSC progeny, with no difference for TREM2+/R47H progeny. In vitro phagocytosis of hPSC monocytes and tMGs was not affected by the TREM2+/R47H mutation but was significantly impaired in TREM2+/- and TREM2-/- progeny.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "TREM2+/- and -/- human cells cleared fewer plaques; R47H heterozygous no difference.",
+   "finding": "Human stem-cell-derived monocytes and microglia-like cells lacking one or both TREM2 copies clear less amyloid plaque, while heterozygous R47H cells do not differ."
+  }
+ },
+ {
+  "pmid": "30617257",
+  "title": "Loss of TREM2 function increases amyloid seeding but reduces plaque-associated ApoE.",
+  "type": "research",
+  "abstract": "Coding variants in the triggering receptor expressed on myeloid cells 2 (TREM2) are associated with late-onset Alzheimer's disease (AD). We demonstrate that amyloid plaque seeding is increased in the absence of functional Trem2. Increased seeding is accompanied by decreased microglial clustering around newly seeded plaques and reduced plaque-associated apolipoprotein E (ApoE). Reduced ApoE deposition in plaques is also observed in brains of AD patients carrying TREM2 coding variants. Proteomic analyses and microglia depletion experiments revealed microglia as one origin of plaque-associated ApoE. Longitudinal amyloid small animal positron emission tomography demonstrates accelerated amyloidogenesis in Trem2 loss-of-function mutants at early stages, which progressed at a lower rate with aging. These findings suggest that in the absence of functional Trem2, early amyloidogenesis is accelerated due to reduced phagocytic clearance of amyloid seeds despite reduced plaque-associated ApoE.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Trem2 loss of function increased plaque seeding and accelerated early amyloidogenesis.",
+   "finding": "Without functional Trem2, amyloid seeding is increased and early amyloidogenesis faster, with less microglial clustering and less plaque-associated ApoE."
+  }
+ },
+ {
+  "pmid": "31006066",
+  "title": "Galectin-3, a novel endogenous TREM2 ligand, detrimentally regulates inflammatory response in Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disease in which the formation of extracellular aggregates of amyloid beta (Aβ) peptide, fibrillary tangles of intraneuronal tau and microglial activation are major pathological hallmarks. One of the key molecules involved in microglial activation is galectin-3 (gal3), and we demonstrate here for the first time a key role of gal3 in AD pathology. Gal3 was highly upregulated in the brains of AD patients and 5xFAD (familial Alzheimer's disease) mice and found specifically expressed in microglia associated with Aβ plaques. Single-nucleotide polymorphisms in the LGALS3 gene, which encodes gal3, were associated with an increased risk of AD. Gal3 deletion in 5xFAD mice attenuated microglia-associated immune responses, particularly those associated with TLR and TREM2/DAP12 signaling. In vitro data revealed that gal3 was required to fully activate microglia in response to fibrillar Aβ. Gal3 deletion decreased the Aβ burden in 5xFAD mice and improved cognitive behavior. Interestingly, a single intrahippocampal injection of gal3 along with Aβ monomers in WT mice was sufficient to induce the formation of long-lasting (2 months) insoluble Aβ aggregates, which were absent when gal3 was lacking. High-resolution microscopy (stochastic optical reconstruction microscopy) demonstrated close colocalization of gal3 and TREM2 in microglial processes, and a direct interaction was shown by a fluorescence anisotropy assay involving the gal3 carbohydrate recognition domain. Furthermore, gal3 was shown to stimulate TREM2-DAP12 signaling in a reporter cell line. Overall, our data support the view that gal3 inhibition may be a potential pharmacological approach to counteract AD.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Galectin-3 binds and stimulates TREM2; its deletion lowered Aβ burden.",
+   "finding": "Galectin-3 is a TREM2 ligand on plaque-associated microglia, and deleting it lowers microglial immune responses and Aβ burden in 5xFAD mice."
+  }
+ },
+ {
+  "pmid": "31235932",
+  "title": "TREM2 function impedes tau seeding in neuritic plaques.",
+  "type": "research",
+  "abstract": "Variants in the triggering receptor expressed on myeloid cells 2 (TREM2) have been associated with increased risk for sporadic, late-onset Alzheimer's disease. Here we show that germline knockout of Trem2 or the TREM2R47H variant reduces microgliosis around amyloid-β plaques and facilitates the seeding and spreading of neuritic plaque tau aggregates. These findings demonstrate a key role for TREM2 and microglia in limiting the development of peri-plaque tau pathologies.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "Trem2 knockout or R47H reduced plaque microgliosis, raised peri-plaque tau seeding.",
+   "finding": "Trem2 knockout or R47H reduces microgliosis around plaques and facilitates seeding and spread of tau aggregates in neuritic plaques."
+  }
+ },
+ {
+  "pmid": "31301936",
+  "title": "TREM2 Acts Downstream of CD33 in Modulating Microglial Pathology in Alzheimer's Disease.",
+  "type": "research",
+  "abstract": "The microglial receptors CD33 and TREM2 have been associated with risk for Alzheimer's disease (AD). Here, we investigated crosstalk between CD33 and TREM2. We showed that knockout of CD33 attenuated amyloid beta (Aβ) pathology and improved cognition in 5xFAD mice, both of which were abrogated by additional TREM2 knockout. Knocking out TREM2 in 5xFAD mice exacerbated Aβ pathology and neurodegeneration but reduced Iba1+ cell numbers, all of which could not be rescued by additional CD33 knockout. RNA-seq profiling of microglia revealed that genes related to phagocytosis and signaling (IL-6, IL-8, acute phase response) are upregulated in 5xFAD;CD33-/- and downregulated in 5xFAD;TREM2-/- mice. Differential gene expression in 5xFAD;CD33-/- microglia depended on the presence of TREM2, suggesting TREM2 acts downstream of CD33. Crosstalk between CD33 and TREM2 includes regulation of the IL-1β/IL-1RN axis and a gene set in the \"receptor activity chemokine\" cluster. Our results should facilitate AD therapeutics targeting these receptors.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "TREM2 knockout exacerbated Aβ pathology in 5xFAD; load only.",
+   "finding": "CD33 knockout lessens Aβ pathology only when TREM2 is present, placing TREM2 downstream of CD33."
+  }
+ },
+ {
+  "pmid": "31450501",
+  "title": "Stroke and Amyloid-β Downregulate TREM-2 and Uch-L1 Expression that Synergistically Promote the Inflammatory Response.",
+  "type": "research",
+  "abstract": "Neuroinflammation is involved in the pathogenesis of Alzheimer's disease, and the transcription factor NF-κB is a player in this event. We found here that the ischemic damage alone or in association with Aβ1-42 activates the NF-κB pathway, induces an increase of BACE1 and a parallel inhibition of Uch-L1 and TREM2, both in vitro and in vivo, in Tg 5XFAD and in human brains of sporadic AD. This mechanism creates a synergistic loop that fosters inflammation. We also demonstrated a significant protection exerted by the restoration of Uch-L1 activity. The rescue of the enzyme is able to abolish the decrease of TREM2 and the parameters of neuroinflammation.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Ischaemia and Aβ42 lowered TREM2; effect of TREM2 on Aβ not tested.",
+   "finding": "Ischaemic damage with Aβ42 activates NF-κB, raises BACE1 and lowers Uch-L1 and TREM2, fostering inflammation."
+  }
+ },
+ {
+  "pmid": "31462511",
+  "title": "Increased soluble TREM2 in cerebrospinal fluid is associated with reduced cognitive and clinical decline in Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Loss of function of TREM2, a key receptor selectively expressed by microglia in the brain, contributes to the development of Alzheimer's disease (AD). We therefore examined whether soluble TREM2 (sTREM2) concentrations in cerebrospinal fluid (CSF) were associated with reduced rates of cognitive decline and clinical progression in subjects with AD or mild cognitive impairment (MCI). We measured sTREM2 in CSF samples from 385 elderly subjects, including cognitively normal controls, individuals with MCI, and subjects with AD dementia (follow-up period: mean, 4 years; range 1.5 to 11.5 years). In subjects with AD defined by evidence of CSF Aβ1-42 (amyloid β-peptide 1 to 42; A+) and CSF p-tau181 (tau phosphorylated on amino acid residue 181; T+), higher sTREM2 concentrations in CSF at baseline were associated with attenuated decline in memory and cognition. When analyzed in clinical subgroups, an association between higher CSF sTREM2 concentrations and subsequent reduced memory decline was consistently observed in individuals with MCI or AD dementia, who were positive for CSF Aβ1-42 and CSF p-tau181 (A+T+). Regarding clinical progression, a higher ratio of CSF sTREM2 to CSF p-tau181 concentrations predicted slower conversion from cognitively normal to symptomatic stages or from MCI to AD dementia in the subjects who were positive for CSF Aβ1-42 and CSF p-tau181. These results suggest that sTREM2 is associated with attenuated cognitive and clinical decline, a finding with important implications for future clinical trials targeting the innate immune response in AD.",
+  "first_reader": {
+   "call": "not relevant",
+   "system": "Living people",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Biomarker study; CSF sTREM2 versus cognitive decline.",
+   "finding": "Higher CSF soluble TREM2 is associated with slower cognitive and clinical decline in amyloid- and tau-positive people."
+  }
+ },
+ {
+  "pmid": "31481003",
+  "title": "Role of TREM2 in Alzheimer's Disease and its Consequences on β- Amyloid, Tau and Neurofibrillary Tangles.",
+  "type": "review",
+  "abstract": "Alzheimer's Disease (AD) is age-related neurodegenerative disorder recognized by a steadily gradual cognitive decline that has devastating personal and socioeconomic implications. Recently, some genetic factors for AD have been identified which attracted wide attention of researchers in different areas of AD biology and possible new therapeutic targets. Alternative forms of triggering receptor expressed on myeloid cells 2 (TREM2) genes are examples of such risk factors, which contribute higher risk for developing AD. Comprehending TREM2 function pledge to provide salient insight into how neuroinflammation contributes to AD pathology. The dearth of microglial TREM2 shepherd to augmented tau pathology is couple with frequent enhancement of activated neuronal stress kinases. The involvement of TREM2 in the regulation of tau-associated innate immune response of the CNS has clearly demonstrated through these findings. However, whether decrease level of TREM2 assists pathology of tau through changed clearance and pathological escalation of tau or through direct contact between microglia and neuron and any alternative possible mechanisms need to examine. This review briefly summarizes distinct functional roles of TREM2 in AD pathology and highlights the TREM2 gene regulation. We have also addressed the impact of TREM2 on β-amyloid plaques and tau pathology in Alzheimer's disease.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review; no own comparison.",
+   "finding": "Review of TREM2 roles in Alzheimer's pathology, mainly tau, with some discussion of Aβ plaques."
+  }
+ },
+ {
+  "pmid": "31727362",
+  "title": "The role of TREM2 in Alzheimer's disease; evidence from transgenic mouse models.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is a currently incurable neurodegenerative disorder. Several genetic studies have identified a rare variant of triggering receptor expressed on myeloid cells 2 (TREM2) as a risk factor for AD. TREM2 is thought to trigger the microglial response to amyloid plaques. Mouse models have helped elucidate mechanisms through which TREM2 affects microglial function and modulates pathological features of AD. A synthesis of the 35 mouse-model studies included in this review indicates that TREM2 modulates amyloid plaque composition and deposition, microglial morphology and proliferation, neuroinflammation, and tau phosphorylation. TREM2 also acts as a sensor for anionic lipids exposed during neuronal apoptosis and Aβ deposition, may improve spatial abilities and memory, and protect against apoptosis. In early stages of AD, TREM2 knock-down reduces expression of proinflammatory cytokines and upregulates anti-inflammatory cytokines but in later stages, TREM2 may contribute to the disease by aggravating neuroinflammation. The results provide insight into TREM2-related mechanisms that may be associated with AD in humans and may aid future development of disease-modifying pharmacological treatments targeting TREM2.",
+  "first_reader": {
+   "call": "review",
+   "system": "Not stated",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Review of mouse studies; no own comparison.",
+   "finding": "Listed as research but a systematic review of 35 mouse studies: TREM2 modulates plaque composition and deposition, microglia, inflammation and tau."
+  }
+ },
+ {
+  "pmid": "31980586",
+  "title": "Trem2 Deletion Reduces Late-Stage Amyloid Plaque Accumulation, Elevates the Aβ42:Aβ40 Ratio, and Exacerbates Axonal Dystrophy and Dendritic Spine Loss in the PS2APP Alzheimer's Mouse Model.",
+  "type": "research",
+  "abstract": "TREM2 is an Alzheimer's disease (AD) risk gene expressed in microglia. To study the role of Trem2 in a mouse model of β-amyloidosis, we compared PS2APP transgenic mice versus PS2APP mice lacking Trem2 (PS2APP;Trem2ko) at ages ranging from 4 to 22 months. Microgliosis was impaired in PS2APP;Trem2ko mice, with Trem2-deficient microglia showing compromised expression of proliferation/Wnt-related genes and marked accumulation of ApoE. Plaque abundance was elevated in PS2APP;Trem2ko females at 6-7 months; but by 12 or 19-22 months of age, it was notably diminished in female and male PS2APP;Trem2ko mice, respectively. Across all ages, plaque morphology was more diffuse in PS2APP;Trem2ko brains, and the Aβ42:Aβ40 ratio was elevated. The amount of soluble, fibrillar Aβ oligomers also increased in PS2APP;Trem2ko hippocampi. Associated with these changes, axonal dystrophy was exacerbated from 6 to 7 months onward in PS2APP;Trem2ko mice, notwithstanding the reduced plaque load at later ages. PS2APP;Trem2ko mice also exhibited more dendritic spine loss around plaque and more neurofilament light chain in CSF. Thus, aggravated neuritic dystrophy is a more consistent outcome of Trem2 deficiency than amyloid plaque load, suggesting that the microglial packing of Aβ into dense plaque is an important neuroprotective activity.SIGNIFICANCE STATEMENT Genetic studies indicate that TREM2 gene mutations confer increased Alzheimer's disease (AD) risk. We studied the effects of Trem2 deletion in the PS2APP mouse AD model, in which overproduction of Aβ peptide leads to amyloid plaque formation and associated neuritic dystrophy. Interestingly, neuritic dystrophies were intensified in the brains of Trem2-deficient mice, despite these mice displaying reduced plaque accumulation at later ages (12-22 months). Microglial clustering around plaques was impaired, plaques were more diffuse, and the Aβ42:Aβ40 ratio and amount of soluble, fibrillar Aβ oligomers were elevated in Trem2-deficient brains. These results suggest that the Trem2-dependent compaction of Aβ into dense plaques is a protective microglial activity, limiting the exposure of neurons to toxic Aβ species.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "No",
+   "verdict": "Mixed",
+   "result": "Trem2 deletion: more plaque early, less late; plaques more diffuse throughout.",
+   "finding": "In PS2APP mice Trem2 deletion raises plaque load early, lowers it late, makes plaques more diffuse and worsens axonal dystrophy."
+  }
+ },
+ {
+  "pmid": "32139718",
+  "title": "Trem2 Splicing and Expression are Preserved in a Human Aβ-producing, Rat Knock-in Model of Trem2-R47H Alzheimer's Risk Variant.",
+  "type": "research",
+  "abstract": "The R47H variant of the Triggering-Receptor-Expressed on Myeloid cells 2 (TREM2) increases the risk of Alzheimer's disease (AD). Mutagenesis of exon 2 in Knock-in (KI) mouse models of the R47H variant introduced a cryptic splice site, leading to nonsense mediated decay. Since haploinsufficiency does not model Trem2-R47H function, a new rat KI model, the Trem2R47H KI rat was created. Human Aβ has higher propensity to form toxic Aβ species, which are considered the main pathogenic entity in AD, as compared to rodent Aβ, the rat Amyloid Precursor Protein (App) gene was mutated to produce human Aβ. Trem2 splicing and expression was measured in Trem2R47H KI rat brains and microglia by qualitative and quantitative RT-PCR. Trem2 levels and Trem2 processing was assessed by Western analysis. APP metabolite levels were determined by enzyme-linked immunosorbent assay (ELISA), for Human Aβ and soluble APP, and Western analysis, for full length APP, βCTF and αCTF. Trem2 expression and Trem2 levels are unchanged in Trem2R47H KI rats. The artifactual splicing seen in KI mouse models is not present; additionally, two novel isoforms of rat Trem2 are described. Trem2R47H rat brains have lower human Aβ38, sAPPα and sAPPβ levels. Thus, Trem2R47H KI rats may prove valuable to define pathogenic mechanisms triggered by the Trem2 R47H variant, including those mediated by toxic species of human Aβ peptides.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "R47H rat brains had lower Aβ38, sAPPα and sAPPβ; Trem2 expression unchanged.",
+   "finding": "A Trem2 R47H knock-in rat making human Aβ keeps normal Trem2 splicing and expression and shows lower Aβ38 and soluble APP fragments."
+  }
+ },
+ {
+  "pmid": "32579116",
+  "title": "Microglia TREM2R47H Alzheimer-linked variant enhances excitatory transmission and reduces LTP via increased TNF-α levels.",
+  "type": "research",
+  "abstract": "To study the mechanisms by which the p.R47H variant of the microglia gene and Alzheimer's disease (AD) risk factor TREM2 increases dementia risk, we created Trem2R47H KI rats. Trem2R47H rats were engineered to produce human Aβ to define human-Aβ-dependent and -independent pathogenic mechanisms triggered by this variant. Interestingly, pre- and peri-adolescent Trem2R47H rats present increased brain concentrations of TNF-α, augmented glutamatergic transmission, suppression of Long-term-Potentiation (LTP), an electrophysiological surrogate of learning and memory, but normal Aβ levels. Acute reduction of TNF-α activity with a neutralizing anti-TNF-α antibody occludes the boost in amplitude of glutamatergic transmission and LTP suppression observed in young Trem2R47H/R47H rats. Thus, the microglia-specific pathogenic Trem2 variant boosts glutamatergic neuronal transmission and suppresses LTP by increasing brain TNF-α concentrations, directly linking microglia to neuronal dysfunction. Future studies will determine whether this phenomenon represents an early, Aβ-independent pathway that facilitates dementia pathogenesis in humans.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "R47H rats had normal Aβ levels.",
+   "finding": "Young Trem2 R47H rats have raised brain TNF-α that boosts glutamatergic transmission and suppresses LTP, with normal Aβ levels."
+  }
+ },
+ {
+  "pmid": "32579671",
+  "title": "Anti-human TREM2 induces microglia proliferation and reduces pathology in an Alzheimer's disease model.",
+  "type": "research",
+  "abstract": "TREM2 is a receptor for lipids expressed in microglia. The R47H variant of human TREM2 impairs ligand binding and increases Alzheimer's disease (AD) risk. In mouse models of amyloid β (Aβ) accumulation, defective TREM2 function affects microglial response to Aβ plaques, exacerbating tissue damage, whereas TREM2 overexpression attenuates pathology. Thus, AD may benefit from TREM2 activation. Here, we examined the impact of an anti-human TREM2 agonistic mAb, AL002c, in a mouse AD model expressing either the common variant (CV) or the R47H variant of TREM2. Single-cell RNA-seq of microglia after acute systemic administration of AL002c showed induction of proliferation in both CV- and R47H-transgenic mice. Prolonged administration of AL002c reduced filamentous plaques and neurite dystrophy, impacted behavior, and tempered microglial inflammatory response. We further showed that a variant of AL002c is safe and well tolerated in a first-in-human phase I clinical trial and engages TREM2 based on cerebrospinal fluid biomarkers. We conclude that AL002 is a promising candidate for AD therapy.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "Yes",
+   "verdict": "Supports",
+   "result": "TREM2-activating antibody reduced filamentous plaques and neurite dystrophy.",
+   "finding": "An agonistic anti-human TREM2 antibody induces microglial proliferation and, given long term, reduces filamentous plaques and neurite dystrophy in 5XFAD mice."
+  }
+ },
+ {
+  "pmid": "32703241",
+  "title": "Trem2 deficiency differentially affects phenotype and transcriptome of human APOE3 and APOE4 mice.",
+  "type": "research",
+  "abstract": "Alzheimer's Disease (AD) is a neurodegenerative disorder influenced by aging and genetic risk factors. The inheritance of APOEε4 and variants of Triggering Receptor Expressed on Myeloid cells 2 (TREM2) are major genetic risk factors for AD. Recent studies showed that APOE binds to TREM2, thus raising the possibility of an APOE-TREM2 interaction that can modulate AD pathology. The aim of this study was to investigate this interaction using complex AD model mice - a crossbreed of Trem2ko and APP/PSEN1dE9 mice expressing human APOE3 or APOE4 isoforms (APP/E3 and APP/E4 respectively), and their WT littermates (E3 and E4), and evaluate cognition, steady-state amyloid load, plaque compaction, plaque growth rate, glial response, and brain transcriptome. In both, APP/E3 and APP/E4 mice, Trem2 deletion reduced plaque compaction but did not significantly affect steady-state plaque load. Importantly, the lack of TREM2 increased plaque growth that negatively correlated to the diminished microglia barrier, an effect most pronounced at earlier stages of amyloid deposition. We also found that Trem2 deficiency significantly decreased plaque-associated APOE protein in APP/E4 but not in APP/E3 mice in agreement with RNA-seq data. Interestingly, we observed a significant decrease of Apoe mRNA expression in plaque-associated microglia of APP/E4/Trem2ko vs APP/E4 mice. The absence of TREM2, worsened cognitive performance in APP transgenic mice but not their WT littermates. Gene expression analysis identified Trem2 signature - a cluster of highly connected immune response genes, commonly downregulated as a result of Trem2 deletion in all genotypes including APP and WT littermates. Furthermore, we identified sets of genes that were affected in TREM2- and APOE isoform-dependent manner. Among them were Clec7a and Csf1r upregulated in APP/E4 vs APP/E3 mice, a result further validated by in situ hybridization analysis. In contrast, Tyrobp and several genes involved in the C1Q complement cascade had a higher expression level in APP/E3 versus their APP/E4 counterparts. Our data demonstrate that lack of Trem2 differentially impacts the phenotype and brain transcriptome of APP mice expressing human APOE isoforms. The changes probably reflect the different effect of APOE isoforms on amyloid deposition.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "No",
+   "verdict": "Mixed",
+   "result": "Trem2 deletion: less compact plaques, faster plaque growth, plaque load unchanged.",
+   "finding": "In APP mice with human APOE3 or APOE4, Trem2 deletion reduces plaque compaction and speeds plaque growth without changing steady-state load."
+  }
+ },
+ {
+  "pmid": "32711525",
+  "title": "A1 reactive astrocytes and a loss of TREM2 are associated with an early stage of pathology in a mouse model of cerebral amyloid angiopathy.",
+  "type": "research",
+  "abstract": "Cerebral amyloid angiopathy (CAA) is typified by the cerebrovascular deposition of amyloid. The mechanisms underlying the contribution of CAA to neurodegeneration are not currently understood. Although CAA is highly associated with the accumulation of amyloid beta (Aβ), other amyloids are known to associate with the vasculature. Alzheimer's disease (AD) is characterized by parenchymal Aβ deposition, intracellular accumulation of tau, and significant neuroinflammation. CAA increases with age and is present in 85-95% of individuals with AD. A substantial amount of research has focused on understanding the connection between parenchymal amyloid and glial activation and neuroinflammation, while associations between vascular amyloid pathology and glial reactivity remain understudied. Here, we dissect the glial and immune responses associated with early-stage CAA with histological, biochemical, and gene expression analyses in a mouse model of familial Danish dementia (FDD), a neurodegenerative disease characterized by the vascular accumulation of Danish amyloid (ADan). Findings observed in this CAA mouse model were complemented with primary culture assays. We demonstrate that early-stage CAA is associated with dysregulation in immune response networks and lipid processing, severe astrogliosis with an A1 astrocytic phenotype, and decreased levels of TREM2 with no reactive microgliosis. Our results also indicate how cholesterol accumulation and ApoE are associated with vascular amyloid deposits at the early stages of pathology. We also demonstrate A1 astrocytic mediation of TREM2 and microglia homeostasis. The initial glial response associated with early-stage CAA is characterized by the upregulation of A1 astrocytes without significant microglial reactivity. Gene expression analysis revealed that several AD risk factors involved in immune response and lipid processing may also play a preponderant role in CAA. This study contributes to the increasing evidence that brain cholesterol metabolism, ApoE, and TREM2 signaling are major players in the pathogenesis of AD-related dementias, including CAA. Understanding the basis for possible differential effects of glial response, ApoE, and TREM2 signaling on parenchymal plaques versus vascular amyloid deposits provides important insight for developing future therapeutic interventions.",
+  "first_reader": {
+   "call": "not relevant",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Danish amyloid, not Aβ; TREM2 levels decreased.",
+   "finding": "In a familial Danish dementia mouse with vascular ADan amyloid, early angiopathy shows A1 astrogliosis and lower TREM2 without microgliosis."
+  }
+ },
+ {
+  "pmid": "32795308",
+  "title": "Therapeutic Trem2 activation ameliorates amyloid-beta deposition and improves cognition in the 5XFAD model of amyloid deposition.",
+  "type": "research",
+  "abstract": "Triggering receptor expressed on myeloid cell-2 (TREM2) is a lipid and lipoprotein binding receptor expressed by cells of myeloid origin. Homozygous TREM2 mutations cause early onset progressive presenile dementia while heterozygous, point mutations triple the risk of Alzheimer's disease (AD). Although human genetic findings support the notion that loss of TREM2 function exacerbates neurodegeneration, it is not clear whether activation of TREM2 in a disease state would result in therapeutic benefits. To determine the viability of TREM2 activation as a therapeutic strategy, we sought to characterize an agonistic Trem2 antibody (AL002a) and test its efficacy and mechanism of action in an aggressive mouse model of amyloid deposition. To determine whether agonism of Trem2 results in therapeutic benefits, we designed both intracranial and systemic administration studies. 5XFAD mice in the intracranial administration study were assigned to one of two injection groups: AL002a, a Trem2-agonizing antibody, or MOPC, an isotype-matched control antibody. Mice were then subject to a single bilateral intracranial injection into the frontal cortex and hippocampus and euthanized 72 h later. The tissue from the left hemisphere was histologically examined for amyloid-beta and microglia activation, whereas the tissue from the right hemisphere was used for biochemical analyses. Similarly, mice in the systemic administration study were randomized to one of the aforementioned injection groups and the assigned antibody was administered intraperitoneally once a week for 14 weeks. Mice underwent behavioral assessment between the 12- and 14-week timepoints and were euthanized 24 h after their final injection. The tissue from the left hemisphere was used for histological analyses whereas the tissue from the right hemisphere was used for biochemical analyses. Here, we show that chronic activation of Trem2, in the 5XFAD mouse model of amyloid deposition, leads to reversal of the amyloid-associated gene expression signature, recruitment of microglia to plaques, decreased amyloid deposition, and improvement in spatial learning and novel object recognition memory. These findings indicate that Trem2 activators may be effective for the treatment of AD and possibly other neurodegenerative disorders.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Animal",
+   "route": "Deposit formation",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Trem2-activating antibody decreased amyloid deposition in 5XFAD mice.",
+   "finding": "Chronic Trem2 activation with an agonist antibody recruits microglia to plaques, decreases amyloid deposition and improves memory in 5XFAD mice."
+  }
+ },
+ {
+  "pmid": "32840654",
+  "title": "APOE and TREM2 regulate amyloid-responsive microglia in Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Beta-amyloid deposition is a defining feature of Alzheimer's disease (AD). How genetic risk factors, like APOE and TREM2, intersect with cellular responses to beta-amyloid in human tissues is not fully understood. Using single-nucleus RNA sequencing of postmortem human brain with varied APOE and TREM2 genotypes and neuropathology, we identified distinct microglia subpopulations, including a subpopulation of CD163-positive amyloid-responsive microglia (ARM) that are depleted in cases with APOE and TREM2 risk variants. We validated our single-nucleus RNA sequencing findings in an expanded cohort of AD cases, demonstrating that APOE and TREM2 risk variants are associated with a significant reduction in CD163-positive amyloid-responsive microglia. Our results showcase the diverse microglial response in AD and underscore how genetic risk factors influence cellular responses to underlying pathologies.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Human tissue",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "TREM2 risk variants reduced amyloid-responsive microglia; no Aβ step compared.",
+   "finding": "In human brain, APOE and TREM2 risk variants are associated with fewer CD163-positive amyloid-responsive microglia."
+  }
+ },
+ {
+  "pmid": "32890775",
+  "title": "The effect of amyloid on microglia-neuron interactions before plaque onset occurs independently of TREM2 in a mouse model of Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Genetic studies identified mutations in several immune-related genes that confer increased risk for developing Alzheimer's disease (AD), suggesting a key role for microglia in AD pathology. Microglia are recruited to and actively modulate the local toxicity of amyloid plaques in models of AD through these cells' transcriptional and functional reprogramming to a disease-associated phenotype. However, it remains unknown whether microglia actively respond to amyloid accumulation before plaque deposition in AD. We compared microglial interactions with neurons that exhibit amyloid accumulation to those that do not in 1-month-old 5XFAD mice to determine which aspects of microglial morphology and function are altered by early 6E10+ amyloid accumulation. We provide evidence of preferential microglial process engagement of amyloid laden neurons. Microglia, on exposure to amyloid, also increase their internalization of neurites even before plaque onset. Unexpectedly, we found that triggering receptor expressed on myeloid cells 2 (TREM2), which is critical for microglial responses to amyloid plaque pathology later in disease, is not required for enhanced microglial interactions with neurons or neurite internalization early in disease. However, TREM2 was still required for early morphological changes exhibited by microglia. These data demonstrate that microglia sense and respond to amyloid accumulation before plaques form using a distinct mechanism from the TREM2-dependent pathway required later in disease.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "Pre-plaque microglia-neuron engagement independent of TREM2; no Aβ step compared.",
+   "finding": "Before plaques form, microglia engage amyloid-laden neurons and internalize neurites without needing TREM2, though TREM2 is needed for their shape changes."
+  }
+ },
+ {
+  "pmid": "32926927",
+  "title": "Modulatory effect of methylsulfonylmethane against BPA/γ-radiation induced neurodegenerative alterations in rats: Influence of TREM-2/DAP-12/Syk pathway.",
+  "type": "research",
+  "abstract": "Methylsulfonylmethane (MSM), is an organosulfur compound, has many health benefits. Bisphenol-A (BPA) and γ-radiation (R) are two risky environmental contaminants that human beings are exposed to in everyday life. This work aims at unveiling the modulatory role of MSM in combating BPA and R co-exposure induced neurodegenerative disorder (Alzheimer's (AD)-mimic neurotoxicity). Female rats were randomly divided into five groups. One group was normal control and the other four groups were subjected to subacute BPA intoxication and/or exposed to fractionated weekly doses of R for 4 weeks and either untreated or treated with MSM concomitantly. BPA and R co-exposure induced typical hallmarks of neurodegenerative disorders as revealed by tremendously elevated oxidative stress, extensive neuroinflammation (tumor necrosis factor -α and interleukin-1β), elevated AD markers (amyloid-beta (Aβ42), acetylcholinesterase (AchE) activity and tau-phosphorylation) in cortex and hippocampus as well as up-regulation of microglial pro-inflammatory triggering receptor expressed on myeloid cell-2(TREM-2)/DNAX-activating protein of 12 kDa (DAP-12)/spleen-tyrosine kinase (Syk) pathway and its downstream targets (PLC-γ/DAG/p38-MAPK) in hippocampus. Also, neurodegenerative lesions were revealed in histopathological examination of cortex and hippocampus coupled with marked Aβ deposition in hippocampus. Whereas, MSM treatment improved histopathological insults and ameliorated level of oxidative stress, neuroinflammation and AD markers as well as modulated TREM-2/DAP-12/Syk pathway. Our data suggest that MSM afforded neuroprotection against BPA and R; supporting its potential application in the associated neurodegenerative disorders.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "Toxin exposure raised Aβ42 and TREM2 pathway together; no comparison.",
+   "finding": "Methylsulfonylmethane lessens bisphenol-A and radiation neurotoxicity in rats, lowering Aβ42 and modulating the TREM2/DAP12/Syk pathway."
+  }
+ },
+ {
+  "pmid": "33090700",
+  "title": "Functional insights from biophysical study of TREM2 interactions with apoE and Aβ1-42.",
+  "type": "research",
+  "abstract": "Triggering receptor expressed on myeloid cells-2 (TREM2) is an immune receptor expressed on microglia that also can become soluble (sTREM2). How TREM2 engages different ligands remains poorly understood. We used comprehensive biolayer interferometry (BLI) analysis to investigate TREM2 and sTREM2 interactions with apolipoprotein E (apoE) and monomeric amyloid beta (Aβ) (mAβ42). TREM2 engagement of apoE was protein mediated with little effect of lipidation, showing slight affinity differences between isoforms (E4 > E3 > E2). Another family member, TREML2, did not bind apoE. Disease-linked TREM2 variants within a \"basic patch\" minimally impact apoE binding. Instead, TREM2 uses a unique hydrophobic surface to bind apoE, which requires the apoE hinge region. TREM2 and sTREM2 directly bind mAβ42 and potently inhibit Aβ42 polymerization, suggesting a potential role for soluble sTREM2 in preventing AD pathogenesis. These findings demonstrate that TREM2 has at least two ligand-binding surfaces that might be therapeutic targets and uncovers a potential function for sTREM2 in directly inhibiting Aβ polymerization.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Test tube",
+   "route": "Aggregation in solution",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Added TREM2 and soluble TREM2 bound monomeric Aβ42 and inhibited its polymerization.",
+   "finding": "TREM2 binds apoE through a hydrophobic surface, and TREM2 and soluble TREM2 bind Aβ42 monomers and inhibit Aβ42 polymerization."
+  }
+ },
+ {
+  "pmid": "33434745",
+  "title": "TNF-α-mediated reduction in inhibitory neurotransmission precedes sporadic Alzheimer's disease pathology in young Trem2R47H rats.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is a neurodegenerative dementia associated with deposition of amyloid plaques and neurofibrillary tangles, formed by amyloid β (Aβ) peptides and phosphor-tau, respectively, in the central nervous system. Approximately 2% of AD cases are due to familial AD (FAD); ∼98% of cases are sporadic AD (SAD). Animal models with FAD are commonly used to study SAD pathogenesis. Because mechanisms leading to FAD and SAD may be distinct, to study SAD pathogenesis, we generated Trem2R47H knock-in rats, which carry the SAD risk factor p.R47H variant of the microglia gene triggering receptor expressed on myeloid cells 2 (TREM2). Trem2R47H rats produce human-Aβ from a humanized-App rat allele because human-Aβ is more toxic than rodent-Aβ and the pathogenic role of the p.R47H TREM2 variant has been linked to human-Aβ-clearing deficits. Using periadolescent Trem2R47H rats, we previously demonstrated that supraphysiological tumor necrosis factor-α (TNF-α) boosts glutamatergic transmission, which is excitatory, and suppresses long-term potentiation, a surrogate of learning and memory. Here, we tested the effect of the p.R47H variant on the inhibitory neurotransmitter γ-aminobutyric acid. We report that GABAergic transmission is decreased in Trem2R47H/R47H rats. This decrease is due to acute and reversible action of TNF-α and is not associated with increased human-Aβ levels and AD pathology. Thus, the p.R47H variant changes the excitatory/inhibitory balance, favoring excitation. This imbalance could potentiate glutamate excitotoxicity and contribute to neuronal dysfunction, enhanced neuronal death, and neurodegeneration. Future studies will determine whether this imbalance represents an early, Aβ-independent pathway leading to dementia and may reveal the AD-modifying therapeutic potential of TNF-α inhibition in the central nervous system.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "R47H rats: human Aβ levels not increased.",
+   "finding": "In Trem2 R47H rats TNF-α reduces GABAergic transmission without raised Aβ levels or pathology."
+  }
+ },
+ {
+  "pmid": "33446504",
+  "title": "Prior activation state shapes the microglia response to antihuman TREM2 in a mouse model of Alzheimer's disease.",
+  "type": "research",
+  "abstract": "Triggering receptor expressed on myeloid cells 2 (TREM2) sustains microglia response to brain injury stimuli including apoptotic cells, myelin damage, and amyloid β (Aβ). Alzheimer's disease (AD) risk is associated with the TREM2R47H variant, which impairs ligand binding and consequently microglia responses to Aβ pathology. Here, we show that TREM2 engagement by the mAb hT2AB as surrogate ligand activates microglia in 5XFAD transgenic mice that accumulate Aβ and express either the common TREM2 variant (TREM2CV) or TREM2R47H scRNA-seq of microglia from TREM2CV-5XFAD mice treated once with control hIgG1 exposed four distinct trajectories of microglia activation leading to disease-associated (DAM), interferon-responsive (IFN-R), cycling (Cyc-M), and MHC-II expressing (MHC-II) microglia types. All of these were underrepresented in TREM2R47H-5XFAD mice, suggesting that TREM2 ligand engagement is required for microglia activation trajectories. Moreover, Cyc-M and IFN-R microglia were more abundant in female than male TREM2CV-5XFAD mice, likely due to greater Aβ load in female 5XFAD mice. A single systemic injection of hT2AB replenished Cyc-M, IFN-R, and MHC-II pools in TREM2R47H-5XFAD mice. In TREM2CV-5XFAD mice, however, hT2AB brought the representation of male Cyc-M and IFN-R microglia closer to that of females, in which these trajectories had already reached maximum capacity. Moreover, hT2AB induced shifts in gene expression patterns in all microglial pools without affecting representation. Repeated treatment with a murinized hT2AB version over 10 d increased chemokines brain content in TREM2R47H-5XFAD mice, consistent with microglia expansion. Thus, the impact of hT2AB on microglia is shaped by the extent of TREM2 endogenous ligand engagement and basal microglia activation.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "Yes",
+   "verdict": "Not compared",
+   "result": "R47H reduced activated microglia types; antibody restored them; no Aβ step.",
+   "finding": "In 5XFAD mice R47H reduces microglial activation trajectories, and a TREM2-engaging antibody replenishes them depending on prior activation."
+  }
+ },
+ {
+  "pmid": "33461764",
+  "title": "TREM2 alters the phagocytic, apoptotic and inflammatory response to Aβ42 in HMC3 cells.",
+  "type": "research",
+  "abstract": "Alzheimer's disease (AD) is characterized by the accumulation in the brain of extracellular amyloid β (Aβ) plaques as well as intraneuronal inclusions (neurofibrillary tangles) consisting of total tau and phosphorylated tau. Also present are dystrophic neurites, loss of synapses, neuronal death, and gliosis. AD genetic studies have highlighted the importance of inflammation in this disease by identifying several risk associated immune response genes, including TREM2. TREM2 has been strongly implicated in basic microglia function including, phagocytosis, apoptosis, and the inflammatory response to Aβ in mouse brain and primary cells. These studies show that microglia are key players in the response to Aβ and in the accumulation of AD pathology. However, details are still missing about which apoptotic or inflammatory factors rely on TREM2 in their response to Aβ, especially in human cell lines. Given these previous findings our hypothesis is that TREM2 influences the response to Aβ toxicity by enhancing phagocytosis and inhibiting both the BCL-2 family of apoptotic proteins and pro-inflammatory cytokines. Aβ42 treatment of the human microglial cell line, HMC3 cells, was performed and TREM2 was overexpressed or silenced and the phagocytosis, apoptosis and inflammatory response were evaluated. Results indicate that a robust phagocytic response to Aβ after 24 h requires TREM2 in HMC3 cells. Also, TREM2 inhibits Aβ induced apoptosis by activating the Mcl-1/Bim complex. TREM2 is involved in activation of IP-10, MIP-1a, and IL-8, while it inhibits FGF-2, VEGF and GRO. Taken together, TREM2 plays a role in enhancing the microglial functional response to Aβ toxicity in HMC3 cells. This novel information suggests that therapeutic strategies that seek to activate TREM2 may not only enhance phagocytosis and inhibit apoptosis, but may also inhibit beneficial inflammatory factors, emphasizing the need to define TREM2-related inflammatory activity in not only mouse models of AD, but also in human AD.",
+  "first_reader": {
+   "call": "direct",
+   "system": "Cells",
+   "route": "Breakdown by cells",
+   "response": "No",
+   "verdict": "Supports",
+   "result": "Silencing TREM2 reduced phagocytosis of Aβ42 in HMC3 cells.",
+   "finding": "In human HMC3 microglial cells TREM2 is required for robust Aβ42 phagocytosis, limits Aβ-induced apoptosis and alters cytokines."
+  }
+ },
+ {
+  "pmid": "33675684",
+  "title": "Trem2 restrains the enhancement of tau accumulation and neurodegeneration by β-amyloid pathology.",
+  "type": "research",
+  "abstract": "Loss-of-function TREM2 mutations strongly increase Alzheimer's disease (AD) risk. Trem2 deletion has revealed protective Trem2 functions in preclinical models of β-amyloidosis, a prominent feature of pre-diagnosis AD stages. How TREM2 influences later AD stages characterized by tau-mediated neurodegeneration is unclear. To understand Trem2 function in the context of both β-amyloid and tau pathologies, we examined Trem2 deficiency in the pR5-183 mouse model expressing mutant tau alone or in TauPS2APP mice, in which β-amyloid pathology exacerbates tau pathology and neurodegeneration. Single-cell RNA sequencing in these models revealed robust disease-associated microglia (DAM) activation in TauPS2APP mice that was amyloid-dependent and Trem2-dependent. In the presence of β-amyloid pathology, Trem2 deletion further exacerbated tau accumulation and spreading and promoted brain atrophy. Without β-amyloid pathology, Trem2 deletion did not affect these processes. Therefore, TREM2 may slow AD progression and reduce tau-driven neurodegeneration by restricting the degree to which β-amyloid facilitates the spreading of pathogenic tau.",
+  "first_reader": {
+   "call": "partial",
+   "system": "Animal",
+   "route": "No step tested",
+   "response": "No",
+   "verdict": "Not compared",
+   "result": "With amyloid present Trem2 deletion worsened tau spread; no Aβ step compared.",
+   "finding": "Trem2 deletion worsens tau accumulation, spread and atrophy only when β-amyloid pathology is present."
+  }
+ }
+]

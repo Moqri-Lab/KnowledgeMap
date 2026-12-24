@@ -1,0 +1,633 @@
+{
+"gene": {
+"name": "CLU",
+"title": "How does less clusterin (CLU) lead to more amyloid?",
+"routes": "Routes from less clusterin to amyloid",
+"source": "Less clusterin",
+"subject": "less clusterin",
+"claim": "less or no clusterin does this compared with normal clusterin",
+"compare": "less or no clusterin with normal clusterin",
+"result": "What the paper found for clusterin, in one line",
+"nodiff": "found no difference",
+"notcmp": "made no such comparison"
+},
+"P": [
+[
+"7589331",
+"Oda",
+1995,
+"Exp Neurol",
+"Clusterin (apoJ) alters the aggregation of amyloid beta-peptide (A beta 1-42) and forms slowly sedimenting A beta complexes that cause oxidative stress.",
+1,
+0,
+0,
+0,
+1,
+0,
+"Clusterin partially blocks Aβ1-42 aggregation yet forms slowly sedimenting soluble Aβ complexes that increase oxidative stress in PC12 cells.",
+18,
+"",
+11,
+0,
+"Aggregation in solution",
+0,
+"",
+"Added serum clusterin partially blocked Aβ1-42 aggregation but left slowly sedimenting complexes over 200 kDa."
+],
+[
+"8687416",
+"Matsubara",
+1996,
+"Biochem J",
+"Apolipoprotein J and Alzheimer's amyloid beta solubility.",
+1,
+0,
+0,
+0,
+1,
+0,
+"Clusterin, also in its HDL form, binds Aβ, prevents its aggregation in vitro and protects complexed Aβ from proteolytic degradation.",
+21,
+"",
+6,
+0,
+"Aggregation in solution",
+0,
+"",
+"Added clusterin prevented aggregation and polymerisation of synthetic Aβ and protected it from trypsin and chymotrypsin."
+],
+[
+"9228033",
+"Hammad",
+1997,
+"J Biol Chem",
+"Interaction of apolipoprotein J-amyloid beta-peptide complex with low density lipoprotein receptor-related protein-2/megalin. A mechanism to prevent pathological accumulation of amyloid beta-peptide.",
+1,
+1,
+0,
+0,
+1,
+4,
+"Aβ1-40 binds megalin (LRP-2) only when complexed with clusterin, and the receptor mediates cellular uptake and lysosomal degradation of the complex.",
+9,
+"",
+7,
+0,
+"Breakdown by cells",
+0,
+"",
+"Added clusterin promoted uptake of Aβ1-40 by megalin-expressing cells; the complex was internalised and degraded in lysosomes."
+],
+[
+"12145324",
+"DeMattos",
+2002,
+"Proc Natl Acad Sci U S A",
+"Clusterin promotes amyloid plaque formation and is critical for neuritic toxicity in a mouse model of Alzheimer's disease.",
+1,
+2,
+0,
+0,
+1,
+2,
+"In PDAPP mice, lack of clusterin leaves Aβ deposition unchanged but reduces fibrillar amyloid and markedly reduces neuritic dystrophy.",
+24,
+"",
+8,
+0,
+"Deposit formation",
+1,
+"",
+"Clusterin knockout PDAPP mice had similar total Aβ deposition but significantly fewer fibrillar amyloid deposits."
+],
+[
+"26884339",
+"Beeg",
+2016,
+"J Biol Chem",
+"Clusterin Binds to Aβ1-42 Oligomers with High Affinity and Interferes with Peptide Aggregation by Inhibiting Primary and Secondary Nucleation.",
+1,
+0,
+0,
+0,
+1,
+0,
+"Clusterin binds Aβ1-42 oligomers with about 1 nM affinity, blocks nucleation but not elongation, and reduces oligomer toxicity in C. elegans.",
+8,
+"",
+3,
+0,
+"Aggregation in solution",
+0,
+"",
+"Added clusterin dose-dependently slowed Aβ42 aggregation by inhibiting primary and secondary nucleation."
+],
+[
+"27221710",
+"Donner",
+2016,
+"Sci Signal",
+"Platelets contribute to amyloid-β aggregation in cerebral vessels through integrin αIIbβ3-induced outside-in signaling and clusterin release.",
+1,
+1,
+0,
+0,
+1,
+0,
+"Aβ40 activates platelets through integrin αIIbβ3 to release clusterin and ADP, which promote Aβ fibril formation; clopidogrel lowered circulating clusterin and cerebral amyloid angiopathy in mice.",
+0,
+"",
+5,
+0,
+"Aggregation in solution",
+1,
+"",
+"Clusterin released from Aβ-activated platelets promoted formation of fibrillar Aβ40 aggregates in platelet cultures."
+],
+[
+"27232214",
+"Merino-Zamorano",
+2016,
+"J Alzheimers Dis",
+"Modulation of Amyloid-β1-40 Transport by ApoA1 and ApoJ Across an in vitro Model of the Blood-Brain Barrier.",
+1,
+1,
+0,
+0,
+1,
+1,
+"In a cell model of the blood-brain barrier, clusterin bound to Aβ1-40 enhanced its efflux, whereas ApoA1 acted only from the blood side.",
+6,
+"",
+5,
+0,
+"Export to blood",
+0,
+"",
+"Aβ1-40 complexed with recombinant clusterin crossed an endothelial barrier model from brain side to blood side faster."
+],
+[
+"28941799",
+"Zandl-Lang",
+2018,
+"Biochim Biophys Acta Mol Cell Biol Lipids",
+"Regulatory effects of simvastatin and apoJ on APP processing and amyloid-β clearance in blood-brain barrier endothelial cells.",
+1,
+1,
+0,
+0,
+1,
+1,
+"In brain capillary endothelial cells, clusterin and simvastatin jointly modulate APP processing, Aβ oligomer levels and Aβ transport across the barrier.",
+2,
+"",
+1,
+0,
+"Export to blood",
+0,
+"",
+"Added clusterin enhanced Aβ clearance across a brain endothelial monolayer; clusterin silencing lowered intracellular APP and Aβ oligomers."
+],
+[
+"30691533",
+"Endo",
+2019,
+"Acta Neuropathol Commun",
+"Apolipoprotein E and clusterin inhibit the early phase of amyloid-β aggregation in an in vitro model of cerebral amyloid angiopathy.",
+1,
+0,
+0,
+0,
+1,
+0,
+"Clusterin and apoE are raised in vessels of cerebral amyloid angiopathy patients and both delay early Aβ aggregation in a test-tube model of the disease.",
+1,
+"",
+1,
+0,
+"Aggregation in solution",
+0,
+"",
+"Physiological concentrations of clusterin delayed the start of Aβ amyloid growth, concentration-dependently."
+],
+[
+"30295351",
+"Oh",
+2019,
+"Brain Pathol",
+"Clusterin contributes to early stage of Alzheimer's disease pathogenesis.",
+1,
+2,
+0,
+0,
+1,
+2,
+"Loss of clusterin delayed Aβ accumulation, synaptic loss and cognitive deficits in young 5xFAD mice, with the differences gone by 10 months.",
+5,
+"",
+3,
+0,
+"Deposit formation",
+1,
+"",
+"Clusterin knockout 5xFAD mice had far less Aβ, oligomers and plaques at 5 months, but no difference at 10 months."
+],
+[
+"31077261",
+"de Retana",
+2019,
+"Alzheimers Res Ther",
+"Peripheral administration of human recombinant ApoJ/clusterin modulates brain beta-amyloid levels in APP23 mice.",
+1,
+2,
+0,
+0,
+1,
+2,
+"One month of peripheral recombinant clusterin, free or lipidated, reduced vessel amyloid and insoluble Aβ42 in aged APP23 mice and raised spinal-fluid Aβ40.",
+4,
+"",
+5,
+0,
+"Deposit formation",
+0,
+"",
+"Intravenous recombinant clusterin prevented Aβ build-up in cerebral arteries and lowered insoluble brain Aβ42 in APP23 mice."
+],
+[
+"33246484",
+"Wojtas",
+2020,
+"Mol Neurodegener",
+"Astrocyte-derived clusterin suppresses amyloid formation in vivo.",
+1,
+2,
+0,
+0,
+1,
+2,
+"A 30% rise in astrocyte clusterin lowered, and a 50% reduction raised, amyloid load, neuritic dystrophy and gliosis in APP/PS1 mice.",
+3,
+"",
+11,
+0,
+"Deposit formation",
+0,
+"",
+"Astrocyte clusterin overexpression reduced amyloid, and losing one Clu copy increased plaque load, in APP/PS1 mice."
+],
+[
+"35904715",
+"Kim",
+2022,
+"Mol Neurobiol",
+"Clusterin Binding Modulates the Aggregation and Neurotoxicity of Amyloid-β(1-42).",
+1,
+0,
+0,
+0,
+1,
+0,
+"Clusterin binds Aβ42 aggregates with nanomolar affinity, keeps Aβ42 as smaller species, and lowers or raises its toxicity depending on ratio and incubation time.",
+0,
+"",
+10,
+0,
+"Aggregation in solution",
+0,
+"",
+"Added clusterin bound Aβ42 and prevented its further aggregation into larger oligomers and fibrils."
+],
+[
+"37143090",
+"Zhou",
+2023,
+"Mol Neurodegener",
+"BACE1 regulates expression of Clusterin in astrocytes for enhancing clearance of β-amyloid peptides.",
+1,
+1,
+0,
+0,
+1,
+4,
+"BACE1 loss in astrocytes raises clusterin via insulin receptor signalling, boosting Aβ uptake and degradation and lowering plaque load in 5xFAD mice.",
+0,
+"",
+5,
+0,
+"Breakdown by cells",
+0,
+"",
+"Clusterin knockdown attenuated the enhanced Aβ uptake and degradation of BACE1-deficient astrocytes."
+],
+[
+"42469217",
+"Dodd",
+2026,
+"Nat Commun",
+"CD33 and clusterin interact biophysically and genetically to modulate Alzheimer risk.",
+1,
+1,
+0,
+0,
+1,
+4,
+"Clusterin, with or without Aβ oligomers, binds dimeric CD33M and triggers inhibitory signalling that suppresses Aβ phagocytosis; CD33 and CLU variants interact genetically.",
+0,
+"",
+7,
+0,
+"Breakdown by cells",
+1,
+"",
+"Clusterin binding to the CD33M receptor on human monocytes suppressed Aβ phagocytosis and impaired plaque clearance."
+]
+],
+"LM": [],
+"key": [
+"7589331",
+"8687416",
+"9228033",
+"12145324",
+"26884339",
+"27221710",
+"27232214",
+"28941799",
+"30691533",
+"30295351",
+"31077261",
+"33246484",
+"35904715",
+"37143090",
+"42469217"
+],
+"stories": {},
+"verdicts": {
+"7589331": "Supports",
+"8687416": "Supports",
+"9228033": "Supports",
+"12145324": "Contradicts",
+"26884339": "Supports",
+"27221710": "Contradicts",
+"27232214": "Supports",
+"28941799": "Supports",
+"30691533": "Supports",
+"30295351": "Contradicts",
+"31077261": "Supports",
+"33246484": "Supports",
+"35904715": "Supports",
+"37143090": "Supports",
+"42469217": "Contradicts"
+},
+"links": {},
+"basis": {
+"7589331": [
+"abstract",
+""
+],
+"8687416": [
+"abstract",
+"PMC1217400"
+],
+"9228033": [
+"abstract",
+""
+],
+"12145324": [
+"abstract",
+"PMC125060"
+],
+"26884339": [
+"abstract",
+"PMC4807280"
+],
+"27221710": [
+"abstract",
+""
+],
+"27232214": [
+"abstract",
+""
+],
+"28941799": [
+"abstract",
+""
+],
+"30691533": [
+"abstract",
+"PMC6348632"
+],
+"30295351": [
+"abstract",
+"PMC8028273"
+],
+"31077261": [
+"abstract",
+"PMC6511153"
+],
+"33246484": [
+"abstract",
+"PMC7694353"
+],
+"35904715": [
+"abstract",
+""
+],
+"37143090": [
+"abstract",
+"PMC10161466"
+],
+"42469217": [
+"abstract",
+"PMC13507242"
+]
+},
+"phases": [
+[
+1992,
+1,
+"A carrier that keeps Aβ soluble",
+"Added to Aβ in a test tube, clusterin slows or blocks aggregation, and cells take up Aβ more readily when it is bound to clusterin."
+],
+[
+2002,
+1,
+"The knockout mouse disagrees",
+"Amyloid mice without clusterin have fewer fibrillar deposits, not more. In the test tube the effect is found to depend on the ratio of clusterin to Aβ."
+],
+[
+2016,
+1,
+"Route by route",
+"Newer work tests single steps: aggregation, crossing the blood-brain barrier and uptake by cells. Most results go with the claim, with one contradiction on aggregation and one on uptake."
+]
+],
+"now": 2026,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [],
+"cau": [],
+"av": [],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Production": "With less clusterin, more Aβ is produced.",
+"Aggregation in solution": "With less clusterin, Aβ aggregates more or faster.",
+"Deposit formation": "With less clusterin, deposits start earlier or build up more, in tissue or in the walls of brain vessels.",
+"Breakdown by cells": "With less clusterin, cells take up or break down less Aβ.",
+"Export to blood": "With less clusterin, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+"Clearance from brain": "With less clusterin, Aβ leaves the brain's fluid more slowly."
+},
+"counts": {
+"ontopic": 22,
+"vd": {
+"Supports": 11,
+"Contradicts": 4,
+"No difference": 0,
+"Mixed": 4,
+"Not compared": 3
+},
+"base": 55,
+"screened": 67,
+"partial": 21,
+"reviews": 9
+},
+"log": {
+"1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term": 164,
+"2b. amyloid in title or three times in abstract": 109,
+"4. English, not a preprint": 105,
+"5. not comment, editorial, news or erratum": 103,
+"6. not retracted": 102,
+"12. neither first nor last author lists an affiliation in a country on the list": 89,
+"10. journal not low-rated": 88,
+"13. not a study of people only (judged by the readers)": 67
+},
+"icite": "2026-12-23",
+"theories": [
+[
+"Faster Aβ aggregation",
+"ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+],
+[
+"Slower Aβ exit to blood",
+"Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+],
+[
+"More Aβ deposits",
+"Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+],
+[
+"More Aβ production",
+"ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+],
+[
+"Weaker Aβ breakdown by cells",
+"Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+],
+[
+"Slower Aβ exit via brain fluid",
+"Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+],
+[
+"No step tested",
+"Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+]
+],
+"groups": [
+[
+"More Aβ made",
+[
+3
+]
+],
+[
+"More Aβ aggregates",
+[
+0
+]
+],
+[
+"Less Aβ removed",
+[
+4,
+1,
+5
+]
+],
+[
+"The outcome, not a route",
+[
+2
+],
+1
+]
+],
+"slots": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
+"prologue": {
+"title": "Prologue: how clusterin came into the picture",
+"items": [
+[
+"1992–1993",
+"Clusterin, also called apolipoprotein J, is found in plaques and spinal fluid, and is shown to carry soluble Aβ in body fluids. The first experiments on what it does to Aβ follow.",
+[]
+],
+[
+"2009",
+"Two genome-wide studies, published together, find that common variants at the CLU gene change the risk of late-onset Alzheimer's. The variants do not alter the protein.",
+[
+[
+"Harold 2009",
+"19734902"
+],
+[
+"Lambert 2009",
+"19734903"
+]
+]
+]
+],
+"end": "The papers below ask what less clusterin, or none, does to Aβ compared with normal clusterin."
+},
+"countryrule": {
+"removed": 13
+},
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name CLU, clusterin or apolipoprotein J in the title and amyloid-β in the title or abstract: 164 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (109 left); English and not a preprint (105); not a comment, editorial, news item or erratum (103); not retracted (102); neither first nor last author lists an affiliation in a country on the list (89; the country rule is explained under APOE4); journal not low-rated (88; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only (67). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 2 of 88 calls; its call stands. Result for the 67 papers listed: 25 direct, 21 partly relevant, 9 reviews, 12 not relevant; 21 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> The risk variants of CLU do not change the protein; they are thought to lower how much clusterin is made. So the comparison is less or no clusterin against normal clusterin: a knockout or knockdown, Aβ without against with added clusterin in a test tube, or normal against extra clusterin read the same way round. A paper supports a route if less clusterin goes the way the route's claim says. Clusterin only measured, located or shown to bind Aβ makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 22 direct papers on a route, the map shows the 11 on a route other than deposits whose verdict is supports or contradicts. Not shown: 0 that found no difference, 4 mixed and 3 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name clusterin in the title are missing, as are papers left out by the country rule. Almost no paper tests the risk variant itself; the comparison rests on the assumption that the variant lowers clusterin.</p>"
+}

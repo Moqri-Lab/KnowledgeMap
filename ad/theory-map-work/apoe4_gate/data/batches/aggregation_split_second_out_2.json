@@ -1,0 +1,30 @@
+[
+ {
+  "pmid": "8367470",
+  "route": "Binding",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "Test-tube binding of Aβ to purified apoE; apoE4 complexes in minutes versus hours for apoE3, though apoE4 fails to bind below pH 6.6."
+ },
+ {
+  "pmid": "7619525",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "Not compared",
+  "agree": false,
+  "reason": "ApoE purified from brain amyloid, complexed with Aβ polymers in fibrils: apoE inside deposits, not soluble binding. Genotypes only noted as all positive."
+ },
+ {
+  "pmid": "16195918",
+  "route": "Fibril and plaque formation",
+  "apoe4_result": "E4 more",
+  "agree": true,
+  "reason": "Immunohistochemistry of newly formed plaques; apoE-positive new deposits more frequent in ε4/4 cases. Binding is inferred, not measured."
+ },
+ {
+  "pmid": "21297948",
+  "route": "Binding",
+  "apoe4_result": "Mixed",
+  "agree": true,
+  "reason": "FLIM-FRET measures apoE-Aβ molecular interaction, albeit inside plaques: apoE3 interacts more closely, but more Aβ is decorated with apoE4."
+ }
+]

@@ -1,0 +1,514 @@
+[
+ {
+  "pmid": "11325345",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "38280459",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "15657137",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "41522467",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "22138302",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "35915180",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "19474305",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "7969426",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "34958873",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "32213187",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "32514169",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "40892789",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "25058565",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "7531418",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "8089103",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "24066161",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "39658587",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "11045665",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "38102668",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "9370233",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "21266538",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "39334477",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "32256335",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "24117759",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "38504517",
+  "call": "partial",
+  "agree": false,
+  "reason": "Gene-therapy test; plaque load is one of three outcomes with synapse loss and microglial activation; no apoE-to-amyloid mechanism examined.",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "36922879",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "26742512",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "12498970",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "29861287",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "12214069",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "18297066",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "41384508",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "7818636",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "15772340",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "37833781",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "28612048",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "38204816",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "10861213",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "15888448",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Receptor or HSPG"
+ },
+ {
+  "pmid": "8525799",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "12573540",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "28994390",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "38396791",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "The amyloid is S100A9, not amyloid-beta; no Abeta measured and not a study of apoE's own behaviour.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "36284363",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "21210284",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "9354781",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Not stated",
+  "theory": "ApoE dose"
+ },
+ {
+  "pmid": "28808293",
+  "call": "partial",
+  "agree": false,
+  "reason": "Central aim is screening a drug candidate; amyloid shares outcome with cytotoxicity and cognition; no isoform comparison in vivo.",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "8602762",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "31315437",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Cells",
+  "theory": "Peripheral or vascular"
+ },
+ {
+  "pmid": "12768359",
+  "call": "not relevant",
+  "agree": false,
+  "reason": "Cholesterol diet is the variable; Abeta and apoE both rise as outcomes; no result of its own relating apoE to Abeta.",
+  "system": "Not stated",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "23349715",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "37211092",
+  "call": "partial",
+  "agree": false,
+  "reason": "Therapeutic test of an apoE-APP blocker with cognition as co-primary outcome; mechanism is secondary to the drug's efficacy.",
+  "system": "Animal",
+  "theory": "Abeta production"
+ },
+ {
+  "pmid": "20140182",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "38742194",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "36130843",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "1625800",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "24179803",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Living people",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "11950276",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Aggregation state"
+ },
+ {
+  "pmid": "42660456",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Test tube",
+  "theory": "Lipidation"
+ },
+ {
+  "pmid": "18448646",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "39528861",
+  "call": "direct",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "37279069",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "Microglial or lysosomal"
+ },
+ {
+  "pmid": "36516004",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Human tissue",
+  "theory": "None or unclear"
+ },
+ {
+  "pmid": "9099821",
+  "call": "partial",
+  "agree": true,
+  "reason": "",
+  "system": "Animal",
+  "theory": "None or unclear"
+ }
+]

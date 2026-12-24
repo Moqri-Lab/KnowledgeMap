@@ -1,0 +1,35 @@
+[
+ {
+  "pmid": "37155564",
+  "paper": "Chernyaeva 2023, EMBO Rep",
+  "file": "~/ai/work/ft/text/37155564_Chernyaeva_2023.md",
+  "route": "Faster Aβ aggregation",
+  "claim": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+  "abstract_verdict": "Supports",
+  "abstract_result": "apoE4 bound factor H less than apoE2/apoE3; these complexes reduce Aβ42 oligomerization",
+  "abstract_finding": "ApoE2 and E3 bound factor H more than apoE4; FH/apoE complexes reduced Aβ1-42 oligomerization and microglial uptake.",
+  "system_tag": "Test tube"
+ },
+ {
+  "pmid": "34450034",
+  "paper": "Lee 2021, Stem Cell Reports",
+  "file": "~/ai/work/ft/text/34450034_Lee_2021.md",
+  "route": "More Aβ production",
+  "claim": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "media from apoE4 astrocytes raised neuronal APP and Aβ secretion versus apoE3",
+  "abstract_finding": "ApoE4 astrocytes oversupplied cholesterol, expanding neuronal lipid rafts and raising APP and Aβ secretion versus ApoE3.",
+  "system_tag": "Cells"
+ },
+ {
+  "pmid": "22848551",
+  "paper": "Hawkes 2012, PLoS One",
+  "file": "~/ai/work/ft/text/22848551_Hawkes_2012.md",
+  "route": "Slower Aβ exit via brain fluid",
+  "claim": "Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4 than with apoE3 or apoE2.",
+  "abstract_verdict": "Supports",
+  "abstract_result": "injected Aβ40 aggregated in peri-arterial drainage pathways in apoE4 mice, not apoE3 mice",
+  "abstract_finding": "Injected Aβ40 aggregated along perivascular drainage routes and deposited more in APOE4 than APOE3 mice, with altered basement membrane proteins.",
+  "system_tag": "Animal"
+ }
+]

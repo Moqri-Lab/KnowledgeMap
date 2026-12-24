@@ -1,0 +1,14 @@
+[
+ {
+  "pmid": "21069870",
+  "verdict": "Not compared",
+  "apoe_effect": "Not stated",
+  "result": "apoE3 bound Aβ oligomers with higher affinity and capacity than apoE4; aggregation not measured"
+ },
+ {
+  "pmid": "31287614",
+  "verdict": "Not compared",
+  "apoe_effect": "Less amyloid",
+  "result": "apoE and its fragments dramatically delayed Aβ42 aggregation; isoforms compared only for binding"
+ }
+]

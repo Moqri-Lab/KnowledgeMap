@@ -1,0 +1,422 @@
+[
+ {
+  "pmid": "16387391",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested here; BACE1 transgene expression pattern tracked regional Aβ production and deposition in mice.",
+  "finding": "In genomic BACE1 transgenic mice, age-related changes in regional BACE1 expression correspond with regional differences in Aβ production and deposition.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "16458391",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No disease mutation tested; mDab1 raised mature APP and its secretase processing, needing APP's NPTY motif.",
+  "finding": "mDab1 increases mature and cell-surface APP and promotes its processing in transfected cells, an effect that co-expressed X11alpha overrides.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "16806588",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; mutant APP and APP/PS1 mice had larger infarcts than PS1 and wild-type mice.",
+  "finding": "Coenzyme Q10 reduced infarct volume and atrophy after ischaemia in aged APP and APP/PS1 transgenic mice but not in PS1 or wild-type mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "16815595",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Clearance from brain",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice had much more Aβ in perivascular drainage channels than wild-type mice; clearance rate not measured.",
+  "finding": "Non-fibrillar Aβ co-localises with apoE in perivascular drainage channels, with large amounts in aged Swedish APP mice and small amounts in wild-type mice.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17067805",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ deposits only a correlate; Bcl-2 rose in amyloid-bearing regions of APP+PS1 mice.",
+  "finding": "Bcl-2 expression increases in amyloid-containing brain regions of APP+PS1 mice, and APP mice resist neuronal loss from injected bak BH3 peptide.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17075903",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation and no Aβ measurement; the mutant studied is presenilin 1.",
+  "finding": "Presenilin 1 binds proBACE1 and is needed for BACE1 maturation, which is reduced in presenilin-deficient fibroblasts and by dominant-negative PS1.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17113271",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review: familial APP mutations or wild-type APP overexpression disturb APP signalling; no own data on Aβ.",
+  "finding": "Review of evidence that dysfunctional APP signalling, from familial mutations or overexpression, drives neuronal cell-cycle re-entry, DNA synthesis and apoptosis.",
+  "mutation": "familial AD mutations (not named)"
+ },
+ {
+  "pmid": "17115426",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Aggregation in solution",
+  "verdict": "Supports",
+  "result": "In simulations, E22Q/D23N Aβ(16-35) hexamers held amyloid-like structure more stably than wild-type hexamers.",
+  "finding": "Molecular dynamics simulations show neutral amide side-chains in E22Q/D23N and related mutants form polar zippers that stabilise amyloid-like hexamers, unlike solvated D23/K28 in wild-type.",
+  "mutation": "E22Q/D23N (Dutch/Iowa) plus engineered K28Q"
+ },
+ {
+  "pmid": "17125739",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Berberine lowered Aβ by altering APP processing in H4 cells expressing Swedish APP; no normal-APP comparison.",
+  "finding": "Berberine reduces Aβ levels by modulating APP processing in neuroglioma cells stably expressing Swedish APP, at non-toxic concentrations.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17185415",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation tested; APP overexpression depressed transmission, but an engineered Aβ-incapable APP did not.",
+  "finding": "APP overexpression in hippocampal neurons depresses excitatory transmission by reducing AMPA receptor currents and impairing vesicle recycling, effects attributed to Aβ.",
+  "mutation": "wild-type only (plus engineered APP unable to make Aβ)"
+ },
+ {
+  "pmid": "17241154",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of proteins modulating APP processing; APP mutations mentioned only as background.",
+  "finding": "Review of novel modulators of APP processing, including Mints/X11s, reticulons, Nogo receptor, Pin1 and Rho GTPases, most of which reduce Aβ generation.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17251422",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; APP/PS2 mutant mice used as a model of vascular dysfunction.",
+  "finding": "APP/PS2 mice show raised VEGF, IGF-I receptor and activated AMPK with low vessel density, which IGF-I treatment normalises.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17255335",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Knocking out the interferon-γ receptor in Swedish APP mice reduced plaques and gliosis; no normal-APP comparison.",
+  "finding": "Interferon-γ and TNF-α enhance Aβ deposition in Swedish APP mice by raising BACE1 expression in astrocytes and suppressing microglial Aβ degradation.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17258906",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "BACE1 deletion abolished Aβ generation and deposition in 5XFAD mice; no normal-APP comparison.",
+  "finding": "BACE1 gene deletion in 5XFAD mice abrogates Aβ generation, blocks amyloid deposition and prevents neuron loss and memory deficits.",
+  "mutation": "5XFAD (five familial APP and PS1 mutations, not named)"
+ },
+ {
+  "pmid": "17259179",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Not compared",
+  "result": "Myelin basic protein bound Dutch/Iowa Aβ more tightly than wild-type Aβ and inhibited mutant fibril assembly.",
+  "finding": "Myelin basic protein preferentially binds Dutch/Iowa mutant Aβ and inhibits its fibril assembly, suggesting a brain parenchymal factor that limits fibrillar deposition in familial angiopathy.",
+  "mutation": "Dutch/Iowa (E693Q/D694N)"
+ },
+ {
+  "pmid": "17267616",
+  "call": "not relevant",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Worm APP-related gene apl-1 studied; no APP disease mutation and no Aβ.",
+  "finding": "Loss of C. elegans apl-1 causes larval lethality rescued by its extracellular domain, and overexpression lethality is partly rescued by reduced sel-12 activity.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17288597",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; p23 knockdown raised Aβ production and sAPP secretion and stabilised nascent APP.",
+  "finding": "Depleting p23/TMP21 increases Aβ production and sAPP release and promotes APP maturation and surface accumulation, independent of its reported role in γ-secretase.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17303345",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Antisense to the Swedish β-site cut soluble Aβ40/42 by about 39% in Tg2576 mice; no normal-APP comparison.",
+  "finding": "Intraventricular antisense oligonucleotides against the mutated β-secretase site in Tg2576 mice reduced soluble Aβ, raised sAPPα and lowered cortical acetylcholinesterase.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17314098",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested and Aβ not measured; APP and presenilin 1 bound GRB2 at the centrosome.",
+  "finding": "APP and presenilin 1 interact with the adaptor GRB2 in centrosomal vesicles and modulate ERK1,2 activation, suggesting a shared signalling pathway.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17314294",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Lithium or dominant-negative GSK3β lowered APP phosphorylation and Aβ production in mutant hAPP mice; no normal-APP comparison.",
+  "finding": "Blocking GSK3β with lithium or a dominant-negative transgene improved memory, dendrites and tau phosphorylation in hAPP mice and reduced APP phosphorylation and Aβ production.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17324270",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plaque area was an outcome: DSP-4 lowered it at 8 months but not 11 months in TASTPM mice.",
+  "finding": "Low-dose noradrenergic toxin DSP-4 transiently reduced plaque area and inflammatory markers in TASTPM mice at 8 months, with no difference by 11 months.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17331655",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Dutch/Iowa APP mice had microvascular amyloid confined to subiculum at 3 months; no normal human APP control.",
+  "finding": "Tg-SwDI mice show learning deficits from 3 months that coincide with early subicular microvascular amyloid and neuroinflammation.",
+  "mutation": "Dutch/Iowa (E693Q/D694N), Tg-SwDI"
+ },
+ {
+  "pmid": "17332749",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered G29/G33 mutations weakened transmembrane dimerisation and lowered Aβ42 while raising Aβ38; no disease mutation tested.",
+  "finding": "GxxxG motif glycines in the APP transmembrane sequence mediate dimerisation, and weakening it specifically reduces Aβ42 and increases shorter Aβ species.",
+  "mutation": "engineered GxxxG mutations (G29, G33), not disease-linked"
+ },
+ {
+  "pmid": "17335075",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation and no Aβ measured; APP deletion mutants reached axons and dendrites equally.",
+  "finding": "In transfected primary neurons APP lacking its N- or C-terminus is transported equally to axons and dendrites, so neither end is an independent sorting signal.",
+  "mutation": "wild-type only (engineered deletions)"
+ },
+ {
+  "pmid": "17376966",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Minocycline did not change Aβ levels, ratios or deposition in Dutch/Iowa APP mice.",
+  "finding": "Minocycline reduced activated microglia and interleukin-6 and improved behaviour in Tg-SwDI mice without altering Aβ accumulation or distribution.",
+  "mutation": "Dutch/Iowa (E693Q/D694N), Tg-SwDI"
+ },
+ {
+  "pmid": "17383198",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested and Aβ not measured; FE65 unable to bind APP increased axon branching.",
+  "finding": "A complex containing APP and FE65 negatively regulates axon branching in developing hippocampal neurons, as interaction-deficient FE65 mutants increase branching.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "17393484",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP expression raised eIF2α phosphorylation and oxidative cell death; Aβ production itself not the tested step.",
+  "finding": "Swedish APP expression increases eIF2α phosphorylation in cells, reversed by vitamin E, and raised phospho-eIF2α is also seen in model mouse and patient brain.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17427190",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "44 common APP variants showed no association with late-onset Alzheimer's in 738 cases and 657 controls.",
+  "finding": "A dense SNP map across APP found no genotypic, allelic or haplotype association with late-onset Alzheimer's disease, with or without APOE4 stratification.",
+  "mutation": "common variants (no disease mutation)"
+ },
+ {
+  "pmid": "17431643",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "All Aβ plaques in Swedish/London APP mice contained phospho-Thr668 APP cytoplasmic domain; no normal-APP comparison.",
+  "finding": "Thr668-phosphorylated APP cytoplasmic domain co-accumulates with Aβ plaques and with tau in Alzheimer brain and transgenic mice, possibly linking Aβ and tau.",
+  "mutation": "Swedish + London"
+ },
+ {
+  "pmid": "17448150",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Arctic APP showed increased β-secretase cleavage and raised Aβ levels, especially intracellular, with less APP at the cell surface.",
+  "finding": "The Arctic mutation lowers cell-surface APP, making it less available to α-secretase, which increases β-secretase cleavage and Aβ levels, particularly inside cells.",
+  "mutation": "Arctic (E693G)"
+ },
+ {
+  "pmid": "17468102",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ antibodies lowered intracellular Aβ in APP-mutant neuroblastoma cells and neurons; no normal-APP comparison.",
+  "finding": "Aβ antibodies that bind the extracellular Aβ domain of APP and are internalised reduce intraneuronal Aβ and protect against synaptic alterations in APP mutant neurons.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17506994",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Swedish APP rats showed Aβ staining after 15 months, mostly in vessels with rare diffuse plaques.",
+  "finding": "A transgenic rat expressing human Swedish APP develops increased tau phosphorylation and mainly cerebrovascular Aβ deposits after 15 months of age.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17526016",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Adding mutant PS1 to Tg2576 mutant APP mice gave earlier, heavier Aβ pathology; no normal-APP comparison.",
+  "finding": "Mutant presenilin 1 added to mutant APP mice accelerated Aβ pathology and increased phosphorylated α-synuclein in plaque-associated dystrophic neurites.",
+  "mutation": "not stated (Tg2576 mutant APP)"
+ },
+ {
+  "pmid": "17534931",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In SDS micelles Italian E22K Aβ(11-28) was α-helical while Flemish A21G was unstructured; no wild-type comparison stated.",
+  "finding": "CD, NMR and molecular dynamics show micelle-bound Aβ(11-28) is a well-defined α-helix in the Italian variant but unstructured, possibly bent, in the Flemish variant.",
+  "mutation": "Italian (E22K), Flemish (A21G)"
+ },
+ {
+  "pmid": "17573534",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; cellular prion protein inhibited β-secretase cleavage of APP and lowered Aβ.",
+  "finding": "Cellular prion protein inhibits β-secretase cleavage of APP and reduces Aβ, while its depletion, knockout or disease-linked PrP mutants raise or fail to lower Aβ.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17604999",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review on oxidative stress linking β- and γ-secretase activity; no APP mutation data.",
+  "finding": "Review proposing oxidative stress as the molecular link between β- and γ-secretase activities in sporadic Alzheimer's disease and in presenilin 1 familial disease.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17608641",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation stated; APP overexpression in HEK cells, via Aβ, changed p53 conformation.",
+  "finding": "HEK cells overexpressing APP express an unfolded, inactive p53 and resist doxorubicin, an effect blocked by secretase inhibitors and mimicked by intracellular Aβ.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "17611268",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Familial APP V642I enlarged early endosomes and caused apoptosis; blocking Rab5 rescued neurons without changing Aβ levels.",
+  "finding": "Familial mutant APP or APP-BP1 expression in neurons enlarges early endosomes and triggers apoptosis through Rab5 activation, independent of Aβ levels.",
+  "mutation": "V642I (familial AD mutant)"
+ },
+ {
+  "pmid": "17630980",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP disease mutation compared; a TGN-targeted APP:furin chimera made more Aβ42 than wild-type APP.",
+  "finding": "Familial mutant presenilin 1 delays APP exit from the trans-Golgi network in neurons and shifts APP and its C-terminal fragments toward TGN-enriched brain fractions.",
+  "mutation": "not stated (engineered APP:furin chimera)"
+ },
+ {
+  "pmid": "17632276",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; wild-type and mutant human APP mice differed in glutamatergic afferents and perisomatic inhibition.",
+  "finding": "Cholinergic afferents increase in both wild-type and mutant hAPP mice, but glutamatergic afferents rise with wild-type hAPP and fall in Tg2576.",
+  "mutation": "not stated (Tg2576 mutant hAPP versus wild-type hAPP)"
+ },
+ {
+  "pmid": "17658239",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ not measured; aged APPswe/PS1ΔE9 mice lost 24% of locus coeruleus catecholaminergic neurons.",
+  "finding": "Aged female APPswe/PS1ΔE9 mice show a 24% loss of tyrosine hydroxylase-positive locus coeruleus neurons with no change in substantia nigra or ventral tegmental area.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "17705508",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Swedish/Indiana APP mice showed altered secretase processing yielding longer Aβ peptides; compared with sporadic AD, not normal APP.",
+  "finding": "TgCRND8 mice show altered γ-secretase processing with longer Aβ peptides and aggressive core and diffuse deposits from 3 months, reduced seven-fold in core plaques by immunisation.",
+  "mutation": "Swedish + Indiana (V717F)"
+ }
+]

@@ -1,0 +1,770 @@
+[
+ {
+  "pmid": "7761390",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "7849527",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "8624076",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "10818506",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG",
+   "Peripheral or vascular",
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "reason": ""
+ },
+ {
+  "pmid": "10936884",
+  "call": "not relevant",
+  "agree": false,
+  "theories": [],
+  "main_theory": "None or unclear",
+  "reason": "Only 'interactions with amyloid-beta' and a 'role' in plaque formation; no mechanism or route is named."
+ },
+ {
+  "pmid": "11193147",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "11193807",
+  "call": "partial",
+  "agree": false,
+  "theories": [
+   "Lipidation",
+   "Abeta production",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "reason": "Abstract is mainly lipid homeostasis, synaptic remodelling and cholinergic function; amyloid clearance is one part despite the title."
+ },
+ {
+  "pmid": "11212354",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Microglial or lysosomal",
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "11755000",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "11816788",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "15181252",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "15181253",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified",
+   "ApoE dose"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "15181254",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "ApoE dose"
+  ],
+  "main_theory": "ApoE dose",
+  "reason": ""
+ },
+ {
+  "pmid": "15709483",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Lipidation"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "15716586",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified",
+   "Lipidation",
+   "ApoE dose",
+   "Abeta production"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "16786033",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": "Cholesterol metabolism is a separate apoE role here, not stated as a way apoE affects Aβ."
+ },
+ {
+  "pmid": "16903824",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "17495608",
+  "call": "partial",
+  "agree": false,
+  "theories": [
+   "Lipidation",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "reason": "Main subject is cholesterol metabolism and ABC transporters; abstract says apoE lipidation acts on deposition or clearance, not production."
+ },
+ {
+  "pmid": "18379441",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG",
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "reason": "Clearance is tied to named routes (blood-brain barrier, LRP1), so 'Clearance, unspecified' does not apply."
+ },
+ {
+  "pmid": "19339974",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "19363257",
+  "call": "not relevant",
+  "agree": false,
+  "theories": [],
+  "main_theory": "None or unclear",
+  "reason": "Lipidation is tied to apoE4 'biochemical properties', not amyloid; no stated mechanism by which apoE changes Aβ."
+ },
+ {
+  "pmid": "19472365",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Lipidation",
+   "Peripheral or vascular",
+   "Other"
+  ],
+  "main_theory": "Lipidation",
+  "reason": ""
+ },
+ {
+  "pmid": "20052565",
+  "call": "partial",
+  "agree": false,
+  "theories": [
+   "Aggregation state",
+   "Lipidation",
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Microglial or lysosomal",
+  "reason": "Sulfatide depletion by apoE is the main subject; the apoE-Aβ uptake link is one stated part."
+ },
+ {
+  "pmid": "20079752",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "ApoE dose",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "ApoE dose",
+  "reason": ""
+ },
+ {
+  "pmid": "20170744",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "20182014",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Abeta production",
+   "Clearance, unspecified",
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "20674675",
+  "call": "not relevant",
+  "agree": false,
+  "theories": [],
+  "main_theory": "None or unclear",
+  "reason": "Herpes review; APOE merely listed among proteins 'involved in' Aβ clearance or degradation, no route named."
+ },
+ {
+  "pmid": "22393530",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "22929359",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "reason": ""
+ },
+ {
+  "pmid": "23400708",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Peripheral or vascular",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "reason": ""
+ },
+ {
+  "pmid": "23573918",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG",
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "reason": ""
+ },
+ {
+  "pmid": "23919769",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Lipidation",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "24386905",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Lipidation"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "24559670",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "reason": "Clearance routes are named (apoE-Aβ affinity, receptor competition), so 'Clearance, unspecified' does not apply."
+ },
+ {
+  "pmid": "24604742",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG",
+   "Clearance, unspecified",
+   "Aggregation state"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "reason": ""
+ },
+ {
+  "pmid": "24652457",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "25358504",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "26213471",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG",
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "27647307",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "27922847",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "reason": "TREM2 phagocytosis is given as an Aβ-independent example; clearance routes are named (ABCA1, LDLR), so not unspecified."
+ },
+ {
+  "pmid": "28246336",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "28434655",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "reason": "Lipid loading is described for membrane homeostasis, not linked to Aβ in the abstract."
+ },
+ {
+  "pmid": "28731260",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Abeta production"
+  ],
+  "main_theory": "Abeta production",
+  "reason": ""
+ },
+ {
+  "pmid": "30032423",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "30394574",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "30775980",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Abeta production",
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "32027932",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "32355332",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "reason": ""
+ },
+ {
+  "pmid": "32882843",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Lipidation",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "reason": ""
+ },
+ {
+  "pmid": "33176118",
+  "call": "not relevant",
+  "agree": false,
+  "theories": [],
+  "main_theory": "None or unclear",
+  "reason": "Abstract only lists 'receptor binding, and interaction with amyloid-β' as topics; no mechanism or route to amyloid is stated."
+ },
+ {
+  "pmid": "33340485",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": "APOE level and lipidation appear only as therapy approaches, not stated as ways apoE changes amyloid."
+ },
+ {
+  "pmid": "34044125",
+  "call": "central",
+  "agree": true,
+  "theories": [
+   "Abeta production",
+   "Aggregation state",
+   "Clearance, unspecified",
+   "Lipidation"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "reason": ""
+ },
+ {
+  "pmid": "35321401",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "ApoE dose",
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "35453035",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "ApoE dose"
+  ],
+  "main_theory": "ApoE dose",
+  "reason": ""
+ },
+ {
+  "pmid": "36348357",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "36614219",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Abeta production"
+  ],
+  "main_theory": "Abeta production",
+  "reason": ""
+ },
+ {
+  "pmid": "36817952",
+  "call": "not relevant",
+  "agree": false,
+  "theories": [],
+  "main_theory": "None or unclear",
+  "reason": "Says only that ApoE 'can interact with amyloid proteins' generally; no Aβ mechanism named, proposed mechanism not described."
+ },
+ {
+  "pmid": "36841786",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Peripheral or vascular",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "reason": ""
+ },
+ {
+  "pmid": "39020526",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "39169951",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "reason": ""
+ },
+ {
+  "pmid": "39596098",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state",
+   "Lipidation"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "39722484",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "39944166",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "reason": ""
+ },
+ {
+  "pmid": "39996715",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Microglial or lysosomal",
+  "reason": ""
+ },
+ {
+  "pmid": "40275327",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "reason": ""
+ },
+ {
+  "pmid": "40610075",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "reason": ""
+ },
+ {
+  "pmid": "40943807",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "reason": ""
+ },
+ {
+  "pmid": "40951730",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "reason": "Microglial reactivity is a consequence for ARIA, not a route by which apoE changes amyloid; only vascular redistribution is stated."
+ },
+ {
+  "pmid": "41388472",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "reason": ""
+ },
+ {
+  "pmid": "42094593",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Lipidation",
+  "reason": "'Disrupted microglial function' is listed separately and not tied to Aβ; only lipidation and receptor-mediated clearance are."
+ },
+ {
+  "pmid": "42415114",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Lipidation",
+   "Aggregation state"
+  ],
+  "main_theory": "Lipidation",
+  "reason": "Receptor binding is linked to 'AD pathology' generally, not to Aβ; only lipidation-altered Aβ interaction is stated."
+ },
+ {
+  "pmid": "43084985",
+  "call": "partial",
+  "agree": true,
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG",
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Lipidation",
+  "reason": "Reduced clearance is attributed to named routes (lipidation, receptor interactions), so 'Clearance, unspecified' is redundant."
+ }
+]

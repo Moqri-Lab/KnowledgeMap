@@ -1,0 +1,482 @@
+[
+ {
+  "pmid": "11719200",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP transmembrane region holding familial-mutation residues binds presenilin; no mutant APP or Aβ measured.",
+  "finding": "Presenilin 1 binds telencephalin and APP through its first transmembrane domain and carboxyl terminus, away from the catalytic aspartates, supporting a ring structure.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11720776",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Nap1 and its binding protein slightly raised secreted Aβ from Swedish APP without changing the Aβ42/43 share.",
+  "finding": "Human Nap1 and hNap1BP increased sAPPα secretion and slightly increased extracellular Aβ from Swedish APP, without altering the Aβ42/43 ratio.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11737828",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "APP chimera sorted to late endosomes had more β- and less α-secretase cleavage; no disease mutation tested.",
+  "finding": "Endosomal sorting of APP/P-selectin chimeras controls exposure to α- and β-secretase, with late endocytic delivery favouring β-secretase cleavage.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "11741394",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Mutant APP YAC mice deposited Aβ regionally, preferentially Aβ1-42; no normal-APP control stated.",
+  "finding": "Mice carrying genomic human APP with familial mutations show regional Aβ42-rich deposits, neuritic abnormalities, inflammation and apolipoprotein E and J co-deposition.",
+  "mutation": "familial mutations (not named)"
+ },
+ {
+  "pmid": "11744168",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Familial APP mutants killed neurons via the β-secretase C-terminal fragment, not Aβ; Aβ not compared with normal APP.",
+  "finding": "Apoptosis caused by familial APP mutants in neurons requires β-secretase cleavage and caspase-generated C31, not γ-secretase cleavage or Aβ.",
+  "mutation": "familial mutations (not named)"
+ },
+ {
+  "pmid": "11744223",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Reelin staining found in neuritic part of plaques in mutant APP/PS1 mice; Aβ not compared.",
+  "finding": "Reelin immunostaining co-localises with human APP in the neuritic component of plaques in APP/presenilin-1 double-transgenic mice.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11746377",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Swedish+London APP lines with predominant Aβ42 formed plaques from 3-4 months; high-Aβ40 line had none.",
+  "finding": "In mThy1-hAPP751 Swedish/London mice, early mature plaque formation depended on Aβ1-42 levels across lines; no normal-APP line compared.",
+  "mutation": "Swedish + V717I"
+ },
+ {
+  "pmid": "11761474",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In 19 Dutch-type patients, amount of vessel amyloid tracked dementia independent of plaques and tangles.",
+  "finding": "In hereditary cerebral haemorrhage with amyloidosis-Dutch type, the amount of cerebral amyloid angiopathy is strongly associated with dementia, independent of plaques and tangles.",
+  "mutation": "Dutch (HCHWA-D patients, mutation not named)"
+ },
+ {
+  "pmid": "11761721",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Agrin co-localised with vessel Aβ in Dutch-type brains; syndecan-2 did so mainly in Alzheimer brains.",
+  "finding": "Specific heparan sulfate proteoglycans associate with vascular amyloid differently in Alzheimer's disease and Dutch-type brains, glypican-1 being abundant in both.",
+  "mutation": "Dutch (HCHWA-D patients, mutation not named)"
+ },
+ {
+  "pmid": "12214074",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of cerebral amyloid angiopathies including Dutch-type Aβ variants; no data of its own.",
+  "finding": "Review of the molecules and genetic variants that deposit in cerebral vessel walls and their relation to stroke and dementia.",
+  "mutation": "Dutch and other Aβ variants (review)"
+ },
+ {
+  "pmid": "11724784",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "JIP1 binds the intracellular domain of normal APP; no APP mutation or Aβ result.",
+  "finding": "Yeast two-hybrid, FRET and brain lysates show JIP1 binds the APP intracellular domain, linking APP to stress kinase signalling.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "11784797",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In aged APP23 mice, higher amyloid load went with fewer neocortical neurons; plaque load only an outcome.",
+  "finding": "APP23 mice have more neocortical neurons when young, lose neurons as amyloid accumulates, and show marked gliogenesis but no neurogenesis.",
+  "mutation": "not stated (APP23)"
+ },
+ {
+  "pmid": "11805291",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered C99 mutants with altered transmembrane length shifted the γ-cleavage site; no disease mutation tested.",
+  "finding": "The length of the C99 transmembrane domain determines the γ-secretase cleavage site, and altered-length mutants are cut at two sites.",
+  "mutation": "engineered transmembrane-length mutants"
+ },
+ {
+  "pmid": "11809755",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Insulin-degrading enzyme degrades the APP intracellular domain; no APP mutation or Aβ comparison.",
+  "finding": "A cytoplasmic metalloprotease, identified as insulin-degrading enzyme, rapidly removes the APP intracellular domain produced by γ-secretase.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "11818564",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP751 mice with diffuse Aβ deposits were more vulnerable to ischaemia; Aβ not the measured outcome.",
+  "finding": "APP751-overexpressing mice show higher microglial p38 MAPK activity and greater ischaemic vulnerability, abolished by aspirin or a p38 MAPK inhibitor.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11840170",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Overexpressed normal APP activated caspase-3 and produced toxic APPΔC31; no disease mutation tested.",
+  "finding": "Wild-type APP overexpression in neurons activates caspase-3 to generate APPΔC31, which causes caspase-3-independent cell death needing the Aβ(1-20) region.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "11848685",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice had reduced cerebral blood flow before plaques, more so in the higher-Aβ line.",
+  "finding": "Two Swedish APP mouse lines showed reduced cerebral blood flow, and in the higher-Aβ line reduced glucose use, before amyloid deposition.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11851430",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "A new ε-cleavage of APP at Leu-49 was found, presenilin-dependent; no APP mutation tested.",
+  "finding": "APP undergoes a novel presenilin-dependent, γ-secretase-inhibitor-sensitive ε-cleavage at Leu-49 that resembles site 3 cleavage of Notch.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11895378",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Presenilin 1 insR352 lowered Aβ production by inhibiting γ-secretase; no APP mutation tested.",
+  "finding": "The frontotemporal dementia-linked presenilin 1 insR352 mutation acts as a dominant negative, decreasing Aβ production by inhibiting γ-secretase cleavage of APP and Notch.",
+  "mutation": "not stated (presenilin 1 mutation)"
+ },
+ {
+  "pmid": "11896189",
+  "call": "not relevant",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Nothing on APP mutations or Aβ; worm Fe65 and APP orthologues control pharyngeal pumping.",
+  "finding": "C. elegans feh-1 is essential and acts with apl-1 in the same pathway controlling pharyngeal pumping.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11906199",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Familial presenilin-1 mutants raised Aβ40 and Aβ42(43); Aβ generated directly from an isolated PS1-APP fragment complex.",
+  "finding": "An isolated complex of presenilin-1 fragments and APP C-terminal fragments directly generates Aβ40, and familial presenilin-1 mutants raise Aβ levels.",
+  "mutation": "not stated (presenilin 1 mutations)"
+ },
+ {
+  "pmid": "11943811",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch Aβ1-40 fibrils were more toxic to vascular cells than normal fibrils; no Aβ step tested.",
+  "finding": "Dutch-variant Aβ fibrils are more toxic to endothelial and smooth muscle cells than wild-type fibrils, and vitamin E, not estradiol, attenuates the toxicity.",
+  "mutation": "E693Q"
+ },
+ {
+  "pmid": "11953452",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Most β-secretase cleavage of Swedish APP occurred late in the secretory pathway, little in ER or via endocytosis.",
+  "finding": "An ELISA for β-cleaved Swedish APP shows cleavage occurs mainly late in the secretory pathway, and deleting the cytoplasmic tail increases Aβ secretion.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11953458",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "BACE lacking catalytic-domain disulphide bonds matured poorly but still processed APP; no APP mutation tested.",
+  "finding": "Disulphide bonds in the BACE catalytic domain are important but not essential for maturation and APP processing, Cys330/Cys380 being most critical.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "11959395",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Presenilin-1 P264L knock-in accelerated Aβ deposition in Swedish APP mice in a gene-dose manner.",
+  "finding": "Gene-targeted presenilin-1 P264L raises Aβ42 and accelerates Aβ deposition in Swedish APP transgenic and knock-in mice without APP overexpression.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "11959403",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Export to blood",
+  "verdict": "Supports",
+  "result": "Dutch Aβ40 transport from brain to blood fell 52% and CSF clearance 36% versus normal Aβ40 in guinea pigs.",
+  "finding": "The Dutch substitution reduces Aβ clearance from cerebrospinal fluid and transport across the blood-brain barrier, increasing its accumulation in brain.",
+  "mutation": "E693Q"
+ },
+ {
+  "pmid": "11959461",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Familial presenilin-1 mutations shifted Aβ from engineered APP transmembrane mutants toward longer peptides.",
+  "finding": "Familial presenilin 1 mutations increase longer and often decrease shorter Aβ peptides from APP transmembrane-domain mutant substrates.",
+  "mutation": "engineered transmembrane mutants"
+ },
+ {
+  "pmid": "12016213",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Munc18a with X11α retained APP and nearly abolished Aβ40 secretion; no APP mutation comparison.",
+  "finding": "Munc18a potentiates X11-mediated retention of APP and suppression of Aβ secretion, largely independent of direct binding to X11.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12032152",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "The γ-secretase-generated APP C-terminal fragment enters the nucleus and causes apoptosis; Aβ not measured.",
+  "finding": "An APP C-terminal fragment (C58) translocates to the nucleus, complexes with Tip60 and induces Tip60-dependent apoptosis in H4 cells.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "12032347",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice lacking the ZnT3 zinc transporter had markedly less plaque and insoluble Aβ.",
+  "finding": "Synaptic zinc promotes amyloid deposition in Tg2576 mice and accounts for the higher plaque load in females.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12048239",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Presenilin-1 L166P greatly increased Aβ42 while impairing AICD and NICD generation; no APP mutation tested.",
+  "finding": "Presenilin-1 L166 mutants differentially affect γ-cleavage at Aβ40/42 and the ε-like cleavage, and affect AICD and NICD generation similarly.",
+  "mutation": "not stated (presenilin 1 mutations)"
+ },
+ {
+  "pmid": "12054732",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Mixed",
+  "result": "Aβ1-42 with Dutch, Italian, Arctic and Iowa mutations aggregated potently; Flemish did not.",
+  "finding": "Synthetic Aβ1-42 mutants at positions 22 and 23 showed potent aggregation and neurotoxicity, whereas the Flemish mutant and three non-disease substitutions did not.",
+  "mutation": "A692G, E693Q, E693K, E693G, D694N"
+ },
+ {
+  "pmid": "12058030",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Supports",
+  "result": "Under oligomer-forming conditions Dutch and Arctic Aβ42 formed protofibrils and fibrils; their fibril preparations appeared larger than normal.",
+  "finding": "Aβ42 oligomers reduce neuronal viability about 10-fold more than fibrils; Dutch and Arctic mutant fibril preparations were larger and more toxic than wild type.",
+  "mutation": "E693Q, E693G"
+ },
+ {
+  "pmid": "12065626",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APP C-terminal fragments decreased in Alzheimer brain in step with tau pathology, familial and non-familial; no experiment.",
+  "finding": "In human brain, the five APP C-terminal fragments decrease and change solubility in correlation with progression of tau pathology.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12070316",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Simulations found Dutch Aβ(10-35) monomer no more prone to β-structure than normal peptide.",
+  "finding": "Molecular simulations argue the Dutch mutation does not raise β-structure propensity; differing charge state and solvation stability are proposed to explain elongation rates.",
+  "mutation": "E693Q"
+ },
+ {
+  "pmid": "12091492",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Brain cholesterol and its precursors did not differ between Swedish APP23 and wild-type mice; Aβ not measured.",
+  "finding": "Cholesterol, its precursors and metabolites were unchanged in APP23 brain, but plant sterols were elevated at 12 and 18 months.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12101040",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice, with or without mutant PS1, had altered EEG unrelated to Aβ deposition.",
+  "finding": "Reduced cortical theta and enhanced beta and gamma activity in APP and APP/PS1 mice relate to APP genotype rather than amyloid deposition.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12119298",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Presenilin 1 mutations increased Aβ42 but inhibited ε-cleavage of APP; no APP mutation tested.",
+  "finding": "Presenilin 1 mutations raise Aβ42 production while inhibiting ε-secretase cleavage of APP and S3 cleavage of Notch.",
+  "mutation": "not stated (presenilin 1 mutations)"
+ },
+ {
+  "pmid": "12128061",
+  "call": "partial",
+  "system": "Test tube",
+  "route": "Breakdown by cells",
+  "verdict": "Supports",
+  "result": "Frog metallopeptidase dactylysin cleaved Flemish and Dutch Aβ1-40 to a lesser extent than normal Aβ1-40.",
+  "finding": "Dactylysin from Xenopus skin cleaves human Aβ1-40 mainly at His14-Glu15, and less efficiently the Flemish and Dutch mutant peptides.",
+  "mutation": "A692G, E693Q"
+ },
+ {
+  "pmid": "12146796",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "In Swedish/London APP plus PS1 mice, intraneuronal Aβ40 and Aβ42 preceded plaques, which began at 3 months.",
+  "finding": "Intraneuronal Aβ staining precedes plaque deposition in APP/PS1 mice, and plaques form in striatum lacking transgene expression, suggesting transport of APP/Aβ.",
+  "mutation": "Swedish + V717I"
+ },
+ {
+  "pmid": "12146803",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of sporadic and familial cerebral amyloid angiopathies; no data of its own.",
+  "finding": "Review of the morphology, biochemistry, genetics and clinical significance of cerebral amyloid angiopathies, emphasising BRI2-related forms.",
+  "mutation": "Dutch and other Aβ variants (review)"
+ },
+ {
+  "pmid": "12169205",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Three Swedish mutation carriers showed late-onset-like regional pathology; the APOE ε4/4 carrier had more plaque.",
+  "finding": "In three Swedish APP mutation carriers, APOE genotype and disease duration shaped regional tangle and plaque pathology at autopsy.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12182886",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Chronic gliosis in grafts of Swedish APP mouse cortex raised Aβ and especially its precursor C99.",
+  "finding": "Chronic gliosis in heterotopic cortical transplants from Swedish APP mice increases transgenic APP, C99 and Aβ, indicating altered APP processing.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12196559",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Swedish APP mice with high Aβ had raised hippocampal transthyretin and survival signalling; Aβ not compared.",
+  "finding": "Hippocampus of Tg2576 mice shows increased transthyretin, IGF-2 and survival-pathway activation, proposed to explain the lack of neurodegeneration.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12212774",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Ovariectomy raised brain Aβ 50% in surviving Swedish APP mice and caused 58% mortality.",
+  "finding": "Ovariectomy of young Swedish APP mice caused high mortality and a modest rise in cerebral Aβ, unlike in wild-type mice.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "12213631",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Young PDAPP mice had reduced septal modulation of dentate gyrus before plaques; Aβ not measured.",
+  "finding": "Young PDAPP mice show attenuated medial septal facilitation of dentate gyrus excitability and paired-pulse modulation before plaque deposition.",
+  "mutation": "not stated (PDAPP)"
+ },
+ {
+  "pmid": "12223532",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review of APP, presenilins and α-synuclein in Alzheimer's disease; no data of its own.",
+  "finding": "Review of APP trafficking and processing, the amyloid cascade hypothesis, presenilins, α-synuclein and therapeutic strategies.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "12228233",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Nothing on APP mutations and Aβ; APLP1 and APLP2 are processed by γ-secretase.",
+  "finding": "APLP1 and APLP2 are cleaved by presenilin 1-dependent γ-secretase, releasing intracellular domains that enhance Fe65-dependent gene activation.",
+  "mutation": "not stated"
+ }
+]

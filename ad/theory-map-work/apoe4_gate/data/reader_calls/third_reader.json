@@ -1,0 +1,152 @@
+[
+ {
+  "pmid": "23764200",
+  "call": "not relevant",
+  "reason": "Bexarotene drug test; ABCA1 up, plaques unchanged; no apoE measurement or apoE-Abeta result stated."
+ },
+ {
+  "pmid": "22949930",
+  "call": "not relevant",
+  "reason": "Descriptive plaque ultrastructure in apoE-isoform mice; isoforms not compared, no apoE-Abeta result."
+ },
+ {
+  "pmid": "36357168",
+  "call": "not relevant",
+  "reason": "CSF apoE rose with tau positivity regardless of amyloid status; reported relation is to tau, not Abeta."
+ },
+ {
+  "pmid": "36436561",
+  "call": "not relevant",
+  "reason": "Amyloid is Danish amyloid (ADan), not Abeta."
+ },
+ {
+  "pmid": "36775930",
+  "call": "not relevant",
+  "reason": "Abeta staining gave only nonsignificant age trends; no genotype-to-Abeta result; iron and tau are outcomes."
+ },
+ {
+  "pmid": "9030704",
+  "call": "not relevant",
+  "reason": "ApoE binding is to NAC, a non-Abeta peptide; Abeta not tested."
+ },
+ {
+  "pmid": "15084661",
+  "call": "partial",
+  "reason": "ApoE accumulated in lipid rafts following dimeric Abeta accumulation there, in Tg2576 mice and AD brain."
+ },
+ {
+  "pmid": "7615568",
+  "call": "not relevant",
+  "reason": "Amyloids studied are AA and AL, not Abeta; plaque findings only cited."
+ },
+ {
+  "pmid": "10818522",
+  "call": "not relevant",
+  "reason": "ApoE and Abeta immunoreactivity both changed after ischemia; no result relating one to the other."
+ },
+ {
+  "pmid": "38520065",
+  "call": "not relevant",
+  "reason": "Humanin variant is the tested factor in APOE4 mice; apoE not varied against Abeta."
+ },
+ {
+  "pmid": "29172001",
+  "call": "partial",
+  "reason": "ApoE4 shown within amyloid plaques of AD brain, stated as a result."
+ },
+ {
+  "pmid": "32575521",
+  "call": "not relevant",
+  "reason": "Outcomes are fibronectin and astrocyte morphology by isoform; no Abeta measured, amyloid link inferred."
+ },
+ {
+  "pmid": "26890773",
+  "call": "not relevant",
+  "reason": "Genistein is the variable; Abeta fall in mice and apoE release in astrocytes never linked."
+ },
+ {
+  "pmid": "32682137",
+  "call": "not relevant",
+  "reason": "Neprilysin expression by APOE genotype; no Abeta measured and no specific result stated."
+ },
+ {
+  "pmid": "26686669",
+  "call": "not relevant",
+  "reason": "Amyloid results are a sex comparison within E4FAD mice; APOE not varied for amyloid."
+ },
+ {
+  "pmid": "8869295",
+  "call": "not relevant",
+  "reason": "ApoE staining of islet and other amyloids; brain amyloid not identified as Abeta, no Abeta-specific result."
+ },
+ {
+  "pmid": "14521991",
+  "call": "not relevant",
+  "reason": "Outcome is APP and secreted APP after head injury; no Abeta measured."
+ },
+ {
+  "pmid": "33090700",
+  "call": "not relevant",
+  "reason": "TREM2 binding to apoE and to Abeta shown separately; no apoE-Abeta result."
+ },
+ {
+  "pmid": "24251389",
+  "call": "not relevant",
+  "reason": "Lrp1 and Apoer2 levels by isoform; Abeta accumulation cited from earlier work, not measured."
+ },
+ {
+  "pmid": "37461318",
+  "call": "not relevant",
+  "reason": "Gene expression near plaques by APOE genotype; plaques are sampling site, no amyloid measure by APOE."
+ },
+ {
+  "pmid": "37113571",
+  "call": "not relevant",
+  "reason": "Plasma apoE related to MRI small-vessel markers in suspected CAA; no Abeta measured."
+ },
+ {
+  "pmid": "34305778",
+  "call": "not relevant",
+  "reason": "Single APOE2 homozygote case centred on tau tracer PET; no comparison relating apoE to Abeta."
+ },
+ {
+  "pmid": "26402005",
+  "call": "not relevant",
+  "reason": "Insulin signalling genes and Ide by isoform; no Abeta measured."
+ },
+ {
+  "pmid": "15351437",
+  "call": "not relevant",
+  "reason": "ApoER2 immunostaining around plaques; apoE itself neither measured nor varied."
+ },
+ {
+  "pmid": "7847872",
+  "call": "not relevant",
+  "reason": "Title only; no amyloid measurement or result on Abeta stated."
+ },
+ {
+  "pmid": "22125665",
+  "call": "not relevant",
+  "reason": "Outcome is Abeta-induced bilayer disruption, not Abeta level, aggregation, binding or clearance."
+ },
+ {
+  "pmid": "37157042",
+  "call": "partial",
+  "reason": "Reports apoE4 level and lipidation unchanged while Abeta deposition fell; a result on apoE lipidation itself."
+ },
+ {
+  "pmid": "31917799",
+  "call": "not relevant",
+  "reason": "Beta-amyloid only reported as detectable; no APOE3 versus APOE4 amyloid comparison stated."
+ },
+ {
+  "pmid": "38396791",
+  "call": "not relevant",
+  "reason": "Amyloid is S100A9, not Abeta; not a study of apoE's own structure or stability."
+ },
+ {
+  "pmid": "12768359",
+  "call": "not relevant",
+  "reason": "Cholesterol diet raised Abeta and apoE as separate outcomes; no result relating apoE to Abeta."
+ }
+]

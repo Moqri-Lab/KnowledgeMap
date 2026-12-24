@@ -1,0 +1,142 @@
+[
+ {
+  "pmid": "10197820",
+  "verdict": "Not compared",
+  "result": "ApoE3 and apoE4 both induced Aβ accumulation in cells; no isoform difference in deposits reported."
+ },
+ {
+  "pmid": "10611368",
+  "verdict": "Not compared",
+  "result": "Apoe knockout versus mouse apoE only; no deposits without apoE."
+ },
+ {
+  "pmid": "10694577",
+  "verdict": "Supports",
+  "result": "Over 10-fold more fibrillar Aβ deposits with apoE4 than apoE3 at 15 months."
+ },
+ {
+  "pmid": "10852539",
+  "verdict": "Not compared",
+  "result": "Apoe knockout versus mouse apoE only; fibrillar deposits absent without apoE."
+ },
+ {
+  "pmid": "11045665",
+  "verdict": "Not compared",
+  "result": "Apoe knockout only; deposition reduced in cortex, increased diffuse in CA1/CA3."
+ },
+ {
+  "pmid": "11709540",
+  "verdict": "Not compared",
+  "result": "ApoE4 over-expression versus none; no change in deposit onset or burden; no apoE3."
+ },
+ {
+  "pmid": "11950276",
+  "verdict": "Supports",
+  "result": "Aβ levels and neuritic plaque formation ranked E4 > E3 > E2."
+ },
+ {
+  "pmid": "12944519",
+  "verdict": "Not compared",
+  "result": "Apoe knockout versus mouse apoE only; no vessel amyloid without apoE."
+ },
+ {
+  "pmid": "15365176",
+  "verdict": "Supports",
+  "result": "ApoE4, more than apoE3, enhanced nucleation and aggregation of induced Aβ deposits."
+ },
+ {
+  "pmid": "15772340",
+  "verdict": "Supports",
+  "result": "At 15 months apoE4 gave substantial vessel amyloid; apoE3 almost no deposits."
+ },
+ {
+  "pmid": "16400027",
+  "verdict": "Not compared",
+  "result": "ApoE4 transgene versus none; more diffuse plaques and vessel amyloid; no apoE3."
+ },
+ {
+  "pmid": "18480287",
+  "verdict": "Not compared",
+  "result": "ApoE3 and apoE4 both shifted amyloid from vessels to parenchyma; isoforms not contrasted."
+ },
+ {
+  "pmid": "21239853",
+  "verdict": "Not compared",
+  "result": "Blocking apoE/Aβ binding reduced amyloid burden; no isoform comparison."
+ },
+ {
+  "pmid": "23060451",
+  "verdict": "Supports",
+  "result": "Plaque deposition and total Aβ greater in E4FAD than E2FAD or E3FAD mice."
+ },
+ {
+  "pmid": "24849360",
+  "verdict": "Not compared",
+  "result": "Anti-apoE antibody reduced plaque load; no isoform comparison."
+ },
+ {
+  "pmid": "26556230",
+  "verdict": "Not compared",
+  "result": "Mouse apoE versus human apoE4 only; no apoE3 or apoE2 comparison."
+ },
+ {
+  "pmid": "29216448",
+  "verdict": "Not compared",
+  "result": "Lowering apoE early reduced Aβ pathology; no apoE4 versus apoE3 result given."
+ },
+ {
+  "pmid": "29216449",
+  "verdict": "Supports",
+  "result": "Raising apoE4, not apoE3, during seeding increased amyloid deposition."
+ },
+ {
+  "pmid": "29483128",
+  "verdict": "Not compared",
+  "result": "Apoe deficiency versus mouse apoE only; fewer fibrillar plaques without apoE."
+ },
+ {
+  "pmid": "29600961",
+  "verdict": "Not compared",
+  "result": "Anti-apoE antibody reduced Aβ deposition in apoE4 mice; no isoform comparison."
+ },
+ {
+  "pmid": "32514169",
+  "verdict": "Supports",
+  "result": "More amyloid accumulation in APOE4 than APOE3 in vitro blood-brain barrier."
+ },
+ {
+  "pmid": "33597265",
+  "verdict": "Not compared",
+  "result": "Anti-APOE antibody reduced deposits and vessel amyloid in apoE4 mice; no isoform comparison."
+ },
+ {
+  "pmid": "35109920",
+  "verdict": "Not compared",
+  "result": "Removing astrocyte apoE3 or apoE4 reduced plaques; isoforms not contrasted."
+ },
+ {
+  "pmid": "36284363",
+  "verdict": "Not compared",
+  "result": "Inducing APOE4 at seeding worsened Aβ pathology; no apoE3 or apoE2 comparison."
+ },
+ {
+  "pmid": "36922879",
+  "verdict": "Not compared",
+  "result": "Removing astrocyte APOE4 shifted fibrillar Aβ from parenchyma to vessels; no apoE3."
+ },
+ {
+  "pmid": "39419029",
+  "verdict": "Not compared",
+  "result": "APOE aggregates in microglia seed Aβ plaques; no isoform comparison."
+ },
+ {
+  "pmid": "40962157",
+  "verdict": "Supports",
+  "result": "APOE4 gave highest plaque burden, more vessel amyloid, faster seeded deposition than APOE3/APOE2."
+ },
+ {
+  "pmid": "41916957",
+  "verdict": "Not compared",
+  "result": "APOE3 versus APOE3-Christchurch only; no apoE4 comparison."
+ }
+]

@@ -1,0 +1,15 @@
+# Data
+
+Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/.
+
+`candidates_screened.csv` has one row per paper that passed the entry rules (817 papers, PubMed search of 18 December 2026; 845 before the country rule was widened), with each reader's call, the final call, the study system, the comparison made, a one-line finding, and for each relevant research paper the step in the life of amyloid-β it measures (`Aβ step`), what about apoE it varies (`ApoE variable`) and the route it is shown under on the map (`Route`). Papers shown on the map also carry two readers' verdict on the route's claim about apoE4 (`Route verdict`, with `ApoE effect` and `Route result`). The older `Theory` and `Route split` columns are a first, broader tag and are what the reviews are counted by. Calls were made by Claude readers from titles and abstracts.
+
+`sorl1_candidates_screened.csv` is the same kind of list for SORL1: 58 papers that passed the same entry rules, each with two readers' call, system, route, verdict on the route's claim (reduced, absent or faulty SORL1 against normal) and one-line result.
+
+`trem2_candidates_screened.csv` is the same kind of list for TREM2: 110 papers, with an extra column marking papers whose main result is how microglia respond to plaques.
+
+## Country rule
+
+A paper is left out if its first or last author lists an affiliation in one of the eight countries with the highest retraction rates among large research-producing nations: Saudi Arabia, Pakistan, Russia, China, Egypt, Malaysia, Iran and India. `high_retraction_countries.csv` gives the rates and their source (Van Noorden, *Nature* 624, 479–481, 2023, with figures as quoted by Ioannidis et al., *PLoS Biology* 2025). Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author.
+
+The rule first covered first authors in China only. Widening it removed 37 papers from the three lists (28 APOE4, 1 SORL1, 8 TREM2). `excluded_by_country_rule.csv` lists them with the affiliation that counted and the call each had before removal. Papers removed under the first form of the rule were never read and are not listed.

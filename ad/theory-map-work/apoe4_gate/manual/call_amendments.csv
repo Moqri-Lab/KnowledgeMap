@@ -1,0 +1,4 @@
+PMID,Call,System,Theory,Amyloid measured,Note
+12451108,direct,,Aggregation state,,"Route re-check: after brain injury, fibrillar (thioflavine-positive) amyloid appeared only with apoE4; apoE3 and no-apoE mice had diffuse deposits only."
+40962157,direct,,Aggregation state,,"Route re-check: tested whether APOE4 shifts deposits from diffuse to dense-cored; it changed the amount, not the type. A test of the route with a negative result."
+2029618,partial,,Aggregation state,,"Route set by hand: apoE found inside amyloid deposits (see manual/route_split_manual.csv)."

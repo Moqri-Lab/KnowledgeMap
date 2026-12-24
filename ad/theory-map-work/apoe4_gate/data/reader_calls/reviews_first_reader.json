@@ -1,0 +1,1685 @@
+[
+ {
+  "pmid": "23919769",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Lipidation",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE4's domain interaction may alter its binding to Aβ, its proteolysis, lipid accrual and receptor binding, thereby shaping Aβ fate and late-onset AD risk.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33176118",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "Reviews ApoE structure, receptor binding and interaction with Aβ as links to AD pathogenesis.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33340485",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified",
+   "Lipidation",
+   "ApoE dose"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "APOE was causally linked to Aβ aggregation and clearance; therapies alter APOE level, lipidation or APOE-Aβ interaction.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "19363257",
+  "call": "partial",
+  "theories": [
+   "Lipidation"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Not stated",
+  "claim": "Lipidation state of apoE4 shapes its biochemical properties and pathological effects in an amyloid-cascade mouse model with blocked neprilysin.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40149482",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Compares ApoE in AD and cancer; no mechanism linking apoE to Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "38754634",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Reelin pathway linking ApoE4, Aβ and tau; no apoE-to-Aβ mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30394574",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "Substantial evidence supports APOE modulating Aβ aggregation and clearance; review focuses on neurodegeneration, inflammation and spread.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "10842701",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Title only: proteoglycans, serum amyloid P and apoE in amyloidosis; no mechanism stated.",
+  "basis": "title only"
+ },
+ {
+  "pmid": "39337551",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "MRS biomarker review; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "24604742",
+  "call": "partial",
+  "theories": [
+   "Receptor or HSPG",
+   "Clearance, unspecified",
+   "Aggregation state"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "stance": "Argues for one account",
+  "claim": "ApoE contributes to Aβ clearance from interstitial fluid and oligomer formation, with apoE receptors central to its activity.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15709483",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Lipidation"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE binds Aβ directly, with isoform-dependent affinity for aggregation intermediates; lipid-associated ApoE4 binds an intermediate aggregated form most avidly.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "37199411",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE in retinal disease; Aβ regulation mentioned without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40951730",
+  "call": "partial",
+  "theories": [
+   "Peripheral or vascular",
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "stance": "Argues for one account",
+  "claim": "APOE4 redistributes Aβ deposition from brain parenchyma to blood vessels, influencing microglial reactivity and ARIA risk.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11755000",
+  "call": "central",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE binds Aβ and acts as a pathological chaperone catalysing its polymerisation into amyloid filaments, driven by local inflammation.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "37371506",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Air pollution and APOE4 effects; no mechanism linking apoE to Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36817952",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Not stated",
+  "claim": "ApoE isoforms interact with amyloid proteins through structure-dependent interactions; a general interaction mechanism is proposed.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "7729825",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Old overview of APOE genetics; apoE found in plaques, no mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11578778",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE receptors and Aβ-induced glial inflammation; not apoE effect on amyloid.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "21349439",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "States APOE affects Aβ accumulation without naming any mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "37051669",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Genetic association study of haptoglobin and APOE; clearance mentioned only as background.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "18205697",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Notes apoE4 association with Aβ deposition; no mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "25826114",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ECT cognitive recovery review; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "38958788",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Focus on oxidative lipid metabolism and ferroptosis; Aβ aggregation only listed.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32027932",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "The APOE-Aβ interaction regulates Aβ aggregation and clearance, directly influencing plaques and amyloid angiopathy.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "7849527",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Not stated",
+  "claim": "ApoE4 may accelerate formation of beta-pleated amyloid from soluble Aβ peptide.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11816788",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE binds Aβ, influences its conformation into beta-sheet forms producing plaques and CAA, and affects cellular clearance.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "27498201",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Age-related prevalence of ε4 in cohorts; no mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33679311",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "General APOE-in-AD and therapy review; no apoE-Aβ mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "24652457",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE is involved in Aβ binding and clearance; review mainly covers Aβ, ApoE and neuroinflammation.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "42094593",
+  "call": "partial",
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG",
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "Lipid-poor APOE4 impairs receptor-mediated Aβ clearance and microglial function, whereas lipidated APOE2 and APOE3 facilitate Aβ clearance.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "41709695",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Review of APOE and tau; amyloid mentioned only as background.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39996715",
+  "call": "partial",
+  "theories": [
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Microglial or lysosomal",
+  "stance": "Argues for one account",
+  "claim": "ApoE4 impairs microglial phagocytosis and lipid metabolism, diminishing microglial clearance of Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "34672451",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Historical review of apoE research; no mechanism linking apoE to Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "8083686",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Title only: Aβ burden is secondary to genotype and disease duration; no mechanism.",
+  "basis": "title only"
+ },
+ {
+  "pmid": "32882843",
+  "call": "partial",
+  "theories": [
+   "Lipidation",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "ApoE must be secreted and properly lipidated for normal functions including Aβ clearance and degradation; lipidation is the therapeutic target.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "21545304",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Genetics of presenilins and APOE; link to Aβ accumulation only asserted.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15844755",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Cholesterol modulates APP processing; apoE4 acts by unknown mechanisms.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "27470930",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Insulin resistance, lipids and apoE; no specific mechanism for Aβ stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11193147",
+  "call": "partial",
+  "theories": [
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE and LRP implicated in Aβ deposition; apoE determines amount, morphology and vascular pattern of deposits in transgenic mice.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "37488848",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Mini-review explicitly beyond amyloid; no apoE-Aβ mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "21388338",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Biomarker review; apoE4 'involved in' Aβ formation without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "19472365",
+  "call": "central",
+  "theories": [
+   "Lipidation",
+   "Peripheral or vascular",
+   "Other"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "ApoE lipidation via ABCA1 enhances proteolytic degradation of Aβ and limits its blood-brain barrier transport, reducing amyloid deposition.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "24163429",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Meta-analysis of APOE and CAA severity; mechanism not studied.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32355332",
+  "call": "partial",
+  "theories": [
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "stance": "Argues for one account",
+  "claim": "APOE4 may shrink meningeal lymphatic vessels, reducing brain clearance of Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20537952",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Focuses on Aβ-independent effects of APOE4.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "24559670",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE binds Aβ with isoform-dependent affinity affecting clearance, and competes with Aβ for receptor-mediated cellular uptake.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36348503",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Parkinson dementia genetics; no apoE-Aβ mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "35453035",
+  "call": "partial",
+  "theories": [
+   "ApoE dose"
+  ],
+  "main_theory": "ApoE dose",
+  "stance": "Argues for one account",
+  "claim": "Reducing apoE expression, for example via LDLR overexpression or antisense, attenuates amyloid pathology in mice.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "24386905",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Lipidation"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "Less lipidated apoE4 forms less stable apoE/Aβ complexes, lowering complex levels and increasing accumulation of oligomeric Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11212354",
+  "call": "central",
+  "theories": [
+   "Microglial or lysosomal",
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE enhances Aβ deposition by neuronal internalisation causing lysosomal Aβ accumulation, or by lipoproteins trapped by deposits, chaperone-like.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "28528321",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Lipids and APP processing in general; no apoE-to-Aβ mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "25146994",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Imaging review; higher Aβ load in carriers, no mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "38756535",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ARIA risk mechanisms, not apoE effects on amyloid accumulation.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15181246",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Argues apoE matters beyond amyloid; no mechanism for Aβ stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "27647307",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE affects Aβ deposition and clearance in the brain, alongside Aβ-independent pathways.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "34044125",
+  "call": "central",
+  "theories": [
+   "Abeta production",
+   "Aggregation state",
+   "Clearance, unspecified",
+   "Lipidation"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "stance": "Surveys several",
+  "claim": "ApoE4 consistently correlates with impaired Aβ clearance; effects on synthesis and aggregation conflict; lipidation links to Aβ interaction.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "10936884",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE shows an isoform-specific role in neuritic plaque formation in APP mice and interacts with Abeta.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30906344",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Amyloid accumulation with e4 asserted; no mechanism given.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39023792",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Cerebral malaria hypothesis; no apoE-amyloid mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39596098",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Lipidation"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "APOE4 impairs cholesterol homeostasis and increases Abeta aggregation, contributing to plaques; review centres on therapy.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "17430245",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Inflammation, infection and evolution of apoE4; no amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "23573918",
+  "call": "central",
+  "theories": [
+   "Receptor or HSPG",
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "stance": "Argues for one account",
+  "claim": "ApoE/LRP1-mediated clearance of Abeta across the blood-brain barrier is the key route regulating brain Abeta removal.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "31150730",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Mouse model review; APOE4 linked to Abeta accumulation without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15181252",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE binds Abeta oligomers via receptors for clearance (E3 over E4) and facilitates Abeta deposition as amyloid (E4 over E3).",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36707869",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Physical activity and APOE4 model; no apoE-to-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "27320328",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Rexinoid therapy review; no apoE-Abeta mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20674675",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE and other herpes-binding proteins are involved in beta-amyloid clearance or degradation; review focuses on herpes virus.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39169951",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "Sialic acid on apoE glycans may modulate apoE-Abeta interaction and downstream Abeta pathogenesis; E4 is least sialylated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "8624076",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE4 makes denser, more stable Abeta fibril networks than E3, which may impair clearance and enhance plaque formation.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32036033",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Oxidative stress and HNE scavenging by apoE; no amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40761402",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE genotyping, ARIA and genetic counselling; no amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "19339974",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE4 contributes to AD by modulating the metabolism and aggregation of Abeta and through lipid and receptor pathways.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "43084985",
+  "call": "partial",
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG",
+   "Peripheral or vascular",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "APOE4 impaired lipidation and altered receptor interactions reduce Abeta clearance, causing accumulation in parenchyma and vessel walls.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39020526",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Not stated",
+  "claim": "ApoE4 catalyses Abeta aggregation, and drugs that inhibit this are neuroprotective in preclinical models.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32669910",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE4 as heterogeneity and CAA risk factor; no mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32005122",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Therapy review; APOE4 raises plaque burden but no mechanism given.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40567033",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Astrocytic lipid and bioenergetic hypothesis; amyloid treated as secondary.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30587772",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE-TREM2 interplay; no mechanism linking to Abeta stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15716586",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified",
+   "Lipidation",
+   "ApoE dose",
+   "Abeta production"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE mediates transport and clearance of lipids and Abeta; apoE level and isoform may decide whether Abeta is metabolized or deposited.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36153580",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Broad APOE review; amyloid load only listed, no mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "12067484",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE4 intensifies Abeta deposition among many disturbances; no mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36841786",
+  "call": "partial",
+  "theories": [
+   "Peripheral or vascular",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "stance": "Argues for one account",
+  "claim": "ApoE4 delays plasma lipoprotein catabolism, raising exposure to circulating lipoprotein-Abeta that crosses a damaged blood-brain barrier.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "10818505",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "CAA hemorrhage genetics; E4 enhancing vessel Abeta deposition stated without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "28434655",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Receptor or HSPG",
+   "Lipidation"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE4 modulates Abeta metabolism, aggregation and toxicity, with apoE receptors and lipid-loaded particles in AD pathogenesis.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "16786033",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified",
+   "Lipidation"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE roles in cholesterol metabolism and Abeta clearance are inadequate with epsilon4, which may explain increased AD risk.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30032423",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE isoforms differ in Abeta accretion and clearance; apoE lipoproteins bind receptors to transport lipids and Abeta.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40275327",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE influences multiple processes including Abeta aggregation, with ApoE4 detrimental; the molecular mechanisms need clarifying.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "37275347",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "White matter hyperintensity focus; amyloid vascular injury mentioned without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20182014",
+  "call": "central",
+  "theories": [
+   "Abeta production",
+   "Clearance, unspecified",
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE4 impacts Abeta production, clearance and fibrillation, in a pathological cross talk between apoE and Abeta.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11840304",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Abstract empty; title names apoE/Abeta interactions but no mechanism.",
+  "basis": "title only"
+ },
+ {
+  "pmid": "39596597",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Non-AD neurological conditions; Abeta accumulation named without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "28389477",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "EFAD mouse model review; no mechanism for apoE and Abeta stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36348357",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Not stated",
+  "claim": "ApoE seeds Abeta plaques in the brain, with apoE4 driving earlier and more abundant amyloid.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "41708012",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "AMD and CAA comparison; apoE and amyloid linked only generally.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39722484",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "Evidence suggests APOE affects the brain's clearance and deposition of Abeta, alongside Abeta-independent pathways.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "37355618",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Abstract empty; title gives no apoE-amyloid mechanism.",
+  "basis": "title only"
+ },
+ {
+  "pmid": "32425941",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Neuroinflammation focus; apoE4 role in Abeta deposition asserted without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "35232622",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Neuroinflammation focus; APOE4 influence on amyloid stated without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "34210002",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Age-related macular degeneration; no brain amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32173556",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Rapamycin mouse study; no apoE-to-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15181254",
+  "call": "central",
+  "theories": [
+   "ApoE dose"
+  ],
+  "main_theory": "ApoE dose",
+  "stance": "Argues for one account",
+  "claim": "ApoE3 dose-dependently reduces soluble Abeta and deposited Abeta in PDAPP mice, so more apoE protects against deposition.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "28731260",
+  "call": "central",
+  "theories": [
+   "Abeta production"
+  ],
+  "main_theory": "Abeta production",
+  "stance": "Argues for one account",
+  "claim": "ApoE regulates APP transcription in an isoform-dependent way, a proposed mechanism for how apoE4 raises AD risk.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "36614219",
+  "call": "partial",
+  "theories": [
+   "Abeta production"
+  ],
+  "main_theory": "Abeta production",
+  "stance": "Not stated",
+  "claim": "Nuclear ApoE4 regulates expression of genes involved in Abeta production; review mainly covers mitochondrial dysfunction.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40943807",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "stance": "Not stated",
+  "claim": "APOE4 exerts pathogenic influence through impaired amyloid-beta clearance; review mainly covers genotyping.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30775980",
+  "call": "partial",
+  "theories": [
+   "Abeta production",
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE isoforms are involved in APP transcription, Abeta aggregation and clearance, among other processes.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "14993413",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Very short abstract; no mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "26213471",
+  "call": "partial",
+  "theories": [
+   "Receptor or HSPG",
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE binds cell receptors to deliver lipids and Abeta, regulating Abeta aggregation and clearance in the brain.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20170744",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE3 forms a complex with Abeta more readily than E4 and mediates degradation of amyloid deposits.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "27922847",
+  "call": "central",
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG",
+   "Microglial or lysosomal",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE isoforms differ in Abeta metabolism, via ABCA1, LDL receptor and TREM2-linked microglial phagocytosis.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "28246336",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE affects the biophysical properties and metabolism of Abeta, the main component of plaques and cerebral amyloid angiopathy.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33403644",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Exercise in APOE4 carriers; no apoE-to-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "17495608",
+  "call": "central",
+  "theories": [
+   "Lipidation",
+   "Abeta production",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "ApoE lipidation via ABC transporters affects Abeta burden by altering deposition or clearance, not production; cholesterol also affects Abeta generation.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "42273871",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Meta-analysis of Centiloid by ethnicity; no apoE mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "10818506",
+  "call": "central",
+  "theories": [
+   "Receptor or HSPG",
+   "Peripheral or vascular",
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "stance": "Argues for one account",
+  "claim": "ApoE- and HSPG-mediated uptake of CSF-derived Aβ by vascular smooth muscle protects vessels; this pathway is less efficient with ApoE4, raising CAA risk.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20531185",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Amyloid-dependent role of apoE4 asserted but no mechanism named.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "11193807",
+  "call": "central",
+  "theories": [
+   "Lipidation",
+   "Abeta production",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "ApoE lipid transport controls cellular cholesterol homeostasis, which affects APP processing and Aβ production, and apoE helps clear extracellular Aβ.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "24971061",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Metals and apoE function; no apoE-to-amyloid mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "22929359",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "stance": "Not stated",
+  "claim": "ApoE interacts with Aβ pathology, discussed mainly as Aβ clearance and therapy, but the abstract names no route.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "31367008",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE4 said to drive amyloid pathology, but no mechanism named.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "8624078",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Subject is apoE-tau and microtubules; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33148290",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE2 protection via Aβ-dependent routes mentioned without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "16567625",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Focus on apoE4 structure and toxic fragments; no amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "27546867",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Sex differences in cerebrovascular pathology; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20052565",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Lipidation",
+   "Microglial or lysosomal"
+  ],
+  "main_theory": "Microglial or lysosomal",
+  "stance": "Argues for one account",
+  "claim": "Sulfatides enhance Aβ binding to apoE particles and Aβ uptake, with Aβ accumulating in lysosomes; this process depends on apoE isoform.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39031528",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Conference summary; apoE effect on amyloid stated without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20079752",
+  "call": "partial",
+  "theories": [
+   "ApoE dose",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "ApoE dose",
+  "stance": "Argues for one account",
+  "claim": "Glial apoE is critical for eliminating brain Aβ, and overall apoE levels are key determinants of Aβ clearance; raising apoE may help.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "10867209",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE can interact with Aβ is stated, but no mechanism developed.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "32096038",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Subject is apoE with tau and alpha-synuclein.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40692324",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Donanemab trial meta-analysis; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "41388472",
+  "call": "partial",
+  "theories": [
+   "Peripheral or vascular"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "stance": "Not stated",
+  "claim": "Vascular Aβ deposition and clearance are shaped by the basal lamina, laminin and ApoE in the perivascular microenvironment.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30097997",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "TNF links neurodegeneration proteins; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40610075",
+  "call": "partial",
+  "theories": [
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Clearance, unspecified",
+  "stance": "Not stated",
+  "claim": "Aβ generated from APP cleavage is not cleared by the ApoE mechanism, leading to Aβ oligomer accumulation.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "18220516",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE4 'interactions with Aβ' mentioned vaguely; focus on neuronal repair.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39445515",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE influences Aβ deposition stated without mechanism; focus on immunity.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "30225748",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Subject is apoE fragments; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40856646",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Subject is apoE-tau; apoE 'promoting Aβ deposition' with no mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "18379441",
+  "call": "central",
+  "theories": [
+   "Receptor or HSPG",
+   "Peripheral or vascular",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "stance": "Surveys several",
+  "claim": "ApoE and Aβ interact at the blood-brain barrier through LRP1 and RAGE transporters, influencing Aβ clearance and apoE4-related Aβ burden.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "7761390",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Surveys several",
+  "claim": "ApoE binds Aβ in an isoform-specific manner, suggested as a possible route to disease; mechanism is described as unknown.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "25689586",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Subject is apoE and Aβ-induced neuroinflammation, not apoE effects on amyloid.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "35321401",
+  "call": "partial",
+  "theories": [
+   "ApoE dose",
+   "Aggregation state"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "Lowering ApoE4 expression reduced Aβ pathology in mice, and inhibiting the ApoE-Aβ interaction is proposed as therapy.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "21907569",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Innate immunity focus; states amyloid link gives no mechanistic insight.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33513969",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Review of APOE-targeting therapies; no amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "41154661",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "SORT1-ApoE lipid signalling and sleep; no clear apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "20658997",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Cholesterol metabolism and tau correlations; no clear apoE-to-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39944166",
+  "call": "partial",
+  "theories": [
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Receptor or HSPG",
+  "stance": "Surveys several",
+  "claim": "ApoE is involved in Aβ metabolism and deposition, with emphasis on Aβ clearance through ApoE receptors.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "42415114",
+  "call": "partial",
+  "theories": [
+   "Lipidation",
+   "Receptor or HSPG",
+   "Aggregation state"
+  ],
+  "main_theory": "Lipidation",
+  "stance": "Argues for one account",
+  "claim": "ApoE lipidation changes its conformation and receptor binding, and alters its interaction with amyloid-β, shaping its impact on AD pathology.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "38115150",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Autopsy mediation study; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "23400708",
+  "call": "partial",
+  "theories": [
+   "Peripheral or vascular",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "Peripheral or vascular",
+  "stance": "Argues for one account",
+  "claim": "ApoE4 damages the cerebrovasculature and causes faulty Aβ clearance from brain to circulation, with isoform-specific LRP1 interactions.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "21605030",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Gamma-secretase and lipid metabolism; apoE-Aβ link only asserted.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "12782758",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Traumatic brain injury outcome; no apoE-amyloid mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "9791536",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Gene-dose plaque effects described, but no mechanism named.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "10818499",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "APOE4 predisposes to CAA stated without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "33610961",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Klotho meta-analysis of amyloid PET; no apoE mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "40855008",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Subject is apoE and brain energy metabolism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "12657430",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Cholesterol and APP degradation; no apoE-amyloid mechanism stated.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "39449522",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Clusterin and apoE both discussed; no mechanism stated in abstract.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15181251",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "ApoE4 'promoting amyloid accumulation' stated without mechanism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "16903824",
+  "call": "partial",
+  "theories": [
+   "Aggregation state"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE acts as a 'pathological' chaperone in Aβ aggregation, and its isoform structures differ; inhibiting apoE-Aβ binding is a proposed target.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "22393530",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified",
+   "Receptor or HSPG"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE isoform effects on AD risk are influenced by apoE effects on Aβ aggregation and clearance; apoE receptors influence Aβ metabolism.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "23998393",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Review of apoE roles independent of β-amyloid.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "25358504",
+  "call": "partial",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified"
+  ],
+  "main_theory": "None or unclear",
+  "stance": "Surveys several",
+  "claim": "ApoE regulates Aβ aggregation and clearance in an isoform-dependent manner, though the review focuses on synaptic plasticity.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "8624097",
+  "call": "not relevant",
+  "theories": [],
+  "main_theory": "None or unclear",
+  "stance": "Not stated",
+  "claim": "Head-injury genetics study; apoE role in deposition only asserted.",
+  "basis": "abstract"
+ },
+ {
+  "pmid": "15181253",
+  "call": "central",
+  "theories": [
+   "Aggregation state",
+   "Clearance, unspecified",
+   "ApoE dose"
+  ],
+  "main_theory": "Aggregation state",
+  "stance": "Argues for one account",
+  "claim": "ApoE interacts with Aβ to influence its clearance, aggregation and conformation, and apoE expression level alters Aβ deposition in mice.",
+  "basis": "abstract"
+ }
+]
