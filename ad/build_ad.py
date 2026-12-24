@@ -153,6 +153,7 @@ def main():
     CACHE.write_text(json.dumps(cache, indent=0, sort_keys=True))
     bad_ev = {k for k, s in status.items() if s != 'ok'}
     # merge duplicate edges (same source, target, sign)
+    STATUS_RANK = {'proposed': 0, 'supported': 1, 'established': 2}
     merged = {}
     for e in edges:
         e['evidence'] = [x for x in e.get('evidence', []) if x in evs and x not in bad_ev]
@@ -168,6 +169,12 @@ def main():
             m = merged[key]; m['evidence'] += [x for x in e['evidence'] if x not in m['evidence']]
             m.setdefault('arms', [m['arm']]); m['arms'] += [e['arm']] if e['arm'] not in m['arms'] else []
             m.setdefault('merged_ids', []).append(e['id'])
+            old_s, new_s = m.get('status'), e.get('status')
+            if old_s != new_s:
+                if 'contested' in (old_s, new_s):
+                    problems.append(f"edge {m['id']} merge: {old_s} vs {new_s} status conflict with {e['id']}, kept {old_s}")
+                elif STATUS_RANK.get(new_s, -1) > STATUS_RANK.get(old_s, -1):
+                    m['status'] = new_s
         else: merged[key] = e
     edges = list(merged.values())
     for e in edges:
