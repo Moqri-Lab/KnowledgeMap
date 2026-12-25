@@ -1,6 +1,6 @@
 # APOE4 and amyloid: evidence gate and screen
 
-> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted. The list is made by `../gate/rules.py` (see the last section). Where this file mentions `gate.py` it describes how the earlier list was made; the script itself is in the history of the public repository.
+> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted, and so have the helper scripts the shared builder replaced (`merge_calls.py`, and `build_data.py` for SORL1 and TREM2). The list is made by `../gate/rules.py` (see the last section). Where this file mentions those scripts it describes how the earlier list was made; the scripts themselves are in the history of the public repository.
 
 This folder builds, from nothing but PubMed and OpenAlex, the list of papers that bear on one question: **why do APOE4 carriers have more amyloid-β in the brain?** It then records how each paper was screened.
 

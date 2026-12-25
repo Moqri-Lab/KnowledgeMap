@@ -1,6 +1,6 @@
 # Handoff: APOE4 and amyloid evidence set
 
-> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted. The list is made by `../gate/rules.py` (see README.md). Where this file mentions `gate.py` it describes how the earlier list was made; the script itself is in the history of the public repository.
+> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted, and so have the helper scripts the shared builder replaced (`merge_calls.py`, and `build_data.py` for SORL1 and TREM2). The list is made by `../gate/rules.py` (see README.md). Where this file mentions those scripts it describes how the earlier list was made; the scripts themselves are in the history of the public repository.
 
 Status on 18 December 2026. Everything needed is in this folder. Read `README.md` for the full method; this page says where things stand and what comes next.
 
