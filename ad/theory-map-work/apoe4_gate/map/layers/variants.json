@@ -2,14 +2,13 @@
  "APOE4": {
   "kind": "Variants, mutations or changes examined",
   "rule": true,
-  "n": 29,
-  "before": 29,
+  "n": 28,
+  "before": 28,
   "keep": [
    "8040342",
    "7969426",
    "7977635",
    "7534068",
-   "8880693",
    "9057828",
    "10338292",
    "10194381",
@@ -53,7 +52,7 @@
   "items": [
    [
     "ε4 against ε3 or ε2",
-    29
+    28
    ]
   ]
  },

@@ -665,7 +665,7 @@
    "off": 3,
    "lipid": 2,
    "date": "2026-12-22",
-   "noaccess": 1,
+   "noaccess": 2,
    "mixed": 1
   },
   "form": {
@@ -719,6 +719,7 @@
   }
  },
  "off_map": {
-  "29743204": "Taken off the map on 22 December 2026: the full text could not be obtained, so the abstract's verdict could not be checked."
+  "29743204": "Taken off the map on 22 December 2026: the full text could not be obtained, so the abstract's verdict could not be checked.",
+  "8880693": "Taken off the map on 25 December 2026: the full text could not be obtained (subscription only), and every APOE paper on the map must be read in full. Its verdict from the abstract was Contradicts."
  }
 }
