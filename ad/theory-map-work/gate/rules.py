@@ -63,13 +63,13 @@ EXCEPTIONS = {
   "years": ("1987", "2020"),
   "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000, then on 23 December 2026 up to 2005, then 2010, 2015 and 2020.",
   "extra_query": MUTATION_WORD,
-  "extra_why": "APP's own name contains 'amyloid', so rule 2b removes nothing: without a mutation word the search returns 1,619 papers, most on normal APP.",
+  "extra_why": "APP's own name contains 'amyloid', so rule 2b removes nothing: without a mutation word the first search, to 2000, returned 1,619 papers, most on normal APP.",
   "second_search": '(amyloid[ti] OR abeta[ti] OR "a beta"[ti] OR "beta-protein"[ti]) AND (Dutch[tiab] OR Flemish[tiab] OR E22Q[tiab] OR E693Q[tiab] OR A21G[tiab] OR A692G[tiab] OR E22G[tiab] OR E693G[tiab] OR E22K[tiab] OR E693K[tiab] OR D23N[tiab] OR D694N[tiab] OR "codon 22"[tiab] OR "position 22"[tiab] OR "codon 692"[tiab] OR "codon 693"[tiab])',
   "second_why": "Studies of Aβ peptide carrying a mutation that lies inside Aβ name Aβ in the title, not APP.",
  },
  "PSEN1": {
   "years": ("1996", "2020"),
-  "years_why": "The lab head asked for 1996 to 2010, then on 23 December 2026 to 2020.",
+  "years_why": "The lab head asked for 1996 to 1999 (22 December 2026), then 1996 to 2010 and 1996 to 2020 (23 December 2026).",
  },
  "APOE4": {"legacy": "Screened before this file existed, with apoe4_gate/gate.py: the same rules 1 to 10, but studies of people only were removed by a rule on PubMed tags (rule 3) and conference abstracts by rule 11, not by readers; route papers were then read in full text. Its layer cannot be rebuilt from this file."},
  "SORL1": {"legacy": "Screened before this file existed, with sorl1_gate/gate.py (a copy of the APOE4 gate). Its layer cannot be rebuilt from this file."},
@@ -130,15 +130,20 @@ def country_of(strings):   # only for the count of papers by country; no rule us
     return ''
 def entry(gene):
     R = json.load(open('raw.json')); ids = [r['pmid'] for r in R]; CODE = {v[0]: k for k, v in COUNTRIES.items()}
-    if not os.path.exists('authors_openalex.json'):   # kept so the country rule can be run again with the same answers
-        OA = {}
-        for i in range(0, len(ids), 50):
-            r = get('https://api.openalex.org/works?per-page=100&select=ids,authorships&filter=pmid:' + '|'.join(ids[i:i + 50]))
+    # Saved so the country rule can be run again with the same answers. Papers not yet in the saved file
+    # (a search widened later) are looked up and added; answers already saved are never replaced.
+    saved = json.load(open('authors_openalex.json')) if os.path.exists('authors_openalex.json') else {'date': datetime.date.today().isoformat(), 'authors': {}}
+    OA = saved['authors']; todo = [p for p in ids if p not in OA]
+    if todo:
+        for i in range(0, len(todo), 50):
+            r = get('https://api.openalex.org/works?per-page=100&select=ids,authorships&filter=pmid:' + '|'.join(todo[i:i + 50]))
             for w in r.get('results', []):
                 pm = w['ids'].get('pmid', '').rsplit('/', 1)[-1]; au = w['authorships']
-                if au: OA[pm] = {'first': (au[0].get('raw_affiliation_strings') or [], au[0].get('countries') or []), 'last': (au[-1].get('raw_affiliation_strings') or [], au[-1].get('countries') or [])}
+                if au and pm not in OA: OA[pm] = {'first': (au[0].get('raw_affiliation_strings') or [], au[0].get('countries') or []), 'last': (au[-1].get('raw_affiliation_strings') or [], au[-1].get('countries') or [])}
             time.sleep(0.3)
-        json.dump({'date': datetime.date.today().isoformat(), 'authors': OA}, open('authors_openalex.json', 'w'), ensure_ascii=False)
+        for p in todo: OA.setdefault(p, None)   # looked up, nothing found: do not ask again
+        saved['added'] = datetime.date.today().isoformat()
+        json.dump(saved, open('authors_openalex.json', 'w'), ensure_ascii=False)
     OA = json.load(open('authors_openalex.json'))['authors']
     def who(r, w):
         s = r[w + '_aff']

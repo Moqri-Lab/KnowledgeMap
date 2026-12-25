@@ -5,7 +5,7 @@
 
 Layers are map/layers/<GENE>.json, in the order given by map/layers/order.json. The first is the gene shown on opening.
 The map folder (index.html and data/) is what goes on the site, unchanged."""
-import json, os
+import html, json, os, re
 H = os.path.dirname(os.path.abspath(__file__)); M = os.path.join(H, "map"); L = os.path.join(M, "layers")
 order = json.load(open(os.path.join(L, "order.json")))
 GENES = {g: json.load(open(os.path.join(L, g + ".json"), encoding="utf-8")) for g in order}
@@ -28,7 +28,7 @@ def four_routes(d):
     return d
 
 GENES = {g: four_routes(d) for g, d in GENES.items()}
-VAR = json.load(open(os.path.join(L, "variants.json"), encoding="utf-8"))   # written by variants.py
+VAR = json.load(open(os.path.join(L, "variants.json"), encoding="utf-8"))   # written by ../gate/rules.py variants
 import copy
 for g in list(GENES):   # a gene shown as two rows (the rule is SPLIT in ../gate/rules.py; the wording is "split" in the gene's cfg.json)
     sp = json.load(open(os.path.join(H, "..", g.lower() + "_gate", "cfg.json"), encoding="utf-8")).get("split") if os.path.exists(os.path.join(H, "..", g.lower() + "_gate", "cfg.json")) else None
@@ -45,6 +45,14 @@ for g, d in GENES.items():
         keep = set(v["keep"]); d["P"] = [p for p in d["P"] if p[0] in keep]; d["key"] = [k for k in d.get("key", []) if k in keep]
         ids = {str(p[0]) for p in d["P"] + d.get("LM", [])}   # links between papers: drop those that point at a paper no longer shown
         d["links"] = {k: [l for l in ls if str(l[1]) in ids] for k, ls in d.get("links", {}).items() if str(k) in ids}
+        if d.get("method"):   # a layer's own method text was written before this rule: give the count now shown and state the rule
+            shown = sum(1 for p in d["P"] if p[10] != 2)
+            m, k = re.subn(r"the map shows the \d+", "the map shows " + str(shown) + ": the ones", d["method"]); assert k == 1, g
+            extra = ("<p><b>Two APP rows.</b> " + html.escape(d["gene"]["note"]) + "</p>" if d["gene"].get("note") else "") + (
+                "<p><b>Specific changes only.</b> A paper is shown only if it examines a specific change to the gene: a named variant or mutation, "
+                "or a named kind of manipulation (knockout, knockdown, more protein and the like); " + str(v["before"] - v["n"]) +
+                " papers that would otherwise score a route are left out because none is named. They are in the data table.</p>")
+            i = m.index("<p><b>What is shown.</b>"); d["method"] = m[:i] + extra + m[i:]
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag

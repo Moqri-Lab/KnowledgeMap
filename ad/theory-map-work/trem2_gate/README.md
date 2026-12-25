@@ -1,6 +1,6 @@
 # TREM2 to amyloid: evidence gate and screen
 
-A third gene for the gene-to-amyloid map, screened with the same entry rules, routes and reader rules as the APOE4 and SORL1 projects. Nothing here reads those projects' files; the APOE4 project's map builder reads this project's `map/data.json`.
+A third gene for the gene-to-amyloid map, screened with the same entry rules, routes and reader rules as the APOE4 and SORL1 projects. Nothing here reads those projects' files.
 
 ## Steps
 
@@ -12,7 +12,7 @@ A third gene for the gene-to-amyloid map, screened with the same entry rules, ro
 
 ## Result
 
-30 direct, 55 partly relevant, 21 reviews, 13 not relevant. Direct papers by route: breakdown by cells 15 (14 support, 1 contradicts); deposits 9 (3 support, 1 no difference, 2 mixed, 3 not compared); aggregation 2 (both support); clearance with brain fluid 1 (contradicts); no step tested 3. The map shows 21. Twenty-three direct or partly relevant papers have the microglial response to plaques as their main result; no route covers it.
+30 direct, 55 partly relevant, 21 reviews, 13 not relevant. Direct papers by route: breakdown by cells 15 (14 support, 1 contradicts); deposits 9 (3 support, 1 no difference, 2 mixed, 3 not compared); aggregation 2 (both support); clearance with brain fluid 1 (contradicts); no step tested 3. The map showed 21; with the specific-change rule added on 23 December 2026 it shows 15. Twenty-three direct or partly relevant papers have the microglial response to plaques as their main result; no route covers it.
 
 ## Limits
 

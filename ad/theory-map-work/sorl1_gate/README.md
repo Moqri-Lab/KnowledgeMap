@@ -1,6 +1,6 @@
 # SORL1 to amyloid: evidence gate and screen
 
-A second gene for the gene-to-amyloid map, screened with the same entry rules, routes and reader rules as the APOE4 project (`../apoe4_gate`). Nothing here reads that project's files; its map builder reads this project's `map/data.json`.
+A second gene for the gene-to-amyloid map, screened with the same entry rules, routes and reader rules as the APOE4 project (`../apoe4_gate`). Nothing here reads that project's files.
 
 ## Steps
 
@@ -11,7 +11,7 @@ A second gene for the gene-to-amyloid map, screened with the same entry rules, r
 
 ## Result
 
-26 direct, 16 partly relevant, 9 reviews, 8 not relevant. Of the 26 direct papers, 23 are on production (20 support, 1 no difference, 2 not compared) and 3 on breakdown by cells (1 supports, 2 not compared). None contradicts, and none is on aggregation, deposits, exit to blood or exit via brain fluid. The map shows 21.
+26 direct, 16 partly relevant, 9 reviews, 8 not relevant. Of the 26 direct papers, 23 are on production (20 support, 1 no difference, 2 not compared) and 3 on breakdown by cells (1 supports, 2 not compared). None contradicts, and none is on aggregation, deposits, exit to blood or exit via brain fluid. The map showed 21; with the specific-change rule added on 23 December 2026 it shows 17.
 
 ## Limits
 
