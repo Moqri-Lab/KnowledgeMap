@@ -103,5 +103,10 @@
   "pmid": "27472885",
   "why": "The only paper on the map that supports this route.",
   "candidates": 1
+ },
+ "BIN1|3": {
+  "pmid": "27895104",
+  "why": "Bin1 loss of function in neurons raises Aβ generation; with Bin1 reduced, BACE1 is trapped in early endosomes and fails to recycle in axons.",
+  "candidates": 3
  }
 }
