@@ -79,5 +79,7 @@
   ],
   "end": "The papers below ask what losing TREM2 does to Aβ, starting with mice that lack it."
  },
- "stories": {}
+ "stories": {},
+ "method_extra": "",
+ "history": "<p><b>How the carried-over calls were made.</b> This describes the earlier TREM2 list and is not updated by this rebuild. Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 8 of the 119 calls made before the country rule was widened; its call stands. Result for the 110 papers now listed: 28 direct, 52 partly relevant, 19 reviews, 11 not relevant.</p>"
 }

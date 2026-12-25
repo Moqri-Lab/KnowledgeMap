@@ -96,5 +96,7 @@
   ],
   "end": "The papers below ask what losing SORLA does to Aβ."
  },
- "stories": {}
+ "stories": {},
+ "method_extra": "",
+ "history": "<p><b>How the carried-over calls were made.</b> This describes the earlier SORL1 list and is not updated by this rebuild. Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 3 of the 59 calls made before the country rule was widened; its call stands. Result for the 58 papers now listed: 26 direct, 15 partly relevant, 9 reviews, 8 not relevant.</p>"
 }
