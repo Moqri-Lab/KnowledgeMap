@@ -27,12 +27,6 @@
  "limits": "Papers that do not name BIN1 in the title are missing, as are papers left out by the country rule.",
  "phases": [
   [
-   2013,
-   1,
-   "First tests in cells",
-   "Changing BIN1 levels in a cell line is tested for an effect on how APP is cut."
-  ],
-  [
    2016,
    1,
    "BACE1 trafficking",
@@ -41,8 +35,8 @@
   [
    2019,
    1,
-   "Mice, variants and isoforms",
-   "Mice with less BIN1 are tested for a change in Aβ, and coding variants and the neuronal isoform are studied."
+   "Coding variants",
+   "Knockdown is repeated with rescue: normal BIN1 restores Aβ levels, and two loss-of-function coding variants do not."
   ]
  ],
  "prologue": {

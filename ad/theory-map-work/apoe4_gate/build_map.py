@@ -76,6 +76,9 @@ for g in sorted(k for k in GENES if k != "APPAB"):
 w = csv.writer(open(os.path.join(M, "data", "all_screened_papers.csv"), "w", newline="", encoding="utf-8-sig"))
 w.writerow(["Gene", "Question", "PMID", "First author", "Year", "Journal", "Title", "Call", "System", "Route or tau measure", "Verdict on the claim", "Result", "Finding", "How the gene was changed", "Counted on the page", "Changed by second reader", "PubMed link"]); w.writerows(rows)
 print("all_screened_papers.csv:", len(rows), "rows")
+for d in GENES.values():   # one spelling of the peptide in the finding lines
+    for p in d["P"]:
+        if isinstance(p[11], str): p[11] = p[11].replace("Abeta", "Aβ")
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag
