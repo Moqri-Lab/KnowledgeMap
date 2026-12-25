@@ -61,6 +61,21 @@ if os.path.exists(f):
     for k, v in json.load(open(f, encoding="utf-8")).items():
         g, r = k.split("|")
         if g in GENES and any(str(p[0]) == v["pmid"] and str(p[10]) == r and p[17] == 0 for p in GENES[g]["P"]): GENES[g].setdefault("strong", {})[r] = [v["pmid"], v["why"], v["candidates"]]
+# One table of every screened paper, all genes and both questions: data/all_screened_papers.csv, made from the per-gene tables.
+import csv, glob
+FILE = {"APOE4": "candidates_screened.csv"}; rows = []
+for g in sorted(k for k in GENES if k != "APPAB"):
+    onmap = {str(p[0]) for k in (g, "APPAB" if g == "APP" else g) for p in GENES[k]["P"] if p[17] < 2 and not any(len(gr) > 2 and gr[2] and p[10] in gr[1] for gr in GENES[k]["groups"])}   # the outcome group (deposits) is not shown
+    f = os.path.join(M, "data", FILE.get(g, g.lower() + "_candidates_screened.csv"))
+    for r in csv.DictReader(open(f, encoding="utf-8-sig")):
+        rows.append(["APOE" if g == "APOE4" else g, "Amyloid", r["PMID"], r["First author"], r["Year"], r["Journal"], r["Title"], r["Call"], r["System"], r["Route"], r["Route verdict"], r["Route result"], r["Key finding"], r.get("Mutation studied", ""), "yes" if r["PMID"] in onmap else "no", r.get("Second reader changed", ""), r["PubMed link"]])
+    f = os.path.join(M, "data", g.lower() + "_tau_candidates_screened.csv")
+    if os.path.exists(f):
+        for r in csv.DictReader(open(f, encoding="utf-8-sig")):
+            rows.append(["APOE" if g == "APOE4" else g, "Tau", r["PMID"], r["First author"], r["Year"], r["Journal"], r["Title"], r["Call"], r["System"], r["Tau measure"], r["Verdict on the tau claim"], r["Result"], r["Finding"], r["How the gene was changed"], r["Counted in the column"], r["Changed by second reader"], r["PubMed link"]])
+w = csv.writer(open(os.path.join(M, "data", "all_screened_papers.csv"), "w", newline="", encoding="utf-8-sig"))
+w.writerow(["Gene", "Question", "PMID", "First author", "Year", "Journal", "Title", "Call", "System", "Route or tau measure", "Verdict on the claim", "Result", "Finding", "How the gene was changed", "Counted on the page", "Changed by second reader", "PubMed link"]); w.writerows(rows)
+print("all_screened_papers.csv:", len(rows), "rows")
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag

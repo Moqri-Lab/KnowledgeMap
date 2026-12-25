@@ -79,7 +79,6 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <h2 id="h1" style="font-size:22px;margin-top:4px"></h2>
 <p class="sub" id="lede"></p>
 <div class="stats" id="stats"></div>
-<p class="sub" id="dataLinks"></p>
 <div class="filters" id="filters"></div>
 
 <div class="grid" style="display:block">
@@ -106,6 +105,11 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <section class="card">
  <details><summary>Method and definitions</summary><div id="method"></div></details>
 </section>
+<footer style="margin:26px 0 10px;padding-top:14px;border-top:1px solid var(--grid);font-size:13.5px;color:var(--ink2);line-height:1.9">
+ <div><b style="color:var(--ink)">Data.</b> <a href="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/all_screened_papers.csv">All screened papers, every gene, amyloid and tau (one CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page, data and working files on GitHub</a></div>
+ <div><a href="https://github.com/Moqri-Lab/KnowledgeMap/issues/new" target="_blank" rel="noopener">Report an issue or make a suggestion</a></div>
+ <div>Developed by Mahdi Moqri · Version 2026.12 (next update 2027.01)</div>
+</footer>
 </main>
 <div id="tip"></div>
 
@@ -372,8 +376,6 @@ function setGene(g){
   $("routesSub").textContent=`Level of support = papers that support (✓) minus papers that contradict (✕). Click a box for its papers.`;
   $("lede").textContent="Experimental papers, sorted by the step of amyloid-β each tests. "+(D.fulltext?"Every paper shown was read in full.":"Built from abstracts, not checked against the full papers.");
   filters();method();prologue();render();
-  const base="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/", file={APOE4:"candidates_screened.csv",SORL1:"sorl1_candidates_screened.csv",TREM2:"trem2_candidates_screened.csv",PSEN2:"psen2_candidates_screened.csv",PSEN1:"psen1_candidates_screened.csv",APPAB:"app_candidates_screened.csv"}[g]||g.toLowerCase()+"_candidates_screened.csv";
-  $("dataLinks").innerHTML=`All screened papers: <a href="${base}${file}">data table for ${esc(g)} (CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page and data on GitHub</a>`;
 }
 setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
 let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
