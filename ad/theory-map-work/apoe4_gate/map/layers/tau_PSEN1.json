@@ -29,26 +29,26 @@
 "Animal"
 ]
 ],
-"read": 53,
+"read": 75,
 "calls": {
 "direct": 8,
-"people only": 25,
-"partial": 12,
-"not relevant": 8
+"people only": 32,
+"partial": 22,
+"not relevant": 13
 },
 "direct_verdicts": {
 "No difference": 2,
 "Supports": 4,
 "Not compared": 2
 },
-"changed": 0,
+"changed": 1,
 "log": {
-"1-2a. PSEN1 or presenilin 1 in title and a tau term, published 1996 to 2020": 285,
-"2b. tau in title or three times in abstract": 93,
-"4. English, not a preprint": 89,
-"5. not comment, editorial, news or erratum": 88,
-"6. not retracted": 88,
-"12. neither first nor last author lists an affiliation in a country on the list": 54
+"1-2a. PSEN1 or presenilin 1 in title and a tau term, published from 1996": 485,
+"2b. tau in title or three times in abstract": 168,
+"4. English, not a preprint": 161,
+"5. not comment, editorial, news or erratum": 158,
+"6. not retracted": 158,
+"12. neither first nor last author lists an affiliation in a country on the list": 76
 },
 "journal_out": 1,
 "search_date": "2026-12-25",

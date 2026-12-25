@@ -14,29 +14,55 @@
 "Yes",
 "Osaka",
 "Animal"
+],
+[
+"33752701",
+"Clayton",
+"2021",
+"Mol Neurodegener",
+"Plaque associated microglia hyper-secrete extracellular vesicles and accelerate tau propagation in a humanized APP mouse model.",
+"Spread",
+0,
+"Tau propagation from entorhinal cortex to dentate gyrus was greater in App NL-G-F knock-in than wild-type mice.",
+"Yes",
+"Swedish; Arctic",
+"Animal"
+],
+[
+"36635241",
+"Huang",
+"2022",
+"eNeuro",
+"Increase in Tau Pathology in P290S Mapt Knock-In Mice Crossed with App NL-G-F Mice.",
+"Aggregation",
+0,
+"Tau P290S knock-in mice crossed with App NL-G-F had more tau pathology and seeding than P290S mice alone.",
+"Yes",
+"Swedish; Arctic",
+"Animal"
 ]
 ],
-"read": 71,
+"read": 91,
 "calls": {
 "people only": 13,
 "review": 8,
-"direct": 18,
-"partial": 28,
-"not relevant": 4
+"direct": 23,
+"partial": 42,
+"not relevant": 5
 },
 "direct_verdicts": {
-"Not compared": 10,
-"Supports": 7,
+"Not compared": 11,
+"Supports": 11,
 "Mixed": 1
 },
-"changed": 3,
+"changed": 4,
 "log": {
-"1-2a. Published up to 2020 and either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 534,
-"2b. tau in title or three times in abstract": 75,
-"4. English, not a preprint": 75,
-"5. not comment, editorial, news or erratum": 75,
-"6. not retracted": 75,
-"12. neither first nor last author lists an affiliation in a country on the list": 72
+"1-2a. Either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 694,
+"2b. tau in title or three times in abstract": 99,
+"4. English, not a preprint": 98,
+"5. not comment, editorial, news or erratum": 98,
+"6. not retracted": 98,
+"12. neither first nor last author lists an affiliation in a country on the list": 92
 },
 "journal_out": 1,
 "search_date": "2026-12-25",

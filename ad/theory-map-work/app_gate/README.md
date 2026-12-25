@@ -28,3 +28,7 @@ On 23 December 2026 the lab head asked for APP to be shown as two rows. The rule
 ## Country rule rerun (25 December 2026)
 
 When the list was extended past 2000, the saved author lookup (`authors_openalex.json`) still covered only the first run's 805 papers, so 509 kept papers with no affiliation in PubMed had not been checked against the country list. `../gate/rules.py entry` now looks up any paper missing from the saved file and adds it, without replacing saved answers. Rerun for APP, it left out two more papers (1,529 to 1,527 after the entry rules; 1,506 after the journal rule). Neither was on the map. Their reader calls stay in the reader files and are not used.
+
+## Extended to the present
+
+On 25 December 2026 the upper year was removed (the to-2020 lists are kept in `to2020/`): 2,208 found, 1,750 after the entry and journal rules. The 244 added papers are in batch 33 to 38, read by first and second readers under the same briefs; the second readers changed 34 entries. Calls now: 964 partial, 236 people only, 214 not relevant, 209 direct, 127 review. Where the text above says the list stops at 2020, that was true until this date.

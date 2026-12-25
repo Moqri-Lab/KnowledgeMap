@@ -7,3 +7,5 @@ Made on 25 December 2026. For each row of the table and each route, two readers 
 3. `python3 ../gate/build_strongest.py apply` writes `../apoe4_gate/map/layers/strongest.json`; `../apoe4_gate/build_map.py` puts it on the page. A group with one candidate takes that paper without a reader.
 
 Limits: abstracts only; one pick per route; several picks were close calls (noted in the readers' `why` and in this session's record), and a pick is dropped if its paper leaves the map. Rerun the three steps after any change to the papers on the map.
+
+On 25 December 2026 PSEN1 and APP were extended past 2020, which added supporting papers to four groups (PSEN1 production, APP production, APP-Aβ aggregation and production). Those four were read again from `input_4.md`; the picks are `pick1_4.json` and `pick2_4.json`, which replace the earlier picks for those groups. No pick changed.

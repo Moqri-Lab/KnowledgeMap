@@ -66,9 +66,9 @@ LABEL = {
  "APOE4": "1-2a. apoE in title and an amyloid term",
  "SORL1": "1-2a. SORL1, SORLA or LR11 in title and an amyloid term",
  "TREM2": "1-2a. TREM2 in title and an amyloid term",
- "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2020",
+ "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published from 1996",
  "PSEN2": "1-2a. PSEN2 or presenilin 2 in title and an amyloid term",
- "APP": "1-2a. Published up to 2020 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
+ "APP": "1-2a. Either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
  "CLU": "1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term",
  "ABCA7": "1-2a. ABCA7 in title and an amyloid term",
  "BIN1": "1-2a. BIN1, bridging integrator 1 or amphiphysin 2 in title and an amyloid term",
@@ -80,16 +80,16 @@ LABEL = {
 MUTATION_WORD = '(mutation[tiab] OR mutations[tiab] OR mutant[tiab] OR mutants[tiab] OR Swedish[tiab] OR London[tiab] OR familial[tiab])'
 EXCEPTIONS = {
  "APP": {
-  "years": ("1987", "2020"),
-  "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000, then on 23 December 2026 up to 2005, then 2010, 2015 and 2020.",
+  "years": ("1987", "3000"),
+  "years_why": "APP has by far the largest literature; the lab head asked for papers up to 2000, then on 23 December 2026 up to 2005, then 2010, 2015 and 2020, and on 25 December 2026 up to the present. The first year stays because APP was named in 1987.",
   "extra_query": MUTATION_WORD,
   "extra_why": "APP's own name contains 'amyloid', so rule 2b removes nothing: without a mutation word the first search, to 2000, returned 1,619 papers, most on normal APP.",
   "second_search": '(amyloid[ti] OR abeta[ti] OR "a beta"[ti] OR "beta-protein"[ti]) AND (Dutch[tiab] OR Flemish[tiab] OR E22Q[tiab] OR E693Q[tiab] OR A21G[tiab] OR A692G[tiab] OR E22G[tiab] OR E693G[tiab] OR E22K[tiab] OR E693K[tiab] OR D23N[tiab] OR D694N[tiab] OR "codon 22"[tiab] OR "position 22"[tiab] OR "codon 692"[tiab] OR "codon 693"[tiab])',
   "second_why": "Studies of Aβ peptide carrying a mutation that lies inside Aβ name Aβ in the title, not APP.",
  },
  "PSEN1": {
-  "years": ("1996", "2020"),
-  "years_why": "The lab head asked for 1996 to 1999 (22 December 2026), then 1996 to 2010 and 1996 to 2020 (23 December 2026).",
+  "years": ("1996", "3000"),
+  "years_why": "The lab head asked for 1996 to 1999 (22 December 2026), then 1996 to 2010 and 1996 to 2020 (23 December 2026), then to the present (25 December 2026). The first year stays: the PSEN1 gene was found in 1995.",
  },
  "APOE4": {"carried_why": "First screened with its own script (apoe4_gate/gate.py, deleted on 25 December 2026), before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
  "SORL1": {"carried_why": "First screened with its own script (sorl1_gate/gate.py, deleted on 25 December 2026), before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},

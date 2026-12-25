@@ -40,29 +40,55 @@
 "Yes",
 "London",
 "Cells"
+],
+[
+"35067965",
+"Xu",
+"2022",
+"Neuropathol Appl Neurobiol",
+"TAPPing into the potential of inducible tau/APP transgenic mice.",
+"Aggregation",
+0,
+"Tau mice crossed with Swedish/Indiana APP mice developed robust tauopathy, unlike tau mice without the APP transgene.",
+"Yes",
+"Swedish; V717F",
+"Animal"
+],
+[
+"41816611",
+"Liu",
+"2026",
+"NPJ Dement",
+"APP E590D mutation increases generation of Aβ and Aη peptides and exacerbates tauopathy.",
+"Phosphorylation",
+0,
+"APP E590D increased tau seeding and aggregation in cells and worsened phospho-tau pathology in tau P301S mice.",
+"Yes",
+"E590D",
+"Animal"
 ]
 ],
-"read": 71,
+"read": 91,
 "calls": {
 "people only": 13,
 "review": 8,
-"direct": 18,
-"partial": 28,
-"not relevant": 4
+"direct": 23,
+"partial": 42,
+"not relevant": 5
 },
 "direct_verdicts": {
-"Not compared": 10,
-"Supports": 7,
+"Not compared": 11,
+"Supports": 11,
 "Mixed": 1
 },
-"changed": 3,
+"changed": 4,
 "log": {
-"1-2a. Published up to 2020 and either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 534,
-"2b. tau in title or three times in abstract": 75,
-"4. English, not a preprint": 75,
-"5. not comment, editorial, news or erratum": 75,
-"6. not retracted": 75,
-"12. neither first nor last author lists an affiliation in a country on the list": 72
+"1-2a. Either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 694,
+"2b. tau in title or three times in abstract": 99,
+"4. English, not a preprint": 98,
+"5. not comment, editorial, news or erratum": 98,
+"6. not retracted": 98,
+"12. neither first nor last author lists an affiliation in a country on the list": 92
 },
 "journal_out": 1,
 "search_date": "2026-12-25",
