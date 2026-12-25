@@ -5,7 +5,7 @@
  "search_extra": ", published from 1996 to 2020 only",
  "gene": {
   "name": "PSEN1",
-  "title": "How do PSEN1 mutations lead to more amyloid? (1996–2020 papers)",
+  "title": "How do PSEN1 mutations lead to more amyloid? (papers to 2020)",
   "routes": "Routes from PSEN1 mutations to amyloid",
   "source": "PSEN1 mutation",
   "subject": "a PSEN1 mutation",
@@ -86,7 +86,7 @@
     []
    ]
   ],
-  "end": "The papers below, from 1996 to 2020, ask what a disease mutation in PSEN1 does to Aβ compared with normal PSEN1."
+  "end": "The papers below, to 2020, ask what a disease mutation in PSEN1 does to Aβ compared with normal PSEN1."
  },
  "now": 2020,
  "search_date": "2026-12-23"

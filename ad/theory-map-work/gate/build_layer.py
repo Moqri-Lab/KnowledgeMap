@@ -8,7 +8,9 @@ which stand) and cfg.json (gene wording, claims, timeline headings, prologue). W
   ../apoe4_gate/map/layers/<GENE>.json            the gene's data for the page
   ../apoe4_gate/map/data/<file named in cfg.json>  the screened list
 and this gene's rows in ../apoe4_gate/map/data/excluded_by_country_rule.csv.
-Routes, groups and colours are taken from the SORL1 layer so that every gene shares them. Then run ../apoe4_gate/build_map.py."""
+Routes, groups and colours are in ../apoe4_gate/map/layers/routes.json, shared by every gene.
+A gene first screened before the shared rules (APOE4, SORL1, TREM2) has reader2_carried.json, the calls carried over, and may have
+carry.json: display fields and decisions from its earlier readings that are kept as they were and not rebuilt. Then run ../apoe4_gate/build_map.py."""
 import sys,json,csv,io,os,time,urllib.request,copy,collections as C
 H=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),sys.argv[1].lower()+'_gate'); os.chdir(H); MAP='../apoe4_gate/map/'
 d='.'; cfg=json.load(open(f'{d}/cfg.json')); g=cfg['name']
@@ -57,7 +59,7 @@ for r in E['excluded_country']:
     ex.append([g,r['pmid'],r['first'],r['last'],r['year'],r['journal'],r['title'],'; '.join(r['c_first']),r['c_basis'][0],'; '.join(r['c_last']),r['c_basis'][1],'not read','','',f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"])
 o=io.StringIO(newline=''); csv.writer(o,lineterminator='\r\n').writerows(ex); open(f,'wb').write(('\ufeff'+o.getvalue()).encode('utf-8'))
 # page data
-S=json.load(open(MAP+'layers/SORL1.json',encoding='utf-8'))
+S=json.load(open(MAP+'layers/routes.json',encoding='utf-8'))   # route names, groups and colours, shared by every gene
 B={p for p in T if R[p]['call'] in('direct','partial','review')}
 P=[]
 for p in T:
@@ -74,6 +76,13 @@ D={'gene':cfg['gene'],'P':P,'LM':[],'key':[p[0] for p in P],'stories':cfg.get('s
    'log':dict(list(E['log'].items())+[('10. journal not low-rated',len(K)-len(JX)),('13. not a study of people only (judged by the readers)',len(T))]),'icite':cfg.get('search_date','2026-12-22'),
    'theories':S['theories'],'groups':S['groups'],'slots':S['slots'],'tkeys':S['tkeys'],'rextra':S['rextra'],'prologue':cfg['prologue'],
    'countryrule':{'removed':len(E['excluded_country'])}}
+CARRY=json.load(open('carry.json',encoding='utf-8')) if os.path.exists('carry.json') else {}
+if CARRY:   # kept from earlier readings of this gene: display fields of papers already on the map, and layer fields the page uses
+    off=CARRY.get('off_map',{}); D['P']=P=[p for p in P if p[0] not in off]; D['key']=[p[0] for p in P]; D['verdicts']={p[0]:VDS[p[17]] for p in P}
+    for p in P:
+        for i,v in CARRY.get('rows',{}).get(p[0],{}).items(): p[int(i)]=v
+        if p[0] in CARRY.get('basis',{}): D['basis'][p[0]]=CARRY['basis'][p[0]]
+    D.update(CARRY.get('layer',{}))
 READ=[p for p in K if R[p]['call']!='not read']
 nchg=sum(bool(R[p].get('changed')) for p in READ)
 L=E['log']; steps=list(L.items())

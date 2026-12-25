@@ -1,0 +1,442 @@
+[
+ {
+  "pmid": "8103823",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 frequency was raised in late-onset Alzheimer's disease but not in other amyloid-forming diseases or controls; Aβ not measured.",
+  "finding": "The ε4 allele was over-represented in late-onset Alzheimer's disease but not in Creutzfeldt-Jakob disease, familial amyloid polyneuropathy, Down's syndrome or elderly controls.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8415756",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Autopsied Alzheimer patients with ε4 had more plaque and vascular Aβ deposits than ε3 homozygotes.",
+  "finding": "In late-onset Alzheimer autopsy brains, one or two ε4 alleles were strongly associated with increased vascular and plaque Aβ deposition compared with ε3/ε3.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7810577",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 dose correlated modestly with cortical senile plaque density and was associated with amyloid angiopathy.",
+  "finding": "In 91 autopsy-confirmed Alzheimer cases, ε4 was associated with amyloid angiopathy and modestly with plaque density, but not with tangles or age at onset.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7824200",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Three ε3/ε4 autopsy cases had denser Aβ deposits than ε3/ε3 cases, including one non-demented woman.",
+  "finding": "In 27 autopsied elderly cases, ε3/ε4 carriers had higher Aβ deposit density than ε3/ε3 subjects, with or without Alzheimer's disease.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7847069",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "ApoE labelled early plaques and was more extensive than Aβ in early amyloid angiopathy and extracellular tangles.",
+  "finding": "Immunostaining of autopsy brains suggested apoE accumulates at the earliest stage of plaque formation and precedes Aβ deposition in extracellular tangles and vessel walls.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "7992850",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In Parkinson's disease brains, Aβ accumulated more in cases with an ε4 allele than without.",
+  "finding": "ε4 frequency was raised in both Alzheimer and Lewy body dementia, though tau pathology was specific to Alzheimer's; ε4 carriers with Parkinson's disease had more Aβ.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8070517",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE immunoreactivity was found in plaques, vessels and neurons, with apoE-positive neurites close to Aβ plaques.",
+  "finding": "ApoE was present in hippocampal neurons without tangles in Alzheimer, Parkinson and some control brains, as well as in plaques, astrocytes and vessels.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8080251",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 did not change onset, death age, dementia or strokes in APP 693 or 692 mutation carriers.",
+  "finding": "Clinical expression of the APP codon 693 and 692 mutations did not differ between carriers with and without the ε4 allele.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8177532",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "ApoE stained plaque cores and cortical and cerebellar diffuse plaques but not striatal or thalamic diffuse plaques.",
+  "finding": "ApoE immunoreactivity in diffuse plaques varied by brain region, matching where small amounts of fibrillar amyloid occur, suggesting an association with fibril formation.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "7478253",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE staining was diffuse in diffuse Aβ deposits, strong in plaque cores, and present in some microglia.",
+  "finding": "In Alzheimer brain, microglia, some apoE-positive, clustered in apoE-labelled plaque cores while astrocytes there lacked apoE, implicating microglia in apoE deposition.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "7501233",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In Down's syndrome brains, Aβ42(43) and Aβ40 deposit amounts did not differ between ε4 carriers and non-carriers.",
+  "finding": "In 20 elderly Down's syndrome patients, the amount of deposited Aβ did not depend on apoE genotype, though ε4 carriers died younger.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7566000",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Cortical Aβ deposition was lowest in ε2/ε3, intermediate in ε3/ε3 and highest in ε3/ε4 elderly subjects.",
+  "finding": "In 92 autopsied people aged over 85, ε4 was associated with Alzheimer's disease and with greater cortical Aβ deposition, even without dementia.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7583250",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "ApoE labelled most plaque types, but some early fibrillar Aβ deposits carried no apoE or apoJ.",
+  "finding": "In Alzheimer and Down's syndrome brains, apoE and apoJ staining of Aβ deposits varied by region, and neither seemed necessary to start Aβ fibril formation.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "7585009",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 frequency was 0.52 in head-injury deaths with Aβ deposits and 0.16 in those without.",
+  "finding": "Among people dying after severe head injury, those with brain Aβ deposition had a much higher ε4 allele frequency than those without.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7595656",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE-positive neocortical plaque counts were higher in ε4/4 cases; striatal diffuse Aβ plaques lacked apoE.",
+  "finding": "In 100 Alzheimer brains, apoE-positive plaques were fewer than Aβ-positive plaques, more numerous in ε4 homozygotes, and absent from striatal diffuse plaques.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7654074",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 raised odds of moderate or severe cerebral amyloid angiopathy 2.9-fold; two copies 13.1-fold.",
+  "finding": "ε4 was associated with cerebral amyloid angiopathy at autopsy and with angiopathy-related haemorrhage, independently of Alzheimer's disease.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7670501",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "The Alzheimer risk from ε4 dose was modified by an α1-antichymotrypsin signal-peptide polymorphism; Aβ not measured.",
+  "finding": "A common α1-antichymotrypsin polymorphism conferred Alzheimer risk and modified the ε4 gene-dose effect, with the ACT/AA plus ε4/4 combination strongly enriched in patients.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7710373",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Down's syndrome patients over 50 with ε4 had more than twice the amyloid burden of non-carriers.",
+  "finding": "In 36 Down's syndrome brains, amyloid accumulated between ages 30 and 50 then plateaued, and ε4 carriers over 50 had higher amyloid burden.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7717688",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Cerebrospinal fluid Aβ levels were similar in Alzheimer patients with ε3/3, ε3/4 and ε4/4 genotypes.",
+  "finding": "Cerebrospinal fluid Aβ fell with increasing dementia severity in Alzheimer's disease and was not influenced by apoE genotype.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7724603",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "ε4 Alzheimer brains had more plaques than ε3 brains but an unchanged plaque size distribution.",
+  "finding": "Plaque sizes were log-normally distributed; ε4 increased plaque number without changing size, suggesting more plaque initiation, whereas trisomy 21 shifted plaques larger.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7740560",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Amyloid accumulation was unrelated to atherosclerosis; no Aβ comparison by apoE genotype is stated.",
+  "finding": "Alzheimer patients with ε4 had more severe coronary, but not cerebral, atherosclerosis, and atherosclerosis was unrelated to the amount of brain amyloid.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "7824144",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In Lewy body disease, diffuse Aβ plaque density was lower in ε3/3 than in ε2 or ε4 carriers.",
+  "finding": "In 18 Lewy body disease cases without Alzheimer's, ε3/3 cases had fewer diffuse Aβ plaques, and ε4 carriers had more CA2-3 neuritic degeneration.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8596645",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 correlated with more neocortical amyloid and neuritic pathology; ε2 was protective against both.",
+  "finding": "In 76 Alzheimer autopsy cases, ε4 dose correlated with more amyloid and neuritic pathology and ε2 with less, with differing strength for the two lesions.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8571412",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Proportion of amyloid-laden occipital vessels did not differ significantly between ε3/3 and ε3/4 elderly cases.",
+  "finding": "In 88 autopsied elderly people, cerebral amyloid angiopathy severity did not differ significantly by apoE genotype, suggesting ε4 is not a strong risk factor.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8572669",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ deposition in superior temporal sulcus was elevated with ε4; tangles were not related to genotype.",
+  "finding": "In Alzheimer patients, ε4 was associated with earlier onset and more Aβ deposition, but not with rate of progression or tangle counts.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8624094",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In elderly Down's syndrome patients, ε2 was associated with longevity and preserved cognition; Aβ not measured.",
+  "finding": "In a clinically evaluated cohort of elderly people with Down's syndrome, the ε2 allele was associated with longer life and preserved cognitive function.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8632166",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Brain apoE amount did not differ among ε3/3, ε3/4 and ε4/4; apoA-I stained occasional plaques.",
+  "finding": "Five exchangeable apolipoproteins were found in brain; apoE levels did not differ by genotype or diagnosis, but apoJ was lower with ε4.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8639071",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Cerebrospinal fluid Aβ and apoE were lower in Alzheimer patients with amyloid angiopathy and unrelated to plaque number.",
+  "finding": "In 19 definite Alzheimer patients, cerebrospinal fluid soluble Aβ and apoE were lower with congophilic angiopathy and did not correlate with neocortical plaque counts.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8669492",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 frequency was six times higher in Alzheimer cases with advanced amyloid angiopathy, despite similar plaque densities.",
+  "finding": "In 190 Alzheimer brains, ε4 was strongly associated with moderate to severe cerebral amyloid angiopathy and haemorrhage, independently of neocortical plaque density.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8710076",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 was associated with more neuritic plaques and more frequent amyloid angiopathy in Alzheimer and Lewy body variant.",
+  "finding": "In 127 Alzheimer and Lewy body variant autopsy cases, ε4 was associated with increased neuritic plaques and amyloid angiopathy but not neocortical tangles.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8711797",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 was over-represented in multiple lobar haemorrhage; carriers bled about five years earlier; Aβ not measured directly.",
+  "finding": "Among patients with lobar haemorrhage attributed to amyloid angiopathy, ε4 was more than twice as frequent and carriers had earlier first haemorrhage.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8834536",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Rare Guam cases with cortical amyloid plaques were all ε3/ε3; apoE stained both plaques and tangles.",
+  "finding": "In Guam ALS/parkinsonism-dementia, apoE was deposited in tangles and rare amyloid deposits, ε4 was infrequent, and plaques were unrelated to ε4.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8841664",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE deposit density correlated with Aβ deposit density; one ε3/4 brain had many Aβ deposits without apoE.",
+  "finding": "In 29 elderly women's brains, apoE-positive deposits tracked Aβ deposits and intellectual decline, but apoE was not required for Aβ deposition.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8875468",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "ApoE stained 6% of diffuse non-neuritic deposits but over 80% of neuritic plaques.",
+  "finding": "In 12 Alzheimer brains, apoE was rare in diffuse and burned-out plaques but common in neuritic plaques, suggesting a role in plaque progression.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8880693",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Contradicts",
+  "result": "Control cerebrospinal fluid of apoE3/3 phenotype gave more Aβ1-40 aggregation than fluid of 4/4 or 3/2 phenotype.",
+  "finding": "Cerebrospinal fluid inhibited Aβ aggregation in vitro, more so from Alzheimer patients than controls, and aggregation correlated positively with fluid apoE concentration.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "8891070",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE strongly stained Alzheimer plaques and diffuse Aβ deposits, but subpial and layer I diffuse deposits were apoE-negative.",
+  "finding": "In Guam parkinsonism-dementia and Alzheimer brains, apoE marked extracellular tangles and Aβ deposits, apparently appearing only after lesions were well established.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8915608",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Reviews that an apoE C-terminal fragment is complexed to Aβ in plaques and isoforms modulate amyloid formation.",
+  "finding": "Proposes that Alzheimer plaques contain several amyloidogenic proteins, including apoE fragments able to form fibrils themselves, so amyloidosis may be reactive rather than causative.",
+  "mutation": "fragment"
+ },
+ {
+  "pmid": "8970011",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "An ε4 homozygote with diffuse Lewy body disease had no neuritic plaques or tangles at autopsy.",
+  "finding": "A case of Lewy body dementia in an ε4/ε4 woman without plaques or tangles questions a pivotal role of ε4 in plaque formation.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8984100",
+  "call": "not relevant",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE co-localised with renal amyloid deposits in all 11 patients; Aβ was not studied.",
+  "finding": "ApoE immunostaining matched Congo red staining of amyloid in kidney biopsies, suggesting apoE is a common constituent of systemic amyloid deposits.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8993483",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No abstract; the title indicates a discussion of apoE, Aβ and therapeutic implications in Alzheimer's disease.",
+  "finding": "No abstract is given; from the title, the paper discusses apoE, Aβ and Alzheimer molecular pathology with therapeutic implications.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "9037522",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ApoE genotype did not influence cortical APP, KPI-containing APP or APLP2 mRNA levels; Aβ not measured.",
+  "finding": "APP and APLP2 mRNA were reduced in Alzheimer mid-temporal cortex, the KPI-containing share rose slightly, and apoE genotype had no effect.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "9173910",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "In Down's syndrome brains, apoE appeared in a subset of Aβ42 plaques from age 12, after Aβ.",
+  "finding": "In Down's syndrome brains aged 3 to 73, Aβ42 deposited first, from age 12, with Aβ40, other Aβ species and apoE accruing later.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "8983040",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Acid-extractable and insoluble Aβ were higher with ε4 in Alzheimer and control brains, not significantly in Alzheimer cases.",
+  "finding": "Brain Aβ levels were higher in ε4 carriers than non-carriers, but did not correlate with plaque counts, suggesting multiple processes in deposition.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "9040748",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε2/3 Alzheimer patients had lower cortical Aβ plaque density and less amyloid angiopathy than ε3/3 patients.",
+  "finding": "In small autopsy groups, the ε2/3 genotype was associated with fewer Aβ plaques and less amyloid angiopathy than ε3/3.",
+  "mutation": "ε4 against ε3 or ε2; ε2/3 against ε3/3 only"
+ }
+]
