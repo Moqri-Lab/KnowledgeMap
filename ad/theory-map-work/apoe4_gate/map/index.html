@@ -341,9 +341,9 @@ function compare(cur){
     <details style="margin-top:8px"><summary style="font-size:13px">How this was made</summary><p class="sub" style="margin-top:6px">A PubMed search on ${esc(T.search_date)} for papers that name the gene in the title and tau in the title or abstract, passed through the same entry rules as the amyloid lists with tau in place of amyloid-β: ${Object.values(T.log).join(" → ")} papers, ${T.read} after the journal rule. Two readers read each title and abstract; the sceptical second reader changed ${T.changed} of ${T.read} calls and its call stands. ${T.calls.direct||0} papers are direct and ${T.calls["people only"]||0} are studies of people only. A paper is counted if it is direct, measures tau itself, supports or contradicts the claim, and examines a specific change to the gene; a drug or antibody that activates the protein is not a change to the gene. Everything rests on abstracts. <a href="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/${esc(T.csv)}" target="_blank" rel="noopener">Data table (CSV)</a>.</p></details></div>`; }
   const pick=e=>{const b=e.target.closest("button.cg"), c=e.target.closest("td.cc"), t=e.target.closest("td.tc"), hc=e.target.closest("th.hc");
     if(hc){ if(hc.dataset.tau){S.tau=S.tau==cur?null:(GENES[cur].tau?cur:null); S.th=-1} else {const r=+hc.dataset.r; S.th=S.th==r?-1:r; S.tau=null} render(); return }   // a column header selects that step for the gene already chosen
-    if(t){S.tau=S.tau==t.dataset.g?null:t.dataset.g; render(); if(S.tau) $("tauBox").scrollIntoView({behavior:"smooth",block:"nearest"})}
+    if(t){const g=t.dataset.g, off=S.tau==g; if(g!=cur) setGene(g); S.tau=off?null:g; S.th=-1; render(); if(S.tau) $("tauBox").scrollIntoView({behavior:"smooth",block:"nearest"})}
     else if(b) setGene(b.dataset.v);
-    else if(c){const g=c.dataset.g, r=+c.dataset.r, off=g==D.gene.name&&S.th==r; if(g!=D.gene.name) setGene(g); S.th=off?-1:r; render();
+    else if(c){const g=c.dataset.g, r=+c.dataset.r, off=g==D.gene.name&&S.th==r; if(g!=D.gene.name) setGene(g); S.th=off?-1:r; S.tau=null; render();
       if(!off) $("tlTitle").scrollIntoView({behavior:"smooth",block:"start"})}};
   $("cmpTable").onclick=pick; $("cmpTable").onkeydown=e=>{if((e.key=="Enter"||e.key==" ")&&e.target.closest("td.cc,td.tc,th.hc")){e.preventDefault();pick(e)}};
 }
@@ -377,7 +377,7 @@ function abstractDraw(names,R,net,cur,V){
     const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([t],{type:"image/svg+xml"})); a.download="alzheimers_genes_graphical_abstract.svg"; a.click()};
 }
 function setGene(g){
-  D=GENES[g]; Object.assign(S,{ev:-1,sys:-1,cmp:-1,cau:-1,av:-1,vd:-1,th:-1});
+  D=GENES[g]; Object.assign(S,{ev:-1,sys:-1,cmp:-1,cau:-1,av:-1,vd:-1,th:-1,tau:null});
   const names=Object.keys(GENES);
   $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
   $("routesSub").textContent=`Level of support = papers that support (✓) minus papers that contradict (✕). Click a box for its papers.`;
@@ -390,7 +390,7 @@ setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the firs
 { const hot=window.claude&&window.claude.hot, key=()=>Object.keys(GENES).find(k=>GENES[k]===D);
   if(hot){ try{
     hot.snapshot(()=>({g:key(),th:S.th,tau:S.tau,mode:S.mode,y:Math.round(scrollY)}));
-    hot.ready(d=>{ if(!d||!GENES[d.g]) return; setGene(d.g); if(d.th>=0&&d.th<NT) S.th=d.th; if(d.tau&&GENES[d.tau]) S.tau=d.tau; if(["year","cum","share"].includes(d.mode)) S.mode=d.mode; render();
+    hot.ready(d=>{ if(!d||!GENES[d.g]) return; setGene(d.g); if(d.th>=0&&d.th<NT) S.th=d.th; if(d.tau==d.g&&GENES[d.g].tau){S.tau=d.g; S.th=-1} if(["year","cum","share"].includes(d.mode)) S.mode=d.mode; render();
       requestAnimationFrame(()=>scrollTo(0,Math.min(d.y||0,document.documentElement.scrollHeight-innerHeight))) });
   }catch(e){} } }
 let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
