@@ -4034,12 +4034,12 @@
   "call": "direct",
   "system": "Cells",
   "route": "Production",
-  "verdict": "Supports",
-  "result": "With TMCC2 and a pre-cut APP fragment, apoE4 raised secreted Aβ40 more than apoE3; with full-length APP the two did not differ.",
+  "verdict": "Mixed",
+  "result": "ApoE4 raised secreted Aβ40 more than apoE3 only with TMCC2 and the C99 fragment; without TMCC2, with full-length or Swedish APP, apoE4 was not higher.",
   "finding": "ApoE with TMCC2 raised Abeta production from APP, more with apoE4 than apoE3, and favored Abeta42.",
   "mutation": "ε4 against ε3 or ε2; co-expression of apoE with TMCC2",
-  "changed": false,
-  "change_note": "",
+  "changed": true,
+  "change_note": "Full-text re-check, 25 December 2026 (recheck/hopkins2011_fulltext.json): The brief defines Mixed as a result that depends on the Aβ species or the conditions: apoE4 exceeded apoE3 in one condition only (C99 plus TMCC2, secreted Aβ40, P=0.02), showed no isoform difference without TMCC2, with full-length APP or in cell-associated Aβ, and was numerically lower with Swedish APP. Supports would state only the one condition that went the claim's way, which the standing result line itself already concedes.",
   "carried": true
  },
  {

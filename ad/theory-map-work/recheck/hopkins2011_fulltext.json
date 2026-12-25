@@ -1,0 +1,66 @@
+{
+  "pmid": "21593558",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "ApoE4 raised secreted Aβ40 more than apoE3 only with TMCC2 and the C99 fragment; without TMCC2, with full-length or Swedish APP, apoE4 was not higher.",
+  "comparisons": [
+    {
+      "figure": "Fig. 5A",
+      "condition": "Full-length normal APP, no TMCC2, secreted Aβ40 and Aβ42 (ELISA, SH-SY5Y, n=5)",
+      "direction": "No difference (bars about equal: Aβ40 about 1.0 vs 0.95, Aβ42 about 1.0 vs 1.0)",
+      "tested": "No isoform test reported"
+    },
+    {
+      "figure": "Fig. 5A",
+      "condition": "Full-length normal APP, with TMCC2, secreted Aβ40 and Aβ42",
+      "direction": "No difference (Aβ40 about 0.83 apoE3 vs 0.88 apoE4; Aβ42 about 1.05 vs 1.13); both isoforms slightly lowered Aβ40 relative to single transfections",
+      "tested": "No isoform test; each isoform tested against single transfections only (P=0.09 apoE3, P=0.06 apoE4, not significant)"
+    },
+    {
+      "figure": "Fig. 5C",
+      "condition": "Swedish APP, no TMCC2, secreted Aβ40 and Aβ42 (n=3)",
+      "direction": "ApoE4 not higher: Aβ40 lower with apoE4 (about 0.7 vs 1.0, read from bars); Aβ42 about equal",
+      "tested": "No isoform test reported"
+    },
+    {
+      "figure": "Fig. 5C",
+      "condition": "Swedish APP, with TMCC2, secreted Aβ40 and Aβ42",
+      "direction": "ApoE4 not higher: bars lower with apoE4 than apoE3 (Aβ40 about 1.3 vs 1.7; Aβ42 about 1.35 vs 1.6, read from bars, wide error bars)",
+      "tested": "No isoform test; one-way ANOVA only showed each apoE+TMCC2 group raised over controls (P<0.05)"
+    },
+    {
+      "figure": "Fig. 6A",
+      "condition": "C99 fragment, cell-associated Aβ40 and Aβ42, with and without TMCC2 (n=3)",
+      "direction": "No difference (with TMCC2 about 1.9 to 2.0 for both isoforms; without TMCC2 about 1.0 vs 1.1)",
+      "tested": "No isoform test; ANOVA with Dunnett against control only (P<0.05 for both isoforms with TMCC2)"
+    },
+    {
+      "figure": "Fig. 6B",
+      "condition": "C99 fragment, secreted Aβ by immunoprecipitation and urea gel, with and without TMCC2",
+      "direction": "Qualitative blot: more Aβ with apoE plus TMCC2 for both isoforms; no isoform difference claimed",
+      "tested": "Not quantified, not tested"
+    },
+    {
+      "figure": "Fig. 6C",
+      "condition": "C99 fragment, no TMCC2, secreted Aβ40 and Aβ42 (n=7)",
+      "direction": "No difference (text: small trend with apoE, 'but not an apoE isoform-specific effect')",
+      "tested": "Stated in text as no isoform-specific effect; no p value given"
+    },
+    {
+      "figure": "Fig. 6C",
+      "condition": "C99 fragment, with TMCC2, secreted Aβ40",
+      "direction": "ApoE4 higher than apoE3 (fold increase 1.51 ± 0.08 vs 1.3 ± 0.08)",
+      "tested": "Yes: P=0.02, Student's t-test (the only tested isoform comparison in the paper)"
+    },
+    {
+      "figure": "Fig. 6C",
+      "condition": "C99 fragment, with TMCC2, secreted Aβ42",
+      "direction": "ApoE4 numerically higher than apoE3 (1.98 ± 0.24 vs 1.7 ± 0.19)",
+      "tested": "No isoform test reported for Aβ42 (the tests given are Aβ42 against Aβ40 within each isoform: P=0.01 apoE4, P=0.08 apoE3)"
+    }
+  ],
+  "changed": true,
+  "change_note": "The brief defines Mixed as a result that depends on the Aβ species or the conditions: apoE4 exceeded apoE3 in one condition only (C99 plus TMCC2, secreted Aβ40, P=0.02), showed no isoform difference without TMCC2, with full-length APP or in cell-associated Aβ, and was numerically lower with Swedish APP. Supports would state only the one condition that went the claim's way, which the standing result line itself already concedes."
+}
