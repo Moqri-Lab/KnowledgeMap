@@ -32,6 +32,11 @@ import collections as C, datetime, glob, json, os, re, sys, time, urllib.parse, 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AMYLOID_QUERY = '(amyloid[tiab] OR abeta[tiab] OR "a beta"[tiab])'
 AMY = r'amyloid|a\s?β|abeta|a-beta|a beta|aβ|β-amyloid|a\(beta\)'
+# A second question, added on 25 December 2026: does the change to the gene lead to more tau pathology? Same rules, with a tau term
+# where the amyloid list has an amyloid term. Run as `rules.py fetch GENE tau`; the files go in <gene>_tau_gate/.
+TOPIC = 'amyloid'
+TOPICS = {'amyloid': (AMYLOID_QUERY, AMY, 'amyloid'),
+          'tau': ('(tau[tiab] OR tauopathy[tiab] OR tauopathies[tiab] OR neurofibrillary[tiab])', r'\btau\b|tauopath|neurofibrillary', 'tau')}
 DROP_TYPES = {'Comment', 'Editorial', 'News', 'Published Erratum', 'Letter'}
 RETRACTED = {'Retracted Publication', 'Retraction of Publication'}
 COUNTRIES = {'Saudi Arabia': ('SA', r'Saudi Arabia|\bKSA\b'), 'Pakistan': ('PK', r'Pakistan'), 'Russia': ('RU', r'Russia|Russian Federation|\bUSSR\b'), 'China': ('CN', r'China|\bPRC\b'),
@@ -83,7 +88,7 @@ EXCEPTIONS = {
 }
 def query(gene):
     e = EXCEPTIONS.get(gene, {}); yr = ' AND ("%s"[dp] : "%s"[dp])' % e["years"] if "years" in e else ""
-    q1 = GENES[gene] + " AND " + AMYLOID_QUERY + (" AND " + e["extra_query"] if "extra_query" in e else "") + yr
+    q1 = GENES[gene] + " AND " + TOPICS[TOPIC][0] + (" AND " + e["extra_query"] if "extra_query" in e else "") + yr
     return q1, (e["second_search"] + yr if "second_search" in e else None)
 
 def get(u, raw=False):
@@ -160,11 +165,11 @@ def entry(gene):
             if raw: return from_text(raw), 'OpenAlex affiliation text'
             if cc: return {CODE[c] for c in cc if c in CODE}, 'OpenAlex country code'
         return set(), 'no affiliation found'
-    log = C.OrderedDict(); cur = R; log[LABEL[gene]] = len(cur)
+    TERM = TOPICS[TOPIC][1]; log = C.OrderedDict(); cur = R; log[LABEL[gene].replace('an amyloid term', 'a %s term' % TOPICS[TOPIC][2]) if TOPIC != 'amyloid' else LABEL[gene]] = len(cur)
     def step(name, keep):
         nonlocal cur
         cur = [r for r in cur if keep(r)]; log[name] = len(cur)
-    step('2b. amyloid in title or three times in abstract', lambda r: bool(re.search(AMY, r['title'], re.I)) or len(re.findall(AMY, r['abstract'], re.I)) >= 3)
+    step('2b. %s in title or three times in abstract' % TOPICS[TOPIC][2], lambda r: bool(re.search(TERM, r['title'], re.I)) or len(re.findall(TERM, r['abstract'], re.I)) >= 3)
     step('4. English, not a preprint', lambda r: 'eng' in r['lang'] and 'Preprint' not in r['types'])
     step('5. not comment, editorial, news or erratum', lambda r: not set(r['types']) & DROP_TYPES)
     step('6. not retracted', lambda r: not set(r['types']) & RETRACTED)
@@ -271,4 +276,5 @@ if __name__ == "__main__":
                 if k.endswith("_why"): print(f"EXCEPTION {g}: {v}")
     elif cmd == "variants": variants()
     else:
-        gene = sys.argv[2].upper(); os.chdir(os.path.join(ROOT, gene.lower() + "_gate")); {"fetch": fetch, "entry": entry, "journal": journal}[cmd](gene)
+        gene = sys.argv[2].upper(); TOPIC = sys.argv[3] if len(sys.argv) > 3 else "amyloid"; assert TOPIC in TOPICS
+        os.chdir(os.path.join(ROOT, gene.lower() + ("_gate" if TOPIC == "amyloid" else "_%s_gate" % TOPIC))); {"fetch": fetch, "entry": entry, "journal": journal}[cmd](gene)
