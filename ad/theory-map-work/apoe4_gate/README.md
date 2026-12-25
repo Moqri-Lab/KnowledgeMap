@@ -1,5 +1,7 @@
 # APOE4 and amyloid: evidence gate and screen
 
+> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted. The list is made by `../gate/rules.py` (see the last section). Where this file mentions `gate.py` it describes how the earlier list was made; the script itself is in the history of the public repository.
+
 This folder builds, from nothing but PubMed and OpenAlex, the list of papers that bear on one question: **why do APOE4 carriers have more amyloid-β in the brain?** It then records how each paper was screened.
 
 Result of the run on 18 December 2026: **845 papers**, of which 162 are direct evidence, 265 partly relevant, 305 not relevant, and 113 reviews (20 central, 38 partial, 55 not relevant as theory statements).
@@ -18,7 +20,7 @@ The page in `map/` is the same, byte for byte, as the public page at https://moq
 ## How to reproduce
 
 ```
-python3 gate.py --fresh     # searches PubMed and OpenAlex, applies the rules, writes data/candidates.csv
+# (deleted, see the note at the top) python3 gate.py --fresh     # searched PubMed and OpenAlex, applies the rules, writes data/candidates.csv
 python3 make_batches.py     # splits the abstracts into reading batches
                             # ... readers screen the batches (see "The screen") ...
 python3 merge_calls.py      # joins the readers' calls, writes data/candidates_screened.csv

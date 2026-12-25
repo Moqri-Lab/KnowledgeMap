@@ -77,9 +77,9 @@ EXCEPTIONS = {
   "years": ("1996", "2020"),
   "years_why": "The lab head asked for 1996 to 1999 (22 December 2026), then 1996 to 2010 and 1996 to 2020 (23 December 2026).",
  },
- "APOE4": {"carried_why": "First screened with apoe4_gate/gate.py, before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
- "SORL1": {"carried_why": "First screened with sorl1_gate/gate.py, before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
- "TREM2": {"carried_why": "First screened with trem2_gate/gate.py, before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
+ "APOE4": {"carried_why": "First screened with its own script (apoe4_gate/gate.py, deleted on 25 December 2026), before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
+ "SORL1": {"carried_why": "First screened with its own script (sorl1_gate/gate.py, deleted on 25 December 2026), before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
+ "TREM2": {"carried_why": "First screened with its own script (trem2_gate/gate.py, deleted on 25 December 2026), before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
 }
 def query(gene):
     e = EXCEPTIONS.get(gene, {}); yr = ' AND ("%s"[dp] : "%s"[dp])' % e["years"] if "years" in e else ""

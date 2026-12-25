@@ -1,5 +1,7 @@
 # Handoff: APOE4 and amyloid evidence set
 
+> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted. The list is made by `../gate/rules.py` (see README.md). Where this file mentions `gate.py` it describes how the earlier list was made; the script itself is in the history of the public repository.
+
 Status on 18 December 2026. Everything needed is in this folder. Read `README.md` for the full method; this page says where things stand and what comes next.
 
 ## The map as it stands (23 December 2026)

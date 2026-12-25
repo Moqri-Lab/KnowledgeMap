@@ -1,5 +1,7 @@
 # SORL1 to amyloid: evidence gate and screen
 
+> **25 December 2026:** `gate.py`, this gene's own gate script, has been deleted. The list is made by `../gate/rules.py` (see the last section). Where this file mentions `gate.py` it describes how the earlier list was made; the script itself is in the history of the public repository.
+
 A second gene for the gene-to-amyloid map, screened with the same entry rules, routes and reader rules as the APOE4 project (`../apoe4_gate`). Nothing here reads that project's files.
 
 ## Steps
