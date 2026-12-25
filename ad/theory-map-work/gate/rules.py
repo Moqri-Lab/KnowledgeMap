@@ -7,7 +7,10 @@
     python3 gate/rules.py journal GENE      journal rule 10               -> <gene>_gate/excluded_journal.json
     python3 gate/build_layer.py GENE        the readers' calls            -> the gene's layer and data table in apoe4_gate/map/
     python3 gate/rules.py variants          the specific-change rule, all genes -> apoe4_gate/map/layers/variants.json
-    python3 apoe4_gate/build_map.py         all layers                    -> the page
+    python3 gate/rules.py fetch|entry|journal GENE tau   the same for the tau question -> <gene>_tau_gate/
+    python3 gate/build_tau.py GENE          the tau readers' calls        -> the gene's tau column (layers/tau_<GENE>.json)
+    python3 gate/build_strongest.py prep|apply   strongest supporting paper of each route -> strongest/, layers/strongest.json
+    python3 apoe4_gate/build_map.py         all layers                    -> the page and data/all_screened_papers.csv
 
 A gene's own folder holds only its data, its reader briefs (the comparison judged for that gene) and its wording for the
 page (cfg.json). It holds no rule. Anything that differs for one gene is in EXCEPTIONS below, with the reason.

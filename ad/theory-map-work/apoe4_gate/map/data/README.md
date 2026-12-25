@@ -12,6 +12,12 @@ Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-the
 
 `psen1_candidates_screened.csv` is the same kind of list for PSEN1, for papers published from 1996 to 2020 only: 623 papers, read from abstracts by two readers (the 1996 to 1999 papers on 22 December 2026, the rest on 23 December).
 
+`all_screened_papers.csv` is every list below in one table, written by `build_map.py`: one row per screened paper per gene and question (amyloid or tau), with the final call, system, route or tau measure, verdict, how the gene was changed, and whether the paper is counted on the page.
+
+`clu_candidates_screened.csv`, `abca7_candidates_screened.csv` and `bin1_candidates_screened.csv` are the same kind of list for clusterin, ABCA7 and BIN1 (reduced or absent against normal).
+
+`<gene>_tau_candidates_screened.csv` (one per gene, written by `gate/build_tau.py`) is the list for the tau question: papers that name the gene in the title and tau in the title or abstract, passed through the same entry rules, read from abstracts by two readers, with the tau measure, the verdict on the tau claim and whether the paper is counted in the tau column.
+
 ## Country rule
 
 A paper is left out if its first or last author lists an affiliation in one of the eight countries with the highest retraction rates among large research-producing nations: Saudi Arabia, Pakistan, Russia, China, Egypt, Malaysia, Iran and India. `high_retraction_countries.csv` gives the rates and their source (Van Noorden, *Nature* 624, 479–481, 2023, with figures as quoted by Ioannidis et al., *PLoS Biology* 2025). Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author.

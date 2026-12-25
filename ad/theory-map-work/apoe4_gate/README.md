@@ -6,9 +6,9 @@ This folder builds, from nothing but PubMed and OpenAlex, the list of papers tha
 
 Result of the run on 18 December 2026: **845 papers**, of which 162 are direct evidence, 265 partly relevant, 305 not relevant, and 113 reviews (20 central, 38 partial, 55 not relevant as theory statements).
 
-## The map as it stands (23 December 2026)
+## The map as it stands (25 December 2026)
 
-The page in `map/` is the same, byte for byte, as the public page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/ and covers eight genes in nine rows: PSEN1 (1996 to 2020), PSEN2, SORL1, ABCA7, APP (to 2020, shown as two rows: mutations outside and inside the Aβ sequence), APOE4, CLU and TREM2. It shows four routes (more Aβ production, more Aβ aggregation, less Aβ breakdown, less Aβ clearance) and only papers that examine a specific change to the gene. The sections from "Routes" onward describe how the APOE4 list itself was made; their counts are from before the two exits were merged into one clearance route and before the specific-change rule, so they are higher than what the page shows for APOE4 today.
+The page in `map/` is the same, byte for byte, as the public page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/ and covers nine genes in ten rows, each with a tau column: PSEN1 (1996 to 2020), PSEN2, SORL1, ABCA7, BIN1, APP (to 2020, shown as two rows: mutations outside and inside the Aβ sequence), APOE4, CLU and TREM2. It shows four routes (more Aβ production, more Aβ aggregation, less Aβ breakdown, less Aβ clearance) and only papers that examine a specific change to the gene. The sections from "Routes" onward describe how the APOE4 list itself was made; their counts are from before the two exits were merged into one clearance route and before the specific-change rule, so they are higher than what the page shows for APOE4 today.
 
 - `map/template.html` is the page without data. `map/layers/<GENE>.json` is one gene's data; `map/layers/order.json` sets the order of the gene switch. `map/data/` holds the tables the page links to: each gene's screened list, the full-text check of the APOE4 map papers, and the papers removed by the country rule. `map/data/README.md` describes them.
 - `python3 build_map.py` puts template and layers together into `map/index.html`.

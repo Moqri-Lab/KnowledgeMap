@@ -34,6 +34,7 @@ select{margin-left:6px;padding:5px 8px;border:1px solid var(--axis);border-radiu
 svg{display:block;width:100%;height:auto}#routes svg{max-width:640px;margin:0 auto}svg text{fill:var(--ink);font-family:inherit}
 .node{cursor:pointer}.node rect.bg{fill:var(--surface);stroke:var(--border)}
 .node.sel rect.bg{stroke:var(--ink);stroke-width:1.5}.dim{opacity:.22}#chart path.dim{opacity:.4}
+#ga,#chart{overflow-x:auto}#ga svg,#chart svg{min-width:640px}   /* on a phone the two drawings scroll sideways instead of shrinking to unreadable */
 .legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 4px;font-size:13.5px}
 .legend span{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .sw{width:14px;height:3px;border-radius:2px;display:inline-block}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
