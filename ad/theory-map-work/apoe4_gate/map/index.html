@@ -384,6 +384,14 @@ function setGene(g){
   filters();method();prologue();render();
 }
 setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
+// In the artifact viewer a new version reloads the page. Keep the reader's place across that: the gene, the step or tau chosen,
+// the chart mode and the scroll position are handed to the viewer before the reload and put back after it.
+{ const hot=window.claude&&window.claude.hot, key=()=>Object.keys(GENES).find(k=>GENES[k]===D);
+  if(hot){ try{
+    hot.snapshot(()=>({g:key(),th:S.th,tau:S.tau,mode:S.mode,y:Math.round(scrollY)}));
+    hot.ready(d=>{ if(!d||!GENES[d.g]) return; setGene(d.g); if(d.th>=0&&d.th<NT) S.th=d.th; if(d.tau&&GENES[d.tau]) S.tau=d.tau; if(["year","cum","share"].includes(d.mode)) S.mode=d.mode; render();
+      requestAnimationFrame(()=>scrollTo(0,Math.min(d.y||0,document.documentElement.scrollHeight-innerHeight))) });
+  }catch(e){} } }
 let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
 addEventListener("claude:export",e=>e.detail.setRows("#timeline",filtered().map(p=>({Year:p[2],Paper:`${p[1]}, ${p[3]}`,Title:p[4],Link:pm(p[0]),System:D.sys[p[6]],Route:TH[p[10]],"Step measured":p[16],"ApoE studied":D.av[p[15]],Finding:p[11],"Verdict on the claim":D.vds[p[17]],"ApoE effect where variants are not compared":p[18],"Result on this step":p[19]}))));
 </script>
