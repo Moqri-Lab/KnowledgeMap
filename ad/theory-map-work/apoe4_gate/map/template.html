@@ -379,7 +379,7 @@ function setGene(g){
   const names=Object.keys(GENES);
   $("h1").textContent=D.gene.title; $("routesH").textContent=D.gene.routes;
   $("routesSub").textContent=`Level of support = papers that support (✓) minus papers that contradict (✕). Click a box for its papers.`;
-  $("lede").textContent="Experimental papers, sorted by the step of amyloid-β each tests. "+(D.fulltext?(([n,N])=>n==N?"Every paper shown was read in full.":`${n} of the ${N} papers shown were read in full; the rest rest on the abstract.`)((o=>{const K=D.P.filter(p=>p[17]<2&&!o.has(p[10])); return [K.filter(p=>D.basis[p[0]]&&D.basis[p[0]][2]).length,K.length]})(new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])))):"Built from abstracts, not checked against the full papers.");
+  $("lede").textContent="Experimental papers, sorted by the step of amyloid-β each tests. "+(D.fulltext?(([n,N,W])=>n==N?"Every paper shown was read in full.":`${n} of the ${N} papers shown were read in full. Still to be read in full, and resting on the abstract until then: ${W.join(", ")}.`)((o=>{const K=D.P.filter(p=>p[17]<2&&!o.has(p[10])), ok=p=>D.basis[p[0]]&&D.basis[p[0]][2]; return [K.filter(ok).length,K.length,K.filter(p=>!ok(p)).map(p=>p[1]+" "+p[2])]})(new Set(D.groups.filter(g=>g[2]).flatMap(g=>g[1])))):"Built from abstracts, not checked against the full papers.");
   filters();method();prologue();render();
 }
 setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the first row of the table
