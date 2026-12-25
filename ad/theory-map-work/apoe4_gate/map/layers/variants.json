@@ -711,5 +711,26 @@
     1
    ]
   ]
+ },
+ "CD33": {
+  "kind": "Variants, mutations or changes examined",
+  "rule": true,
+  "n": 3,
+  "before": 5,
+  "keep": [
+   "23623698",
+   "23708142",
+   "33766097"
+  ],
+  "items": [
+   [
+    "Knockout",
+    2
+   ],
+   [
+    "rs3865444",
+    2
+   ]
+  ]
  }
 }

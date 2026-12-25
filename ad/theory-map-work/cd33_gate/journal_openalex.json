@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "23623698": "S45757444",
+  "23708142": "S2298632",
+  "31301936": "S45757444",
+  "32803224": "S166515463",
+  "33539598": "S147407642",
+  "42469217": "S64187185",
+  "33766097": "S40861184",
+  "31369984": "S2898358376",
+  "38802940": "S40861184",
+  "28747436": "S140251998",
+  "22254144": "S147542015",
+  "41388352": "S180465690",
+  "38383769": "S71149355",
+  "34530055": "S53315755",
+  "35327591": "S4210236520"
+ },
+ "sources": {
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S64187185": {
+   "name": "Nature Communications",
+   "type": "journal",
+   "rate": 20.92,
+   "h": 796,
+   "works": {
+    "2024": 10925,
+    "2025": 12636
+   }
+  },
+  "S2898358376": {
+   "name": "iScience",
+   "type": "journal",
+   "rate": 5.7,
+   "h": 157,
+   "works": {
+    "2024": 2862,
+    "2025": 2806
+   }
+  },
+  "S45757444": {
+   "name": "Neuron",
+   "type": "journal",
+   "rate": 15.96,
+   "h": 749,
+   "works": {
+    "2024": 325,
+    "2025": 373
+   }
+  },
+  "S166515463": {
+   "name": "Human Molecular Genetics",
+   "type": "journal",
+   "rate": 3.58,
+   "h": 383,
+   "works": {
+    "2024": 185,
+    "2025": 208
+   }
+  },
+  "S4210236520": {
+   "name": "Biomolecules",
+   "type": "journal",
+   "rate": 7.09,
+   "h": 221,
+   "works": {
+    "2024": 1634,
+    "2025": 1779
+   }
+  },
+  "S53315755": {
+   "name": "Neurochemistry International",
+   "type": "journal",
+   "rate": 6.13,
+   "h": 182,
+   "works": {
+    "2024": 186,
+    "2025": 148
+   }
+  },
+  "S2298632": {
+   "name": "Nature Neuroscience",
+   "type": "journal",
+   "rate": 18.36,
+   "h": 647,
+   "works": {
+    "2024": 313,
+    "2025": 340
+   }
+  },
+  "S71149355": {
+   "name": "Molecular Psychiatry",
+   "type": "journal",
+   "rate": 12.56,
+   "h": 343,
+   "works": {
+    "2024": 510,
+    "2025": 549
+   }
+  },
+  "S147407642": {
+   "name": "Glia",
+   "type": "journal",
+   "rate": 5.56,
+   "h": 249,
+   "works": {
+    "2024": 165,
+    "2025": 168
+   }
+  },
+  "S180465690": {
+   "name": "ACS Chemical Neuroscience",
+   "type": "journal",
+   "rate": 4.76,
+   "h": 134,
+   "works": {
+    "2024": 402,
+    "2025": 441
+   }
+  },
+  "S40861184": {
+   "name": "Molecular Neurodegeneration",
+   "type": "journal",
+   "rate": 19.66,
+   "h": 174,
+   "works": {
+    "2024": 100,
+    "2025": 130
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}

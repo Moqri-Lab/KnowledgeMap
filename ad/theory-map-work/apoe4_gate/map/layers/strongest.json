@@ -37,7 +37,7 @@
  "TREM2|4": {
   "pmid": "28100745",
   "why": "In APPPS1-21 mice, TREM2 deficiency reduced myeloid cell internalization of amyloid throughout pathology, a direct test in the living brain.",
-  "candidates": 12
+  "candidates": 10
  },
  "PSEN1|3": {
   "pmid": "11102478",
@@ -107,6 +107,11 @@
  "BIN1|3": {
   "pmid": "27895104",
   "why": "Bin1 loss of function in neurons raises Aβ generation; with Bin1 reduced, BACE1 is trapped in early endosomes and fails to recycle in axons.",
+  "candidates": 3
+ },
+ "CD33|4": {
+  "pmid": "23623698",
+  "why": "Abstract says CD33 inhibited Aβ42 uptake and clearance in microglial cultures; CD33-knockout APP/PS1 mice had markedly less insoluble Aβ42 and plaque.",
   "candidates": 3
  }
 }

@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "22254144": "S147542015"
+ },
+ "sources": {
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}

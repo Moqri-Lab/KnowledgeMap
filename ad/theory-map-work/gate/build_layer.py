@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build this gene's layer for the map from the second reader's calls.
 
-    python3 ../gate/build_layer.py GENE     (run from anywhere; GENE is PSEN1, PSEN2, APP, CLU, ABCA7 or BIN1)
+    python3 ../gate/build_layer.py GENE     (run from anywhere; GENE is PSEN1, PSEN2, APP, CLU, ABCA7, BIN1 or CD33)
 
 Reads entry.json (papers that passed the entry rules, from rules.py fetch and rules.py entry), reader2_*.json (second reader's calls,
 which stand) and cfg.json (gene wording, claims, timeline headings, prologue). Writes

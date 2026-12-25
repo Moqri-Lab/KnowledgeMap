@@ -20,7 +20,7 @@ R = {str(x['pmid']): x for f in sorted(glob.glob(os.path.join(H, 'reader2_*.json
 R = {p: x for p, x in R.items() if p in K}; assert set(R) == set(K), set(R) ^ set(K)
 STEPS = ['Phosphorylation', 'Aggregation', 'Spread']; DRUG = r'agonist|antibod|drug|compound'
 def counted(x):
-    ch = [] if re.search(DRUG, x['mutation'], re.I) else rules.changes(x['mutation'])   # stricter than the amyloid lists: any drug in the experiment leaves the paper out (open question, 25 December 2026)
+    ch = [] if re.search(DRUG, x['mutation'], re.I) else rules.changes(x['mutation'])   # stricter than the amyloid lists: any drug in the experiment leaves the paper out (kept so by the lab head, 25 December 2026)
     if g == 'APOE4': ch = ['ε4 against ε3 or ε2'] if 'ε4 against ε3 or ε2' in x['mutation'] else []   # as in the amyloid list: the readers write this phrase when the abstract compares the forms
     return x['call'] == 'direct' and x['route'] in STEPS and x['verdict'] in ('Supports', 'Contradicts') and bool(ch), ch
 rows = []; out = []

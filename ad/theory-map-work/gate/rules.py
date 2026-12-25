@@ -59,6 +59,7 @@ GENES = {
  "CLU": "(CLU[ti] OR clusterin[ti] OR \"apolipoprotein J\"[ti] OR apoJ[ti] OR \"apo J\"[ti] OR \"SP-40,40\"[ti])",
  "ABCA7": "(ABCA7[ti] OR \"ATP-binding cassette transporter A7\"[ti] OR \"ATP binding cassette subfamily A member 7\"[ti])",
  "BIN1": "(BIN1[ti] OR \"bridging integrator 1\"[ti] OR \"bridging integrator-1\"[ti] OR \"amphiphysin 2\"[ti] OR \"amphiphysin II\"[ti])",
+ "CD33": "(CD33[ti] OR \"Siglec-3\"[ti] OR \"Siglec 3\"[ti] OR Siglec3[ti])",
  "PICALM": "(PICALM[ti] OR \"phosphatidylinositol binding clathrin assembly\"[ti] OR \"phosphatidylinositol-binding clathrin assembly\"[ti])"
 }
 LABEL = {
@@ -71,6 +72,7 @@ LABEL = {
  "CLU": "1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term",
  "ABCA7": "1-2a. ABCA7 in title and an amyloid term",
  "BIN1": "1-2a. BIN1, bridging integrator 1 or amphiphysin 2 in title and an amyloid term",
+ "CD33": "1-2a. CD33 or Siglec-3 in title and an amyloid term",
  "PICALM": "1-2a. PICALM in title and an amyloid term"
 }   # how rule 1-2a reads for each gene, in the count shown on the page
 
