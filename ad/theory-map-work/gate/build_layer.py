@@ -8,9 +8,7 @@ which stand) and cfg.json (gene wording, claims, timeline headings, prologue). W
   ../apoe4_gate/map/layers/<GENE>.json            the gene's data for the page
   ../apoe4_gate/map/data/<file named in cfg.json>  the screened list
 and this gene's rows in ../apoe4_gate/map/data/excluded_by_country_rule.csv.
-Routes, groups and colours are in ../apoe4_gate/map/layers/routes.json, shared by every gene.
-A gene first screened before the shared rules (APOE4, SORL1, TREM2) has reader2_carried.json, the calls carried over, and may have
-carry.json: display fields and decisions from its earlier readings that are kept as they were and not rebuilt. Then run ../apoe4_gate/build_map.py."""
+Routes, groups and colours are taken from the SORL1 layer so that every gene shares them. Then run ../apoe4_gate/build_map.py."""
 import sys,json,csv,io,os,time,urllib.request,copy,collections as C
 H=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),sys.argv[1].lower()+'_gate'); os.chdir(H); MAP='../apoe4_gate/map/'
 d='.'; cfg=json.load(open(f'{d}/cfg.json')); g=cfg['name']
@@ -59,7 +57,7 @@ for r in E['excluded_country']:
     ex.append([g,r['pmid'],r['first'],r['last'],r['year'],r['journal'],r['title'],'; '.join(r['c_first']),r['c_basis'][0],'; '.join(r['c_last']),r['c_basis'][1],'not read','','',f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"])
 o=io.StringIO(newline=''); csv.writer(o,lineterminator='\r\n').writerows(ex); open(f,'wb').write(('\ufeff'+o.getvalue()).encode('utf-8'))
 # page data
-S=json.load(open(MAP+'layers/routes.json',encoding='utf-8'))   # route names, groups and colours, shared by every gene
+S=json.load(open(MAP+'layers/SORL1.json',encoding='utf-8'))
 B={p for p in T if R[p]['call'] in('direct','partial','review')}
 P=[]
 for p in T:
@@ -76,30 +74,17 @@ D={'gene':cfg['gene'],'P':P,'LM':[],'key':[p[0] for p in P],'stories':cfg.get('s
    'log':dict(list(E['log'].items())+[('10. journal not low-rated',len(K)-len(JX)),('13. not a study of people only (judged by the readers)',len(T))]),'icite':cfg.get('search_date','2026-12-22'),
    'theories':S['theories'],'groups':S['groups'],'slots':S['slots'],'tkeys':S['tkeys'],'rextra':S['rextra'],'prologue':cfg['prologue'],
    'countryrule':{'removed':len(E['excluded_country'])}}
-CARRY=json.load(open('carry.json',encoding='utf-8')) if os.path.exists('carry.json') else {}
-if CARRY:   # kept from earlier readings of this gene: display fields of papers already on the map, and layer fields the page uses
-    off=CARRY.get('off_map',{}); D['P']=P=[p for p in P if p[0] not in off]; D['key']=[p[0] for p in P]; D['verdicts']={p[0]:VDS[p[17]] for p in P}
-    for p in P:
-        for i,v in CARRY.get('rows',{}).get(p[0],{}).items(): p[int(i)]=v
-        if p[0] in CARRY.get('basis',{}): D['basis'][p[0]]=CARRY['basis'][p[0]]
-    D.update(CARRY.get('layer',{}))
 READ=[p for p in K if R[p]['call']!='not read']
-CARRIED={str(x['pmid']) for x in json.load(open('reader2_carried.json',encoding='utf-8'))}&set(K) if os.path.exists('reader2_carried.json') else set()
-NEWREAD=[p for p in READ if p not in CARRIED]
-nchg=sum(bool(R[p].get('changed')) for p in NEWREAD)
-CH=[x for f in sorted(glob.glob('change2_*.json')) for x in json.load(open(f,encoding='utf-8'))]
-CARRYTXT=(f" The other {len(CARRIED)} papers were already on this gene's earlier list; their calls are carried over as they stood and were not made again (how they were made is described below). For the {len(CH)} of them called direct, two readers recorded from the abstract what about the gene was changed; the second changed {sum(bool(x.get('changed')) for x in CH)} of {len(CH)} answers." if CARRIED else "")
+nchg=sum(bool(R[p].get('changed')) for p in READ)
 L=E['log']; steps=list(L.items())
 c=D['counts']
-D['method']=(f"<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on {cfg.get('search_date','2026-12-22')} for papers that name {cfg['search_words']} in the title and amyloid-β in the title or abstract{cfg.get('search_extra','')}: {steps[0][1]} papers. {'The entry rules were then applied:' if g=='APOE4' else 'The entry rules of the APOE4 list were then applied:'} amyloid-β in the title or at least three times in the abstract ({steps[1][1]} left); English and not a preprint ({steps[2][1]}); not a comment, editorial, news item, erratum or letter ({steps[3][1]}); not retracted ({steps[4][1]}); neither first nor last author lists an affiliation in a country on the list ({steps[5][1]}; the country rule is explained {'below' if g=='APOE4' else 'under APOE4'}); journal not low-rated ({len(K)-len(JX)}{'' if CARRIED else '; the rule is the APOE4 one and was applied on 23 December 2026, after the reading'}); not a study of people only ({len(T)}). {'Whether' if CARRIED else 'One rule could not be applied as it was for APOE4: whether'} a paper is a study of people only was judged by the readers from the abstract.</p>"
- f"{cfg.get('method_extra','')}"
- f"<p><b>Reading.</b> {'Two readers read the title and abstract of each of the '+str(len(NEWREAD))+' papers that are new under these rules.' if CARRIED else 'Two readers read each title and abstract.'} The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed {nchg} of {len(NEWREAD)} calls; its call stands.{CARRYTXT} Result for the {len(T)} papers listed: {cc['direct']} direct, {cc['partial']} partly relevant, {cc['review']} reviews, {cc['not relevant']} not relevant; {len(people)} more were studies of people only and are not listed.</p>"
+D['method']=(f"<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on {cfg.get('search_date','2026-12-22')} for papers that name {cfg['search_words']} in the title and amyloid-β in the title or abstract{cfg.get('search_extra','')}: {steps[0][1]} papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract ({steps[1][1]} left); English and not a preprint ({steps[2][1]}); not a comment, editorial, news item, erratum or letter ({steps[3][1]}); not retracted ({steps[4][1]}); neither first nor last author lists an affiliation in a country on the list ({steps[5][1]}; the country rule is explained under APOE4); journal not low-rated ({len(K)-len(JX)}; the rule is the APOE4 one and was applied on 23 December 2026, after the reading); not a study of people only ({len(T)}). One rule could not be applied as it was for APOE4: whether a paper is a study of people only was judged by the readers from the abstract.</p>"
+ f"<p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed {nchg} of {len(READ)} calls; its call stands. Result for the {len(T)} papers listed: {cc['direct']} direct, {cc['partial']} partly relevant, {cc['review']} reviews, {cc['not relevant']} not relevant; {len(people)} more were studies of people only and are not listed.</p>"
  f"<p><b>The claim judged.</b> {cfg['claim_text']}</p>"
  f"<p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p>"
  f"<p><b>What is shown.</b> Of {c['ontopic']} direct papers on a route, the map shows the {sum(1 for p in P if p[10]!=2)} on a route other than deposits whose verdict is supports or contradicts. Not shown: {c['vd']['No difference']} that found no difference, {c['vd']['Mixed']} mixed and {c['vd']['Not compared']} that made no such comparison. They are in the data table.</p>"
  f"<p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed and were not read by the readers.</p>"
- f"{cfg.get('history','')}"
- f"<p><b>Limits.</b> {'Verdicts rest on abstracts, except where a timeline entry says the full text was read.' if CARRY.get('layer',{}).get('fulltext') else 'Everything rests on abstracts; nothing was checked against the full paper.'} A paper is on one route only. {cfg['limits']}</p>")
+ f"<p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. {cfg['limits']}</p>")
 json.dump(D,open(MAP+f'layers/{g}.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
 print(g,'screened',len(T),'people only',len(people),'calls',dict(cc),'on map',sum(1 for p in P if p[10]!=2),'second changed',nchg)
 print('routes x verdict (direct):',dict(C.Counter((R[p]['route'],R[p]['verdict']) for p in on)))

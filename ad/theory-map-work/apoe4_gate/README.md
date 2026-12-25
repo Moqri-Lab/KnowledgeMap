@@ -13,7 +13,7 @@ The page in `map/` is the same, byte for byte, as the public page at https://moq
 - `python3 import_site.py <checkout of Moqri-Lab/KnowledgeMap>` refreshes template, layers and `map/data/` from the site. Run it after pulling the site and before any change here, so that work done on the site elsewhere is not overwritten.
 - To change the page: edit `map/template.html` (layout, the side-by-side gene table) or a layer, run `build_map.py`, and copy `map/index.html` and `map/data/` to the site folder.
 
-**What is rebuilt here.** Since 25 December 2026 every layer, APOE4, SORL1 and TREM2 included, is built from its readers' calls with `../gate/build_layer.py GENE`, then `../gate/rules.py variants` and `build_map.py` (see the last section of this file). For APOE4, SORL1 and TREM2 the calls made before that date are carried over in `reader2_carried.json`; for APOE4 the full-text checks, timeline text and links are kept in `carry.json`. The earlier patch scripts and their inputs are kept in `../site_work` as a record and are no longer needed to build the page.
+**What is rebuilt here and what is only kept.** The PSEN1, PSEN2, APP, CLU and ABCA7 layers are built here from their readers' calls (`../psen1_gate`, `../psen2_gate`, `../app_gate`, `../clu_gate`, `../abca7_gate`), each with `../gate/build_layer.py GENE`, then `../gate/rules.py variants` and `build_map.py`. The APOE4, SORL1 and TREM2 layers are not: they were changed on the page itself by a chain of patch scripts (the wider country rule, first or last author in one of eight countries; the reading of the APOE4 map papers in full; display changes), and those scripts cannot be run again on today's page. The scripts, the affiliation data behind the country rule and the full-text readings with their evidence are kept in `../site_work` as a record; `../site_work/README.md` lists them. For these three genes the layer in `map/layers/` is the source: edit it there. The scripts described below (`gate.py`, `merge_calls.py`, and the reader passes in `screening/`) reproduce the APOE4 list as it stood before those steps: 845 papers, verdicts from abstracts. The map builder for that state is kept as `superseded/build_map_abstracts_only.py` and is not used. The same holds for `../sorl1_gate` and `../trem2_gate`, whose `build_data.py` writes a layer from abstracts that the page no longer reads.
 
 ## How to reproduce
 
@@ -141,21 +141,3 @@ The three calls:
 ## One rules file
 
 Every rule, for every gene, is in `../gate/rules.py`, with anything that differs for one gene listed there under EXCEPTIONS and the reason. `python3 ../gate/rules.py show` prints them. `python3 ../gate/rules.py variants` applies the specific-change rule and writes `map/layers/variants.json`, which also fills the table's mutations column; run it, then `build_map.py`, after any layer changes. APOE4, SORL1 and TREM2 were screened before that file existed, with `gate.py` in their own folders, which holds the same entry rules.
-
-## Rebuilt from the shared rules (25 December 2026)
-
-This gene's list and layer are now made by `../gate/rules.py` and `../gate/build_layer.py`, like every other gene:
-
-```
-python3 ../gate/rules.py fetch APOE4 && python3 ../gate/rules.py entry APOE4 && python3 ../gate/rules.py journal APOE4
-python3 ../gate/build_layer.py APOE4 && python3 ../gate/rules.py variants && python3 ../apoe4_gate/build_map.py
-```
-
-- `reader2_carried.json`: the calls already made for the 785 papers that are on both the earlier list and the new one, carried over as they stood. They were not made again.
-- `abstracts_N.md`, `reader1_N.json`, `reader2_N.json`: the 480 papers new under the shared rules, read by two readers on 25 December 2026 (`reader_brief.md`, `second_reader_brief.md`). Most are studies of people only, which the earlier list removed by PubMed index terms and the shared rules leave to the readers.
-- `change_N.md`, `change1_N.json`, `change2_N.json`: for the papers already called direct, two readers recorded from the abstract what about the gene was changed (`change_brief.md`). The specific-change rule reads that field.
-- `superseded/`: the first second-reader answers on the change task. They were asked for a stricter test than the brief gives (the abstract had to name apoE3 or apoE2), so they were set aside and the second readers ran again with the brief alone.
-- `carry.json`: what is kept from the earlier readings and not rebuilt: full-text checks, timeline text, links between papers, and the one paper held off the map (Dafnis 2018, full text not obtained).
-- `cfg.json`: wording, phases and prologue for the page, and the description of how the carried-over calls were made.
-
-Sections above that describe `gate.py` are the record of the earlier list. The scores before and after: production +5 to +6, aggregation +7 to +7, breakdown +5 to +5, clearance +4 to +4 (27 to 30 scored papers).
