@@ -56,6 +56,11 @@ for g, d in GENES.items():
 for g, d in GENES.items():   # the tau column: a separate reading per gene (../gate/build_tau.py), attached where it exists
     f = os.path.join(L, "tau_" + g + ".json")
     if os.path.exists(f): d["tau"] = json.load(open(f, encoding="utf-8"))
+f = os.path.join(L, "strongest.json")   # the strongest supporting paper of each route, picked by two readers (../gate/build_strongest.py)
+if os.path.exists(f):
+    for k, v in json.load(open(f, encoding="utf-8")).items():
+        g, r = k.split("|")
+        if g in GENES and any(str(p[0]) == v["pmid"] and str(p[10]) == r and p[17] == 0 for p in GENES[g]["P"]): GENES[g].setdefault("strong", {})[r] = [v["pmid"], v["why"], v["candidates"]]
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag

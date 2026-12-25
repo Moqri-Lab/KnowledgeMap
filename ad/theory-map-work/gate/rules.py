@@ -53,6 +53,7 @@ GENES = {
  "APP": "(APP[ti] OR \"amyloid precursor protein\"[ti] OR \"amyloid protein precursor\"[ti] OR \"amyloid beta-protein precursor\"[ti] OR \"beta-amyloid precursor\"[ti] OR \"amyloid beta precursor\"[ti] OR betaAPP[ti] OR \"beta-APP\"[ti])",
  "CLU": "(CLU[ti] OR clusterin[ti] OR \"apolipoprotein J\"[ti] OR apoJ[ti] OR \"apo J\"[ti] OR \"SP-40,40\"[ti])",
  "ABCA7": "(ABCA7[ti] OR \"ATP-binding cassette transporter A7\"[ti] OR \"ATP binding cassette subfamily A member 7\"[ti])",
+ "BIN1": "(BIN1[ti] OR \"bridging integrator 1\"[ti] OR \"bridging integrator-1\"[ti] OR \"amphiphysin 2\"[ti] OR \"amphiphysin II\"[ti])",
  "PICALM": "(PICALM[ti] OR \"phosphatidylinositol binding clathrin assembly\"[ti] OR \"phosphatidylinositol-binding clathrin assembly\"[ti])"
 }
 LABEL = {
@@ -64,6 +65,7 @@ LABEL = {
  "APP": "1-2a. Published up to 2020 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
  "CLU": "1-2a. CLU, clusterin or apolipoprotein J in title and an amyloid term",
  "ABCA7": "1-2a. ABCA7 in title and an amyloid term",
+ "BIN1": "1-2a. BIN1, bridging integrator 1 or amphiphysin 2 in title and an amyloid term",
  "PICALM": "1-2a. PICALM in title and an amyloid term"
 }   # how rule 1-2a reads for each gene, in the count shown on the page
 
