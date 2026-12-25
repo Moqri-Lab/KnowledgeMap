@@ -25,8 +25,10 @@ R={p:x for p,x in R.items() if p in K}   # calls for papers the entry rules now 
 assert set(R)==set(K), (len(R),len(K),set(K)^set(R))
 # citation links and dates
 mf=f'{d}/meta.json'
-if not os.path.exists(mf):
-    M={'cited':{},'sort':{}}; ids=list(K)
+# The saved file is added to, never trusted as complete: a list that grew after the first build (APP, PSEN1) would otherwise leave the newer papers with no citation links.
+M=json.load(open(mf)) if os.path.exists(mf) else {'cited':{},'sort':{}}
+ids=[p for p in K if p not in M['cited'] or p not in M['sort']]
+if ids:
     for i in range(0,len(ids),100):
         b=ids[i:i+100]
         for t in range(4):
@@ -34,9 +36,8 @@ if not os.path.exists(mf):
             except Exception: time.sleep(4); dd=[]
         for e in dd: M['cited'][str(e['pmid'])]=[str(x) for x in (e.get('cited_by') or [])] if not isinstance(e.get('cited_by'),str) else e['cited_by'].split()
         s=json.load(urllib.request.urlopen('https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id='+','.join(b),timeout=90))['result']
-        for p in b: M['sort'][p]=s[p].get('sortpubdate','')
-    json.dump(M,open(mf,'w'))
-M=json.load(open(mf))
+        for p in b: M['sort'][p]=s[p].get('sortpubdate',''); M['cited'].setdefault(p,[])
+    M['added']=time.strftime('%Y-%m-%d'); json.dump(M,open(mf,'w'))
 ROUTE={'Aggregation in solution':0,'Export to blood':1,'Deposit formation':2,'Production':3,'Breakdown by cells':4,'Clearance from brain':5}
 VDS=['Supports','Contradicts','No difference','Mixed','Not compared']
 SYS=["Test tube","Cells","Animal","Human tissue","Living people","Not stated"]
