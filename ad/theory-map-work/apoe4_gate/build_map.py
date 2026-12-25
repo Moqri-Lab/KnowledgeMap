@@ -92,7 +92,8 @@ for g in json.load(open(os.path.join(M, "layers", "order.json"))):
         x = {str(r["pmid"]) for r in json.load(open(os.path.join(d, "excluded_journal.json"), encoding="utf-8"))["excluded"]} if os.path.exists(os.path.join(d, "excluded_journal.json")) else set()
         read |= {str(r["pmid"]) for r in json.load(open(os.path.join(d, "entry.json"), encoding="utf-8"))["kept"]} - x
 full = sum(d["fulltext"]["read"] for d in GENES.values() if d.get("fulltext"))
-TOT = "<b>{:,}</b> papers screened · <b>{:,}</b> abstracts read by two readers · <b>{:,}</b> papers read in full".format(len(found), len(read), full)
+sel = len({r[2] for r in rows if r[14] == "yes"})   # papers counted on the page as support or contradiction, each once
+TOT = "<b>{:,}</b> papers screened · <b>{:,}</b> abstracts read by two readers · <b>{:,}</b> papers selected · <b>{:,}</b> papers read in full".format(len(found), len(read), sel, full)
 assert t.count("<!--TOTALS-->") == 1; t = t.replace("<!--TOTALS-->", TOT); print("totals:", len(found), len(read), full)
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag
 open(os.path.join(M, "index.html"), "w", encoding="utf-8").write(out)
