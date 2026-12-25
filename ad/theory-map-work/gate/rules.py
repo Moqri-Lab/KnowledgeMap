@@ -40,6 +40,9 @@ JOURNAL_MAX_RATE, JOURNAL_MAX_HINDEX, JOURNAL_OPEN_YEARS = 2.0, 100, (2024, 2025
 
 # ---------------------------------------------------------------- The genes: only the words that name each gene in a title
 GENES = {
+ "APOE4": "(apoe[ti] OR apoe2[ti] OR apoe3[ti] OR apoe4[ti] OR \"apo e\"[ti] OR \"apo e4\"[ti] OR \"apo e3\"[ti] OR \"apolipoprotein e\"[ti] OR \"apolipoprotein e2\"[ti] OR \"apolipoprotein e3\"[ti] OR \"apolipoprotein e4\"[ti] OR \"apolipoproteins e\"[ti] OR \"apolipoprotein epsilon\"[ti] OR \"apolipoprotein epsilon4\"[ti] OR \"apolipoprotein epsilon 4\"[ti])",
+ "SORL1": "(sorl1[ti] OR sorla[ti] OR \"sor la\"[ti] OR lr11[ti] OR \"sortilin related receptor\"[ti] OR \"sortilin-related receptor\"[ti] OR \"sorting protein-related receptor\"[ti])",
+ "TREM2": "(trem2[ti] OR \"trem 2\"[ti] OR \"trem-2\"[ti] OR \"triggering receptor expressed on myeloid cells 2\"[ti] OR \"triggering receptor expressed on myeloid cells-2\"[ti])",
  "PSEN1": "(PSEN1[ti] OR \"presenilin 1\"[ti] OR \"presenilin-1\"[ti] OR PS1[ti] OR \"PS-1\"[ti])",
  "PSEN2": "(PSEN2[ti] OR \"presenilin 2\"[ti] OR \"presenilin-2\"[ti] OR PS2[ti] OR \"PS-2\"[ti])",
  "APP": "(APP[ti] OR \"amyloid precursor protein\"[ti] OR \"amyloid protein precursor\"[ti] OR \"amyloid beta-protein precursor\"[ti] OR \"beta-amyloid precursor\"[ti] OR \"amyloid beta precursor\"[ti] OR betaAPP[ti] OR \"beta-APP\"[ti])",
@@ -48,6 +51,9 @@ GENES = {
  "PICALM": "(PICALM[ti] OR \"phosphatidylinositol binding clathrin assembly\"[ti] OR \"phosphatidylinositol-binding clathrin assembly\"[ti])"
 }
 LABEL = {
+ "APOE4": "1-2a. apoE in title and an amyloid term",
+ "SORL1": "1-2a. SORL1, SORLA or LR11 in title and an amyloid term",
+ "TREM2": "1-2a. TREM2 in title and an amyloid term",
  "PSEN1": "1-2a. PSEN1 or presenilin 1 in title and an amyloid term, published 1996 to 2020",
  "PSEN2": "1-2a. PSEN2 or presenilin 2 in title and an amyloid term",
  "APP": "1-2a. Published up to 2020 and either APP in title with an amyloid term and a mutation word, or amyloid-β in title with a named mutation inside Aβ",
@@ -71,9 +77,9 @@ EXCEPTIONS = {
   "years": ("1996", "2020"),
   "years_why": "The lab head asked for 1996 to 1999 (22 December 2026), then 1996 to 2010 and 1996 to 2020 (23 December 2026).",
  },
- "APOE4": {"legacy": "Screened before this file existed, with apoe4_gate/gate.py: the same rules 1 to 10, but studies of people only were removed by a rule on PubMed tags (rule 3) and conference abstracts by rule 11, not by readers; route papers were then read in full text. Its layer cannot be rebuilt from this file."},
- "SORL1": {"legacy": "Screened before this file existed, with sorl1_gate/gate.py (a copy of the APOE4 gate). Its layer cannot be rebuilt from this file."},
- "TREM2": {"legacy": "Screened before this file existed, with trem2_gate/gate.py (a copy of the APOE4 gate). Its layer cannot be rebuilt from this file."},
+ "APOE4": {"carried_why": "First screened with apoe4_gate/gate.py, before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
+ "SORL1": {"carried_why": "First screened with sorl1_gate/gate.py, before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
+ "TREM2": {"carried_why": "First screened with trem2_gate/gate.py, before this file existed. On 25 December 2026 the list was made again with this file; calls already made for papers on both lists were carried over (reader2_carried.json), and only papers new to the list were read."},
 }
 def query(gene):
     e = EXCEPTIONS.get(gene, {}); yr = ' AND ("%s"[dp] : "%s"[dp])' % e["years"] if "years" in e else ""
@@ -164,7 +170,7 @@ def entry(gene):
     step('6. not retracted', lambda r: not set(r['types']) & RETRACTED)
     for r in cur:
         f, fb = who(r, 'first'); l, lb = who(r, 'last'); r['c_first'] = sorted(f); r['c_last'] = sorted(l); r['c_basis'] = (fb, lb)
-        r['first_country'] = country_of(r['first_aff'] or (OA.get(r['pmid'], {}).get('first', ([], []))[0])) or 'Unresolved'
+        r['first_country'] = country_of(r['first_aff'] or ((OA.get(r['pmid']) or {}).get('first', ([], []))[0])) or 'Unresolved'
     excl = [r for r in cur if r['c_first'] or r['c_last']]
     step('12. neither first nor last author lists an affiliation in a country on the list', lambda r: not (r['c_first'] or r['c_last']))
     json.dump({'log': log, 'kept': cur, 'excluded_country': excl}, open('entry.json', 'w'), ensure_ascii=False)
@@ -209,9 +215,9 @@ COMMON_NAMES = [("Swedish", r"Swedish|K670N|M671L"), ("London", r"London|V717I")
                 ("Arctic", r"Arctic|E693G|E22G"), ("Iowa", r"Iowa|D694N|D23N"), ("Osaka", r"Osaka|E693Δ|E22Δ|ΔE693|ΔE22|E693del"),
                 ("ΔE9", r"ΔE9|Δ ?exon ?9\b|deltaE9")]   # mutations known by more than one name
 MANIPULATION = [("Knockout", r"knockout|deficien|deletion|\bnull\b|-/-|\bloss\b|without functional"), ("One copy lost", r"heterozyg|\+/-|one cop"),
-                ("Knockdown", r"knockdown|siRNA|silenc|depletion|underexpress|lowers canonical"),
-                ("More protein", r"overexpress|added|extra |agonist|activating|induces"),
-                ("Engineered mutant", r"-defective|lacking its|mistargeted|(?:deletion|tail|domain|motif|binding|trafficking)\S* mutants?\b|\b[A-Za-z]+ \d{2,4} mutants?\b")]   # a bare 'mutant' with nothing named does not count
+                ("Knockdown", r"knockdown|siRNA|silenc|depletion|underexpress|lowers canonical|decreased synthesis"),
+                ("More protein", r"over-?express|added|extra |agonist|activating|induces"),
+                ("Engineered mutant", r"-defective|lacking (?:its|the|a|binding)\b|mistargeted|aberrant targeting|mutagenesis of|mutations? in the [\w-]+ (?:binding )?(?:site|motif|domain)|(?:deletion|tail|domain|motif|binding|trafficking)\S* mutants?\b|\b[A-Za-z]+ \d{2,4} mutants?\b")]   # a bare 'mutant' with nothing named does not count. Wordings for engineered mutants, 'over-expressed' and 'decreased synthesis' added 25 December 2026 (lab head), when SORL1 moved to the readers' recorded change
 def changes(text):
     out = []
     for lab, pat in COMMON_NAMES:
@@ -237,7 +243,7 @@ def variants():
         R = {x["pmid"]: x for f in glob.glob(os.path.join(ROOT, g.lower() + "_gate", "reader2_*.json")) for x in json.load(open(f, encoding="utf-8"))}
         keep, c, before, after = [], C.Counter(), 0, 0
         for p in d["P"]:
-            if g == "APOE4": nm = ["ε4 against ε3 or ε2"] if d["av"][p[15]] == "ApoE4 against another isoform" else []
+            if g == "APOE4": nm = ["ε4 against ε3 or ε2"] if "ε4 against ε3 or ε2" in R[str(p[0])]["mutation"] else []   # the readers write this phrase when the abstract compares the forms
             elif R: nm = changes(R[str(p[0])]["mutation"])
             else: nm = changes(" ".join(str(p[i] or "") for i in (4, 11, 13, 19)))
             scored = p[10] not in outcome and p[17] in (0, 1); before += scored
@@ -262,7 +268,7 @@ if __name__ == "__main__":
         print(__doc__)
         for g, e in EXCEPTIONS.items():
             for k, v in e.items():
-                if k.endswith("_why") or k == "legacy": print(f"EXCEPTION {g}: {v}")
+                if k.endswith("_why"): print(f"EXCEPTION {g}: {v}")
     elif cmd == "variants": variants()
     else:
         gene = sys.argv[2].upper(); os.chdir(os.path.join(ROOT, gene.lower() + "_gate")); {"fetch": fetch, "entry": entry, "journal": journal}[cmd](gene)
