@@ -661,11 +661,12 @@
   ],
   "fulltext": {
    "read": 32,
-   "held": 27,
+   "held": 26,
    "off": 3,
    "lipid": 2,
    "date": "2026-12-22",
-   "noaccess": 1
+   "noaccess": 1,
+   "mixed": 1
   },
   "form": {
    "25207746": "mostly lipid-free recombinant apoE; lipidated apoE gave the same order",

@@ -8181,12 +8181,12 @@
   "call": "direct",
   "system": "Cells",
   "route": "Production",
-  "verdict": "Contradicts",
+  "verdict": "Mixed",
   "result": "ApoE4 cells and mouse cortex made less Aβ40 and Aβ42 than apoE3; in the cells the Aβ42/40 ratio rose.",
   "finding": "ApoE4 bound gamma-secretase more than apoE3 and lowered its activity and Abeta in knock-in cells, raising Abeta42/40 ratio.",
   "mutation": "ε4 against ε3 or ε2; knockout",
-  "changed": false,
-  "change_note": "",
+  "changed": true,
+  "change_note": "Full-text reader, 22 December 2026: Aβ40 and Aβ42 both fell with apoE4 but the Aβ42/40 ratio rose in the cells, so mixed. An earlier hand-set Contradicts was withdrawn on 25 December 2026; the reader's call stands.",
   "carried": true
  },
  {
