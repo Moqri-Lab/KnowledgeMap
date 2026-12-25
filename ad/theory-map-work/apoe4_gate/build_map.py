@@ -81,6 +81,19 @@ for d in GENES.values():   # one spelling of the peptide in the finding lines
         if isinstance(p[11], str): p[11] = p[11].replace("Abeta", "Aβ")
 t = open(os.path.join(M, "template.html"), encoding="utf-8").read()
 assert t.count("/*DATA*/null") == 1
+# Totals shown under the title, counted from the working folders: distinct papers found by the searches (amyloid and tau, all
+# genes), distinct abstracts read by the two readers (papers left after the entry and journal rules), and papers read in full.
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); found, read = set(), set()
+for g in json.load(open(os.path.join(M, "layers", "order.json"))):
+    for suf in ("_gate", "_tau_gate"):
+        d = os.path.join(ROOT, g.lower() + suf)
+        if not os.path.exists(os.path.join(d, "raw.json")): continue
+        found |= {str(r["pmid"]) for r in json.load(open(os.path.join(d, "raw.json"), encoding="utf-8"))}
+        x = {str(r["pmid"]) for r in json.load(open(os.path.join(d, "excluded_journal.json"), encoding="utf-8"))["excluded"]} if os.path.exists(os.path.join(d, "excluded_journal.json")) else set()
+        read |= {str(r["pmid"]) for r in json.load(open(os.path.join(d, "entry.json"), encoding="utf-8"))["kept"]} - x
+full = sum(d["fulltext"]["read"] for d in GENES.values() if d.get("fulltext"))
+TOT = "<b>{:,}</b> papers screened · <b>{:,}</b> abstracts read by two readers · <b>{:,}</b> papers read in full".format(len(found), len(read), full)
+assert t.count("<!--TOTALS-->") == 1; t = t.replace("<!--TOTALS-->", TOT); print("totals:", len(found), len(read), full)
 out = t.replace("/*DATA*/null", json.dumps(GENES, ensure_ascii=False).replace("</", "<\\/"))  # "</" is escaped so the data cannot close the script tag
 open(os.path.join(M, "index.html"), "w", encoding="utf-8").write(out)
 print(", ".join(f"{g} {len(d['P'])}" for g, d in GENES.items()), "->", "map/index.html", len(out.encode()) // 1024, "KB")
