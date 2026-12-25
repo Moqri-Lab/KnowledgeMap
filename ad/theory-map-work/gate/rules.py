@@ -29,6 +29,8 @@ THE RULES, in order
   Shown  A paper is on the map only if it is direct, on a route, and its verdict is supports or contradicts.
   Change A paper is on the map only if it examines a specific change to the gene: a named variant or mutation, or a
          named kind of manipulation (knockout, one copy lost, knockdown, more protein, an engineered mutant).
+         A drug or antibody that acts on the protein is not a change to the gene; a paper that uses one counts only
+         if it also tests a change that is.
   Routes The page shows four routes; the two exits from the brain are one route (apoe4_gate/build_map.py).
 """
 import collections as C, datetime, glob, json, os, re, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
@@ -226,7 +228,7 @@ COMMON_NAMES = [("Swedish", r"Swedish|K670N|M671L"), ("London", r"London|V717I")
                 ("ΔE9", r"ΔE9|Δ ?exon ?9\b|deltaE9")]   # mutations known by more than one name
 MANIPULATION = [("Knockout", r"knockout|deficien|deletion|\bnull\b|-/-|\bloss\b|without functional"), ("One copy lost", r"heterozyg|\+/-|one cop"),
                 ("Knockdown", r"knockdown|siRNA|silenc|depletion|underexpress|lowers canonical|decreased synthesis"),
-                ("More protein", r"over-?express|added|extra |agonist|activating|induces"),
+                ("More protein", r"over-?express|added|extra "),   # a drug or antibody that acts on the protein (an agonist, an activating antibody) is not a change to the gene: lab head, 25 December 2026
                 ("Engineered mutant", r"-defective|lacking (?:its|the|a|binding)\b|mistargeted|aberrant targeting|mutagenesis of|mutations? in the [\w-]+ (?:binding )?(?:site|motif|domain)|(?:deletion|tail|domain|motif|binding|trafficking)\S* mutants?\b|\b[A-Za-z]+ \d{2,4} mutants?\b")]   # a bare 'mutant' with nothing named does not count. Wordings for engineered mutants, 'over-expressed' and 'decreased synthesis' added 25 December 2026 (lab head), when SORL1 moved to the readers' recorded change
 def changes(text):
     out = []

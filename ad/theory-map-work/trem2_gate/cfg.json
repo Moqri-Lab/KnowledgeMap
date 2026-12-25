@@ -22,7 +22,7 @@
   "Export to blood": "With reduced, absent or faulty TREM2, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
   "Clearance from brain": "With reduced, absent or faulty TREM2, Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly."
  },
- "claim_text": "For TREM2 the comparison is reduced, absent or faulty TREM2 (for example the R47H variant) against normal TREM2. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added or antibody-activated TREM2 giving the opposite change also supports.",
+ "claim_text": "For TREM2 the comparison is reduced, absent or faulty TREM2 (for example the R47H variant) against normal TREM2. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added TREM2 giving the opposite change also supports. An antibody or drug that activates TREM2 is not a change to the gene, so such papers are in the data table and not counted.",
  "limits": "Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name TREM2 in the title are missing, as are papers left out by the country rule.",
  "phases": [
   [
@@ -41,7 +41,7 @@
    2020,
    1,
    "Turning TREM2 up",
-   "Antibodies that activate TREM2, and its soluble form, are tested as ways to clear Aβ."
+   "More TREM2, and its soluble form, are tested as ways to clear Aβ."
   ]
  ],
  "prologue": {

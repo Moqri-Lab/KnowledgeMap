@@ -63,7 +63,7 @@ Abstract: Three common isoforms of the apolipoprotein E (APOE) gene - APOE2, APO
 # GROUP APOE4|3
 Row: APOE4. Route: More Aβ production.
 Claim: ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.
-Candidates: 7
+Candidates: 6
 
 ## PMID 11523796 — Hass 2001, Mol Genet Genomics
 Title: Intracellular apolipoprotein E affects Amyloid Precursor Protein processing and amyloid Abeta production in COS-1 cells.
@@ -80,10 +80,6 @@ Abstract: Apolipoprotein (apo) E4 is a major risk factor for Alzheimer's disease
 ## PMID 17428983 — He 2007, J Neurosci
 Title: Apolipoprotein receptor 2 and X11 alpha/beta mediate apolipoprotein E-induced endocytosis of amyloid-beta precursor protein and beta-secretase, leading to amyloid-beta production.
 Abstract: The homeostasis of amyloid-beta (Abeta) in the brain is critical to the pathogenesis of Alzheimer's disease (AD). Abeta is a fragment of amyloid-beta precursor protein (APP) generated in neurons by two proteases, beta- and gamma-secretases. APP and beta-secretase, both present on cell surface, are endocytosed into endosomes to produce Abeta. The molecular mechanism by which neurons trigger the production of Abeta is poorly understood. We describe here evidence that the binding of lipid-carrying apolipoprotein E (ApoE) to receptor apolipoprotein E receptor 2 (ApoER2) triggers the endocytosis of APP, beta-secretase, and ApoER2 in neuroblastoma cells, leading to the production of Abeta. This mechanism, mediated by adaptor protein X11alpha or X11beta (X11alpha/beta), whose PTB (phosphotyrosine-binding) domain binds to APP and a newly recognized motif in the cytosolic domain of ApoER2. Isomorphic form ApoE4 triggers the production of more Abeta than by ApoE2 or ApoE3; thus, it may play a role in the genetic risk of ApoE4 for the sporadic AD. The mechanism, which functions independently from Reelin-ApoER2 interaction, also provides a link between lipid uptake and Abeta production, which may be important for the regulation of neuronal activity.
-
-## PMID 21593558 — Hopkins 2011, J Alzheimers Dis
-Title: The impact of a novel apolipoprotein E and amyloid-β protein precursor-interacting protein on the production of amyloid-β.
-Abstract: Alzheimer's disease (AD) is characterized by disrupted metabolism of the amyloid-β protein precursor (AβPP) and deposition of a byproduct, the amyloid-β (Aβ) peptide, into plaques. AD is also genetically linked to the gene for apolipoprotein E (apoE). We have identified a novel apoE-binding protein (TMCC2) that also forms a complex with AβPP. TMCC2 is a neuronal, predominantly ER-localized, protein that co-migrated with AβPP during native gel electrophoresis of rat brain extracts, and co-immunoprecipitated with AβPP from transfected human cell lysates. TMCC2 bound apoE in an isoform-specific manner in vitro and co-immunoprecipitated with apoE from cell lysates. Co-expression of apoE and TMCC2 stimulated Aβ production from the "Swedish" variant of AβPP (K595 M/N596L) by up to 1.5-fold (p < 0.05), and also from the 99-amino acid C-terminal fragment of AβPP (AβPP-C99) that is the direct precursor to Aβ by 1.5- to 2-fold (p < 0.0005), this effect was greater with apoE4 than apoE3 (p = 0.02); both apoE3 and apoE4 stimulated a greater increase in Aβ1-42 than Aβ1-40 production from AβPP-C99 in the presence of TMCC2. The interaction between TMCC2 and apoE may therefore contribute to disrupted AβPP metabolism and altered Aβ production, as observed in AD.
 
 ## PMID 28111074 — Huang 2017, Cell
 Title: ApoE2, ApoE3, and ApoE4 Differentially Stimulate APP Transcription and Aβ Secretion.
