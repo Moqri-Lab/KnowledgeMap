@@ -21,6 +21,7 @@ R = {p: x for p, x in R.items() if p in K}; assert set(R) == set(K), set(R) ^ se
 STEPS = ['Phosphorylation', 'Aggregation', 'Spread']; DRUG = r'agonist|antibod|drug|compound'
 def counted(x):
     ch = [] if re.search(DRUG, x['mutation'], re.I) else rules.changes(x['mutation'])
+    if g == 'APOE4': ch = ['ε4 against ε3 or ε2'] if 'ε4 against ε3 or ε2' in x['mutation'] else []   # as in the amyloid list: the readers write this phrase when the abstract compares the forms
     return x['call'] == 'direct' and x['route'] in STEPS and x['verdict'] in ('Supports', 'Contradicts') and bool(ch), ch
 rows = []; out = []
 for p, r in sorted(K.items(), key=lambda kv: (kv[1]['year'], int(kv[0]))):
