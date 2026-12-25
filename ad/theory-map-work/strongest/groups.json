@@ -334,5 +334,16 @@
   "pmids": [
    "27472885"
   ]
+ },
+ {
+  "id": "BIN1|3",
+  "row": "BIN1",
+  "route": "More Aβ production",
+  "claim": "With reduced or absent BIN1, more Aβ is produced.",
+  "pmids": [
+   "27179792",
+   "27895104",
+   "34375641"
+  ]
  }
 ]

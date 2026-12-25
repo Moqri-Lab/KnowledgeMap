@@ -5,7 +5,7 @@
 A group is one row of the table and one route. Its candidates are the papers on the map that support that route. A group with one candidate needs no reader."""
 import json, os, sys, glob
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); W = os.path.join(ROOT, 'strongest'); M = os.path.join(ROOT, 'apoe4_gate', 'map')
-FOLDER = {'APPAB': 'app', 'APOE4': 'apoe4'}; PARTS = [['PSEN1', 'PSEN2', 'SORL1', 'ABCA7', 'CLU'], ['APP', 'APPAB', 'APOE4', 'TREM2']]
+FOLDER = {'APPAB': 'app', 'APOE4': 'apoe4'}; PARTS = [['PSEN1', 'PSEN2', 'SORL1', 'ABCA7', 'CLU'], ['APP', 'APPAB', 'APOE4', 'TREM2'], ['BIN1']]   # one list per reading; a gene added later gets its own
 def groups():
     h = open(os.path.join(M, 'index.html'), encoding='utf-8').read(); G, _ = json.JSONDecoder().raw_decode(h, h.index('const GENES = ') + 14); out = []
     for g, d in G.items():

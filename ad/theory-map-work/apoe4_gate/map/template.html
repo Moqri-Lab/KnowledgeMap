@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Genetic risks of Alzheimer's and their mechanisms</title>
-<meta name="claude:search" content="An evidence map of the experimental literature on how eight Alzheimer's genes (PSEN1, PSEN2, APP, SORL1, ABCA7, APOE, CLU and TREM2) lead to more amyloid-beta in the brain. For each gene it shows the competing routes to amyloid, how many papers support or contradict each, how the literature grew over time, and a timeline of the papers with what each found. Every APOE4 paper on the map was read in full. Filters narrow the papers by study system and verdict. A literature map or knowledge map for Alzheimer's disease research.">
+<meta name="claude:search" content="An evidence map of the experimental literature on how nine Alzheimer's genes (PSEN1, PSEN2, APP, SORL1, ABCA7, BIN1, APOE, CLU and TREM2) lead to more amyloid-beta in the brain, and whether they lead to more tau pathology. For each gene it shows the competing routes to amyloid, how many papers support or contradict each, how the literature grew over time, and a timeline of the papers with what each found. Every APOE4 paper on the map was read in full. Filters narrow the papers by study system and verdict. A literature map or knowledge map for Alzheimer's disease research.">
 <style>
 :root{--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--border:#e3e3e3;--accent:#1757ac;--chip:#f1f1f1;
 --t0:#257de0;--t1:#ec4647;--t2:#f47230;--t3:#00b894;--t4:#f2a600;--t5:#ee7fac;--t6:#008a17;--t7:#6a4ce2;--t8:#8a8a8a;--t9:#5f6b7a;--t10:#8a8a8a;--t11:#8a8a8a;--t12:#8a8a8a;--t13:#8a8a8a;--t14:#8a8a8a;--t15:#8a8a8a}
@@ -68,7 +68,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <body>
 <main>
 <h1>Genetic risks of Alzheimer's and their mechanisms</h1>
-<p class="sub" style="margin-bottom:14px">Eight genes that cause Alzheimer's (PSEN1, PSEN2, APP) or raise its risk (SORL1, ABCA7, APOE, CLU, TREM2). Experimental papers are sorted by the step of amyloid-β they test; tau is a separate column.</p>
+<p class="sub" style="margin-bottom:14px">Nine genes that cause Alzheimer's (PSEN1, PSEN2, APP) or raise its risk (SORL1, ABCA7, BIN1, APOE, CLU, TREM2). Experimental papers are sorted by the step of amyloid-β they test; tau is a separate column.</p>
 <section class="card" style="margin:0 0 22px;padding-bottom:10px"><div id="ga"></div></section>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
@@ -108,7 +108,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <footer style="margin:26px 0 10px;padding-top:14px;border-top:1px solid var(--grid);font-size:13.5px;color:var(--ink2);line-height:1.9">
  <div><b style="color:var(--ink)">Data.</b> <a href="https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/all_screened_papers.csv">All screened papers, every gene, amyloid and tau (one CSV)</a> · <a href="https://github.com/Moqri-Lab/KnowledgeMap/tree/main/ad/apoe4-amyloid-theory-map">page, data and working files on GitHub</a></div>
  <div><a href="https://github.com/Moqri-Lab/KnowledgeMap/issues/new" target="_blank" rel="noopener">Report an issue or make a suggestion</a></div>
- <div>Developed by Mahdi Moqri · Version 2026.12 (next update 2027.01)</div>
+ <div>Developed by <a href="https://moqri.bwh.harvard.edu/" target="_blank" rel="noopener">Moqri Lab</a> · Version 2026.12 (next update 2027.01)</div>
 </footer>
 </main>
 <div id="tip"></div>
@@ -301,7 +301,7 @@ seg("modeSeg",[["year","Per year"],["cum","Cumulative"],["share","Share"]],"mode
 
 function compare(cur){
   // Columns run along the path of Aβ: genes that act on production first, then removal. A gene not named here goes last.
-  const CO=["PSEN1","PSEN2","SORL1","ABCA7","APP","APPAB","APOE4","CLU","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
+  const CO=["PSEN1","PSEN2","SORL1","ABCA7","BIN1","APP","APPAB","APOE4","CLU","TREM2"], rk=n=>CO.indexOf(n)<0?CO.length:CO.indexOf(n);
   const names=Object.keys(GENES).sort((a,b)=>rk(a)-rk(b)), R=[];
   D.groups.forEach(g=>{if(!g[2])g[1].forEach(r=>R.push([r,g[0],false]))});  // the outcome group (deposits) is not a route and is left out
   const sc=n=>{const v=Array.from({length:NT+1},()=>[0,0]); GENES[n].P.forEach(p=>{if(p[17]<2)v[p[10]][p[17]]++}); return v};
@@ -342,7 +342,7 @@ function compare(cur){
 }
 function abstractDraw(names,R,net,cur,V){
   // Graphical abstract and selector in one: pick a gene, then a step. Drawn from the same scores as the table.
-  const LB={PSEN1:"PSEN1",PSEN2:"PSEN2",SORL1:"SORL1",ABCA7:"ABCA7",APP:"APP (outside Aβ)",APPAB:"APP (inside Aβ)",APOE4:"APOE",CLU:"CLU",TREM2:"TREM2"}, CAUSE=new Set(["PSEN1","PSEN2","APP","APPAB"]);
+  const LB={PSEN1:"PSEN1",PSEN2:"PSEN2",SORL1:"SORL1",ABCA7:"ABCA7",BIN1:"BIN1",APP:"APP (outside Aβ)",APPAB:"APP (inside Aβ)",APOE4:"APOE",CLU:"CLU",TREM2:"TREM2"}, CAUSE=new Set(["PSEN1","PSEN2","APP","APPAB"]);
   const W=940, gx=14, gw=132, gh=22, gs=29, y0=52, rx=372, rw=196, rh=38, ox=664, ow=120, ax=842, aw=88, TC="#7a5195";
   const gy=i=>y0+i*gs+gh/2, H=y0+names.length*gs+10, span=names.length*gs-gs+gh, ry=k=>y0+rh/2+k*(span-rh)/4, cy=(ry(0)+ry(4))/2;
   const tv=n=>{const t=GENES[n].tau; return t?[t.P.filter(p=>p[6]==0).length,t.P.filter(p=>p[6]==1).length]:null}, tau=n=>{const v=tv(n); return v?v[0]-v[1]:0};
