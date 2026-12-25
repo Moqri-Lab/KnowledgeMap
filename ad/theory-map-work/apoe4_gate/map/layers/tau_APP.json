@@ -1,0 +1,70 @@
+{
+"gene": "APP",
+"claim": "With a disease mutation in APP, there is more tau pathology than with normal APP: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"15664690",
+"Pérez",
+"2005",
+"Neuroscience",
+"Characterization of a double (amyloid precursor protein-tau) transgenic: tau phosphorylation and aggregation.",
+"Phosphorylation",
+0,
+"Swedish APP plus mutant tau mice had more tau phosphorylation and slightly more insoluble tau than tau-only mice.",
+"Yes",
+"Swedish",
+"Animal"
+],
+[
+"18679696",
+"Pérez",
+"2008",
+"Acta Neuropathol",
+"Phosphorylated tau in neuritic plaques of APP(sw)/Tau (vlw) transgenic mice and Alzheimer disease.",
+"Phosphorylation",
+0,
+"Swedish APP plus mutant tau mice showed earlier and stronger 12E8 tau phosphorylation than mutant tau mice.",
+"Yes",
+"Swedish",
+"Animal"
+],
+[
+"24524897",
+"Muratore",
+"2014",
+"Hum Mol Genet",
+"The familial Alzheimer's disease APPV717I mutation alters APP processing and Tau expression in iPSC-derived neurons.",
+"Phosphorylation",
+0,
+"Neurons with APP V717I had higher total and phosphorylated tau; amyloid-beta antibodies reversed the total tau increase.",
+"Yes",
+"London",
+"Cells"
+]
+],
+"read": 71,
+"calls": {
+"people only": 13,
+"review": 8,
+"direct": 18,
+"partial": 28,
+"not relevant": 4
+},
+"direct_verdicts": {
+"Not compared": 10,
+"Supports": 7,
+"Mixed": 1
+},
+"changed": 3,
+"log": {
+"1-2a. Published up to 2020 and either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 534,
+"2b. tau in title or three times in abstract": 75,
+"4. English, not a preprint": 75,
+"5. not comment, editorial, news or erratum": 75,
+"6. not retracted": 75,
+"12. neither first nor last author lists an affiliation in a country on the list": 72
+},
+"journal_out": 1,
+"search_date": "2026-12-25",
+"csv": "app_tau_candidates_screened.csv"
+}

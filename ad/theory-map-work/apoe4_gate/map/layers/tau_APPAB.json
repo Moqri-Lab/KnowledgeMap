@@ -1,0 +1,44 @@
+{
+"gene": "APPAB",
+"claim": "With a disease mutation in APP, there is more tau pathology than with normal APP: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"24531886",
+"Umeda",
+"2014",
+"Acta Neuropathol",
+"Neurofibrillary tangle formation by introducing wild-type human tau into APP transgenic mice.",
+"Aggregation",
+0,
+"Osaka APP mice crossed with wild-type human tau mice formed tangles; tau mice alone had no pathology.",
+"Yes",
+"Osaka",
+"Animal"
+]
+],
+"read": 71,
+"calls": {
+"people only": 13,
+"review": 8,
+"direct": 18,
+"partial": 28,
+"not relevant": 4
+},
+"direct_verdicts": {
+"Not compared": 10,
+"Supports": 7,
+"Mixed": 1
+},
+"changed": 3,
+"log": {
+"1-2a. Published up to 2020 and either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 534,
+"2b. tau in title or three times in abstract": 75,
+"4. English, not a preprint": 75,
+"5. not comment, editorial, news or erratum": 75,
+"6. not retracted": 75,
+"12. neither first nor last author lists an affiliation in a country on the list": 72
+},
+"journal_out": 1,
+"search_date": "2026-12-25",
+"csv": "app_tau_candidates_screened.csv"
+}

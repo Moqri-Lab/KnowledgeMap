@@ -72,7 +72,7 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <section class="card" style="margin:0 0 22px;padding-bottom:10px"><div id="ga"></div></section>
 <section class="card" id="cmpCard" style="margin:0 0 22px">
  <h2>All genes, side by side</h2>
- <p class="sub">Score = papers that support minus papers that contradict; each gene's highest is outlined. Only papers that test a specific change to the gene count. Click a gene for its map, or a cell for its papers.</p>
+ <p class="sub">Score = papers that support minus papers that contradict; each gene's highest is outlined. Only papers that test a specific change to the gene count. Click a gene to select it, or a cell for its papers.</p>
  <div class="scroll" style="max-height:none"><table id="cmpTable"></table></div>
  <div id="tauBox"></div>
 </section>
@@ -82,23 +82,22 @@ details ul{margin:8px 0;padding-left:20px}details li{margin:3px 0}
 <p class="sub" id="dataLinks"></p>
 <div class="filters" id="filters"></div>
 
-<div class="grid">
- <section class="card">
+<div class="grid" style="display:block">
+ <section class="card" style="display:none">
   <h2 id="routesH"></h2>
   <p class="sub" id="routesSub"></p>
   <div id="routes"></div>
-  <p class="sub" id="routeNote"></p>
  </section>
  <section class="card">
   <div class="head"><h2>Papers on a route over time</h2>
    <div class="seg" id="modeSeg"></div></div>
   <div class="legend" id="legend"></div>
-  <div id="chart"></div>
+  <div id="chart" style="max-width:640px"></div>
  </section>
 </div>
 
 <section class="card">
- <div class="head"><div><h2 id="tlTitle"></h2><p class="sub" id="tlSub"></p></div></div>
+ <div class="head"><div><h2 id="tlTitle"></h2><p class="sub" id="tlSub"></p><p class="sub" id="routeNote"></p></div></div>
  <div id="prologue"></div>
  <div id="timeline"></div>
 </section>
@@ -301,7 +300,7 @@ function compare(cur){
     +R.map(([r])=>`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;${b(r!=R[0][0]&&GS.some(g=>g[1][0]==r))}"><i class="dot" style="background:${col(r)};display:block;margin:0 auto 4px"></i>${esc(TH[r])}</th>`).join("")+`<th style="text-align:center;white-space:normal;vertical-align:bottom;font-weight:600;color:var(--ink);min-width:86px;border-left:2px solid var(--axis)"><i class="dot" style="background:#7a5195;display:block;margin:0 auto 4px"></i>More tau pathology</th></tr></thead><tbody>`;
   const tmx=Math.max(1,...names.map(n=>{const t=GENES[n].tau; return t?t.P.filter(p=>p[6]==0).length-t.P.filter(p=>p[6]==1).length:0}));
   names.forEach(n=>{
-    h+=`<tr><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0;white-space:nowrap">${({CLU:"CLU (APOJ)",APOE4:"APOE",APP:"APP (excl. Aβ)",APPAB:"APP-Aβ"})[n]||n}</button></td>`
+    h+=`<tr${n==cur?' style="background:color-mix(in srgb,var(--accent) 7%,transparent)"':""}><td style="vertical-align:middle"><button class="cg" data-v="${n}" aria-pressed="${n==cur}" style="font:inherit;font-weight:650;color:${n==cur?"var(--accent)":"var(--ink)"};background:none;border:0;border-bottom:2px solid ${n==cur?"var(--accent)":"transparent"};cursor:pointer;padding:2px 0;white-space:nowrap">${({CLU:"CLU (APOJ)",APOE4:"APOE",APP:"APP (excl. Aβ)",APPAB:"APP-Aβ"})[n]||n}</button></td>`
       +mut(n)
       +R.map(([r])=>{const [a,c]=V[n][r], s=a-c, w=s>0?Math.round(10+s/mx*62):0, hi=s==top[n]&&s>0;
         const sel=n==cur&&S.th==r; return `<td class="cc" data-g="${n}" data-r="${r}" tabindex="0" role="button" aria-pressed="${sel}" style="cursor:pointer;${sel?"box-shadow:inset 0 0 0 3px var(--accent);":""}text-align:center;vertical-align:middle;padding:12px 8px;background:${w?`color-mix(in srgb,${col(r)} ${w}%,var(--surface))`:"none"};${hi?"outline:2px solid var(--ink);outline-offset:-2px;":""}" title="${esc(n)}, ${esc(TH[r])}: ${a} support, ${c} contradict"><b style="font-size:15px">${a+c?(s>0?"+":"")+s:"·"}</b></td>`}).join("")
@@ -311,9 +310,9 @@ function compare(cur){
       +"</tr>"});
   h+="</tbody>";
   $("cmpTable").innerHTML=h; $("cmpCard").style.display=names.length>1?"":"none";
-  abstractDraw(names,R,net);
+  abstractDraw(names,R,net,cur,V);
   const tb=$("tauBox"), tn=S.tau, T=tn&&GENES[tn].tau;
-  if(!T) tb.innerHTML=""; else { const nm=({CLU:"CLU (APOJ)",APOE4:"APOE"})[tn]||tn, by=k=>T.P.filter(p=>p[5]==k), am=T.P.filter(p=>p[8]=="Yes").length, no=T.P.filter(p=>p[8]=="No").length;
+  if(!T) tb.innerHTML=""; else { const nm=({CLU:"CLU (APOJ)",APOE4:"APOE",APP:"APP (excl. Aβ)",APPAB:"APP-Aβ"})[tn]||tn, by=k=>T.P.filter(p=>p[5]==k), am=T.P.filter(p=>p[8]=="Yes").length, no=T.P.filter(p=>p[8]=="No").length;
     const li=p=>`<li style="margin:0 0 6px"><span style="font-weight:650;color:${p[6]?"#b3261e":"#1a7f37"}">${p[6]?"✕ contradicts":"✓ supports"}</span> · <a href="https://pubmed.ncbi.nlm.nih.gov/${p[0]}/" target="_blank" rel="noopener">${esc(p[1])} ${esc(p[2])}</a>, <i>${esc(p[3])}</i>. ${esc(p[7])} <span style="color:var(--ink2)">(${esc(p[9])}; ${esc(p[10].toLowerCase())}; amyloid present: ${esc(p[8].toLowerCase())})</span></li>`;
     tb.innerHTML=`<div style="border-top:1px solid var(--grid);margin-top:14px;padding-top:12px"><h3 style="margin:0 0 6px;font-size:16px">${esc(nm)} and tau</h3>
     <p class="sub"><b>Claim judged.</b> ${esc(T.claim)} ${T.P.filter(p=>p[6]==0).length} papers support it and ${T.P.filter(p=>p[6]==1).length} contradict it; ${am} with amyloid present, ${no} without.</p>
@@ -323,31 +322,35 @@ function compare(cur){
     if(t){S.tau=S.tau==t.dataset.g?null:t.dataset.g; render(); if(S.tau) $("tauBox").scrollIntoView({behavior:"smooth",block:"nearest"})}
     else if(b) setGene(b.dataset.v);
     else if(c){const g=c.dataset.g, r=+c.dataset.r, off=g==D.gene.name&&S.th==r; if(g!=D.gene.name) setGene(g); S.th=off?-1:r; render();
-      if(!off) $("routesH").scrollIntoView({behavior:"smooth",block:"start"})}};
+      if(!off) $("tlTitle").scrollIntoView({behavior:"smooth",block:"start"})}};
   $("cmpTable").onclick=pick; $("cmpTable").onkeydown=e=>{if((e.key=="Enter"||e.key==" ")&&e.target.closest("td.cc,td.tc")){e.preventDefault();pick(e)}};
 }
-function abstractDraw(names,R,net){
-  // Graphical abstract: every gene, the step it acts on, and the two pathologies. Drawn from the same scores as the table.
+function abstractDraw(names,R,net,cur,V){
+  // Graphical abstract and selector in one: pick a gene, then a step. Drawn from the same scores as the table.
   const LB={PSEN1:"PSEN1",PSEN2:"PSEN2",SORL1:"SORL1",ABCA7:"ABCA7",APP:"APP (outside Aβ)",APPAB:"APP (inside Aβ)",APOE4:"APOE",CLU:"CLU",TREM2:"TREM2"}, CAUSE=new Set(["PSEN1","PSEN2","APP","APPAB"]);
-  const W=940, gx=14, gw=132, gh=22, gs=28, top=52, rx=372, rw=196, rh=34, ox=664, ow=120, ax=842, aw=88, TC="#7a5195";
-  const gy=i=>top+i*gs+gh/2, H=top+names.length*gs+14, span=names.length*gs-gs+gh, ry=k=>top+rh/2+k*(span-rh)/4;
-  const tau=n=>{const t=GENES[n].tau; return t?t.P.filter(p=>p[6]==0).length-t.P.filter(p=>p[6]==1).length:0};
-  const mx=Math.max(1,...names.flatMap(n=>[...R.map(x=>net(n,x[0])),tau(n)])), lw=v=>1.5+v/mx*11;
-  const tot=R.map(x=>names.reduce((a,n)=>a+net(n,x[0]),0)), ttot=names.reduce((a,n)=>a+tau(n),0), tm=Math.max(1,...tot,ttot), ty=ry(4), cy=(ry(0)+ry(4))/2, ay=cy;
+  const W=940, gx=14, gw=132, gh=22, gs=29, y0=52, rx=372, rw=196, rh=38, ox=664, ow=120, ax=842, aw=88, TC="#7a5195";
+  const gy=i=>y0+i*gs+gh/2, H=y0+names.length*gs+10, span=names.length*gs-gs+gh, ry=k=>y0+rh/2+k*(span-rh)/4, cy=(ry(0)+ry(4))/2;
+  const tv=n=>{const t=GENES[n].tau; return t?[t.P.filter(p=>p[6]==0).length,t.P.filter(p=>p[6]==1).length]:null}, tau=n=>{const v=tv(n); return v?v[0]-v[1]:0};
+  const mx=Math.max(1,...names.flatMap(n=>[...R.map(x=>net(n,x[0])),tau(n)])), lw=v=>1.5+v/mx*11, anyR=S.th>=0||S.tau==cur;
   const link=(x1,y1,x2,y2,c,w,o)=>`<path d="M${x1} ${y1} C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="${w.toFixed(1)}" opacity="${o}"/>`;
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Graphical abstract: which step of amyloid-β each Alzheimer's gene acts on, and its link to tau" style="width:100%;height:auto;display:block">
-   <text x="${gx}" y="18" font-size="15" font-weight="650">From gene to pathology: where the experiments point</text>
-   <text x="${gx}" y="38" font-size="11.5" style="fill:var(--ink2)">GENE</text><text x="${rx}" y="38" font-size="11.5" style="fill:var(--ink2)">STEP IT CHANGES · papers for minus against</text><text x="${ox}" y="38" font-size="11.5" style="fill:var(--ink2)">PATHOLOGY</text>`;
-  names.forEach((n,i)=>{R.forEach((x,k)=>{const v=net(n,x[0]); if(v>0) s+=link(gx+gw,gy(i),rx,ry(k),col(x[0]),lw(v),.55)}); const v=tau(n); if(v>0) s+=link(gx+gw,gy(i),rx,ry(4),TC,lw(v),.55)});
-  R.forEach((x,k)=>{if(tot[k]>0) s+=link(rx+rw,ry(k),ox,ay,col(x[0]),1.5+tot[k]/tm*13,.55)}); if(ttot>0) s+=link(rx+rw,ty,ox,cy,TC,1.5+ttot/tm*13,.55);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Pick a gene, then a step: which step of amyloid-β each Alzheimer's gene acts on, and its link to tau" style="width:100%;height:auto;display:block">
+   <text x="${gx}" y="18" font-size="15" font-weight="650">From gene to pathology: pick a gene, then a step</text><text x="${W-10}" y="18" text-anchor="end" font-size="11.5" style="fill:var(--ink2)">score = papers that support minus papers that contradict</text>
+   <text x="${gx}" y="38" font-size="11.5" style="fill:var(--ink2)">GENE</text><text x="${rx}" y="38" font-size="11.5" style="fill:var(--ink2)">STEP ${esc((LB[cur]||cur).toUpperCase())} CHANGES</text><text x="${ox}" y="38" font-size="11.5" style="fill:var(--ink2)">PATHOLOGY</text>`;
+  const draw=(n,i)=>{const on=n==cur; R.forEach((x,k)=>{const v=net(n,x[0]); if(v>0) s+=link(gx+gw,gy(i),rx,ry(k),col(x[0]),lw(v),on?(anyR&&S.th!=x[0]?.2:.7):.13)}); const v=tau(n); if(v>0) s+=link(gx+gw,gy(i),rx,ry(4),TC,lw(v),on?(anyR&&S.tau!=cur?.2:.7):.13)};
+  names.forEach((n,i)=>{if(n!=cur) draw(n,i)}); draw(cur,names.indexOf(cur));
+  R.forEach((x,k)=>{const v=net(cur,x[0]); if(v>0) s+=link(rx+rw,ry(k),ox,cy,col(x[0]),lw(v),anyR&&S.th!=x[0]?.2:.7)}); if(tau(cur)>0) s+=link(rx+rw,ry(4),ox,cy,TC,lw(tau(cur)),anyR&&S.tau!=cur?.2:.7);
   s+=link(ox+ow,cy,ax,cy,"var(--ink2)",2,.6);
-  names.forEach((n,i)=>{s+=`<g><rect x="${gx}" y="${gy(i)-gh/2}" width="${gw}" height="${gh}" rx="11" style="fill:var(--chip);stroke:var(--axis)"/><text x="${gx+gw/2}" y="${gy(i)+4}" text-anchor="middle" font-size="12" font-weight="650">${LB[n]||esc(n)}</text><title>${CAUSE.has(n)?"A mutation causes the disease":"Raises the risk"}</title></g>`});
-  const box=(k,name,c,v)=>`<g><rect x="${rx}" y="${ry(k)-rh/2}" width="${rw}" height="${rh}" rx="5" style="fill:var(--surface);stroke:var(--axis)"/><rect x="${rx}" y="${ry(k)-rh/2}" width="5" height="${rh}" rx="2" fill="${c}"/><text x="${rx+16}" y="${ry(k)+4.5}" font-size="13" font-weight="650">${esc(name)}</text><text x="${rx+rw-10}" y="${ry(k)+5}" text-anchor="end" font-size="14" font-weight="650">${v>0?"+":""}${v}</text></g>`;
-  R.forEach((x,k)=>{s+=box(k,TH[x[0]],col(x[0]),tot[k])}); s+=box(4,"More tau pathology",TC,ttot);
-  const out=(y,a,b)=>`<g><rect x="${ox}" y="${y-22}" width="${ow}" height="44" rx="6" style="fill:var(--surface);stroke:var(--ink2);stroke-width:1.5"/><text x="${ox+ow/2}" y="${y-2}" text-anchor="middle" font-size="13" font-weight="650">${a}</text><text x="${ox+ow/2}" y="${y+13}" text-anchor="middle" font-size="11" style="fill:var(--ink2)">${b}</text></g>`;
+  names.forEach((n,i)=>{const on=n==cur; s+=`<g class="gaG" data-g="${n}" tabindex="0" role="button" aria-pressed="${on}" style="cursor:pointer"><rect x="${gx}" y="${gy(i)-gh/2}" width="${gw}" height="${gh}" rx="11" style="fill:${on?"color-mix(in srgb,var(--accent) 14%,var(--surface))":"var(--chip)"};stroke:${on?"var(--accent)":"var(--axis)"};stroke-width:${on?2:1}"/><text x="${gx+gw/2}" y="${gy(i)+4}" text-anchor="middle" font-size="12" font-weight="650">${LB[n]||esc(n)}</text><title>${CAUSE.has(n)?"A mutation causes the disease":"Raises the risk"}. Click to select.</title></g>`});
+  const box=(k,name,c,a,b,sel,attr,none)=>{const v=a-b; return `<g class="gaR" ${attr} tabindex="0" role="button" aria-pressed="${sel}" aria-label="${esc(name)}: ${a} support, ${b} contradict" style="cursor:pointer"><rect x="${rx}" y="${ry(k)-rh/2}" width="${rw}" height="${rh}" rx="5" style="fill:${sel?`color-mix(in srgb,${c} 16%,var(--surface))`:"var(--surface)"};stroke:${sel?c:"var(--axis)"};stroke-width:${sel?3:1}"/><rect x="${rx}" y="${ry(k)-rh/2}" width="5" height="${rh}" rx="2" fill="${c}"/><text x="${rx+16}" y="${ry(k)-2}" font-size="13" font-weight="650">${esc(name)}</text><text x="${rx+16}" y="${ry(k)+13}" font-size="11" style="fill:var(--ink2)">${none||`✓ ${a} support   ✕ ${b} contradict`}</text><text x="${rx+rw-10}" y="${ry(k)+5}" text-anchor="end" font-size="14" font-weight="650">${none?"":a+b?(v>0?"+":v<0?"−":"")+Math.abs(v):"·"}</text><title>Click to see these papers</title></g>`};
+  R.forEach((x,k)=>{s+=box(k,TH[x[0]],col(x[0]),V[cur][x[0]][0],V[cur][x[0]][1],S.th==x[0],`data-r="${x[0]}"`)});
+  { const t=tv(cur); s+=box(4,"More tau pathology",TC,t?t[0]:0,t?t[1]:0,S.tau==cur,t?'data-tau="1"':"",t?"":"tau papers not read yet"); }
   s+=`<g><rect x="${ox}" y="${cy-32}" width="${ow}" height="64" rx="6" style="fill:var(--surface);stroke:var(--ink2);stroke-width:1.5"/><text x="${ox+ow/2}" y="${cy-12}" text-anchor="middle" font-size="13" font-weight="650">More amyloid</text><text x="${ox+ow/2}" y="${cy+4}" text-anchor="middle" font-size="13" font-weight="650">plaques or</text><text x="${ox+ow/2}" y="${cy+20}" text-anchor="middle" font-size="13" font-weight="650">tau tangles</text></g>`;
   s+=`<g><rect x="${ax}" y="${cy-24}" width="${aw}" height="48" rx="6" style="fill:var(--ink);stroke:none"/><text x="${ax+aw/2}" y="${cy-2}" text-anchor="middle" font-size="12.5" font-weight="650" style="fill:var(--surface)">Alzheimer's</text><text x="${ax+aw/2}" y="${cy+13}" text-anchor="middle" font-size="11" style="fill:var(--surface)">disease</text></g>`;
   $("ga").innerHTML=s+"</svg>"+(window.parent===window?`<p class="sub" style="margin:4px 0 0;font-size:12px"><a href="#" id="gaDl">Download as SVG</a></p>`:"");
+  const act=e=>{const g=e.target.closest(".gaG"), r=e.target.closest(".gaR"); if(g){ if(g.dataset.g!=cur) setGene(g.dataset.g) }
+    else if(r&&r.dataset.r!==undefined){const x=+r.dataset.r, off=S.th==x; S.th=off?-1:x; S.tau=null; render(); if(!off) $("tlTitle").scrollIntoView({behavior:"smooth",block:"start"})}
+    else if(r&&r.dataset.tau){S.tau=S.tau==cur?null:cur; S.th=-1; render(); if(S.tau) $("tauBox").scrollIntoView({behavior:"smooth",block:"nearest"})}};
+  $("ga").querySelector("svg").onclick=act; $("ga").querySelector("svg").onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();act(e)}};
   if($("gaDl")) $("gaDl").onclick=e=>{e.preventDefault(); const cs=getComputedStyle(document.documentElement), t=new XMLSerializer().serializeToString($("ga").querySelector("svg")).replace(/var\((--[a-z0-9]+)\)/g,(m,v)=>cs.getPropertyValue(v).trim()||"#888").replace("<svg ",'<svg font-family="Helvetica,Arial,sans-serif" ');
     const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([t],{type:"image/svg+xml"})); a.download="alzheimers_genes_graphical_abstract.svg"; a.click()};
 }

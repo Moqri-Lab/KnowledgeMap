@@ -37,6 +37,11 @@ for x in R.values(): calls[x['call']] = calls.get(x['call'], 0) + 1
 D = {'gene': g, 'claim': json.load(open(os.path.join(H, 'cfg.json')))['claim'], 'P': rows, 'read': len(R), 'calls': calls, 'direct_verdicts': vd,
      'changed': sum(bool(x.get('changed')) for x in R.values()), 'log': E['log'], 'journal_out': len(JX),
      'search_date': json.load(open(os.path.join(H, 'cfg.json')))['search_date'], 'csv': g.lower() + '_tau_candidates_screened.csv'}
+if g in rules.SPLIT:   # as in the amyloid list: a paper that names a mutation inside the Aβ sequence goes to the gene's second row
+    ins = lambda r: any(rules.inside_abeta(n) for n in r[9].split('; '))
+    D2 = dict(D, gene=rules.SPLIT[g], P=[r for r in rows if ins(r)]); D['P'] = [r for r in rows if not ins(r)]
+    json.dump(D2, open(os.path.join(M, 'layers', 'tau_%s.json' % rules.SPLIT[g]), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print(rules.SPLIT[g], 'row:', len(D2['P']), 'of', len(rows))
 json.dump(D, open(os.path.join(M, 'layers', 'tau_%s.json' % g), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 w = csv.writer(open(os.path.join(M, 'data', D['csv']), 'w', newline='', encoding='utf-8-sig'))
 w.writerow(['PMID', 'First author', 'Last author', 'Year', 'Journal', 'Title', 'Call', 'System', 'Tau measure', 'Verdict on the tau claim', 'Amyloid present', 'How the gene was changed', 'Result', 'Finding', 'Counted in the column', 'Changed by second reader', 'Change note', 'PubMed link']); w.writerows(out)
