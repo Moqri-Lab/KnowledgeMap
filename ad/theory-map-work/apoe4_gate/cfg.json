@@ -1,0 +1,189 @@
+{
+ "name": "APOE4",
+ "file": "candidates_screened.csv",
+ "search_words": "apoE",
+ "search_date": "2026-12-25",
+ "gene": {
+  "name": "APOE4",
+  "title": "How does APOE4 lead to more amyloid?",
+  "routes": "Routes from APOE4 to amyloid",
+  "source": "APOE4",
+  "desc": true,
+  "claim": "APOE4 does this compared with APOE3 or APOE2",
+  "compare": "APOE4 with another variant",
+  "result": "What the paper found for APOE4, in one line",
+  "nodiff": "found no difference between variants",
+  "notcmp": "did not compare variants"
+ },
+ "claims": {
+  "Binding": "ApoE4 binds Aβ more weakly than apoE3 or apoE2 (forms less apoE–Aβ complex, or has lower affinity).",
+  "Aggregation in solution": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+  "Deposit formation": "Aβ deposits start earlier or build up more, in tissue or in the walls of brain vessels, with apoE4 than with apoE3 or apoE2.",
+  "Production": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+  "Breakdown by cells": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+  "Receptor transport": "With apoE4, transport or uptake of Aβ through a receptor is slower or smaller than with apoE3 or apoE2.",
+  "Clearance from brain": "Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4 than with apoE3 or apoE2.",
+  "Vessel-wall amyloid": "More Aβ deposits in the walls of brain vessels with apoE4 than with apoE3 or apoE2.",
+  "No step tested": "With apoE4, there is more amyloid than with apoE3 or apoE2.",
+  "Export to blood": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2."
+ },
+ "claim_text": "For APOE4 the comparison is apoE4 against apoE3 or apoE2. A paper supports a route if that comparison goes the way the route's claim says. ApoE against no apoE, or more against less apoE, makes no such comparison.",
+ "limits": "Papers that do not name apoE in the title are missing, as are papers left out by the country rule.",
+ "phases": [
+  [
+   1994,
+   1,
+   "In the test tube",
+   "Purified apoE is mixed with synthetic Aβ at high concentration. In each of the first four papers apoE4 gives more fibrils, or gives them sooner, than apoE3."
+  ],
+  [
+   1997,
+   1,
+   "Other steps enter",
+   "Aggregation work continues, and cells are brought in. ApoE4 is tied to less uptake of Aβ and, for the first time, to more production."
+  ],
+  [
+   2005,
+   1,
+   "Production against removal",
+   "Cell studies say apoE4 raises production; mouse studies say it slows removal. The one study that measures both in living mice finds slower removal and no change in production."
+  ],
+  [
+   2014,
+   1,
+   "Qualifications and cell types",
+   "The first results against a route appear, the lipid state of apoE turns out to matter, and work moves to named cells: astrocytes, pericytes and human neurons."
+  ],
+  [
+   2021,
+   1,
+   "Human stem-cell models",
+   "Astrocytes, barrier cells and microglia grown from human stem cells, or carrying human APOE, are compared by genotype."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how APOE came into the picture",
+  "items": [
+   [
+    "1991–1992",
+    "ApoE, a protein that carries fats, is found in the plaques and vessel amyloid of Alzheimer brains, and then in every kind of amyloid tested. It is proposed to help proteins fold into amyloid.",
+    [
+     [
+      "Namba 1991",
+      "2029618"
+     ],
+     [
+      "Wisniewski 1992",
+      "1625800"
+     ]
+    ]
+   ],
+   [
+    "1993",
+    "The gene follows. The ε4 variant of APOE is far more common in families with late-onset Alzheimer's, and risk rises with each copy carried. ApoE in spinal fluid binds Aβ tightly.",
+    [
+     [
+      "Strittmatter 1993",
+      "8446617"
+     ],
+     [
+      "Corder 1993",
+      "8346443"
+     ]
+    ]
+   ],
+   [
+    "1993",
+    "At autopsy, carriers of ε4 have more amyloid in the cortex. This is the observation the map sets out to explain.",
+    [
+     [
+      "Schmechel 1993",
+      "8415756"
+     ],
+     [
+      "Rebeck 1993",
+      "8398148"
+     ]
+    ]
+   ],
+   [
+    "1994",
+    "The ε2 variant turns out to protect.",
+    [
+     [
+      "Corder 1994",
+      "7920638"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below start here: what does apoE4 do to Aβ that apoE3 and apoE2 do not?"
+ },
+ "stories": {
+  "8089103": "Which variant binds better? With apoE made by cells rather than purified, apoE3 forms about 20 times more stable complex with Aβ than apoE4 does, so the risk variant looks like the weaker binder.",
+  "7721816": "Why the two binding results disagreed. The apoE3 advantage shrinks or vanishes once apoE is purified, a step that strips its fat. How apoE is prepared decides the result.",
+  "10079115": "Human apoE in mice, with a surprise. Human apoE3 or apoE4 made by astrocytes delays early Aβ deposits, even compared with mice that have no apoE at all.",
+  "10694577": "The variants split with age. By 15 months, mice with human apoE4 carry over 10 times more fibrillar amyloid than mice with apoE3.",
+  "10816430": "Fat loading is confirmed as the switch. Lipid-carrying apoE3 binds Aβ two to three times more tightly than apoE4; remove the lipid and the difference disappears.",
+  "10852539": "Needed for plaques, not for deposits. Mice with no apoE still deposit Aβ, but none of it becomes fibrillar plaque in brain tissue or vessels.",
+  "15195085": "A removal route appears. Astrocytes break down deposited Aβ, but astrocytes without apoE cannot, and blocking apoE or its receptors stops the breakdown.",
+  "15772340": "Where amyloid lands depends on the variant. In mice, apoE4 sends amyloid into vessel walls with few plaques, and shifts the ratio of Aβ40 to Aβ42.",
+  "16344478": "Supply, with a condition. Lipid-poor apoE4 raises Aβ production about twice as much as apoE3, by driving recycling of the precursor protein. On lipoprotein particles, the form apoE takes in the brain, the two are equal.",
+  "18549781": "Enzymes join the removal story. ApoE speeds the breakdown of soluble Aβ by microglial and extracellular enzymes, and how well depends on the variant and its fat loading.",
+  "19033669": "The exit to blood slows. In living mice, 24% of Aβ40 bound to apoE4 crosses the blood-brain barrier in 90 minutes, against 38% bound to apoE2; it is shifted from a fast receptor (LRP1) to a slow one (VLDLR).",
+  "19474305": "Amount as well as type. Mice with human apoE4 have less apoE protein in brain and fluid before any deposits, and already more Aβ42; later Aβ rises E4 over E3 over E2.",
+  "21715678": "Removal, not supply, in living mice. Aβ stays in brain fluid longest with apoE4 (half-life 1.1 hours, against 0.7 with apoE3 and 0.6 with apoE2), while the rate at which Aβ is made is the same. Which exit is slower is not identified.",
+  "23620513": "The carrier picture breaks. ApoE and soluble Aβ barely bind each other in fluid. Instead they compete for the same receptor (LRP1) on astrocytes.",
+  "28111074": "Supply returns in human neurons. Added apoE switches on a signalling chain that raises the precursor protein and Aβ: apoE4 most, apoE2 least. The effect disappears when the neurons are grown with glia.",
+  "31623648": "Does blood apoE matter? Deleting apoE in the liver lowers plasma apoE but leaves early brain plaques unchanged, pointing to apoE made in the brain.",
+  "7969426": "Does apoE make Aβ clump? Counting filaments, purified apoE raises Aβ42 filament formation 10 to 20 times: apoE4 most, apoE2 least. Adding apoE2 to apoE4 holds it back.",
+  "8631862": "A third answer on binding. With Aβ in the right shape, apoE3 and apoE4 bind it equally tightly; the shape of Aβ decides both the binding and whether apoE speeds or slows fibrils.",
+  "2029618": "The story starts with a stain. Antibodies to apoE, a fat-carrying protein, light up plaques and vessel amyloid in Alzheimer's brains, and kuru plaques in another disease.",
+  "1625800": "The finding is general. ApoE sits in every kind of amyloid tested, in brain and elsewhere, and is proposed to act as a 'pathological chaperone' that helps proteins fold into amyloid.",
+  "8446617": "Then the gene enters. ApoE in spinal fluid binds Aβ tightly, and the APOE4 variant is far more common in families with late-onset Alzheimer's.",
+  "9354781": "Is apoE needed at all? In mice, removing apoE dramatically reduces Aβ deposition. PubMed has no abstract; this is from the title.",
+  "29483128": "Microglia need apoE to respond. Mice without apoE have fewer fibrillar plaques, the plaques are less compact, and far fewer microglia gather around them.",
+  "30340601": "Vessel cells. Pericytes clear aggregated Aβ42 through LRP1 with the help of apoE; lipid-carrying apoE3 restores the clearance, apoE4 does not.",
+  "32514169": "Vessels, in human cells. A lab-grown human blood-brain barrier collects more amyloid with APOE4 than APOE3, driven by a signalling fault in pericytes that can be blocked.",
+  "34450034": "Supply, through cholesterol. Medium from human APOE4 astrocytes carries more cholesterol and raises Aβ42 output from neurons; Aβ40 is unchanged.",
+  "35109920": "Less apoE, less plaque. Removing apoE from astrocytes strongly reduces plaques in mice, whether the apoE is the E3 or the E4 form.",
+  "39419029": "ApoE itself as the seed. Fibrillar clumps of apoE, found in mouse and human Alzheimer's brain, start Aβ plaque formation inside microglia.",
+  "40164781": "Microglia. Cells carrying APOE2 and APOE3 cut plaque area by a half and a third; cells carrying APOE4 do not, and their internal recycling (autophagy) runs slower.",
+  "39995873": "Supply, seen directly. Imaging shows astrocyte apoE4 moves more of the precursor protein onto lipid rafts in human neurons, raising Aβ42 production.",
+  "41726734": "Binding, measured again. Which variant binds best depends on the peptide: for Aβ42, apoE3 binds most tightly and apoE4 least; for Aβ40, apoE4 binds most tightly.",
+  "42660456": "Is it the variant at all? Whether apoE carries lipid, not which variant it is, decides how it binds Aβ clumps and how well astrocytes take them up.",
+  "8367470": "Does the risk variant bind differently? With purified protein, apoE4 binds Aβ within minutes while apoE3 takes hours, though apoE4 stops binding in acidic conditions.",
+  "7977635": "A second lab, a second method. A dye that reports fibrils rises fastest with apoE4, slower with apoE3 and slowest with Aβ alone. The gap is in speed: by day 10 the two are close.",
+  "10611368": "The same mice, a closer look. Without apoE no amyloid deposits form at all, and Aβ falls with each copy of the apoE gene removed, so apoE seems needed for Aβ to become fibrils.",
+  "12944519": "Vessels need apoE too. Mice without apoE get no amyloid in their vessel walls and no small bleeds, even at 24 months.",
+  "14741101": "A first look at clearance in the living brain. Removing apoE changes how long Aβ stays in brain fluid without changing how much is made, so apoE acts on Aβ after it is produced.",
+  "38824138": "ApoE and Aβ clump together. Every isoform joins early Aβ aggregates; in apoE4 brains these mixed aggregates are found, and removing the lipid-poor apoE4 ones lets glia clear more.",
+  "40962157": "The three variants side by side in newer mice. APOE4 gives the most plaque and vessel amyloid, above APOE3 and APOE2, but the type of deposit is the same.",
+  "9265639": "The ranking holds for fresh apoE. Newly made apoE binds Aβ in the order apoE2, then apoE3, with apoE4 far behind, and the gap shifts with temperature.",
+  "10338292": "Cells enter. With a large dose of Aβ, about twice as much Aβ ends up on or in hamster ovary cells with apoE2 or apoE3 as with apoE4. Sticking to the surface is not separated from uptake, and breakdown is not measured.",
+  "11950276": "A clean ranking in mice. Plaque levels follow the risk order: most with apoE4, fewer with apoE3, fewest with apoE2.",
+  "19295164": "Immune cells do the work. Macrophages carrying apoE2 break down about half of deposited Aβ in two days, those with apoE3 about a fifth, and those with apoE4 almost none.",
+  "22848551": "The drains clog. Ten minutes after injection, Aβ leaves more deposits along artery walls in apoE4 mice than in apoE3 mice. The speed of drainage itself was not measured.",
+  "26923027": "Astrocytes too. On brain slices from amyloid mice, APOE3 astrocytes clear about half the plaques in two days; APOE4 astrocytes clear almost none, and their internal recycling (autophagy) runs slower. Rapamycin, which speeds recycling, erases the difference.",
+  "8040342": "The first pictures. Under the electron microscope, apoE4 mixed with an Aβ fragment gives a dense mesh of thin fibrils within days; apoE3 gives far fewer. The result is images only, with no counts.",
+  "7534068": "And again, now with numbers. After 24 hours, recombinant apoE4 gives two to nearly three times more Aβ40 amyloid than apoE3. ApoE from plasma behaved differently from recombinant apoE3, so the preparation matters too.",
+  "9057828": "Seen from the other side. ApoE2 and apoE3 delay the clumping of short Aβ tail fragments by several hours; apoE4 does nothing. It is a delay only: the final amount is the same.",
+  "10194381": "With metals, at the low concentrations found in the body. When zinc or copper sets off clumping, more Aβ40 clumps with apoE4 than with apoE3 or apoE2. With zinc, apoE reduces clumping and apoE4 reduces it least; with copper, apoE adds to it and apoE4 adds most.",
+  "11523796": "A first hint at supply. In kidney cells made to produce both apoE and the precursor protein, apoE4 roughly doubles the Aβ released; apoE3 and apoE2 raise it only slightly. ApoE3 does as much once it is held inside the cell's protein-folding compartment.",
+  "11553277": "Astrocytes and neurons together. Neurons grown directly on apoE4 astrocytes release about twice as much Aβ, per unit of apoE, as on apoE3 astrocytes. Contact is needed: adding apoE to the medium does nothing.",
+  "12000192": "Starting, not growing. ApoE3 makes Aβ40 take nearly three times as long to start clumping; apoE4 barely slows it. Neither changes how fast existing amyloid grows, and the final amount is the same.",
+  "15225622": "From the aged brain. Nerve-ending membranes from old apoE4 mice, rich in the lipid GM1, speed Aβ aggregation more than those from apoE3 mice.",
+  "17428983": "A receptor for the supply route. Lipid-free apoE drives the precursor protein and its cutting enzyme into the cell through the receptor ApoER2, and Aβ rises: most with apoE4.",
+  "21593558": "A new partner. In cells made to produce apoE with the protein TMCC2, apoE4 releases more Aβ than apoE3. The difference shows only with a pre-cut fragment of the precursor protein; with the whole precursor the two variants do not differ.",
+  "23100439": "Smaller clumps. ApoE raises soluble Aβ oligomers in the order apoE2, apoE3, apoE4, and Alzheimer brains with two copies of APOE4 hold 2.7 times more soluble Aβ at the same plaque load.",
+  "25207746": "The first result against. With Aβ40, apoE slows aggregation, and apoE4 slows it most; with Aβ42 the variants barely differ. The authors suggest apoE4 holds Aβ in small, soluble clumps.",
+  "25482438": "Against the uptake claim. In neuron-like cells given extra LR11 receptor, about four times more Aβ ends up in the cells with apoE4 than with apoE2, with apoE3 in between. Breakdown was not measured, and the authors suspect the extra uptake harms the cells.",
+  "25918154": "A failure to hold back. ApoE2 and apoE3 keep Aβ in a pre-fibril state for longer; apoE4 lets fibrils form almost as fast as with no apoE. With lipid-carrying apoE the gap nearly closes.",
+  "29743204": "Supply again. ApoE on lipoprotein particles raises the cutting enzyme BACE1 and Aβ production: apoE4 at least as much as apoE3, apoE2 least.",
+  "29946028": "A receptor trapped inside. ApoE4 astrocytes have over-acid sorting compartments that hold the receptor LRP1 inside the cell, and they take up less than half as much Aβ as apoE3 astrocytes.",
+  "36582176": "Against the supply claim. Cells and brains of APOE4 knock-in mice make less Aβ than those with APOE3: apoE4 binds the cutting enzyme γ-secretase and slows it. Aβ40 falls most, so in the cells the share of the stickier Aβ42 rises.",
+  "39394110": "A human barrier in a dish. Added apoE3 and apoE2 speed Aβ across lab-grown barrier cells; added apoE4 does not. Cells that make their own apoE4 or apoE3 transport alike."
+ },
+ "method_extra": "<p><b>Country rule.</b> A paper is left out if its first or last author lists an affiliation in a country on the list (<a href=\"https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/high_retraction_countries.csv\" target=\"_blank\" rel=\"noopener\">high_retraction_countries.csv</a>). The list is not my choice: it is the eight countries with the highest retraction rates among large research-producing nations in a <i>Nature</i> analysis of two decades of retractions (<a href=\"https://doi.org/10.1038/d41586-023-03974-8\" target=\"_blank\" rel=\"noopener\">Van Noorden 2023</a>), with the figures as quoted by <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11781634/\" target=\"_blank\" rel=\"noopener\">Ioannidis and colleagues 2025</a>. Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author, which is common for last authors before 2014. An author with affiliations in two countries counts for both. The papers left out are listed with the affiliation that counted in <code>data/excluded_by_country_rule.csv</code>. The rule judges a paper by where its authors work and not by its content, so it also removes sound papers.</p>",
+ "history": "<p><b>How the carried-over calls were made.</b> The earlier APOE4 list held 817 papers, found with the same entry rules except that studies of people only were removed by a rule on PubMed's index terms and letters were kept. The paragraphs from here to <i>Links between papers</i> describe that work; their counts are as they stood on 24 December 2026 and are not updated by this rebuild. Every paper was read from its title and abstract by a Claude reader. A second, sceptical reader re-read every paper called relevant, and a third settled disagreements. <b>Direct evidence:</b> the paper's central aim is a mechanism by which apoE or an APOE variant affects amyloid-β, with its own data. <b>Partly relevant:</b> its own data bear on the question, but it is not the central aim, there is no comparison of variants, it is an observation in people or human tissue, or it studies apoE's own behaviour without measuring amyloid.</p>\n<p><b>How the routes were set.</b> Two further readers went through every relevant paper (direct and partly relevant) without seeing any earlier tag. For each they named the step in the life of Aβ that the main result is about, and what about apoE was varied. The second reader was sceptical and changed 12 of 427 calls; the second reader's call stands. For papers whose main measure is plaque in tissue, the second reader also decided whether the paper tests how deposits form or only measures how much plaque there is. Sixteen direct papers that compare APOE4 with another variant on plaque load were read again against the deposits claim; the second reader changed 4 of 16 calls.</p>\n<p><b>Removal, sorted by exit.</b> Papers on the removal of Aβ were read again by two readers and sorted by where the Aβ goes: into cells to be broken down, across the blood-brain barrier to blood, or out with brain fluid (interstitial fluid, drainage along vessels, cerebrospinal fluid). Uptake through a named receptor counts under the exit it serves. Each paper was judged against the claim for its exit. The second reader changed 2 of 39 calls. Vessel-wall amyloid is a deposit, not an exit, so its papers are under deposits. Where a paper measures clearance from interstitial fluid without identifying the exit, it was read under brain fluid.</p>\n<p><b>Binding is not a route.</b> The readers tagged 28 direct papers as measuring how apoE binds Aβ. Binding does not by itself change how much Aβ there is; it matters only through aggregation or removal. These papers are in the data table as no step tested.</p>\n<p><b>Verdict on the route's claim.</b> Every paper then on the map was read once more by two readers against its route's claim. The second reader was sceptical and changed 2 of 134 calls; the second reader's call stands. The second reader saw the first answer, so this is a check, not a blind repeat.</p>\n<p><b>What each entry rests on.</b> The readers who set the verdicts saw titles and abstracts only. On 2026-12-22, 32 of the papers then on the map were read in full, each by one reader, against their verdict (<code>data/fulltext_check.csv</code>). 25 verdicts held. 3 papers turned out not to compare apoE4 with another variant on the step, and left the map. In 2 others the difference was seen with lipid-free or lipid-poor apoE and not with apoE on lipoprotein particles or made by the cells; a difference seen with lipid-free apoE counts as support, so these stay. 1 paper whose full text could not be obtained (Dafnis 2018) was taken off the map, since its verdict could not be checked; it stays off under this rebuild and is in the data table. Two papers (Sun 2023 and Hopkins 2011) were called mixed by a full-text reader, because the result depended on the Aβ species or the conditions; mixed results are not shown, so they are off the timeline and in the data table. A paper that joined the map on 25 December 2026 has not been read in full; each timeline entry says what it rests on.</p>\n<p><b>Links between papers.</b> Under a story line, an arrow names an earlier key study that this one follows up, confirms, explains, extends or contradicts. The relation is my reading of the two abstracts; every link shown was checked against citation data (<code>manual/key_links.csv</code>).</p>"
+}

@@ -1,0 +1,392 @@
+[
+ {
+  "pmid": "41707816",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE ε4 did not change haemorrhage, MRI markers or cognition in Dutch-type CAA carriers; no Aβ experiment.",
+  "finding": "In 81 Dutch-type hereditary CAA mutation carriers, APOE ε4 was not associated with haemorrhage onset, recurrence, MRI markers or cognition.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "41730502",
+  "call": "not relevant",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation studied; post-exercise serum raised Aβ42 secretion in PSEN1 A246E neurons and astrocytes.",
+  "finding": "Post-exercise human serum acutely raised ADAM10 activity and altered APP processing in control and PSEN1-mutant iPSC-derived neurons and astrocytes.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "41738447",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Swedish APP glycopeptides were cut more by BACE1 than native ones, especially with Ser667 glycosylated.",
+  "finding": "In synthetic APP glycopeptides, the Swedish mutation enhanced β-secretase cleavage while site-specific O-glycosylation shifted secretase preference, conformation and fibril or oligomer formation.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "41780099",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review: Alzheimer-linked APP mutations further potentiate microglial Hv1 proton channel activity; Aβ not addressed.",
+  "finding": "Review proposing that APP and its C99 fragment co-assemble with Hv1 proton channels in microglia and enhance channel activity and inflammatory signalling.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "41813043",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Trial protocol only; CSF Aβ40 and Aβ42 will be measured in sporadic and Dutch-type CAA patients.",
+  "finding": "Protocol for a randomised pre-post trial testing whether low-sodium oxybate or vagus nerve stimulation enhances Aβ clearance in sporadic and Dutch-type CAA.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "41816611",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "APP E590D increased Aβ through endocytic β-secretase processing and also increased Aη peptide.",
+  "finding": "The rare APP695 E590D mutation increased Aβ and Aη generation and worsened tau seeding, phospho-tau pathology and neuroinflammation in cell and tauP301S mouse models.",
+  "mutation": "E590D (APP695 numbering)"
+ },
+ {
+  "pmid": "41837445",
+  "call": "not relevant",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Serum amyloid A in COVID-19 patients; nothing on APP or Aβ.",
+  "finding": "Serum amyloid A, CRP, ferritin and procalcitonin at admission did not predict progression to severe COVID-19 within seven days.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "41915856",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Adding Uppsala APP to Swedish mice accelerated wild-type Aβ deposition; no normal-APP control.",
+  "finding": "Uppsala-mutant Aβ42Δ19-24 accelerated aggregation and deposition of wild-type Aβ species in bitransgenic mice and co-aggregation assays, likely by seeding, with pronounced plaque-associated gliosis.",
+  "mutation": "Uppsala (Δ19-24), Swedish"
+ },
+ {
+  "pmid": "41967599",
+  "call": "not relevant",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Designed AICD variants shifted conformational populations; no disease mutation and no Aβ measured.",
+  "finding": "Three designed YENPTY-motif variants of the APP intracellular domain stayed disordered but redistributed conformational populations and motif accessibility.",
+  "mutation": "engineered AICD variants (Y22G, T26A, Y27A)"
+ },
+ {
+  "pmid": "42098771",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "C99 dimerisation studied with wild-type and engineered G29L/G33L C99; Aβ not measured.",
+  "finding": "C99 dimers form in the trans-Golgi network when proteasome activity falls and in turn disrupt proteasome, Golgi and autophagy function in HeLa cells.",
+  "mutation": "engineered C99 G29L/G33L (not disease-linked)"
+ },
+ {
+  "pmid": "42129847",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Alzheimer-linked knock-in App mutations altered abundance of App vesicles and App metabolite trafficking; Aβ comparison not stated.",
+  "finding": "Valosin-containing protein is cargo in APP-containing extracellular vesicles from rat neurons, and modulating it altered App processing and vesicle secretion.",
+  "mutation": "AD-associated knock-in App mutations (not named)"
+ },
+ {
+  "pmid": "42216879",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Export to blood",
+  "verdict": "Not compared",
+  "result": "Cu(ATSM) lowered cortical Aβ42 by 42% in APP/PS1 mice; injected Aβ42 clearance only trended up.",
+  "finding": "Cu(ATSM) restored blood-brain barrier P-glycoprotein, lowered cortical Aβ42 and improved spatial memory in APP/PS1 mice.",
+  "mutation": "not stated (APP/PS1 model)"
+ },
+ {
+  "pmid": "42233314",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Reducing HCNP in AppNL-G-F mice worsened memory without changing amyloid pathology.",
+  "finding": "Loss of hippocampal cholinergic neurostimulating peptide precursor in AppNL-G-F knock-in mice worsened cognition, theta power and LTP without added pathology or inflammation.",
+  "mutation": "AppNL-G-F knock-in"
+ },
+ {
+  "pmid": "42261875",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch APP mice accumulated non-fibrillar Aβ aggregates with age; no normal-APP comparison of Aβ stated.",
+  "finding": "In APP E693Q mice, ageing-related non-fibrillar Aβ aggregates accompanied presynaptic abnormalities, reduced mitochondrial complex I activity and altered neuronal transcription without inflammation.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "42360287",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch-type CAA carriers with prior haemorrhage declined in memory and processing speed; no Aβ experiment.",
+  "finding": "Over five years, cognitive decline in Dutch-type and sporadic CAA was subtle, domain-specific and greatest in Dutch-type carriers with prior haemorrhage.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "42378088",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Antibody B28 markedly reduced plaques and Aβ oligomers in APPNL-G-F knock-in mice.",
+  "finding": "The human anti-Aβ oligomer antibody B28 reduced plaques, oligomers, gliosis and memory decline in APPNL-G-F mice and bound Aβ more avidly than lecanemab.",
+  "mutation": "APPNL-G-F knock-in"
+ },
+ {
+  "pmid": "42477885",
+  "call": "not relevant",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Concerns the APP Kunitz inhibitor domain as a protease inhibitor scaffold; nothing on Aβ.",
+  "finding": "Machine-learning models trained on deep mutational scanning predicted selectivity of APP inhibitor domain variants for mesotrypsin versus kallikrein-6.",
+  "mutation": "engineered APPI variants (not disease-linked)"
+ },
+ {
+  "pmid": "42501394",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Microbleeds clustered within arterial flow territories in sporadic and Dutch-type CAA; no Aβ experiment.",
+  "finding": "Cerebral microbleeds in sporadic and Dutch-type CAA show patient-specific clustering within arterial flow territories on MRI.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "42521490",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Cells and organoids overexpressing APP V669L showed elevated Aβ, lowered by a BACE1 inhibitor; normal-APP comparator not stated.",
+  "finding": "Human stem cell-derived organoids and neurons overexpressing APP V669L showed Aβ accumulation, tau phosphorylation and raised β-secretase, all reduced by a BACE1 inhibitor.",
+  "mutation": "V669L (APPSeoul)"
+ },
+ {
+  "pmid": "42562893",
+  "call": "direct",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Flemish brain filaments are mostly Aβ40-A21G with a fold distinct from wild-type Aβ42 filaments.",
+  "finding": "Cryo-EM of filaments from two Flemish mutation carriers revealed a distinct Aβ40-A21G fold, associated in a cell assay with vascular tropism.",
+  "mutation": "Flemish (A692G)"
+ },
+ {
+  "pmid": "42562894",
+  "call": "direct",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No abstract; title says the Flemish APP mutation defines a distinct Aβ fold.",
+  "finding": "No abstract available; the title reports that the Flemish APP mutation defines a distinct amyloid-β fold.",
+  "mutation": "Flemish (A692G)"
+ },
+ {
+  "pmid": "42587775",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Normal APP macropinocytosis studied; an engineered YENPTY mutation blocked GTPase recruitment; Aβ not measured.",
+  "finding": "Crosslinking APP at the cell surface transiently recruits Fe65 and Arf6, then Rac1, Cdc42 and RhoA, which regulate APP macropinocytosis.",
+  "mutation": "wild-type only (engineered YENPTY mutation)"
+ },
+ {
+  "pmid": "42606605",
+  "call": "not relevant",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Transthyretin amyloidosis carriers; nothing on APP or Aβ.",
+  "finding": "In 53 TTR variant carriers, echocardiographic longitudinal strain and bone scintigraphy gave complementary information on cardiac involvement.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "42607731",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "PrPC knockdown lowered secreted Aβ in both Swedish and wild-type APP cells; lines not compared directly.",
+  "finding": "PrPC promotes amyloidogenic APP processing and Aβ release by limiting APP delivery to the plasma membrane, in Swedish and wild-type APP cells.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "42619010",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Microbleed density was higher in sulcal than gyral cortex in sporadic and Dutch-type CAA; no Aβ experiment.",
+  "finding": "On MRI, cerebral microbleeds in sporadic and Dutch-type CAA were denser in sulcal than gyral cortex.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "42661397",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "Familial APP-C99 I45F mutation raised Aβ42 production and upregulated AHA1/Hsp90; AHA1 knockdown reversed the overproduction.",
+  "finding": "The Hsp90 co-chaperone AHA1 raises Aβ production by increasing APP abundance and promoting γ-secretase assembly; its knockdown lowers Aβ.",
+  "mutation": "APP-C99 I45F"
+ },
+ {
+  "pmid": "42677302",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Silencing one of three APP copies in Down syndrome iPSCs reduced amyloidogenic processing; no APP mutation tested.",
+  "finding": "In Down syndrome iPSCs, correcting APP gene dosage rescued altered neurogenesis and reduced amyloid pathology.",
+  "mutation": "wild-type only (APP triplication)"
+ },
+ {
+  "pmid": "42681024",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Endogenous normal APP only; APP-CTFβ accumulated presynaptically; no APP mutation tested.",
+  "finding": "Presynaptic accumulation of APP-CTFβ increased vesicle docking, impaired release and enhanced network activity, with similar synaptic changes in Alzheimer brains.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "42708464",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "HIV-1 infection increased brain Aβ load in humanised Swedish APP knock-in mice.",
+  "finding": "In a new humanised Swedish APP knock-in mouse, HIV-1 replication increased brain Aβ load and reduced synaptic and neuronal integrity.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "42712639",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Predicted pathogenicity of PSEN1, PSEN2 and APP variants correlated with published Aβ42/Aβ40 ratios; no new experiment.",
+  "finding": "Variant effect predictors correlated with age at onset and in vitro Aβ42/Aβ40 ratios across 276 PSEN1, PSEN2 and APP missense variants.",
+  "mutation": "APP missense variants (not named)"
+ },
+ {
+  "pmid": "42890501",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "West Nile virus changed cortical p-tau in apoE and NL-G-F/apoE mice; no Aβ comparison with normal APP stated.",
+  "finding": "West Nile virus exposure produced apoE isoform-dependent effects on behaviour and cortical p-tau, mostly stronger without than with the NL-G-F APP mutations.",
+  "mutation": "APP NL-G-F knock-in"
+ },
+ {
+  "pmid": "42897618",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Swedish and Arctic patient-brain Aβ seeded distinct deposits in AppNL-F mice; synthetic or mouse-derived Aβ did not.",
+  "finding": "Aβ aggregates from Swedish and Arctic familial Alzheimer brains seeded distinct, serially transmissible deposit patterns that synthetic and transgenic-mouse Aβ could not reproduce.",
+  "mutation": "Swedish, Arctic (E22G)"
+ },
+ {
+  "pmid": "42986073",
+  "call": "not relevant",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Simulations of the APP intracellular domain binding FE65; no disease mutation and no Aβ.",
+  "finding": "Molecular dynamics show FE65 binding redistributes the disordered APP intracellular domain ensemble through localised contact hotspots rather than folding.",
+  "mutation": "engineered YENPTY variants (not disease-linked)"
+ },
+ {
+  "pmid": "43077504",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Arctic Aβ42 fibrils from AppNL-G-F mice bound glycosaminoglycans; most AppNL-F fibrils were glycan-free.",
+  "finding": "Cryo-EM identified hyaluronic acid and chondroitin sulfate bound to Arctic Aβ42 fibrils from AppNL-G-F mouse brains, largely absent from AppNL-F fibrils.",
+  "mutation": "Arctic (E22G); AppNL-F and AppNL-G-F knock-in"
+ },
+ {
+  "pmid": "43158129",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ showed a circadian rhythm that was weaker in APP/PS1 knock-in mice than wild-type mice.",
+  "finding": "APP mRNA and protein showed a circadian rhythm only in female mice, differing between wild-type and APP/PS1 knock-in animals.",
+  "mutation": "APP NLh knock-in (with PS1 P264L)"
+ },
+ {
+  "pmid": "43225251",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Gene-edited Dutch/Iowa/Swedish rats developed capillary and arteriolar vessel amyloid, more slowly than overexpressing transgenic rats.",
+  "finding": "A CRISPR-edited rat carrying Dutch, Iowa and Swedish mutations at the endogenous APP locus develops progressive vascular amyloid, glial changes and microhaemorrhages.",
+  "mutation": "Dutch, Iowa, Swedish"
+ },
+ {
+  "pmid": "42631392",
+  "call": "not relevant",
+  "system": "Test tube",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "H382L in the APP E2 domain lowered thermal stability and copper and heparin binding; no Aβ measured.",
+  "finding": "The H382L substitution reduced thermal stability and ligand binding of the APP E2 domain, with simulations predicting altered domain dynamics.",
+  "mutation": "H382L (not stated as disease-linked)"
+ },
+ {
+  "pmid": "42855001",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma microRNAs profiled in sporadic and Dutch-type CAA patients; no Aβ experiment.",
+  "finding": "Plasma miR-26b and miR-221 were raised in probable CAA and several microRNAs correlated with micro- and macrobleeds on MRI.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "43191933",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "One-year brain atrophy on MRI in Dutch-type and sporadic CAA; no Aβ experiment.",
+  "finding": "More sporadic CAA patients than presymptomatic Dutch-type carriers exceeded 1.5% annual brain volume loss, but continuous trajectories did not differ.",
+  "mutation": "Dutch (E693Q)"
+ }
+]

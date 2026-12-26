@@ -1,0 +1,117 @@
+{
+ "APOE4|0": {
+  "pmid": "23100439",
+  "why": "Aβ oligomers 2.7 times higher in ε4/ε4 than ε3/ε3 patient brains matched for plaque burden, and two assays show oligomer formation rising E2 < E3 < E4.",
+  "candidates": 9
+ },
+ "APOE4|1": {
+  "pmid": "19033669",
+  "why": "At the mouse blood-brain barrier, apoE4 disrupted Aβ clearance more than apoE3 or apoE2, and Aβ-apoE4 complexes cleared substantially more slowly, with the receptor route identified.",
+  "candidates": 4
+ },
+ "APOE4|3": {
+  "pmid": "28111074",
+  "why": "In human neurons, glia-secreted ApoE stimulated Aβ production in the plain rank order ApoE4 > ApoE3 > ApoE2, through a traced pathway that raises APP transcription.",
+  "candidates": 6
+ },
+ "APOE4|4": {
+  "pmid": "26923027",
+  "why": "ApoE4 astrocytes removed Aβ plaques from brain sections less effectively than ApoE3 astrocytes; rapamycin enhanced removal by ApoE4 cells and chloroquine blocked it in ApoE3 cells.",
+  "candidates": 6
+ },
+ "SORL1|3": {
+  "pmid": "16174740",
+  "why": "Effect shown in both directions: sorLA knockout mice have more brain Aβ, while overexpressing sorLA in neurons cuts APP processing to Aβ.",
+  "candidates": 18
+ },
+ "SORL1|4": {
+  "pmid": "24523320",
+  "why": "The only paper on the map that supports this route.",
+  "candidates": 1
+ },
+ "TREM2|0": {
+  "pmid": "35082148",
+  "why": "The only paper on the map that supports this route.",
+  "candidates": 1
+ },
+ "TREM2|4": {
+  "pmid": "28100745",
+  "why": "In APPPS1-21 mice, TREM2 deficiency reduced myeloid cell internalization of amyloid throughout pathology, a direct test in the living brain.",
+  "candidates": 10
+ },
+ "PSEN1|3": {
+  "pmid": "11102478",
+  "why": "P264L knocked into the mouse gene at normal expression: cortical neurons secrete more Aβ42 and less Aβ40, and brain Aβ42 rises even with a single mutant allele.",
+  "candidates": 38
+ },
+ "PSEN2|3": {
+  "pmid": "9648880",
+  "why": "Mutant versus wild-type PS2 transgenic mice compared directly in brain: Aβ42 higher at 2, 5 and 8 months and appearing to rise steadily with age.",
+  "candidates": 3
+ },
+ "APP|3": {
+  "pmid": "9285791",
+  "why": "Mice carrying the whole human APP gene: against wild-type APP mice, the Swedish mutant gives high brain Aβ and V717I raises the longer Aβ42/43 peptides.",
+  "candidates": 34
+ },
+ "APPAB|0": {
+  "pmid": "30504224",
+  "why": "Inside living cells expressing tagged wild-type or E22G Aβ42, the Arctic peptide assembles and forms fibrils much faster, and its aggregates resist degradation more.",
+  "candidates": 19
+ },
+ "APPAB|1": {
+  "pmid": "11959403",
+  "why": "In guinea pigs, Dutch Aβ cleared from cerebrospinal fluid 36% less and passed to blood 52% less than wild-type, with 53% more accumulating in brain.",
+  "candidates": 3
+ },
+ "APPAB|3": {
+  "pmid": "8021287",
+  "why": "In vitro, glycine at Ala692 (the A692G mutation) gave relative increases in Aβ secretion and decreases in p3; the conservative Ala692-to-Val substitution did not.",
+  "candidates": 9
+ },
+ "APPAB|4": {
+  "pmid": "12801742",
+  "why": "The only paper on the map that supports this route.",
+  "candidates": 1
+ },
+ "CLU|0": {
+  "pmid": "26884339",
+  "why": "Thioflavin T kinetics show dose-dependent inhibition of Aβ aggregation, traced to interference with primary and secondary nucleation, plus high-affinity binding of clusterin to Aβ1-42 oligomers.",
+  "candidates": 5
+ },
+ "CLU|1": {
+  "pmid": "27232214",
+  "why": "Directly measures brain-to-blood Aβ1-40 efflux across a primary endothelial barrier model: transport is enhanced when Aβ is complexed to clusterin.",
+  "candidates": 2
+ },
+ "CLU|4": {
+  "pmid": "37143090",
+  "why": "The only test that lowers clusterin: Clu siRNA knockdown significantly attenuates the enhanced Aβ uptake and degradation seen in BACE1-deficient astrocytes.",
+  "candidates": 2
+ },
+ "ABCA7|1": {
+  "pmid": "30010117",
+  "why": "The only paper on the map that supports this route.",
+  "candidates": 1
+ },
+ "ABCA7|3": {
+  "pmid": "26260791",
+  "why": "Three systems agree: ABCA7 knockdown in several cell lines raises β-cleavage and Aβ, knockout mice make more endogenous Aβ42, and the APP-transgenic cross has more soluble Aβ.",
+  "candidates": 4
+ },
+ "ABCA7|4": {
+  "pmid": "27472885",
+  "why": "The only paper on the map that supports this route.",
+  "candidates": 1
+ },
+ "BIN1|3": {
+  "pmid": "27895104",
+  "why": "Bin1 loss of function in neurons raises Aβ generation; with Bin1 reduced, BACE1 is trapped in early endosomes and fails to recycle in axons.",
+  "candidates": 3
+ },
+ "CD33|4": {
+  "pmid": "23623698",
+  "why": "Abstract says CD33 inhibited Aβ42 uptake and clearance in microglial cultures; CD33-knockout APP/PS1 mice had markedly less insoluble Aβ42 and plaque.",
+  "candidates": 3
+ }
+}

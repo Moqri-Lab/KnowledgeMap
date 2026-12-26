@@ -1,0 +1,178 @@
+[
+ {
+  "pmid": "32395715",
+  "folder": "psen1_gate",
+  "file": "psen1_gate/reader2_14.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "8012386",
+  "folder": "app_gate",
+  "file": "app_gate/reader2_1.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "27687728",
+  "folder": "app_gate",
+  "file": "app_gate/reader2_28.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "21593558",
+  "folder": "apoe4_gate",
+  "file": "apoe4_gate/reader2_carried.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note",
+   "carried"
+  ]
+ },
+ {
+  "pmid": "22848551",
+  "folder": "apoe4_gate",
+  "file": "apoe4_gate/reader2_carried.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note",
+   "carried"
+  ]
+ },
+ {
+  "pmid": "8880693",
+  "folder": "apoe4_gate",
+  "file": "apoe4_gate/reader2_0.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "15664690",
+  "folder": "app_tau_gate",
+  "file": "app_tau_gate/reader2_0.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "amyloid",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "18679696",
+  "folder": "app_tau_gate",
+  "file": "app_tau_gate/reader2_0.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "amyloid",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "24531886",
+  "folder": "app_tau_gate",
+  "file": "app_tau_gate/reader2_1.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "amyloid",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ },
+ {
+  "pmid": "37668005",
+  "folder": "apoe4_tau_gate",
+  "file": "apoe4_tau_gate/reader2_7.json",
+  "keys": [
+   "pmid",
+   "call",
+   "system",
+   "route",
+   "verdict",
+   "amyloid",
+   "result",
+   "finding",
+   "mutation",
+   "changed",
+   "change_note"
+  ]
+ }
+]

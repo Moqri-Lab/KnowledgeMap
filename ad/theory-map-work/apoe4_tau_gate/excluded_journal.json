@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-25",
+ "excluded": [
+  {
+   "pmid": "37600228",
+   "first": "Davies",
+   "year": "2023",
+   "journal": "Brain Neurosci Adv",
+   "title": "Apolipoprotein E isoform does not influence trans-synaptic spread of tau pathology in a mouse model.",
+   "rate": 1.78,
+   "h": 42
+  },
+  {
+   "pmid": "36324707",
+   "first": "Theodorou",
+   "year": "2021",
+   "journal": "Cereb Circ Cogn Behav",
+   "title": "Cerebrospinal fluid biomarkers and apolipoprotein E genotype in cerebral amyloid angiopathy. A narrative review.",
+   "rate": 1.16,
+   "h": 24
+  },
+  {
+   "pmid": "22965147",
+   "first": "Ghosal",
+   "year": "2013",
+   "journal": "Neurodegener Dis",
+   "title": "The apolipoprotein-E-mimetic COG112 protects amyloid precursor protein intracellular domain-overexpressing animals from Alzheimer's disease-like pathological features.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "20160452",
+   "first": "Inbar",
+   "year": "2010",
+   "journal": "Neurodegener Dis",
+   "title": "Possible role of tau in mediating pathological effects of apoE4 in vivo prior to and following activation of the amyloid cascade.",
+   "rate": 1.8,
+   "h": 85
+  }
+ ]
+}

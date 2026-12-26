@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-25",
+ "excluded": [
+  {
+   "pmid": "42226517",
+   "first": "Kim",
+   "year": "2026",
+   "journal": "Nucl Med Commun",
+   "title": "Effects of apolipoprotein E ε4 on amyloid deposition and relative cerebral perfusion in cognitively normal individuals: a dual-phase 18 F-florbetaben PET study.",
+   "rate": 1.46,
+   "h": 99
+  },
+  {
+   "pmid": "36324707",
+   "first": "Theodorou",
+   "year": "2021",
+   "journal": "Cereb Circ Cogn Behav",
+   "title": "Cerebrospinal fluid biomarkers and apolipoprotein E genotype in cerebral amyloid angiopathy. A narrative review.",
+   "rate": 1.16,
+   "h": 24
+  },
+  {
+   "pmid": "35265943",
+   "first": "Hammond",
+   "year": "2021",
+   "journal": "J Cell Immunol",
+   "title": "Human Gray and White Matter Metabolomics to Differentiate APOE and Stage Dependent Changes in Alzheimer's Disease.",
+   "rate": 1.68,
+   "h": 18
+  },
+  {
+   "pmid": "31846965",
+   "first": "Haller",
+   "year": "2019",
+   "journal": "Neurodegener Dis",
+   "title": "Hippocampal Volume Loss, Brain Amyloid Accumulation, and APOE Status in Cognitively Intact Elderly Subjects.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "29423148",
+   "first": "Thornley",
+   "year": "2017",
+   "journal": "J Surg Case Rep",
+   "title": "Multiple lobar intracerebral hemorrhage and cerebral amyloid angiopathy in the setting of ApoE Є2: a case report of the disease course and call for improved treatment modalities.",
+   "rate": 0.89,
+   "h": 31
+  },
+  {
+   "pmid": "27065114",
+   "first": "Hanson",
+   "year": "2016",
+   "journal": "Dement Geriatr Cogn Dis Extra",
+   "title": "Apolipoprotein E Genotype and Sex Influence Glucose Tolerance in Older Adults: A Cross-Sectional Study.",
+   "rate": 1.86,
+   "h": 58
+  },
+  {
+   "pmid": "24131052",
+   "first": "Kyrtsos",
+   "year": "2013",
+   "journal": "J Bioinform Comput Biol",
+   "title": "Studying the role of ApoE in Alzheimer's disease pathogenesis using a systems biology model.",
+   "rate": 1.07,
+   "h": 60
+  },
+  {
+   "pmid": "24016463",
+   "first": "Chételat",
+   "year": "2013",
+   "journal": "Rev Neurol (Paris)",
+   "title": "Neuroimaging biomarkers for Alzheimer's disease in asymptomatic APOE4 carriers.",
+   "rate": 0.81,
+   "h": 83
+  },
+  {
+   "pmid": "22965147",
+   "first": "Ghosal",
+   "year": "2013",
+   "journal": "Neurodegener Dis",
+   "title": "The apolipoprotein-E-mimetic COG112 protects amyloid precursor protein intracellular domain-overexpressing animals from Alzheimer's disease-like pathological features.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "22572854",
+   "first": "Bachmeier",
+   "year": "2013",
+   "journal": "Neurodegener Dis",
+   "title": "A multifaceted role for apoE in the clearance of beta-amyloid across the blood-brain barrier.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "23626867",
+   "first": "Nilsson",
+   "year": "2012",
+   "journal": "Technol Innov",
+   "title": "USE OF FUSED CIRCULATIONS TO INVESTIGATE THE ROLE OF APOLIPOPROTEIN E AS AMYLOID CATALYST AND PERIPHERAL SINK IN ALZHEIMER'S DISEASE.",
+   "rate": 1.25,
+   "h": 27
+  },
+  {
+   "pmid": "20160452",
+   "first": "Inbar",
+   "year": "2010",
+   "journal": "Neurodegener Dis",
+   "title": "Possible role of tau in mediating pathological effects of apoE4 in vivo prior to and following activation of the amyloid cascade.",
+   "rate": 1.8,
+   "h": 85
+  },
+  {
+   "pmid": "9704343",
+   "first": "Cui",
+   "year": "1998",
+   "journal": "Pathol Int",
+   "title": "An immunohistochemical study of amyloid P component, apolipoprotein E and ubiquitin in human and murine amyloidoses.",
+   "rate": 1.36,
+   "h": 99
+  },
+  {
+   "pmid": "8726148",
+   "first": "Nakamura",
+   "year": "1996",
+   "journal": "Exp Anim",
+   "title": "Immunohistochemical study on the deposition of apolipoprotein E in cerebral and islet amyloidoses in cynomolgus monkeys (Macaca fascicularis).",
+   "rate": 1.47,
+   "h": 73
+  }
+ ]
+}

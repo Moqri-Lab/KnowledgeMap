@@ -1,0 +1,85 @@
+{
+ "name": "TREM2",
+ "file": "trem2_candidates_screened.csv",
+ "search_words": "TREM2",
+ "search_date": "2026-12-25",
+ "gene": {
+  "name": "TREM2",
+  "title": "How does TREM2 loss lead to more amyloid?",
+  "routes": "Routes from TREM2 loss to amyloid",
+  "source": "TREM2 loss",
+  "claim": "reduced, absent or faulty TREM2 does this compared with normal TREM2",
+  "compare": "reduced, absent or faulty TREM2 with normal TREM2",
+  "result": "What the paper found for TREM2, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "With reduced, absent or faulty TREM2, more Aβ is produced: the precursor protein (APP) is made, trafficked or cut so that more Aβ results.",
+  "Aggregation in solution": "With reduced, absent or faulty TREM2, Aβ aggregates faster in solution.",
+  "Deposit formation": "With reduced, absent or faulty TREM2, Aβ deposits start earlier or build up more, in tissue or in the walls of brain vessels.",
+  "Breakdown by cells": "With reduced, absent or faulty TREM2, cells take up or break down less Aβ.",
+  "Export to blood": "With reduced, absent or faulty TREM2, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+  "Clearance from brain": "With reduced, absent or faulty TREM2, Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly."
+ },
+ "claim_text": "For TREM2 the comparison is reduced, absent or faulty TREM2 (for example the R47H variant) against normal TREM2. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added TREM2 giving the opposite change also supports. An antibody or drug that activates TREM2 is not a change to the gene, so such papers are in the data table and not counted.",
+ "limits": "Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name TREM2 in the title are missing, as are papers left out by the country rule.",
+ "phases": [
+  [
+   2013,
+   1,
+   "A microglial risk gene",
+   "Rare TREM2 variants raise Alzheimer's risk about as much as one copy of APOE4. Mice lacking TREM2 are crossed with amyloid mice."
+  ],
+  [
+   2018,
+   1,
+   "Uptake and seeding",
+   "Without working TREM2, microglia take up less Aβ, and new deposits seed more readily."
+  ],
+  [
+   2020,
+   1,
+   "Turning TREM2 up",
+   "More TREM2, and its soluble form, are tested as ways to clear Aβ."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how TREM2 came into the picture",
+  "items": [
+   [
+    "2002",
+    "People who inherit two disabled copies of TREM2, or of its signalling partner, develop Nasu-Hakola disease: bone cysts and dementia in mid-life.",
+    [
+     [
+      "Paloneva 2002",
+      "12080485"
+     ]
+    ]
+   ],
+   [
+    "2013",
+    "Two studies find that rare TREM2 variants, R47H above all, raise the risk of Alzheimer's about threefold, close to the effect of one copy of APOE4.",
+    [
+     [
+      "Guerreiro 2013",
+      "23150934"
+     ],
+     [
+      "Jonsson 2013",
+      "23150908"
+     ]
+    ]
+   ],
+   [
+    "2013",
+    "TREM2 is a receptor on microglia, the brain's immune cells. The finding points at how the brain responds to amyloid, more than at how Aβ is made.",
+    []
+   ]
+  ],
+  "end": "The papers below ask what losing TREM2 does to Aβ, starting with mice that lack it."
+ },
+ "stories": {},
+ "method_extra": "",
+ "history": "<p><b>How the carried-over calls were made.</b> This describes the earlier TREM2 list and is not updated by this rebuild. Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 8 of the 119 calls made before the country rule was widened; its call stands. Result for the 110 papers now listed: 28 direct, 52 partly relevant, 19 reviews, 11 not relevant.</p>"
+}

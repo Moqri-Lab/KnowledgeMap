@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "27895104": "S57252141",
+  "27179792": "S166515463",
+  "41604486": "S2737427234",
+  "25051234": "S202381698",
+  "24205320": "S202381698",
+  "22254144": "S147542015",
+  "21347408": "S202381698",
+  "34060233": "S108427512",
+  "30692199": "S140251998",
+  "35241726": "S196734849",
+  "30506549": "S9094144",
+  "34375641": "S140251998",
+  "38460121": "S108427512",
+  "35292372": "S78120914",
+  "35229019": "S2898321583"
+ },
+ "sources": {
+  "S202381698": {
+   "name": "PLoS ONE",
+   "type": "journal",
+   "rate": 4.53,
+   "h": 657,
+   "works": {
+    "2024": 17735,
+    "2025": 19606
+   }
+  },
+  "S196734849": {
+   "name": "Scientific Reports",
+   "type": "journal",
+   "rate": 6.75,
+   "h": 494,
+   "works": {
+    "2024": 32180,
+    "2025": 48694
+   }
+  },
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S108427512": {
+   "name": "Alzheimer's & Dementia",
+   "type": "journal",
+   "rate": 1.48,
+   "h": 240,
+   "works": {
+    "2024": 6060,
+    "2025": 7181
+   }
+  },
+  "S2737427234": {
+   "name": "Science Advances",
+   "type": "journal",
+   "rate": 16.75,
+   "h": 413,
+   "works": {
+    "2024": 2319,
+    "2025": 3181
+   }
+  },
+  "S166515463": {
+   "name": "Human Molecular Genetics",
+   "type": "journal",
+   "rate": 3.58,
+   "h": 383,
+   "works": {
+    "2024": 185,
+    "2025": 208
+   }
+  },
+  "S57252141": {
+   "name": "EMBO Reports",
+   "type": "journal",
+   "rate": 6.45,
+   "h": 276,
+   "works": {
+    "2024": 324,
+    "2025": 326
+   }
+  },
+  "S78120914": {
+   "name": "Neurobiology of Learning and Memory",
+   "type": "journal",
+   "rate": 2.7,
+   "h": 174,
+   "works": {
+    "2024": 74,
+    "2025": 71
+   }
+  },
+  "S9094144": {
+   "name": "Brain Pathology",
+   "type": "journal",
+   "rate": 3.85,
+   "h": 197,
+   "works": {
+    "2024": 93,
+    "2025": 73
+   }
+  },
+  "S2898321583": {
+   "name": "Alzheimer's & Dementia: Translational Research & Clinical Interventions",
+   "type": "journal",
+   "rate": 8.5,
+   "h": 91,
+   "works": {
+    "2024": 83,
+    "2025": 168
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}

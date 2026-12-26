@@ -1,0 +1,210 @@
+[
+ {
+  "pmid": "12944519",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "14741101",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "15195085",
+  "mutation": "knockout; antibodies to Apoe"
+ },
+ {
+  "pmid": "15225622",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "15229191",
+  "mutation": "ε4 against ε3 or ε2; human APOE knock-in"
+ },
+ {
+  "pmid": "15312168",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "15312232",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "15312961",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "15331417",
+  "mutation": "apoE/Abeta binding blocked by peptide Abeta12-28P; added apoE"
+ },
+ {
+  "pmid": "15365176",
+  "mutation": "ε4 against ε3 or ε2; knockout"
+ },
+ {
+  "pmid": "15657137",
+  "mutation": "ε4 against ε3 or ε2; lentiviral gene delivery of human apoE; knockout (absence of mouse apoE)"
+ },
+ {
+  "pmid": "15772340",
+  "mutation": "ε4 against ε3 or ε2; human apoE knock-in against murine apoE"
+ },
+ {
+  "pmid": "16011742",
+  "mutation": "ε4 against ε3 or ε2; overexpression; fragment (13 kDa carboxy-terminal, amino-terminal)"
+ },
+ {
+  "pmid": "16140289",
+  "mutation": "ε4 against ε3 or ε2; lipid loading"
+ },
+ {
+  "pmid": "16344478",
+  "mutation": "ε4 against ε3 or ε2; added apoE; Arg-61 replaced with threonine in apoE4; small molecules abolishing apoE4 domain interaction"
+ },
+ {
+  "pmid": "16400027",
+  "mutation": "transgenic expression of human ApoE4, neuronal or glial"
+ },
+ {
+  "pmid": "17116874",
+  "mutation": "apoE/Abeta interaction blocked by peptide Abeta12-28P"
+ },
+ {
+  "pmid": "17428983",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "17472586",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "18023277",
+  "mutation": "apoE3 mutant Thr(194) --> Ala; neuraminidase treatment of apoE-containing lipoproteins"
+ },
+ {
+  "pmid": "18480287",
+  "mutation": "ε4 against ε3 or ε2; human APOE against endogenous mouse APOE background"
+ },
+ {
+  "pmid": "18485101",
+  "mutation": "added apoE"
+ },
+ {
+  "pmid": "18549781",
+  "mutation": "ε4 against ε3 or ε2; lipid loading; enhanced expression through LXR agonist GW3965"
+ },
+ {
+  "pmid": "19033669",
+  "mutation": "ε4 against ε3 or ε2; lipid loading"
+ },
+ {
+  "pmid": "19295164",
+  "mutation": "ε4 against ε3 or ε2; knockout; anti-apoE antibody"
+ },
+ {
+  "pmid": "19474305",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "20140182",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "20412390",
+  "mutation": "fragment (apoE4[Δ(166-299)], apoE4[Δ(186-299)]); added apoE"
+ },
+ {
+  "pmid": "21069870",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "21239853",
+  "mutation": "apoE/Aβ interaction blocked by peptide Aβ(12-28P)"
+ },
+ {
+  "pmid": "21266538",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "21350674",
+  "mutation": "ε4 against ε3 or ε2; knockout"
+ },
+ {
+  "pmid": "21368138",
+  "mutation": "ε4 against ε3 or ε2; fragment (apoE4(Δ272-299)); knockout; mouse apoE"
+ },
+ {
+  "pmid": "21593558",
+  "mutation": "ε4 against ε3 or ε2; co-expression of apoE with TMCC2"
+ },
+ {
+  "pmid": "21715678",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "22159114",
+  "mutation": "ε4 against ε3 or ε2; one copy lost"
+ },
+ {
+  "pmid": "22130662",
+  "mutation": "added apoE"
+ },
+ {
+  "pmid": "22492035",
+  "mutation": "ε4 against ε3 or ε2; one copy lost; knockout (Cre-mediated APOE4 excision in hippocampal astrocytes)"
+ },
+ {
+  "pmid": "22635103",
+  "mutation": "ε4 against ε3 or ε2; human APOE against endogenous mouse APOE background"
+ },
+ {
+  "pmid": "22637583",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "22848551",
+  "mutation": "ε4 against ε3 or ε2; human APOE against wildtype mouse"
+ },
+ {
+  "pmid": "22993429",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "23060451",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "23100439",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "23129750",
+  "mutation": "anti-apoE antibody (HJ6.3)"
+ },
+ {
+  "pmid": "22914594",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "23293020",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "23430745",
+  "mutation": "added apoE"
+ },
+ {
+  "pmid": "23499462",
+  "mutation": "knockout; apoE/Aβ binding blocked by peptide Aβ12-28P"
+ },
+ {
+  "pmid": "23620513",
+  "mutation": "ε4 against ε3 or ε2; added apoE"
+ },
+ {
+  "pmid": "24259049",
+  "mutation": "ε4 against ε3 or ε2; gene transfer of human APOE"
+ },
+ {
+  "pmid": "24491019",
+  "mutation": "added apoE"
+ }
+]

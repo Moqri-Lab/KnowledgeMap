@@ -1,0 +1,412 @@
+[
+ {
+  "pmid": "32154567",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Aquaporin 1 lowered BACE1 cleavage and Aβ production in Swedish-APP neuroblastoma cells; no normal-APP comparison.",
+  "finding": "Neuronal aquaporin 1 rises with stress and reduces Aβ production by decreasing the association of BACE1 with APP.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "33361604",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma spermidine was lower in presymptomatic Dutch mutation carriers and correlated with CSF Aβ and brain Aβ load.",
+  "finding": "Of 275 plasma metabolites, only spermidine remained significantly lower in presymptomatic Dutch-type CAA mutation carriers than in non-carrier relatives.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "33380425",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; loss of PP2A methylation enhanced amyloidogenic cleavage of APP in N2a cells.",
+  "finding": "PP2A methylation controls Fyn distribution, neurite outgrowth and APP partitioning in membrane microdomains, shifting APP between amyloidogenic and non-amyloidogenic cleavage.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "33450230",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Production",
+  "verdict": "Mixed",
+  "result": "All 14 familial APP mutants raised Aβ of 45 or more residues; not all raised Aβ42/40 versus wild-type.",
+  "finding": "Quantifying every γ-secretase coproduct showed 14 familial APP mutations all impair trimming of long Aβ peptides, while only some raise the Aβ42/40 ratio.",
+  "mutation": "14 familial APP transmembrane mutations (not named)"
+ },
+ {
+  "pmid": "33459709",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "LCMT-1 overexpression rescued memory and plasticity in Tg2576 mice without changing APP or soluble Aβ levels.",
+  "finding": "Overexpressing the PP2A methyltransferase LCMT-1 protected Tg2576 mice from cognitive and electrophysiological impairments without altering Aβ levels.",
+  "mutation": "mutant human APP in Tg2576 (not named)"
+ },
+ {
+  "pmid": "33513738",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Mixed",
+  "result": "Dutch, Iowa and double-mutant Aβ40 converted to fibrils at rates differing from wild-type; direction not stated.",
+  "finding": "Wild-type, Dutch and Iowa Aβ40 all pass through an anti-parallel β-hairpin oligomer intermediate before fibrils, but at different conversion rates.",
+  "mutation": "Dutch (E22Q), Iowa (D23N)"
+ },
+ {
+  "pmid": "33571524",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Engineered G29A in the APP GxxxG motif improved γ-secretase processivity, mimicking modulators; no disease APP mutation tested.",
+  "finding": "Presenilin-1 hydrophilic loop 1 and the APP GxxxG motif both regulate stepwise γ-secretase cleavage and the response to γ-secretase modulators.",
+  "mutation": "G29A in C99 (engineered); presenilin-1 loop mutations"
+ },
+ {
+  "pmid": "33573114",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In APP/PS1 mice, timing-dependent LTP was impaired only in CA1 neurons within 200 µm of Aβ plaques.",
+  "finding": "Spike-timing-dependent plasticity in adult APP/PS1 mice is impaired in a plaque-distance-dependent manner and is not rescued by fingolimod.",
+  "mutation": "not stated (APP/PS1 mouse)"
+ },
+ {
+  "pmid": "33582567",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; AD-associated mutant α-COP increased Aβ42 release, α-COP depletion decreased it.",
+  "finding": "The COPI subunit α-COP modulates APP processing and tau; AD-associated α-COP mutants increase Aβ42 release and tau oligomerisation.",
+  "mutation": "wild-type only (α-COP mutations)"
+ },
+ {
+  "pmid": "33615359",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Citalopram reduced mutant APP and C-terminal fragments in Swedish/Indiana APP hippocampal cells.",
+  "finding": "Citalopram reversed mitochondrial fission, biogenesis, mitophagy and synaptic gene changes in HT22 cells expressing Swedish/Indiana mutant APP.",
+  "mutation": "Swedish, Indiana"
+ },
+ {
+  "pmid": "33752701",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Tau spread more in APP knock-in mice than wild-type; microglia depletion increased plaque burden.",
+  "finding": "Plaque-associated microglia in App NL-G-F mice hyper-secrete extracellular vesicles carrying phosphorylated tau, accelerating tau propagation.",
+  "mutation": "App NL-G-F knock-in (mutations not named)"
+ },
+ {
+  "pmid": "33804171",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Dieckol lowered intra- and extracellular Aβ in Swedish-APP N2a cells; no normal-APP comparison.",
+  "finding": "Dieckol reduced Aβ production in Swedish-APP cells by activating PI3K/Akt, inactivating GSK-3β and shifting secretase processing.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "33805778",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma Aβ40 and Aβ42 were lower in presymptomatic Dutch mutation carriers than non-carriers on the Simoa platform.",
+  "finding": "Presymptomatic Dutch-type CAA mutation carriers had lower plasma Aβ40 and Aβ42 than non-carriers by Simoa but not by xMAP.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "33813865",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Occipital cortical calcifications were found in 19% of Dutch-type CAA carriers; Aβ not measured.",
+  "finding": "Occipital cortical calcifications are frequent in symptomatic Dutch-type hereditary CAA, rare in sporadic CAA, and associated with new haemorrhage.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "33815938",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Base editing inserted protective A673T in 53% of HEK293T cells; added E674K seemed to further reduce Aβ.",
+  "finding": "A Cas9 nickase-deaminase base editor introduced the protective A673T APP mutation in cultured cells as a possible Alzheimer's therapy.",
+  "mutation": "A673T (protective), E674K"
+ },
+ {
+  "pmid": "33822840",
+  "call": "direct",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Supports",
+  "result": "S198P APP raised Aβ production in transfected cells and accelerated Aβ deposition in mice versus normal APP.",
+  "finding": "The rare APP ectodomain variant S198P speeds APP folding and exit from the endoplasmic reticulum, raising Aβ production and accelerating deposition in mice.",
+  "mutation": "S198P"
+ },
+ {
+  "pmid": "33839158",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Arctic E693G did not change C99 partitioning into disordered membrane domains; Aβ not measured.",
+  "finding": "About 90% of C99 partitions into disordered, non-raft membrane domains in cell-derived vesicles, regardless of cholesterol binding, dimerisation or the Arctic mutation.",
+  "mutation": "Arctic (E693G)"
+ },
+ {
+  "pmid": "33845068",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Middle-dose resveratrol for 24 h raised Aβ production in Swedish-APP cells by stabilising APP protein.",
+  "finding": "Middle doses of resveratrol paradoxically increase Aβ production by stabilising APP through AMPK-dependent inhibition of proteasome activity.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "33894410",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation named; nontoxic Shiga toxin 2a sent APP to acidic compartments and reduced Aβ.",
+  "finding": "A nontoxic Shiga toxin 2a mutant redirects APP to lysosomal degradation, reducing Aβ production and release in APP-expressing cells.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "33933588",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Artesunate lowered plaque numbers and APP C-terminal fragments in Swedish APP-PS1 mice; no normal-APP comparison.",
+  "finding": "Artemisinin and artesunate restored inhibitory synapse proteins and reduced plaque load and APP cleavage products in APP-PS1 mice.",
+  "mutation": "Swedish (with mutant PS1)"
+ },
+ {
+  "pmid": "34022327",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "No APP mutation tested; PSEN1 L286V raised Aβ40 and Aβ42, R278I raised the Aβ42:40 ratio.",
+  "finding": "PSEN1 L286V and R278I altered APP processing, lowered mature ADAM10 and changed redox status in human neuron-astrocyte co-cultures.",
+  "mutation": "wild-type only (PSEN1 L286V, R278I)"
+ },
+ {
+  "pmid": "34061681",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "Antisense-induced skipping of APP exon 17 reduced Aβ40 in Dutch patient-derived neurons; no normal-APP comparison.",
+  "finding": "Antisense oligonucleotides skipping APP exon 17 remove the Dutch mutation and part of Aβ, lowering Aβ40 in patient neurons.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "34117802",
+  "call": "partial",
+  "system": "Cells",
+  "route": "Production",
+  "verdict": "Not compared",
+  "result": "In Swedish-APP HEK cells, inactive MT5-MMP raised Aβ; deleting its C-terminal domain prevented Aβ accumulation.",
+  "finding": "MT5-MMP controls APP, C99 and Aβ levels through both proteolytic and non-proteolytic mechanisms driven by its C-terminal domains.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "34333153",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Tg-SwDI mice lost day/night differences in memory and hippocampal inhibition versus wild-type mice; Aβ not measured.",
+  "finding": "Tg-SwDI mice show reduced Per2 and loss of normal diurnal regulation of hippocampal inhibitory transmission and spatial working memory.",
+  "mutation": "human APP mutations in Tg-SwDI (not named)"
+ },
+ {
+  "pmid": "34366346",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Mutant APP cells making long Aβ had lower mitochondrial respiration, whether or not Aβ42 was produced.",
+  "finding": "Familial APP mutations reduced mitochondrial oxygen consumption and altered gene expression in neuroblastoma cells, associated with long Aβ but not Aβ42.",
+  "mutation": "familial APP mutations (not named)"
+ },
+ {
+  "pmid": "34380771",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Supports",
+  "result": "Uppsala deletion increased β-secretase cleavage, and mutant Aβ42 accelerated fibril formation in vitro.",
+  "finding": "The Uppsala APP deletion (Δ690-695) causes early-onset dominant Alzheimer's disease by altering APP processing and accelerating Aβ fibril formation.",
+  "mutation": "Uppsala (Δ690-695)"
+ },
+ {
+  "pmid": "34391814",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Chronic P. gingivalis LPS raised tau phosphorylation in APP knock-in mice without changing Aβ42.",
+  "finding": "Chronic systemic P. gingivalis lipopolysaccharide caused GSK3β-dependent neuroinflammation, tau hyperphosphorylation and memory deficits in APP NL-F mice without changing Aβ.",
+  "mutation": "Swedish, Beyreuther/Iberian"
+ },
+ {
+  "pmid": "34459401",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Arctic/Swedish APP mice had severe vessel amyloid but unchanged pericyte coverage and vessel density.",
+  "finding": "Cerebral amyloid angiopathy in Tg-ArcSwe mice associates with upregulated angiopoietin and downregulated hypoxia-inducible factor without changes in vessel density.",
+  "mutation": "Arctic (E693G), Swedish"
+ },
+ {
+  "pmid": "34481077",
+  "call": "partial",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Simulations: Dutch and Iowa Aβ40 keep the wild-type closed fold; Arctic is flatter and Osaka S-shaped.",
+  "finding": "Half-turns determine Aβ fibril folds, and simulations predict the Arctic and Osaka mutations shift them to produce different structures.",
+  "mutation": "Dutch (E22Q), Iowa (D23N), Arctic (E22G), Osaka (E22Δ)"
+ },
+ {
+  "pmid": "34530925",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "MFG-E8 was higher in APP23 mouse brain than wild-type and protected cells against Dutch Aβ40 toxicity.",
+  "finding": "MFG-E8 co-localises with vascular but not parenchymal Aβ and is lower in cerebrospinal fluid of CAA patients.",
+  "mutation": "mutant APP in APP23 (not named); Dutch Aβ40 peptide"
+ },
+ {
+  "pmid": "34577601",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plant extract suppressed BACE1 activity in Swedish-APP Neuro2a cells; Aβ not measured.",
+  "finding": "Caesalpinia mimosoides leaf extract promoted neurite outgrowth and inhibited BACE1 activity in Swedish-APP-overexpressing Neuro2a cells.",
+  "mutation": "Swedish"
+ },
+ {
+  "pmid": "34580355",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No disease mutation or Aβ result; App knockout zebrafish had abnormal ependymal cilia and smaller ventricles.",
+  "finding": "APP localises to ependymal and sensory cilia across vertebrates, and zebrafish lacking both App orthologues show abnormal cilia and smaller brain ventricles.",
+  "mutation": "knockout"
+ },
+ {
+  "pmid": "34599967",
+  "call": "partial",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No mutant tested; fibrils seeded from nonfamilial CAA vessels mixed parallel and antiparallel β-sheet structure.",
+  "finding": "Aβ40 fibrils propagated from human sporadic CAA vascular amyloid contain both antiparallel and parallel in-register β-sheet structures.",
+  "mutation": "wild-type only"
+ },
+ {
+  "pmid": "35052700",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A713T carriers from Calabria share a haplotype dating the mutation's common origin over 1000 years ago.",
+  "finding": "Genome-wide genotyping showed five of seven A713T carriers share a 1.7 Mbp segment, indicating a common Calabrian ancestor over 1000 years ago.",
+  "mutation": "A713T"
+ },
+ {
+  "pmid": "35822056",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Review: APP locus duplication and promoter mutations raise APP expression in familial Alzheimer's disease.",
+  "finding": "Review of transcriptional and post-transcriptional mechanisms that upregulate APP expression, including transcription factors, splicing factors and microRNAs.",
+  "mutation": "APP duplication, promoter mutations"
+ },
+ {
+  "pmid": "34427476",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Dutch-type CAA patients had frequent superficial cerebellar microbleeds but no symptomatic cerebellar haemorrhage; Aβ not measured.",
+  "finding": "Superficial cerebellar macro- and microbleeds are common in Dutch-type hereditary CAA, yet none of 107 symptomatic haemorrhages was cerebellar.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "34538086",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Cerebellar superficial siderosis was seen in 10% of Dutch-type CAA patients; Aβ not measured.",
+  "finding": "Cerebellar superficial siderosis occurred in about 10% of hereditary and sporadic CAA patients and in none with deep perforating arteriopathy.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "34724333",
+  "call": "direct",
+  "system": "Test tube",
+  "route": "Aggregation in solution",
+  "verdict": "Mixed",
+  "result": "E22K Aβ40 fibrils were more heat-stable and kept seeding ability unlike wild-type; E22G and E22Q were not.",
+  "finding": "Among wild-type, E22G, E22K and E22Q Aβ40 fibrils, E22K fibrils were the most thermostable and retained seeding after heating.",
+  "mutation": "E22G, E22K, E22Q"
+ },
+ {
+  "pmid": "34782585",
+  "call": "not relevant",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Nothing on APP disease mutations or Aβ; an APP-derived peptide was tested in spinal cord injury.",
+  "finding": "Intravenous APP96-110 peptide gave only modest, inconsistent neuroprotection after rat spinal cord injury, with or without stromal cell transplants.",
+  "mutation": "not stated"
+ },
+ {
+  "pmid": "34791949",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Haemorrhages in Dutch-type CAA favoured the occipital lobe; Aβ not measured.",
+  "finding": "In Dutch-type hereditary CAA, index and recurrent haemorrhages favour the occipital lobe, with no acceleration or volume increase across recurrences.",
+  "mutation": "Dutch (E693Q)"
+ },
+ {
+  "pmid": "35013145",
+  "call": "partial",
+  "system": "Cells",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No APP mutation named; APP C-terminal fragments accumulated in mitochondria of patient-derived neural stem cells.",
+  "finding": "APP C-terminal fragment accumulation causes mitochondrial dysfunction and mitophagy failure in AD patient-derived and presenilin-knockout induced neural stem cells.",
+  "mutation": "not stated"
+ }
+]

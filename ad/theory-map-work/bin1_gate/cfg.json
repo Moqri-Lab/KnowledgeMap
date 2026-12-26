@@ -1,0 +1,68 @@
+{
+ "name": "BIN1",
+ "file": "bin1_candidates_screened.csv",
+ "search_words": "BIN1, bridging integrator 1 or amphiphysin 2",
+ "search_date": "2026-12-25",
+ "gene": {
+  "name": "BIN1",
+  "title": "How does BIN1 loss lead to more amyloid?",
+  "routes": "Routes from BIN1 loss to amyloid",
+  "source": "BIN1 loss",
+  "subject": "BIN1 loss",
+  "claim": "reduced or absent BIN1 does this compared with normal BIN1",
+  "compare": "reduced or absent BIN1 with normal BIN1",
+  "result": "What the paper found for BIN1, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "With reduced or absent BIN1, more Aβ is produced.",
+  "Aggregation in solution": "With reduced or absent BIN1, Aβ aggregates more or faster.",
+  "Deposit formation": "With reduced or absent BIN1, deposits start earlier or build up more, in tissue or in the walls of brain vessels.",
+  "Breakdown by cells": "With reduced or absent BIN1, cells take up or break down less Aβ.",
+  "Export to blood": "With reduced or absent BIN1, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+  "Clearance from brain": "With reduced or absent BIN1, Aβ leaves the brain's fluid more slowly."
+ },
+ "claim_text": "The risk variants near BIN1 lie outside the coding sequence and do not change the protein; which way they move BIN1 levels in the brain is not settled. The map follows the experiments, most of which lower BIN1. So the comparison is reduced or absent BIN1 against normal BIN1: a knockout, one-copy loss or knockdown, a variant shown to lower BIN1, or normal against extra BIN1 read the same way round. A paper supports a route if less BIN1 goes the way the route's claim says. BIN1 only measured or located makes no such comparison.",
+ "limits": "Papers that do not name BIN1 in the title are missing, as are papers left out by the country rule.",
+ "phases": [
+  [
+   2016,
+   1,
+   "BACE1 trafficking",
+   "Lowering BIN1 is found to hold the enzyme BACE1 in early endosomes, where it cuts APP, so more Aβ is made."
+  ],
+  [
+   2019,
+   1,
+   "Coding variants",
+   "Knockdown is repeated with rescue: normal BIN1 restores Aβ levels, and two loss-of-function coding variants do not."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how BIN1 came into the picture",
+  "items": [
+   [
+    "2010",
+    "A genome-wide study finds that common variants near BIN1 change the risk of late-onset Alzheimer's. It becomes the second strongest common risk locus after APOE.",
+    [
+     [
+      "Seshadri 2010",
+      "20460622"
+     ]
+    ]
+   ],
+   [
+    "2013",
+    "The first functional study ties BIN1 to tau, not amyloid: it reports more BIN1 in Alzheimer brains and an interaction with tau.",
+    [
+     [
+      "Chapuis 2013",
+      "23399914"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below ask what reduced or absent BIN1 does to Aβ compared with normal BIN1."
+ }
+}
