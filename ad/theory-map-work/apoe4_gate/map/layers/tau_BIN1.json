@@ -1,0 +1,70 @@
+{
+"gene": "BIN1",
+"claim": "With reduced or absent BIN1, there is more tau pathology: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"27760323",
+"Calafate",
+"2016",
+"Cell Rep",
+"Loss of Bin1 Promotes the Propagation of Tau Pathology.",
+"Spread",
+0,
+"Lowering neuronal BIN1 increased propagation of tau pathology between neurons; overexpressing it inhibited propagation.",
+"No",
+"Knockdown; More protein",
+"Cells"
+],
+[
+"31065832",
+"Sartori",
+"2019",
+"Acta Neuropathol",
+"BIN1 recovers tauopathy-induced long-term memory deficits in mice and interacts with Tau through Thr348 phosphorylation.",
+"Aggregation",
+0,
+"Tau mice overexpressing BIN1 lacked the tau mislocalisation and somatic inclusions seen in tau mice with normal BIN1.",
+"No",
+"More protein",
+"Animal"
+],
+[
+"32500121",
+"Glennon",
+"2020",
+"Brain Commun",
+"Bridging Integrator-1 protein loss in Alzheimer's disease promotes synaptic tau accumulation and disrupts tau release.",
+"Phosphorylation",
+0,
+"BIN1 knockdown in rat neurons caused phosphorylated tau to accumulate at synapses and reduced tau release.",
+"No",
+"Knockdown",
+"Cells"
+]
+],
+"read": 28,
+"calls": {
+"review": 4,
+"direct": 11,
+"people only": 6,
+"partial": 5,
+"not relevant": 2
+},
+"direct_verdicts": {
+"Not compared": 6,
+"Supports": 3,
+"Mixed": 2
+},
+"changed": 2,
+"log": {
+"1-2a. BIN1, bridging integrator 1 or amphiphysin 2 in title and a tau term": 49,
+"2b. tau in title or three times in abstract": 34,
+"4. English, not a preprint": 34,
+"5. not comment, editorial, news or erratum": 34,
+"6. not retracted": 34,
+"12. neither first nor last author lists an affiliation in a country on the list": 28
+},
+"journal_out": 0,
+"search_date": "2026-12-25",
+"csv": "bin1_tau_candidates_screened.csv"
+}

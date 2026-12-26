@@ -25,7 +25,7 @@
 1,
 0,
 "ApoE4 formed denser Abeta monofibrils and did so sooner than apoE3 in co-incubations.",
-71,
+77,
 "E4 more",
 8,
 0,
@@ -47,7 +47,7 @@
 1,
 0,
 "ApoE promoted Abeta filament formation 10- to 20-fold, with apoE4 showing the highest activity.",
-102,
+110,
 "E4 more",
 11,
 0,
@@ -69,7 +69,7 @@
 1,
 0,
 "ApoE, apoE4 in particular, accelerated spontaneous Abeta fibril formation in vitro by electron microscopy and thioflavin T.",
-88,
+96,
 "E4 more",
 11,
 0,
@@ -91,7 +91,7 @@
 1,
 0,
 "ApoE sped up Abeta fibril formation in vitro, and apoE4 did so more than apoE3.",
-55,
+58,
 "E4 more",
 3,
 1,
@@ -113,7 +113,7 @@
 1,
 0,
 "ApoE2 and apoE3, but not apoE4, bound Abeta and blocked its fusogenic and aggregation properties.",
-10,
+11,
 "E4 more",
 2,
 0,
@@ -139,7 +139,7 @@
 "",
 1,
 0,
-"Receptor transport",
+"Breakdown by cells",
 0,
 "",
 "apoE2 and apoE3 gave about twice the cell-associated Aβ of apoE4; heparin blocked it almost fully, anti-LRP in part."
@@ -157,7 +157,7 @@
 1,
 0,
 "Metal-induced Abeta aggregation at physiological concentrations was highest with apoE4, supporting a chaperone-like role of apoE.",
-2,
+3,
 "E4 more",
 4,
 0,
@@ -179,11 +179,11 @@
 1,
 2,
 "In APP mice lacking mouse apoE, human apoE4 gave over 10-fold more fibrillar Abeta deposits than apoE3; apoE was needed for neuritic plaques.",
-105,
+114,
 "E4 more",
 3,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "Over 10-fold more fibrillar Aβ deposits with apoE4 than apoE3 at 15 months."
@@ -249,7 +249,7 @@
 "",
 10,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "ApoE4 accelerated Aβ deposition in APPsw mice; apoE3 did not change the deposition rate."
@@ -289,11 +289,11 @@
 1,
 2,
 "Human apoE isoforms delayed Abeta fibril deposition versus mouse apoE; plaque levels followed E4 > E3 > E2.",
-61,
+68,
 "E4 more",
 4,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "Aβ levels and neuritic plaque formation ranked E4 > E3 > E2."
@@ -311,11 +311,11 @@
 1,
 2,
 "After brain injury in PDAPP mice, thioflavine-positive amyloid appeared only with APOE4, while APOE3 and no-APOE mice had only diffuse deposits.",
-5,
+6,
 "E4 more",
 12,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "After brain injury, Aβ deposits in 56% of PDAPP:E4 versus 20% of PDAPP:E3 mice; thioflavine-S amyloid only in E4."
@@ -333,11 +333,11 @@
 1,
 2,
 "ApoE4 specifically enhanced nucleation and aggregation of Abeta deposits induced by neprilysin inhibition; isoforms similar for disaggregation and fibril conversion.",
-13,
+15,
 "E4 more",
 9,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "ApoE4, more than apoE3, enhanced nucleation and aggregation of induced Aβ deposits."
@@ -355,11 +355,11 @@
 1,
 2,
 "Lentiviral apoE4 raised hippocampal Aβ42 and amyloid burden in PDAPP mice, while apoE2 markedly reduced it.",
-19,
+20,
 "",
 1,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "Lentiviral apoE4 raised hippocampal Aβ42 and amyloid burden in PDAPP mice; apoE2 markedly reduced Aβ burden."
@@ -377,11 +377,11 @@
 1,
 2,
 "Human apoE4 mice developed much more CAA and altered Abeta40:42 ratio than apoE3 mice in Tg2576.",
-39,
+42,
 "",
 3,
 0,
-"Vessel-wall amyloid",
+"Deposit formation",
 0,
 "",
 "At 15 months apoE4 gave substantial vessel amyloid; apoE3 almost no deposits."
@@ -399,7 +399,7 @@
 1,
 3,
 "Lipid-poor apoE4 raised Abeta production more than apoE3 in neuronal cells by stimulating APP recycling via LRP.",
-27,
+32,
 "",
 12,
 0,
@@ -443,11 +443,11 @@
 1,
 1,
 "ApoE4 disrupted Abeta clearance across the mouse blood-brain barrier more than apoE3 or apoE2, shifting it from LRP1 to slower VLDLR.",
-67,
+71,
 "",
 12,
 0,
-"Receptor transport",
+"Export to blood",
 0,
 "",
 "Aβ-apoE4 complexes cleared across the blood-brain barrier more slowly than apoE2 or apoE3 complexes"
@@ -465,36 +465,14 @@
 1,
 4,
 "Macrophages with apoE2 degraded Abeta plaques best, E3 and E4 less; anti-apoE antibody and receptor blockade reduced degradation, MMP-9 differed.",
-6,
+7,
 "",
 3,
 0,
-"Uptake and breakdown by cells",
+"Breakdown by cells",
 0,
 "",
 "apoE2 macrophages degraded Aβ best; apoE3 intermediate and better than apoE4."
-],
-[
-"21593558",
-"Hopkins",
-2011,
-"J Alzheimers Dis",
-"The impact of a novel apolipoprotein E and amyloid-β protein precursor-interacting protein on the production of amyloid-β.",
-1,
-1,
-0,
-0,
-1,
-3,
-"ApoE with TMCC2 raised Abeta production from APP, more with apoE4 than apoE3, and favored Abeta42.",
-1,
-"",
-1,
-8,
-"Production",
-0,
-"",
-"With TMCC2 and a pre-cut APP fragment, apoE4 raised secreted Aβ40 more than apoE3; with full-length APP the two did not differ."
 ],
 [
 "21715678",
@@ -509,7 +487,7 @@
 1,
 5,
 "ApoE isoform set brain interstitial Abeta clearance and levels in mice, matching deposition; Abeta synthesis did not differ by isoform.",
-99,
+106,
 "",
 6,
 0,
@@ -531,7 +509,7 @@
 1,
 5,
 "Injected Aβ40 aggregated along perivascular drainage routes and deposited more in APOE4 than APOE3 mice, with altered basement membrane proteins.",
-11,
+14,
 "",
 1,
 0,
@@ -553,11 +531,11 @@
 1,
 2,
 "Halving apoE dose lowered Abeta and plaque load in aged mice; APOE4 mice had more Abeta than APOE3 at either dose.",
-30,
+32,
 "",
 4,
 1,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "At 12 months, APOE4 mice had higher Aβ and plaque loads than APOE3 mice at either gene dose."
@@ -575,7 +553,7 @@
 1,
 0,
 "ApoE raised Abeta oligomer formation in order E2<E3<E4, via its C-terminal domain; APOE4/4 AD brains had 2.7-fold more oligomers.",
-45,
+48,
 "E4 more",
 10,
 0,
@@ -597,11 +575,11 @@
 1,
 2,
 "E4FAD mice had more compact plaques, higher soluble Aβ42 and oligomers, and less lipoprotein-associated apoE than E2 or E3 mice.",
-36,
+40,
 "",
 12,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "Plaque deposition and total Aβ greater in E4FAD than E2FAD or E3FAD mice."
@@ -619,11 +597,11 @@
 1,
 2,
 "Viral APOE4 raised interstitial oligomeric Aβ and plaque deposition in mice; APOE2 did the opposite; Aβ egress to plasma was lower with E3 and E4.",
-28,
+30,
 "",
 11,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "Virally delivered APOE4 exacerbated plaque deposition in plaque-bearing mice; APOE2 did the converse."
@@ -641,11 +619,11 @@
 1,
 2,
 "Blocking the apoE/Abeta interaction with a peptide cut Abeta accumulation and apoE in plaques in both APP/E2 and APP/E4 mice.",
-13,
+16,
 "E4 more",
 6,
 5,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "APP/E4 mice had several-fold greater Aβ plaque load and insoluble Aβ than APP/E2 mice."
@@ -663,7 +641,7 @@
 1,
 0,
 "ApoE slowed Abeta aggregation by binding oligomers and fibrils, most strongly for Abeta40 with apoE4, stabilizing toxic oligomers.",
-24,
+28,
 "E4 less",
 10,
 0,
@@ -685,11 +663,11 @@
 1,
 4,
 "ApoE4 formed the most LR11/SorLA complex and most increased Abeta uptake, versus apoE3 and apoE2.",
-2,
+3,
 "",
 1,
 0,
-"Receptor transport",
+"Breakdown by cells",
 1,
 "",
 "In cells with extra LR11, about four times more Aβ40 ended up in the cells with apoE4 than apoE2, apoE3 in between."
@@ -707,7 +685,7 @@
 1,
 0,
 "ApoE3 but not apoE4 slowed Abeta protofibril-to-fibril conversion and reduced deposition after protofibril injection in mice.",
-8,
+9,
 "E4 more",
 6,
 0,
@@ -733,7 +711,7 @@
 "",
 1,
 0,
-"Uptake and breakdown by cells",
+"Breakdown by cells",
 0,
 "",
 "APOE3 astrocytes cleared about half the plaques on brain sections; APOE4 astrocytes cleared almost none and took up less Aβ42."
@@ -751,7 +729,7 @@
 1,
 3,
 "ApoE stimulated neuronal Abeta production through receptors and DLK-ERK-AP-1 raising APP transcription: apoE4 > apoE3 > apoE2.",
-28,
+32,
 "",
 1,
 0,
@@ -777,7 +755,7 @@
 "",
 7,
 0,
-"Receptor transport",
+"Breakdown by cells",
 0,
 "",
 "apoE4 astrocytes lost surface LRP1 and cleared less Aβ than apoE3 astrocytes"
@@ -795,11 +773,11 @@
 1,
 4,
 "Pericytes cleared aggregated Aβ42 via LRP1 and apoE; lipidated apoE3 restored clearance but apoE4 did not.",
-8,
+9,
 "",
 10,
 0,
-"Receptor transport",
+"Breakdown by cells",
 0,
 "",
 "apoE3, not apoE4, restored pericyte clearance of aggregated Aβ42 via LRP1"
@@ -817,11 +795,11 @@
 1,
 2,
 "Hepatocyte APOE deletion lowered plasma apoE but did not change cerebral plaque accumulation; E4 exceeded E3 in APP/PS1 knock-in mice.",
-20,
+21,
 "",
 10,
 6,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "New APOE knock-in mice crossed to APP/PS1 showed ε4 > ε3 amyloid plaque and Aβ accumulation."
@@ -843,7 +821,7 @@
 "",
 6,
 0,
-"Vessel-wall amyloid",
+"Deposit formation",
 0,
 "",
 "More amyloid accumulation in APOE4 than APOE3 in vitro blood-brain barrier."
@@ -871,28 +849,6 @@
 "media from apoE4 astrocytes raised neuronal APP and Aβ secretion versus apoE3"
 ],
 [
-"36582176",
-"Sun",
-2023,
-"J Neurochem",
-"Apolipoprotein E4 inhibits γ-secretase activity via binding to the γ-secretase complex.",
-1,
-1,
-0,
-1,
-1,
-3,
-"ApoE4 bound gamma-secretase more than apoE3 and lowered its activity and Abeta in knock-in cells, raising Abeta42/40 ratio.",
-1,
-"",
-3,
-0,
-"Production",
-1,
-"",
-"ApoE4 cells and mouse cortex made less Aβ40 and Aβ42 than apoE3; in the cells the Aβ42/40 ratio rose."
-],
-[
 "39394110",
 "Ding",
 2024,
@@ -909,7 +865,7 @@
 "",
 10,
 0,
-"Receptor transport",
+"Export to blood",
 0,
 "",
 "Recombinant apoE4 failed to boost Aβ transport that apoE3 (Aβ40) and apoE2 (Aβ42) each increased; cells of the three genotypes transported alike."
@@ -931,7 +887,7 @@
 "",
 4,
 0,
-"Uptake and breakdown by cells",
+"Breakdown by cells",
 0,
 "",
 "APOE4 microglia cleared Aβ plaques less well than APOE3 or APOE2 microglia"
@@ -953,7 +909,7 @@
 "E4 more",
 11,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "APOE4 gave highest plaque burden, more vessel amyloid, faster seeded deposition than APOE3/APOE2."
@@ -975,170 +931,42 @@
 "",
 10,
 0,
-"Deposition in tissue",
+"Deposit formation",
 0,
 "",
 "APOE3/4 5xFAD mice had increased Aβ deposition versus APOE3/3 controls; attenuated in APOE2/4 mice."
 ]
 ],
-"LM": [
-[
-"2029618",
-"Namba",
-1991,
-"Brain Res",
-"Apolipoprotein E immunoreactivity in cerebral amyloid deposits and neurofibrillary tangles in Alzheimer's disease and kuru plaque amyloid in Creutzfeldt-Jakob disease.",
-0,
-3,
-3,
-2,
-1,
-2,
-"ApoE immunoreactivity was found in senile plaque and vascular amyloid in AD brain, and in kuru plaques.",
-124,
-"Not compared",
-2,
-4,
-"Deposition in tissue",
-4,
-"Not stated",
-"apoE found in plaque and vessel amyloid; variants not compared"
-],
-[
-"1625800",
-"Wisniewski",
-1992,
-"Neurosci Lett",
-"Apolipoprotein E: a pathological chaperone protein in patients with cerebral and systemic amyloid.",
-0,
-3,
-3,
-2,
-1,
-2,
-"ApoE immunoreactivity found in all cerebral and systemic amyloid deposits, proposed to act as a pathological chaperone.",
-109,
-"Not compared",
-2,
-4,
-"Deposition in tissue",
-4,
-"Not stated",
-"apoE found in all cerebral and systemic amyloid deposits; variants not compared"
-],
-[
-"8367470",
-"Strittmatter",
-1993,
-"Proc Natl Acad Sci U S A",
-"Binding of human apolipoprotein E to synthetic amyloid beta peptide: isoform-specific effects and implications for late-onset Alzheimer disease.",
-1,
-0,
-0,
-2,
-1,
-6,
-"Purified apoE4 and apoE3 both bound Aβ but with different kinetics and pH dependence; apoE4 bound within minutes, apoE3 needed hours.",
-124,
-"E4 more",
-9,
-0,
-"Binding",
-3,
-"",
-"apoE4 bound Aβ in minutes, apoE3 in hours; apoE4 lost binding below pH 6.6"
-],
-[
-"8446617",
-"Strittmatter",
-1993,
-"Proc Natl Acad Sci U S A",
-"Apolipoprotein E: high-avidity binding to beta-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease.",
-0,
-0,
-3,
-2,
-1,
-6,
-"CSF apoE bound synthetic Abeta with high avidity; APOE e4 allele frequency was higher in familial late-onset AD.",
-162,
-"Not compared",
-3,
-0,
-"Binding",
-4,
-"Not stated",
-"CSF apoE bound Aβ with high avidity; variants not compared for binding"
-],
-[
-"8089103",
-"LaDu",
-1994,
-"J Biol Chem",
-"Isoform-specific binding of apolipoprotein E to beta-amyloid.",
-1,
-0,
-0,
-2,
-1,
-6,
-"ApoE3 formed about 20-fold more SDS-stable complex with Abeta40 than apoE4.",
-119,
-"E4 less",
-9,
-0,
-"Binding",
-0,
-"",
-"apoE3 formed about 20 times more complex with Aβ than apoE4"
-],
-[
-"9354781",
-"Bales",
-1997,
-"Nat Genet",
-"Lack of apolipoprotein E dramatically reduces amyloid beta-peptide deposition.",
-0,
-5,
-2,
-2,
-1,
-6,
-"Title only: lack of apoE dramatically reduces amyloid-beta deposition.",
-120,
-"",
-11,
-1,
-"Deposition in tissue",
-4,
-"More amyloid",
-"title only: lack of apoE dramatically reduced Aβ deposition"
-]
-],
-"R": [],
+"LM": [],
 "key": [
+"8040342",
 "7969426",
 "7977635",
-"8040342",
 "7534068",
 "9057828",
-"10194381",
 "10338292",
+"10194381",
 "10694577",
 "11523796",
 "11553277",
-"11950276",
+"11601499",
 "12000192",
+"11950276",
+"12451108",
 "15365176",
+"15657137",
 "15772340",
+"16344478",
 "17428983",
 "19033669",
 "19295164",
-"21593558",
 "21715678",
 "22848551",
-"23060451",
+"22492035",
 "23100439",
+"23060451",
+"24259049",
+"24972680",
 "25207746",
 "25482438",
 "25918154",
@@ -1146,27 +974,13 @@
 "28111074",
 "29946028",
 "30340601",
+"31623648",
 "32514169",
 "34450034",
-"36582176",
+"39394110",
 "40164781",
 "40962157",
-"2029618",
-"1625800",
-"8367470",
-"8446617",
-"8089103",
-"9354781",
-"11601499",
-"12451108",
-"15657137",
-"22492035",
-"24259049",
-"24972680",
-"31623648",
-"42982855",
-"16344478",
-"39394110"
+"42982855"
 ],
 "stories": {
 "8089103": "Which variant binds better? With apoE made by cells rather than purified, apoE3 forms about 20 times more stable complex with Aβ than apoE4 does, so the risk variant looks like the weaker binder.",
@@ -1234,58 +1048,48 @@
 "39394110": "A human barrier in a dish. Added apoE3 and apoE2 speed Aβ across lab-grown barrier cells; added apoE4 does not. Cells that make their own apoE4 or apoE3 transport alike."
 },
 "verdicts": {
+"8040342": "Supports",
 "7969426": "Supports",
 "7977635": "Supports",
-"8040342": "Supports",
 "7534068": "Supports",
 "9057828": "Supports",
-"10194381": "Supports",
 "10338292": "Supports",
+"10194381": "Supports",
 "10694577": "Supports",
 "11523796": "Supports",
 "11553277": "Supports",
-"11950276": "Supports",
+"11601499": "Supports",
 "12000192": "Supports",
-"15225622": "Supports",
+"11950276": "Supports",
+"12451108": "Supports",
 "15365176": "Supports",
+"15657137": "Supports",
 "15772340": "Supports",
+"16344478": "Supports",
 "17428983": "Supports",
 "19033669": "Supports",
 "19295164": "Supports",
-"21593558": "Supports",
 "21715678": "Supports",
 "22848551": "Supports",
-"23060451": "Supports",
+"22492035": "Supports",
 "23100439": "Supports",
+"23060451": "Supports",
+"24259049": "Supports",
+"24972680": "Supports",
 "25207746": "Contradicts",
 "25482438": "Contradicts",
 "25918154": "Supports",
 "26923027": "Supports",
 "28111074": "Supports",
-"29743204": "Supports",
 "29946028": "Supports",
 "30340601": "Supports",
+"31623648": "Supports",
 "32514169": "Supports",
 "34450034": "Supports",
-"36582176": "Contradicts",
+"39394110": "Supports",
 "40164781": "Supports",
 "40962157": "Supports",
-"2029618": "Not compared",
-"1625800": "Not compared",
-"8367470": "Mixed",
-"8446617": "Not compared",
-"8089103": "Supports",
-"9354781": "Not compared",
-"11601499": "Supports",
-"12451108": "Supports",
-"15657137": "Supports",
-"22492035": "Supports",
-"24259049": "Supports",
-"24972680": "Supports",
-"31623648": "Supports",
-"42982855": "Supports",
-"16344478": "Supports",
-"39394110": "Supports"
+"42982855": "Supports"
 },
 "links": {
 "28111074": [
@@ -1304,6 +1108,11 @@
 ]
 },
 "basis": {
+"8040342": [
+"abstract",
+"PMC296168",
+"full"
+],
 "7969426": [
 "abstract",
 "",
@@ -1314,27 +1123,26 @@
 "PMC1887417",
 "full"
 ],
-"8040342": [
-"abstract",
-"PMC296168",
-"full"
-],
 "7534068": [
 "abstract",
 "PMC1136559",
 "full"
+],
+"8880693": [
+"abstract",
+""
 ],
 "9057828": [
 "abstract",
 "",
 "full"
 ],
-"10194381": [
+"10338292": [
 "abstract",
 "",
 "full"
 ],
-"10338292": [
+"10194381": [
 "abstract",
 "",
 "full"
@@ -1353,7 +1161,7 @@
 "",
 "full"
 ],
-"11950276": [
+"11601499": [
 "abstract",
 ""
 ],
@@ -1362,17 +1170,30 @@
 "",
 "full"
 ],
-"15225622": [
+"11950276": [
 "abstract",
 ""
+],
+"12451108": [
+"abstract",
+"PMC6758744"
 ],
 "15365176": [
 "abstract",
 "PMC518852"
 ],
+"15657137": [
+"abstract",
+"PMC544620"
+],
 "15772340": [
 "abstract",
 "PMC6725147"
+],
+"16344478": [
+"abstract",
+"PMC1311738",
+"full"
 ],
 "17428983": [
 "abstract",
@@ -1389,11 +1210,6 @@
 "PMC6665249",
 "full"
 ],
-"21593558": [
-"abstract",
-"",
-"full"
-],
 "21715678": [
 "abstract",
 "PMC3192364",
@@ -1404,14 +1220,26 @@
 "PMC3404985",
 "full"
 ],
-"23060451": [
+"22492035": [
 "abstract",
-"PMC3516726"
+"PMC3433173"
 ],
 "23100439": [
 "abstract",
 "PMC3493562",
 "full"
+],
+"23060451": [
+"abstract",
+"PMC3516726"
+],
+"24259049": [
+"abstract",
+"PMC4334150"
+],
+"24972680": [
+"abstract",
+"PMC4174325"
 ],
 "25207746": [
 "abstract",
@@ -1452,6 +1280,10 @@
 "PMC6194676",
 "full"
 ],
+"31623648": [
+"abstract",
+"PMC6796484"
+],
 "32514169": [
 "abstract",
 "PMC7704032"
@@ -1461,9 +1293,9 @@
 "PMC8452535",
 "full"
 ],
-"36582176": [
+"39394110": [
 "abstract",
-"",
+"PMC11468049",
 "full"
 ],
 "40164781": [
@@ -1475,71 +1307,9 @@
 "abstract",
 ""
 ],
-"2029618": [
-"abstract",
-""
-],
-"1625800": [
-"abstract",
-""
-],
-"8367470": [
-"abstract",
-"PMC47295"
-],
-"8446617": [
-"abstract",
-"PMC46003"
-],
-"8089103": [
-"abstract",
-""
-],
-"9354781": [
-"title only",
-""
-],
-"11601499": [
-"abstract",
-""
-],
-"12451108": [
-"abstract",
-"PMC6758744"
-],
-"15657137": [
-"abstract",
-"PMC544620"
-],
-"22492035": [
-"abstract",
-"PMC3433173"
-],
-"24259049": [
-"abstract",
-"PMC4334150"
-],
-"24972680": [
-"abstract",
-"PMC4174325"
-],
-"31623648": [
-"abstract",
-"PMC6796484"
-],
 "42982855": [
 "abstract",
 "PMC13737102"
-],
-"16344478": [
-"abstract",
-"PMC1311738",
-"full"
-],
-"39394110": [
-"abstract",
-"PMC11468049",
-"full"
 ]
 },
 "phases": [
@@ -1575,6 +1345,81 @@
 ]
 ],
 "now": 2026,
+"landmark": 100,
+"sys": [
+"Test tube",
+"Cells",
+"Animal",
+"Human tissue",
+"Living people",
+"Not stated"
+],
+"cmp": [
+"APOE4 vs another isoform",
+"Another APOE variant",
+"ApoE changed",
+"None"
+],
+"cau": [
+"Manipulated",
+"Measured alongside",
+"Not examined"
+],
+"av": [
+"ApoE4 against another isoform",
+"Amount of apoE",
+"Structure or fragment of apoE",
+"Lipid loading of apoE",
+"ApoE found with amyloid, nothing varied",
+"Blocking the apoE–Aβ contact",
+"Which cell makes the apoE",
+"Rare APOE variant",
+"Other"
+],
+"vds": [
+"Supports",
+"Contradicts",
+"No difference",
+"Mixed",
+"Not compared"
+],
+"claims": {
+"Binding": "ApoE4 binds Aβ more weakly than apoE3 or apoE2 (forms less apoE–Aβ complex, or has lower affinity).",
+"Aggregation in solution": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+"Deposit formation": "Aβ deposits start earlier or build up more, in tissue or in the walls of brain vessels, with apoE4 than with apoE3 or apoE2.",
+"Production": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+"Breakdown by cells": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+"Receptor transport": "With apoE4, transport or uptake of Aβ through a receptor is slower or smaller than with apoE3 or apoE2.",
+"Clearance from brain": "Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4 than with apoE3 or apoE2.",
+"Vessel-wall amyloid": "More Aβ deposits in the walls of brain vessels with apoE4 than with apoE3 or apoE2.",
+"No step tested": "With apoE4, there is more amyloid than with apoE3 or apoE2.",
+"Export to blood": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2."
+},
+"counts": {
+"ontopic": 114,
+"vd": {
+"Supports": 41,
+"Contradicts": 3,
+"No difference": 11,
+"Mixed": 5,
+"Not compared": 54
+},
+"base": 531,
+"screened": 821,
+"partial": 266,
+"reviews": 106
+},
+"log": {
+"1-2a. apoE in title and an amyloid term": 2307,
+"2b. amyloid in title or three times in abstract": 1541,
+"4. English, not a preprint": 1487,
+"5. not comment, editorial, news or erratum": 1429,
+"6. not retracted": 1427,
+"12. neither first nor last author lists an affiliation in a country on the list": 1279,
+"10. journal not low-rated": 1265,
+"13. not a study of people only (judged by the readers)": 821
+},
+"icite": "2026-12-25",
 "theories": [
 [
 "Faster Aβ aggregation",
@@ -1634,76 +1479,6 @@
 1
 ]
 ],
-"rextra": [
-"Binding or aggregation, not specified",
-"Clearance, route not stated",
-"Other",
-"Fibrils and plaques, test tube or tissue",
-"Vessels and clearance from the brain",
-"Amount of apoE",
-"Lipid loading of apoE"
-],
-"landmark": 100,
-"recent": 2018,
-"newest": 2025,
-"sys": [
-"Test tube",
-"Cells",
-"Animal",
-"Human tissue",
-"Living people",
-"Not stated"
-],
-"cmp": [
-"APOE4 vs another isoform",
-"Another APOE variant",
-"ApoE changed",
-"None"
-],
-"cau": [
-"Manipulated",
-"Measured alongside",
-"Not examined"
-],
-"av": [
-"ApoE4 against another isoform",
-"Amount of apoE",
-"Structure or fragment of apoE",
-"Lipid loading of apoE",
-"ApoE found with amyloid, nothing varied",
-"Blocking the apoE–Aβ contact",
-"Which cell makes the apoE",
-"Rare APOE variant",
-"Other"
-],
-"vds": [
-"Supports",
-"Contradicts",
-"No difference",
-"Mixed",
-"Not compared"
-],
-"claims": {
-"Binding": "ApoE4 binds Aβ more weakly than apoE3 or apoE2 (forms less apoE–Aβ complex, or has lower affinity).",
-"Aggregation in solution": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
-"Deposit formation": "Aβ deposits start earlier or build up more, in tissue or in the walls of brain vessels, with apoE4 than with apoE3 or apoE2.",
-"Production": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
-"Breakdown by cells": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
-"Receptor transport": "With apoE4, transport or uptake of Aβ through a receptor is slower or smaller than with apoE3 or apoE2.",
-"Clearance from brain": "Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4 than with apoE3 or apoE2.",
-"Vessel-wall amyloid": "More Aβ deposits in the walls of brain vessels with apoE4 than with apoE3 or apoE2.",
-"No step tested": "With apoE4, there is more amyloid than with apoE3 or apoE2.",
-"Export to blood": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2."
-},
-"tkeys": [
-"Aggregation in solution",
-"Export to blood",
-"Deposit formation",
-"Production",
-"Breakdown by cells",
-"Clearance from brain",
-"No step tested"
-],
 "slots": [
 1,
 2,
@@ -1713,83 +1488,24 @@
 7,
 9
 ],
-"counts": {
-"binding": 28,
-"ontopic": 110,
-"vd": {
-"Supports": 42,
-"Contradicts": 3,
-"No difference": 10,
-"Mixed": 3,
-"Not compared": 52
-},
-"nostep": 15,
-"base": 472,
-"partial": 263,
-"revpartial": 34,
-"screened": 817,
-"nr": 292,
-"reviews": 106,
-"otherremoval": 3
-},
-"log": {
-"PubMed search date": "2026-12-18",
-"1-2a. apoE in title and an amyloid term": 2547,
-"2b. amyloid in title or three times in abstract": 1636,
-"3. not a study of people only": 1084,
-"4. English, not a preprint": 1032,
-"5. not comment, editorial, news or erratum": 988,
-"6. not retracted": 986,
-"OpenAlex lookup date": "2026-12-18",
-"10. journal not low-rated, and the first pass of the country rule": 884,
-"11. not a conference abstract, proceedings chapter, reply or newsletter": 845,
-"12. neither first nor last author lists an affiliation in a country on the list": 817,
-"Reviews in the final list": 113,
-"Countries unresolved": 1
-},
-"icite": "2026-12-22",
-"countryrule": {
-"removed": 28
-},
-"fulltext": {
-"read": 32,
-"held": 27,
-"off": 3,
-"lipid": 2,
-"date": "2026-12-22",
-"noaccess": 1
-},
-"form": {
-"25207746": "mostly lipid-free recombinant apoE; lipidated apoE gave the same order",
-"28111074": "recombinant apoE added to the medium at 10 µg/ml",
-"21715678": "the mice's own human apoE, in its native lipidated form",
-"34450034": "apoE in medium conditioned by astrocytes, in its native form",
-"22848551": "the mice's own human apoE, in its native lipidated form",
-"16344478": "lipid-free and lipid-poor recombinant apoE; on lipoprotein particles apoE3 and apoE4 did not differ",
-"30340601": "lipidated apoE from astrocytes",
-"17428983": "lipid-free recombinant apoE",
-"39394110": "recombinant apoE, essentially unlipidated; cells making their own apoE did not differ between APOE4 and APOE3",
-"40164781": "apoE made by the microglia themselves",
-"19033669": "lipid-poor recombinant apoE and lipidated apoE from astrocytes; apoE4 was slower with both",
-"19295164": "apoE made by the macrophages themselves",
-"23100439": "apoE made by the cells, and purified lipidated apoE; same order with both",
-"25918154": "unlipidated recombinant apoE; with lipidated apoE the gap nearly closes",
-"29946028": "apoE made by the astrocytes themselves",
-"7969426": "purified human apoE at 1:200 to Aβ42; lipidation not stated",
-"8040342": "apoE purified from human plasma at about 1:140 to Aβ; lipidation not stated, no lipid added",
-"7977635": "lipid-free recombinant apoE at 1:100 to Aβ40",
-"9057828": "lipid-free apoE (recombinant, and apoE3 also from plasma) at 1:100 to the peptide",
-"7534068": "recombinant apoE with no lipid added, at 1:100 and 1:10 to Aβ40; lipidation not stated",
-"10194381": "apoE made by cells and purified without solvents, at about 19:1 to Aβ40; lipidation not measured",
-"11523796": "apoE made inside the cells by transfection; lipidation not characterised",
-"26923027": "apoE made by the astrocytes themselves; lipidation not stated",
-"21593558": "apoE made inside the cells by transfection; lipidation not stated",
-"25482438": "apoE secreted by transfected cells into the shared medium; lipidation not characterised",
-"10338292": "apoE made by cells and added as conditioned medium; lipidation not stated",
-"12000192": "recombinant apoE with no lipid added, at 1:1000 to Aβ40",
-"11553277": "apoE made by the astrocytes themselves, in contact with the neurons; added recombinant or purified apoE showed no isoform difference",
-"36582176": "apoE made by the cells themselves (knock-in mouse fibroblasts and mouse cortex); lipidation not stated"
-},
+"tkeys": [
+"Aggregation in solution",
+"Export to blood",
+"Deposit formation",
+"Production",
+"Breakdown by cells",
+"Clearance from brain",
+"No step tested"
+],
+"rextra": [
+"Binding or aggregation, not specified",
+"Clearance, route not stated",
+"Other",
+"Fibrils and plaques, test tube or tissue",
+"Vessels and clearance from the brain",
+"Amount of apoE",
+"Lipid loading of apoE"
+],
 "prologue": {
 "title": "Prologue: how APOE came into the picture",
 "items": [
@@ -1847,5 +1563,52 @@
 ]
 ],
 "end": "The papers below start here: what does apoE4 do to Aβ that apoE3 and apoE2 do not?"
-}
+},
+"countryrule": {
+"removed": 148
+},
+"fulltext": {
+"read": 32,
+"held": 25,
+"off": 3,
+"lipid": 2,
+"date": "2026-12-22",
+"noaccess": 2,
+"mixed": 2,
+"mixed_names": "Sun 2023 and Hopkins 2011"
+},
+"form": {
+"25207746": "mostly lipid-free recombinant apoE; lipidated apoE gave the same order",
+"28111074": "recombinant apoE added to the medium at 10 µg/ml",
+"21715678": "the mice's own human apoE, in its native lipidated form",
+"34450034": "apoE in medium conditioned by astrocytes, in its native form",
+"22848551": "the mice's own human apoE, in its native lipidated form",
+"16344478": "lipid-free and lipid-poor recombinant apoE; on lipoprotein particles apoE3 and apoE4 did not differ",
+"30340601": "lipidated apoE from astrocytes",
+"17428983": "lipid-free recombinant apoE",
+"39394110": "recombinant apoE, essentially unlipidated; cells making their own apoE did not differ between APOE4 and APOE3",
+"40164781": "apoE made by the microglia themselves",
+"19033669": "lipid-poor recombinant apoE and lipidated apoE from astrocytes; apoE4 was slower with both",
+"19295164": "apoE made by the macrophages themselves",
+"23100439": "apoE made by the cells, and purified lipidated apoE; same order with both",
+"25918154": "unlipidated recombinant apoE; with lipidated apoE the gap nearly closes",
+"29946028": "apoE made by the astrocytes themselves",
+"7969426": "purified human apoE at 1:200 to Aβ42; lipidation not stated",
+"8040342": "apoE purified from human plasma at about 1:140 to Aβ; lipidation not stated, no lipid added",
+"7977635": "lipid-free recombinant apoE at 1:100 to Aβ40",
+"9057828": "lipid-free apoE (recombinant, and apoE3 also from plasma) at 1:100 to the peptide",
+"7534068": "recombinant apoE with no lipid added, at 1:100 and 1:10 to Aβ40; lipidation not stated",
+"10194381": "apoE made by cells and purified without solvents, at about 19:1 to Aβ40; lipidation not measured",
+"11523796": "apoE made inside the cells by transfection; lipidation not characterised",
+"26923027": "apoE made by the astrocytes themselves; lipidation not stated",
+"21593558": "apoE made inside the cells by transfection; lipidation not stated",
+"25482438": "apoE secreted by transfected cells into the shared medium; lipidation not characterised",
+"10338292": "apoE made by cells and added as conditioned medium; lipidation not stated",
+"12000192": "recombinant apoE with no lipid added, at 1:1000 to Aβ40",
+"11553277": "apoE made by the astrocytes themselves, in contact with the neurons; added recombinant or purified apoE showed no isoform difference",
+"36582176": "apoE made by the cells themselves (knock-in mouse fibroblasts and mouse cortex); lipidation not stated"
+},
+"recent": 2018,
+"newest": 2025,
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-25 for papers that name apoE in the title and amyloid-β in the title or abstract: 2307 papers. The entry rules were then applied: amyloid-β in the title or at least three times in the abstract (1541 left); English and not a preprint (1487); not a comment, editorial, news item, erratum or letter (1429); not retracted (1427); neither first nor last author lists an affiliation in a country on the list (1279; the country rule is explained below); journal not low-rated (1265); not a study of people only (821). Whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Country rule.</b> A paper is left out if its first or last author lists an affiliation in a country on the list (<a href=\"https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/data/high_retraction_countries.csv\" target=\"_blank\" rel=\"noopener\">high_retraction_countries.csv</a>). The list is not my choice: it is the eight countries with the highest retraction rates among large research-producing nations in a <i>Nature</i> analysis of two decades of retractions (<a href=\"https://doi.org/10.1038/d41586-023-03974-8\" target=\"_blank\" rel=\"noopener\">Van Noorden 2023</a>), with the figures as quoted by <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11781634/\" target=\"_blank\" rel=\"noopener\">Ioannidis and colleagues 2025</a>. Affiliations are read from PubMed, and from OpenAlex where PubMed gives none for that author, which is common for last authors before 2014. An author with affiliations in two countries counts for both. The papers left out are listed with the affiliation that counted in <code>data/excluded_by_country_rule.csv</code>. The rule judges a paper by where its authors work and not by its content, so it also removes sound papers.</p><p><b>Reading.</b> Two readers read the title and abstract of each of the 480 papers that are new under these rules. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 6 of 480 calls; its call stands. The other 785 papers were already on this gene's earlier list; their calls are carried over as they stood and were not made again (how they were made is described below). For the 155 of them called direct, two readers recorded from the abstract what about the gene was changed; the second changed 8 of 155 answers. Result for the 821 papers listed: 159 direct, 266 partly relevant, 106 reviews, 290 not relevant; 444 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APOE4 the comparison is apoE4 against apoE3 or apoE2. A paper supports a route if that comparison goes the way the route's claim says. ApoE against no apoE, or more against less apoE, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 114 direct papers on a route, the map shows the 27 on a route other than deposits whose verdict is supports or contradicts. Not shown: 11 that found no difference, 5 mixed and 54 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed. Most are studies of people, which the entry rules leave out; a prologue paper that is also on the timeline was read like any other.</p><p><b>How the carried-over calls were made.</b> The earlier APOE4 list held 817 papers, found with the same entry rules except that studies of people only were removed by a rule on PubMed's index terms and letters were kept. The paragraphs from here to <i>Links between papers</i> describe that work; their counts are as they stood on 24 December 2026 and are not updated by this rebuild. Every paper was read from its title and abstract by a Claude reader. A second, sceptical reader re-read every paper called relevant, and a third settled disagreements. <b>Direct evidence:</b> the paper's central aim is a mechanism by which apoE or an APOE variant affects amyloid-β, with its own data. <b>Partly relevant:</b> its own data bear on the question, but it is not the central aim, there is no comparison of variants, it is an observation in people or human tissue, or it studies apoE's own behaviour without measuring amyloid.</p>\n<p><b>How the routes were set.</b> Two further readers went through every relevant paper (direct and partly relevant) without seeing any earlier tag. For each they named the step in the life of Aβ that the main result is about, and what about apoE was varied. The second reader was sceptical and changed 12 of 427 calls; the second reader's call stands. For papers whose main measure is plaque in tissue, the second reader also decided whether the paper tests how deposits form or only measures how much plaque there is. Sixteen direct papers that compare APOE4 with another variant on plaque load were read again against the deposits claim; the second reader changed 4 of 16 calls.</p>\n<p><b>Removal, sorted by exit.</b> Papers on the removal of Aβ were read again by two readers and sorted by where the Aβ goes: into cells to be broken down, across the blood-brain barrier to blood, or out with brain fluid (interstitial fluid, drainage along vessels, cerebrospinal fluid). Uptake through a named receptor counts under the exit it serves. Each paper was judged against the claim for its exit. The second reader changed 2 of 39 calls. Vessel-wall amyloid is a deposit, not an exit, so its papers are under deposits. Where a paper measures clearance from interstitial fluid without identifying the exit, it was read under brain fluid.</p>\n<p><b>Binding is not a route.</b> The readers tagged 28 direct papers as measuring how apoE binds Aβ. Binding does not by itself change how much Aβ there is; it matters only through aggregation or removal. These papers are in the data table as no step tested.</p>\n<p><b>Verdict on the route's claim.</b> Every paper then on the map was read once more by two readers against its route's claim. The second reader was sceptical and changed 2 of 134 calls; the second reader's call stands. The second reader saw the first answer, so this is a check, not a blind repeat.</p>\n<p><b>What each entry rests on.</b> The readers who set the verdicts saw titles and abstracts only. On 2026-12-22, 32 of the papers then on the map were read in full, each by one reader, against their verdict (<code>data/fulltext_check.csv</code>). 25 verdicts held. 3 papers turned out not to compare apoE4 with another variant on the step, and left the map. In 2 others the difference was seen with lipid-free or lipid-poor apoE and not with apoE on lipoprotein particles or made by the cells; a difference seen with lipid-free apoE counts as support, so these stay. 1 paper whose full text could not be obtained (Dafnis 2018) was taken off the map, since its verdict could not be checked; it stays off under this rebuild and is in the data table. Two papers (Sun 2023 and Hopkins 2011) were called mixed by a full-text reader, because the result depended on the Aβ species or the conditions; mixed results are not shown, so they are off the timeline and in the data table. A paper that joined the map on 25 December 2026 has not been read in full; each timeline entry says what it rests on.</p>\n<p><b>Links between papers.</b> Under a story line, an arrow names an earlier key study that this one follows up, confirms, explains, extends or contradicts. The relation is my reading of the two abstracts; every link shown was checked against citation data (<code>manual/key_links.csv</code>).</p><p><b>Limits.</b> Verdicts rest on abstracts, except where a timeline entry says the full text was read. A paper is on one route only. Papers that do not name apoE in the title are missing, as are papers left out by the country rule.</p>"
 }

@@ -12,28 +12,6 @@
 },
 "P": [
 [
-"27402340",
-"Xiang",
-2016,
-"EMBO Mol Med",
-"TREM2 deficiency reduces the efficacy of immunotherapeutic amyloid clearance.",
-1,
-1,
-0,
-0,
-1,
-4,
-"TREM2-deficient microglia take up less antibody-bound Aβ and clear fewer plaques, a deficit overcome by higher antibody doses.",
-12,
-"",
-0,
-0,
-"Breakdown by cells",
-0,
-"",
-"TREM2-deficient microglia and macrophages took up less antibody-bound Aβ, cleared fewer plaques."
-],
-[
 "27477018",
 "Yeh",
 2016,
@@ -48,12 +26,34 @@
 "TREM2 binds apolipoproteins and lipoproteins, and uptake of Aβ-lipoprotein complexes is reduced when TREM2 is absent or carries a disease variant.",
 41,
 "",
-0,
+7,
 0,
 "Breakdown by cells",
 0,
 "",
 "Trem2 knockout or variant cells took up less Aβ-lipoprotein complex."
+],
+[
+"27402340",
+"Xiang",
+2016,
+"EMBO Mol Med",
+"TREM2 deficiency reduces the efficacy of immunotherapeutic amyloid clearance.",
+1,
+1,
+0,
+0,
+1,
+4,
+"TREM2-deficient microglia take up less antibody-bound Aβ and clear fewer plaques, a deficit overcome by higher antibody doses.",
+12,
+"",
+9,
+0,
+"Breakdown by cells",
+0,
+"",
+"TREM2-deficient microglia and macrophages took up less antibody-bound Aβ, cleared fewer plaques."
 ],
 [
 "28100745",
@@ -68,9 +68,9 @@
 1,
 4,
 "In APPPS1-21 mice TREM2 deficiency reduces amyloid pathology early but worsens it late, with less plaque-associated myeloid cells and less amyloid internalization.",
-31,
+30,
 "",
-0,
+1,
 0,
 "Breakdown by cells",
 0,
@@ -92,7 +92,7 @@
 "TREM2 promotes microglial Aβ phagocytosis by raising CD36 expression through C/EBPα, and knockout microglia take up less Aβ.",
 2,
 "",
-0,
+9,
 0,
 "Breakdown by cells",
 0,
@@ -114,34 +114,12 @@
 "TREM2 binds Aβ42 oligomers with high affinity; risk variants bind equally but internalize less Aβ42 and signal less.",
 15,
 "",
-0,
+11,
 0,
 "Breakdown by cells",
 0,
 "",
 "Disease-associated TREM2 variants reduced Aβ42 internalization in cells."
-],
-[
-"30442540",
-"Claes",
-2019,
-"Alzheimers Dement",
-"Human stem cell-derived monocytes and microglia-like cells reveal impaired amyloid plaque clearance upon heterozygous or homozygous loss of TREM2.",
-1,
-1,
-0,
-0,
-1,
-4,
-"Human stem-cell-derived monocytes and microglia-like cells lacking one or both TREM2 copies clear less amyloid plaque, while heterozygous R47H cells do not differ.",
-0,
-"",
-0,
-0,
-"Breakdown by cells",
-0,
-"",
-"TREM2+/- and -/- human cells cleared fewer plaques; R47H heterozygous no difference."
 ],
 [
 "30617257",
@@ -158,12 +136,34 @@
 "Without functional Trem2, amyloid seeding is increased and early amyloidogenesis faster, with less microglial clustering and less plaque-associated ApoE.",
 20,
 "",
-0,
+2,
 0,
 "Deposit formation",
 0,
 "",
 "Plaque seeding increased and early amyloid build-up faster without functional Trem2; slower later."
+],
+[
+"30442540",
+"Claes",
+2019,
+"Alzheimers Dement",
+"Human stem cell-derived monocytes and microglia-like cells reveal impaired amyloid plaque clearance upon heterozygous or homozygous loss of TREM2.",
+1,
+1,
+0,
+0,
+1,
+4,
+"Human stem-cell-derived monocytes and microglia-like cells lacking one or both TREM2 copies clear less amyloid plaque, while heterozygous R47H cells do not differ.",
+1,
+"",
+3,
+0,
+"Breakdown by cells",
+0,
+"",
+"TREM2+/- and -/- human cells cleared fewer plaques; R47H heterozygous no difference."
 ],
 [
 "32703241",
@@ -180,7 +180,7 @@
 "In APP mice with human APOE3 or APOE4, Trem2 deletion reduces plaque compaction and speeds plaque growth without changing steady-state load.",
 1,
 "",
-0,
+7,
 0,
 "Deposit formation",
 0,
@@ -202,7 +202,7 @@
 "TREM2 binds apoE through a hydrophobic surface, and TREM2 and soluble TREM2 bind Aβ42 monomers and inhibit Aβ42 polymerization.",
 6,
 "",
-0,
+10,
 0,
 "Aggregation in solution",
 0,
@@ -224,7 +224,7 @@
 "In human HMC3 microglial cells TREM2 is required for robust Aβ42 phagocytosis, limits Aβ-induced apoptosis and alters cytokines.",
 1,
 "",
-0,
+3,
 0,
 "Breakdown by cells",
 0,
@@ -246,7 +246,7 @@
 "Short-term antisense lowering of Trem2 in APP/PS1 mice reduced plaque deposition and microglial association with plaques, with signs of increased phagocytosis.",
 4,
 "",
-0,
+7,
 0,
 "Breakdown by cells",
 1,
@@ -268,12 +268,34 @@
 "TREM2 binds oligomeric and especially phosphorylated Aβ and mediates its uptake by microglia, reducing accumulation of these species in mice.",
 2,
 "",
-0,
+12,
 0,
 "Breakdown by cells",
 0,
 "",
 "TREM2-dependent microglial phagocytosis of Aβ, stronger for phosphorylated oligomeric Aβ; TREM2 limits its accumulation."
+],
+[
+"35921534",
+"Zhao",
+2022,
+"MAbs",
+"Discovery and engineering of an anti-TREM2 antibody to promote amyloid plaque clearance by microglia in 5XFAD mice.",
+1,
+2,
+0,
+0,
+1,
+4,
+"A brain-penetrating tetravalent TREM2 agonist antibody boosted microglial phagocytosis of Aβ oligomers in vitro and plaque phagocytosis in 5XFAD mice.",
+3,
+"",
+1,
+0,
+"Breakdown by cells",
+0,
+"",
+"TREM2-activating antibody increased microglial phagocytosis of oligomeric Aβ and of plaques in mice."
 ],
 [
 "35082148",
@@ -290,7 +312,7 @@
 "Soluble TREM2 binds Aβ fibrils, slows secondary nucleation of fibril formation and enhances cellular uptake of fibrils, with R47H reducing uptake.",
 5,
 "",
-0,
+2,
 0,
 "Aggregation in solution",
 0,
@@ -312,34 +334,12 @@
 "Microglial mTOR activation upregulated Trem2 and enhanced Aβ uptake and plaque clearance in 5XFAD mice, an effect lost when Trem2 was also deleted.",
 1,
 "",
-0,
+7,
 0,
 "Breakdown by cells",
 0,
 "",
 "Trem2 loss on Tsc1-deficient background reduced Aβ clearance and raised plaque burden."
-],
-[
-"35921534",
-"Zhao",
-2022,
-"MAbs",
-"Discovery and engineering of an anti-TREM2 antibody to promote amyloid plaque clearance by microglia in 5XFAD mice.",
-1,
-2,
-0,
-0,
-1,
-4,
-"A brain-penetrating tetravalent TREM2 agonist antibody boosted microglial phagocytosis of Aβ oligomers in vitro and plaque phagocytosis in 5XFAD mice.",
-3,
-"",
-0,
-0,
-"Breakdown by cells",
-0,
-"",
-"TREM2-activating antibody increased microglial phagocytosis of oligomeric Aβ and of plaques in mice."
 ],
 [
 "36070367",
@@ -356,7 +356,7 @@
 "A tetravalent TREM2 agonist antibody with transferrin-receptor delivery increased microglial migration to and phagocytosis of plaques and reduced amyloid burden in 5XFAD mice.",
 5,
 "",
-0,
+9,
 0,
 "Breakdown by cells",
 0,
@@ -376,9 +376,9 @@
 1,
 2,
 "Inducible microglial overexpression of wild-type TREM2 reduced amyloid deposition only during early seeding, whereas R47H TREM2 worsened amyloid burden during rapid growth.",
-6,
+5,
 "",
-0,
+12,
 0,
 "Deposit formation",
 0,
@@ -398,9 +398,9 @@
 1,
 5,
 "Trem2 H157Y knock-in mice shed more soluble TREM2 and showed faster Aβ clearance and less amyloid burden, dystrophic neurites and gliosis.",
-1,
-"",
 0,
+"",
+1,
 0,
 "Clearance from brain",
 1,
@@ -422,7 +422,7 @@
 "In organoid co-cultures, TREM2-dependent microglial clearance of Aβ plaques was accelerated by externalised phosphatidylserine from dystrophic neurons around plaques.",
 1,
 "",
-0,
+9,
 0,
 "Breakdown by cells",
 0,
@@ -444,7 +444,7 @@
 "ACAT1 inhibition increased TREM2 shedding, and the resulting soluble TREM2 raised microglial Aβ uptake through an LRP1-dependent mechanism.",
 3,
 "",
-0,
+11,
 0,
 "Breakdown by cells",
 0,
@@ -454,21 +454,21 @@
 ],
 "LM": [],
 "key": [
-"27402340",
 "27477018",
+"27402340",
 "28100745",
 "28894284",
 "30341064",
-"30442540",
 "30617257",
+"30442540",
 "32703241",
 "33090700",
 "33461764",
 "34187891",
 "34427354",
+"35921534",
 "35082148",
 "35672148",
-"35921534",
 "36070367",
 "36107206",
 "36721205",
@@ -477,21 +477,21 @@
 ],
 "stories": {},
 "verdicts": {
-"27402340": "Supports",
 "27477018": "Supports",
+"27402340": "Supports",
 "28100745": "Supports",
 "28894284": "Supports",
 "30341064": "Supports",
-"30442540": "Supports",
 "30617257": "Supports",
+"30442540": "Supports",
 "32703241": "Supports",
 "33090700": "Supports",
 "33461764": "Supports",
 "34187891": "Contradicts",
 "34427354": "Supports",
+"35921534": "Supports",
 "35082148": "Supports",
 "35672148": "Supports",
-"35921534": "Supports",
 "36070367": "Supports",
 "36107206": "Supports",
 "36721205": "Contradicts",
@@ -500,13 +500,13 @@
 },
 "links": {},
 "basis": {
-"27402340": [
-"abstract",
-"PMC5009806"
-],
 "27477018": [
 "abstract",
 ""
+],
+"27402340": [
+"abstract",
+"PMC5009806"
 ],
 "28100745": [
 "abstract",
@@ -520,13 +520,13 @@
 "abstract",
 "PMC6220267"
 ],
-"30442540": [
-"abstract",
-""
-],
 "30617257": [
 "abstract",
 "PMC6417433"
+],
+"30442540": [
+"abstract",
+""
 ],
 "32703241": [
 "abstract",
@@ -548,6 +548,10 @@
 "abstract",
 "PMC11497331"
 ],
+"35921534": [
+"abstract",
+"PMC9354770"
+],
 "35082148": [
 "abstract",
 "PMC8812518"
@@ -555,10 +559,6 @@
 "35672148": [
 "abstract",
 "PMC9270922"
-],
-"35921534": [
-"abstract",
-"PMC9354770"
 ],
 "36070367": [
 "abstract",
@@ -598,7 +598,7 @@
 2020,
 1,
 "Turning TREM2 up",
-"Antibodies that activate TREM2, and its soluble form, are tested as ways to clear Aβ."
+"More TREM2, and its soluble form, are tested as ways to clear Aβ."
 ]
 ],
 "now": 2026,
@@ -630,37 +630,30 @@
 "Clearance from brain": "With reduced, absent or faulty TREM2, Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly."
 },
 "counts": {
-"ontopic": 25,
+"ontopic": 27,
 "vd": {
 "Supports": 18,
 "Contradicts": 2,
-"No difference": 1,
+"No difference": 2,
 "Mixed": 2,
-"Not compared": 2
+"Not compared": 3
 },
-"base": 99,
+"base": 101,
 "screened": 110,
 "partial": 52,
 "reviews": 19
 },
 "log": {
-"PubMed search date": "2026-12-22",
-"1-2a. TREM2 in title and an amyloid term": 355,
-"2b. amyloid in title or three times in abstract": 209,
-"3. not a study of people only": 189,
-"4. English, not a preprint": 179,
-"5. not comment, editorial, news or erratum": 166,
-"6. not retracted": 166,
-"OpenAlex lookup date": "2026-12-22",
-"10. journal not low-rated, and the first pass of the country rule": 119,
-"11. not a conference abstract, proceedings chapter, reply or newsletter": 119,
-"12. neither first nor last author lists an affiliation in a country on the list": 111,
-"Reviews in the final list": 19,
-"Countries unresolved": 4,
-"13. not a duplicate record of a listed paper": 110
+"1-2a. TREM2 in title and an amyloid term": 324,
+"2b. amyloid in title or three times in abstract": 200,
+"4. English, not a preprint": 190,
+"5. not comment, editorial, news or erratum": 180,
+"6. not retracted": 180,
+"12. neither first nor last author lists an affiliation in a country on the list": 128,
+"10. journal not low-rated": 128,
+"13. not a study of people only (judged by the readers)": 110
 },
-"icite": "2026-12-22",
-"method": "\n<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-22 for papers that name TREM2 in the title and amyloid-β in the title or abstract, passed through the same entry rules as the APOE4 list: amyloid-β in the title or at least three times in the abstract; not a study of people only; English and peer reviewed; neither first nor last author lists an affiliation in a country on the list (the country rule, explained under APOE4); journal not low-rated. 110 papers passed, after one duplicate record of a paper already listed (PMID 27710785, a republished version with no abstract) was taken out by hand. The country rule removes more here than for the other genes: 47 papers in its first pass, and 8 more of the 119 first read in its second (<code>data/excluded_by_country_rule.csv</code>).</p>\n<p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 8 of the 119 calls made before the country rule was widened; its call stands. Result for the 110 papers now listed: 28 direct, 52 partly relevant, 19 reviews, 11 not relevant.</p>\n<p><b>The claim judged.</b> For TREM2 the comparison is reduced, absent or faulty TREM2 (for example the R47H variant) against normal TREM2. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added or antibody-activated TREM2 giving the opposite change also supports.</p>\n<p><b>Deposits: amount and timing only.</b> With reduced TREM2, plaques are less compact and more diffuse. The deposits claim covers when deposits start and how much builds up, not their form, so a paper that reports only a change in compactness has no verdict on it. Plaque load compared between genotypes with no step studied is not on a route.</p>\n<p><b>Response to plaques.</b> 23 direct or partly relevant papers have as their main result how microglia respond to plaques: clustering around them, walling them off, limiting damage to nearby neurites. No route covers this, because it is not a step in how much Aβ there is. Those papers are in the data table, marked.</p>\n<p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p> <p><b>What is shown.</b> Of 25 direct papers on a route, the map shows the 20 whose verdict is supports or contradicts. Not shown: 1 that found no difference, 2 mixed and 2 that made no such comparison. They are in the data table.</p>\n<p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name TREM2 in the title are missing, as are papers left out by the country rule.</p>",
+"icite": "2026-12-25",
 "theories": [
 [
 "Faster Aβ aggregation",
@@ -747,9 +740,6 @@
 "Amount of apoE",
 "Lipid loading of apoE"
 ],
-"countryrule": {
-"removed": 8
-},
 "prologue": {
 "title": "Prologue: how TREM2 came into the picture",
 "items": [
@@ -784,5 +774,9 @@
 ]
 ],
 "end": "The papers below ask what losing TREM2 does to Aβ, starting with mice that lack it."
-}
+},
+"countryrule": {
+"removed": 52
+},
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-25 for papers that name TREM2 in the title and amyloid-β in the title or abstract: 324 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (200 left); English and not a preprint (190); not a comment, editorial, news item, erratum or letter (180); not retracted (180); neither first nor last author lists an affiliation in a country on the list (128; the country rule is explained under APOE4); journal not low-rated (128); not a study of people only (110). Whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read the title and abstract of each of the 22 papers that are new under these rules. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 0 of 22 calls; its call stands. The other 106 papers were already on this gene's earlier list; their calls are carried over as they stood and were not made again (how they were made is described below). For the 28 of them called direct, two readers recorded from the abstract what about the gene was changed; the second changed 1 of 28 answers. Result for the 110 papers listed: 30 direct, 52 partly relevant, 19 reviews, 9 not relevant; 18 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For TREM2 the comparison is reduced, absent or faulty TREM2 (for example the R47H variant) against normal TREM2. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added TREM2 giving the opposite change also supports. An antibody or drug that activates TREM2 is not a change to the gene, so such papers are in the data table and not counted.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 27 direct papers on a route, the map shows the 17 on a route other than deposits whose verdict is supports or contradicts. Not shown: 2 that found no difference, 2 mixed and 3 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed. Most are studies of people, which the entry rules leave out; a prologue paper that is also on the timeline was read like any other.</p><p><b>How the carried-over calls were made.</b> This describes the earlier TREM2 list and is not updated by this rebuild. Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 8 of the 119 calls made before the country rule was widened; its call stands. Result for the 110 papers now listed: 28 direct, 52 partly relevant, 19 reviews, 11 not relevant.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers that do not name TREM2 in the title are missing, as are papers left out by the country rule.</p>"
 }

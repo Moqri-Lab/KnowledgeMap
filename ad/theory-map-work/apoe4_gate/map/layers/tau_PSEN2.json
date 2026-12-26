@@ -1,0 +1,23 @@
+{
+"gene": "PSEN2",
+"claim": "With a disease mutation in PSEN2, there is more tau pathology than with normal PSEN2: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [],
+"read": 3,
+"calls": {
+"partial": 1,
+"people only": 2
+},
+"direct_verdicts": {},
+"changed": 0,
+"log": {
+"1-2a. PSEN2 or presenilin 2 in title and a tau term": 20,
+"2b. tau in title or three times in abstract": 3,
+"4. English, not a preprint": 3,
+"5. not comment, editorial, news or erratum": 3,
+"6. not retracted": 3,
+"12. neither first nor last author lists an affiliation in a country on the list": 3
+},
+"journal_out": 0,
+"search_date": "2026-12-25",
+"csv": "psen2_tau_candidates_screened.csv"
+}

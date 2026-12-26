@@ -1,0 +1,369 @@
+[
+ {
+  "id": "APOE4|0",
+  "row": "APOE4",
+  "route": "More Aβ aggregation",
+  "claim": "With apoE4, Aβ aggregates into oligomers or fibrils more, or faster, than with apoE3 or apoE2 (or apoE4 holds aggregation back less).",
+  "pmids": [
+   "7969426",
+   "7977635",
+   "8040342",
+   "7534068",
+   "9057828",
+   "10194381",
+   "12000192",
+   "23100439",
+   "25918154"
+  ]
+ },
+ {
+  "id": "APOE4|1",
+  "row": "APOE4",
+  "route": "Less Aβ clearance",
+  "claim": "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4 than with apoE3 or apoE2. Or: Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4 than with apoE3 or apoE2.",
+  "pmids": [
+   "19033669",
+   "21715678",
+   "22848551",
+   "39394110"
+  ]
+ },
+ {
+  "id": "APOE4|3",
+  "row": "APOE4",
+  "route": "More Aβ production",
+  "claim": "ApoE4 raises the production of Aβ from its precursor more than apoE3 or apoE2.",
+  "pmids": [
+   "11523796",
+   "11553277",
+   "16344478",
+   "17428983",
+   "28111074",
+   "34450034"
+  ]
+ },
+ {
+  "id": "APOE4|4",
+  "row": "APOE4",
+  "route": "Less Aβ breakdown",
+  "claim": "Cells take up or break down less Aβ with apoE4 than with apoE3 or apoE2.",
+  "pmids": [
+   "10338292",
+   "19295164",
+   "26923027",
+   "29946028",
+   "30340601",
+   "40164781"
+  ]
+ },
+ {
+  "id": "SORL1|3",
+  "row": "SORL1",
+  "route": "More Aβ production",
+  "claim": "With reduced, absent or faulty SORL1, more Aβ is produced: the precursor protein (APP) is made, trafficked or cut so that more Aβ results.",
+  "pmids": [
+   "16174740",
+   "16452683",
+   "17220890",
+   "17855360",
+   "18362153",
+   "19036982",
+   "20007471",
+   "21147781",
+   "22279231",
+   "22621900",
+   "22996644",
+   "24001769",
+   "25382023",
+   "25525276",
+   "26377460",
+   "27466343",
+   "28188785",
+   "42630093"
+  ]
+ },
+ {
+  "id": "SORL1|4",
+  "row": "SORL1",
+  "route": "Less Aβ breakdown",
+  "claim": "With reduced, absent or faulty SORL1, cells take up or break down less Aβ.",
+  "pmids": [
+   "24523320"
+  ]
+ },
+ {
+  "id": "TREM2|0",
+  "row": "TREM2",
+  "route": "More Aβ aggregation",
+  "claim": "With reduced, absent or faulty TREM2, Aβ aggregates faster in solution.",
+  "pmids": [
+   "35082148"
+  ]
+ },
+ {
+  "id": "TREM2|4",
+  "row": "TREM2",
+  "route": "Less Aβ breakdown",
+  "claim": "With reduced, absent or faulty TREM2, cells take up or break down less Aβ.",
+  "pmids": [
+   "27402340",
+   "27477018",
+   "28100745",
+   "28894284",
+   "30341064",
+   "30442540",
+   "33461764",
+   "35672148",
+   "38981007",
+   "41216966"
+  ]
+ },
+ {
+  "id": "PSEN1|3",
+  "row": "PSEN1",
+  "route": "More Aβ production",
+  "claim": "A PSEN1 mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal PSEN1.",
+  "pmids": [
+   "9375682",
+   "9485068",
+   "9562461",
+   "9639678",
+   "9751187",
+   "9843412",
+   "10360683",
+   "10383647",
+   "10525535",
+   "10727943",
+   "10800930",
+   "11027672",
+   "11102478",
+   "11084029",
+   "12048239",
+   "12493731",
+   "12549925",
+   "15004326",
+   "15534188",
+   "16941492",
+   "17502474",
+   "18045903",
+   "18430735",
+   "22297172",
+   "22459153",
+   "22510327",
+   "22810102",
+   "25394380",
+   "27388605",
+   "27793474",
+   "31627977",
+   "32395715",
+   "32032730",
+   "32216003",
+   "38755484",
+   "38824433",
+   "40332390",
+   "41197136"
+  ]
+ },
+ {
+  "id": "PSEN2|3",
+  "row": "PSEN2",
+  "route": "More Aβ production",
+  "claim": "A PSEN2 mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal PSEN2.",
+  "pmids": [
+   "9050898",
+   "9648880",
+   "9694871"
+  ]
+ },
+ {
+  "id": "APP|3",
+  "row": "APP",
+  "route": "More Aβ production",
+  "claim": "An APP mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal APP.",
+  "pmids": [
+   "1465129",
+   "8239266",
+   "8424174",
+   "7957938",
+   "7983032",
+   "8012386",
+   "8191290",
+   "7592902",
+   "8573139",
+   "8621560",
+   "8621605",
+   "8798542",
+   "8886002",
+   "9285791",
+   "9328472",
+   "9398269",
+   "9786896",
+   "10665499",
+   "11487570",
+   "15147316",
+   "16917905",
+   "19281847",
+   "20010303",
+   "21812781",
+   "23773065",
+   "24117942",
+   "24524897",
+   "32022689",
+   "33822840",
+   "35464218",
+   "36260691",
+   "39334385",
+   "41738447",
+   "41816611"
+  ]
+ },
+ {
+  "id": "APPAB|0",
+  "row": "APPAB",
+  "route": "More Aβ aggregation",
+  "claim": "Aβ carrying the mutation aggregates more or faster than normal Aβ.",
+  "pmids": [
+   "1681804",
+   "7852387",
+   "10800967",
+   "10821838",
+   "10861242",
+   "11528419",
+   "12972252",
+   "15123427",
+   "15893605",
+   "16817891",
+   "19358576",
+   "21402079",
+   "22750418",
+   "25376379",
+   "25377128",
+   "29425039",
+   "29560429",
+   "30504224",
+   "35876740"
+  ]
+ },
+ {
+  "id": "APPAB|1",
+  "row": "APPAB",
+  "route": "Less Aβ clearance",
+  "claim": "Less Aβ crosses the blood-brain barrier, or it crosses more slowly, with mutant APP. Or: Aβ leaves the brain's fluid more slowly with mutant APP.",
+  "pmids": [
+   "11959403",
+   "16105708",
+   "23249146"
+  ]
+ },
+ {
+  "id": "APPAB|3",
+  "row": "APPAB",
+  "route": "More Aβ production",
+  "claim": "An APP mutation raises the amount of Aβ made, or the share of it that is Aβ42, compared with normal APP.",
+  "pmids": [
+   "8021287",
+   "10359654",
+   "17448150",
+   "19286555",
+   "20062056",
+   "21500352",
+   "22514144",
+   "27687728",
+   "38528836"
+  ]
+ },
+ {
+  "id": "APPAB|4",
+  "row": "APPAB",
+  "route": "Less Aβ breakdown",
+  "claim": "Cells take up or break down less Aβ with mutant APP than with normal APP.",
+  "pmids": [
+   "12801742"
+  ]
+ },
+ {
+  "id": "CLU|0",
+  "row": "CLU",
+  "route": "More Aβ aggregation",
+  "claim": "With less clusterin, Aβ aggregates more or faster.",
+  "pmids": [
+   "7589331",
+   "8687416",
+   "26884339",
+   "30691533",
+   "35904715"
+  ]
+ },
+ {
+  "id": "CLU|1",
+  "row": "CLU",
+  "route": "Less Aβ clearance",
+  "claim": "With less clusterin, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly. Or: With less clusterin, Aβ leaves the brain's fluid more slowly.",
+  "pmids": [
+   "27232214",
+   "28941799"
+  ]
+ },
+ {
+  "id": "CLU|4",
+  "row": "CLU",
+  "route": "Less Aβ breakdown",
+  "claim": "With less clusterin, cells take up or break down less Aβ.",
+  "pmids": [
+   "9228033",
+   "37143090"
+  ]
+ },
+ {
+  "id": "ABCA7|1",
+  "row": "ABCA7",
+  "route": "Less Aβ clearance",
+  "claim": "With reduced, absent or faulty ABCA7, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly. Or: With reduced, absent or faulty ABCA7, Aβ leaves the brain's fluid more slowly.",
+  "pmids": [
+   "30010117"
+  ]
+ },
+ {
+  "id": "ABCA7|3",
+  "row": "ABCA7",
+  "route": "More Aβ production",
+  "claim": "With reduced, absent or faulty ABCA7, more Aβ is produced.",
+  "pmids": [
+   "18429932",
+   "26260791",
+   "27030769",
+   "27314524"
+  ]
+ },
+ {
+  "id": "ABCA7|4",
+  "row": "ABCA7",
+  "route": "Less Aβ breakdown",
+  "claim": "With reduced, absent or faulty ABCA7, cells take up or break down less Aβ.",
+  "pmids": [
+   "27472885"
+  ]
+ },
+ {
+  "id": "BIN1|3",
+  "row": "BIN1",
+  "route": "More Aβ production",
+  "claim": "With reduced or absent BIN1, more Aβ is produced.",
+  "pmids": [
+   "27179792",
+   "27895104",
+   "34375641"
+  ]
+ },
+ {
+  "id": "CD33|4",
+  "row": "CD33",
+  "route": "Less Aβ breakdown",
+  "claim": "With more or full-length CD33, cells take up or break down less Aβ.",
+  "pmids": [
+   "23623698",
+   "23708142",
+   "33766097"
+  ]
+ }
+]

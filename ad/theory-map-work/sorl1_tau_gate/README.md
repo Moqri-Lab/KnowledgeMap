@@ -1,0 +1,3 @@
+# SORL1 and tau
+
+Part of the tau column of the map, read on 25 December 2026. The steps, the rules and what counts are the same as in `../trem2_tau_gate/README.md`, with SORL1 in place of TREM2: `python3 ../gate/rules.py fetch|entry|journal SORL1 tau`, two readers following `reader_brief.md` and `second_reader_brief.md` (the second reader's call stands), then `python3 ../gate/build_tau.py SORL1` and `python3 ../apoe4_gate/build_map.py`. The claim judged is in `cfg.json`; the counts after each rule are in `entry.json`; the result is in `../apoe4_gate/map/data/sorl1_tau_candidates_screened.csv`. Abstracts only.

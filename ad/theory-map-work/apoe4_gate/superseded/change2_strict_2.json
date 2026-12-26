@@ -1,0 +1,308 @@
+[
+ {
+  "pmid": "24849360",
+  "mutation": "anti-apoE antibody (HJ6.3)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "24972680",
+  "mutation": "ε4 against ε3 or ε2; apoE/Aβ interaction blocked (Aβ12-28P)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25207746",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25482438",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25546376",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25918154",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "26556230",
+  "mutation": "murine apoE against human apoE4 (m/m, m/4, 4/4; one copy of each)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "26327683",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "26923027",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "27297672",
+  "mutation": "ε4 against ε3 or ε2; apoE4 protein increased (bexarotene)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "27318144",
+  "mutation": "overexpression (AAV delivery of APOE2, in mice with murine Apoe or human APOE4)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "27476701",
+  "mutation": "ε4 against ε3 or ε2; fragment (apoE4-165 and longer or shorter carboxyl-terminal truncated forms)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "28111074",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "28994390",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "29216448",
+  "mutation": "knockdown (antisense oligonucleotide, in APOE-ε4 or APOE-ε3 mice)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "29483128",
+  "mutation": "knockout",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "29600961",
+  "mutation": "anti-apoE antibody (HAE-4, in APOE4 knock-in mice)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "29743204",
+  "mutation": "ε4 against ε3 or ε2; fragment (carboxyl-terminal-truncated apoE4 forms)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "29946028",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "29950521",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "30340601",
+  "mutation": "ε4 against ε3 or ε2; knockdown; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "30741718",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "31623648",
+  "mutation": "ε4 against ε3 or ε2; knockout (hepatocyte-specific)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "31571352",
+  "mutation": "added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "32514169",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "33597265",
+  "mutation": "anti-APOE antibody (HAE-4, in APOE4 mice)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "34450034",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "34643971",
+  "mutation": "knockout (microglia-specific)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "34875506",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "35041991",
+  "mutation": "ε4 against ε3 or ε2; sialic acid removed from ApoE2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "35109920",
+  "mutation": "knockout (astrocyte-selective, tamoxifen-inducible, in apoE3 and apoE4 knock-in mice)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "36284363",
+  "mutation": "overexpression (inducible APOE ε4 expression)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "36582176",
+  "mutation": "ε4 against ε3 or ε2; knockout",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "36638682",
+  "mutation": "ε4 against ε3 or ε2; with or without human apoE (APP-KI control)",
+  "changed": true,
+  "change_note": "The abstract says the model was studied \"with or without human apoE4 or apoE3\" against APP-KI control mice; it does not say the controls had no apoE."
+ },
+ {
+  "pmid": "36922879",
+  "mutation": "knockout (astrocyte-selective removal of APOE4)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "37155564",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "37857162",
+  "mutation": "APOE genotype (human APOE-KI; genotypes compared not named)",
+  "changed": true,
+  "change_note": "The abstract reports only an \"APOE genotype-dependent\" increase in its own mice; APOE4 against APOE3 is stated only for earlier transgenic models."
+ },
+ {
+  "pmid": "38306049",
+  "mutation": "ε4 against ε3 or ε2; APOE2 heterozygosity (E2/3, E2/4)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "38375983",
+  "mutation": "knockdown (siRNA)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "38824138",
+  "mutation": "apoE isoforms compared (isoforms not named); lipid loading",
+  "changed": true,
+  "change_note": "The abstract says \"all isoforms\" and \"isoform- and lipidation-specific\" but never states that apoE4 was compared with apoE3 or apoE2."
+ },
+ {
+  "pmid": "39394110",
+  "mutation": "ε4 against ε3 or ε2; added apoE (recombinant)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "39419029",
+  "mutation": "HaloTag-tagged APOE knock-in",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "39528861",
+  "mutation": "ε4 against ε3 or ε2; knockout; human APOE expressed in astrocytes",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "39995873",
+  "mutation": "ApoE4 (astrocyte; comparator not stated)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "40164781",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "40962157",
+  "mutation": "ε4 against ε3 or ε2; human APOE against mouse Apoe",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "41185093",
+  "mutation": "ε4 against ε3 or ε2; fragment (N-terminal domain)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "41726734",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "41916957",
+  "mutation": "Christchurch (APOE3Ch) against APOE3; overexpression (AAV, astrocytes)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "42660456",
+  "mutation": "apoE isoforms compared (isoforms not named in the comparison); lipid loading",
+  "changed": true,
+  "change_note": "ε4, ε3 and ε2 are named only as background; the study itself is described as varying \"ApoE isoform and lipidation\" without stating apoE4 against apoE3 or apoE2."
+ },
+ {
+  "pmid": "42982855",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ }
+]

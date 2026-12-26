@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-25",
+ "excluded": [
+  {
+   "pmid": "42008214",
+   "first": "Abuhassan",
+   "year": "2026",
+   "journal": "Acta Neurol Belg",
+   "title": "Stage-dependent associations of plasma clusterin with reduced brain volume, tau pathology, and cognitive impairment across the Alzheimer's disease spectrum.",
+   "rate": 1.64,
+   "h": 55
+  }
+ ]
+}
