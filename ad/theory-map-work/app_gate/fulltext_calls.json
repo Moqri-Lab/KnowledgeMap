@@ -1,0 +1,38 @@
+[
+ {
+  "pmid": "11311152",
+  "verdict": "Mixed",
+  "result": "Flemish Aβ assembled more slowly at all three lengths, but Aβ(5-40) bound more thioflavin T at plateau and its oligomers were larger.",
+  "read": "2026-12-26"
+ },
+ {
+  "pmid": "19580765",
+  "verdict": "Contradicts",
+  "result": "",
+  "read": "2026-12-26"
+ },
+ {
+  "pmid": "19286555",
+  "verdict": "Supports",
+  "result": "",
+  "read": "2026-12-28"
+ },
+ {
+  "pmid": "21500352",
+  "verdict": "Supports",
+  "result": "",
+  "read": "2026-12-28"
+ },
+ {
+  "pmid": "22514144",
+  "verdict": "Supports",
+  "result": "",
+  "read": "2026-12-28"
+ },
+ {
+  "pmid": "23249146",
+  "verdict": "Mixed",
+  "result": "Dutch Aβ40 crossed barrier cells brain-to-blood as fast as normal Aβ40, but built up on the brain side when both sides were loaded.",
+  "read": "2026-12-28"
+ }
+]

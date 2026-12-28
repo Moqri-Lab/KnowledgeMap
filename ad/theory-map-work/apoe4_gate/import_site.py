@@ -10,7 +10,7 @@ and copies the site's data folder (screened lists, full-text check, exclusion li
 build_map.py puts template and layers back together into map/index.html."""
 import json, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); M = os.path.join(H, "map")
-src = os.path.join(sys.argv[1], "ad", "apoe4-amyloid-theory-map")
+src = os.path.join(sys.argv[1], "ad", "genetics")
 h = open(os.path.join(src, "index.html"), encoding="utf-8").read()
 m = re.search(r"const GENES = (\{.*?\});\n", h, re.S)
 genes = json.loads(m.group(1))

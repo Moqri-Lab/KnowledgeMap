@@ -6,7 +6,7 @@ Status on 18 December 2026. Everything needed is in this folder. Read `README.md
 
 ## The map as it stands (23 December 2026)
 
-The page in `map/` is the same, byte for byte, as the public page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/ and covers five genes: APOE4, SORL1, TREM2, PSEN1 (papers from 1996 to 1999) and PSEN2.
+The page in `map/` is the same, byte for byte, as the public page at https://moqri-lab.org/KnowledgeMap/ad/genetics/ and covers five genes: APOE4, SORL1, TREM2, PSEN1 (papers from 1996 to 1999) and PSEN2.
 
 - `map/template.html` is the page without data. `map/layers/<GENE>.json` is one gene's data; `map/layers/order.json` sets the order of the gene switch. `map/data/` holds the tables the page links to: each gene's screened list, the full-text check of the APOE4 map papers, and the papers removed by the country rule. `map/data/README.md` describes them.
 - `python3 build_map.py` puts template and layers together into `map/index.html`.

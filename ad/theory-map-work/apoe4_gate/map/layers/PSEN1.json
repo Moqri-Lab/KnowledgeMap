@@ -1196,9 +1196,9 @@
 1,
 0,
 "Production",
-1,
+0,
 "",
-"L166P and G384A PS1 lost APP cleavage in yeast; suppressor mutations restored activity and lowered Aβ42."
+"L166P and G384A PS1 raised Aβ42 2.3- and 3.8-fold over wild-type PS1 in fibroblasts, though total Aβ fell."
 ],
 [
 "26687948",
@@ -1658,7 +1658,7 @@
 "24918054": "Supports",
 "25239621": "Supports",
 "25394380": "Supports",
-"26559975": "Contradicts",
+"26559975": "Supports",
 "26687948": "Supports",
 "27388605": "Supports",
 "27793474": "Supports",
@@ -1839,7 +1839,8 @@
 ],
 "20460383": [
 "abstract",
-"PMC2903357"
+"PMC2903357",
+"full"
 ],
 "22140537": [
 "abstract",
@@ -1891,7 +1892,8 @@
 ],
 "26559975": [
 "abstract",
-"PMC4697183"
+"PMC4697183",
+"full"
 ],
 "26687948": [
 "abstract",
@@ -1923,7 +1925,8 @@
 ],
 "36788318": [
 "abstract",
-"PMC9929099"
+"PMC9929099",
+"full"
 ],
 "37394008": [
 "abstract",
@@ -2029,8 +2032,8 @@
 "counts": {
 "ontopic": 187,
 "vd": {
-"Supports": 64,
-"Contradicts": 5,
+"Supports": 65,
+"Contradicts": 4,
 "No difference": 3,
 "Mixed": 15,
 "Not compared": 100

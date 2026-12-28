@@ -1,6 +1,6 @@
 # Data
 
-Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/apoe4-amyloid-theory-map/.
+Table behind the page at https://moqri-lab.org/KnowledgeMap/ad/genetics/.
 
 `candidates_screened.csv` has one row per paper that passed the entry rules (817 papers, PubMed search of 18 December 2026; 845 before the country rule was widened), with each reader's call, the final call, the study system, the comparison made, a one-line finding, and for each relevant research paper the step in the life of amyloid-β it measures (`Aβ step`), what about apoE it varies (`ApoE variable`) and the route it is shown under on the map (`Route`). Papers shown on the map also carry two readers' verdict on the route's claim about apoE4 (`Route verdict`, with `ApoE effect` and `Route result`). The older `Theory` and `Route split` columns are a first, broader tag and are what the reviews are counted by. Calls were made by Claude readers from titles and abstracts.
 
@@ -27,6 +27,8 @@ The rule first covered first authors in China only. Widening it removed 37 paper
 ## Full-text check
 
 `fulltext_check.csv` has one row for each of the 33 papers on the APOE4 map. On 22 December 2026, 32 of them were read in full by Claude readers, each paper by one reader, against the verdict that had been set from its abstract. The table gives the verdict from the full text, the figure that decides it, what the abstract leaves out, and results the paper has on other steps. One (Dafnis 2018) could not be obtained and was taken off the map. Every paper now on the map has been read in full.
+
+On 26 December 2026 the six most cited papers whose verdict ran against the majority on their route, across the other genes, were read in full the same way: Futai 2016, Heilig 2010 and Do 2023 (PSEN1), Walsh 2001 and Perálvarez-Marín 2009 (APP-Aβ) and Schoch 2021 (TREM2). Their rows carry a `Gene` column, added for them; the earlier rows are all APOE. Two verdicts changed. Futai 2016 went from Contradicts to Supports: in PS1/PS2 double-knockout fibroblasts L166P and G384A raised Aβ42 2.3- and 3.8-fold over wild-type PS1 while total Aβ fell, and the route's claim is met by either limb. Walsh 2001 went from Contradicts to Mixed and so leaves the map: Flemish Aβ assembled more slowly at all three lengths, but Aβ(5-40) bound more thioflavin T at plateau and its oligomers were larger. Of the four that held, three carry a caveat worth reading in the table: Schoch 2021 measured phagocytosis with beads rather than Aβ, Perálvarez-Marín 2009 used the Aβ12-28 fragment and aged end states with no kinetics, and Do 2023 measures AICD and never Aβ, so it bears on the amount of Aβ and not on the Aβ42 share. Those six were read through an automatic summary of the article page rather than the paper's own text, except Do 2023; a number taken from them is worth checking against the paper.
 
 `fulltext/` holds the text of the 7 papers released under a Creative Commons licence. The others that were read are free to read, or were supplied as PDFs, but are not free to redistribute, so their text is not copied here.
 

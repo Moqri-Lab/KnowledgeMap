@@ -1,0 +1,32 @@
+[
+  {
+    "pmid": "37143090",
+    "route": "Breakdown by cells",
+    "verdict": "Supports",
+    "agree": "yes",
+    "evidence": "Section 'Clusterin contributes to enhanced Aβ uptake in Bace1-null astrocytes', Fig. 5A-C: primary astrocytes pretreated with 80 pmol Clu siRNA (about 48.6% less CLU protein, Suppl. Fig. 3) held less cell-associated Aβ42 than control-siRNA cells from 0.5 to 36 h after 2 µM aggregated Aβ42, in both wild-type and Bace1-null cultures (Western blot, N = 3, p < 0.05 to < 0.001), and confocal imaging of HiLyte-555 Aβ42 showed delayed uptake. The difference is present from the earliest time point (0.5 h), which fits slower uptake rather than faster breakdown; no chase or degradation measurement was made after knockdown.",
+    "result": "Clusterin knockdown by about half slowed Aβ42 uptake in both wild-type and BACE1-deficient cultured astrocytes.",
+    "system": "Primary mouse astrocyte cultures (wild-type and Bace1-null) given 2 µM aggregated Aβ42; siRNA knockdown of about half, N = 3, cell-associated Aβ42 as the only readout, imaging shown without quantification for the knockdown",
+    "abstract_leaves_out": "After clusterin knockdown only uptake (cell-associated Aβ42 up to 36 h) was measured; the degradation result (less Aβ42 at 72 h, Fig. 4C-D) is for BACE1 loss alone, with no clusterin manipulation, although the abstract says both uptake and degradation were attenuated. Knockdown lowered uptake in wild-type astrocytes too, and only partly removed the extra uptake of Bace1-null cells.",
+    "other_steps": "None with clusterin changed. In 5xFAD mice with astrocyte Bace1 deletion, cortical Thioflavin-S plaques were fewer at P75 (Fig. 9A-B; hippocampus not significant) and full-length APP, C99 and C83 were unchanged (Fig. 9C); clusterin was only measured (raised) there, so Not compared for Deposit formation and Production.",
+    "confidence": "medium",
+    "note": "",
+    "changed": false,
+    "change_note": "The first reader's call holds: the gene brief defines the route as 'uptake or breakdown of Aβ by cells' and its claim as cells 'take up or break down less Aβ' with less clusterin, so a knockdown that lowers uptake alone belongs on this route and Supports; I lowered confidence to medium only because cell-associated Aβ is an indirect uptake measure with N = 3 and a half knockdown."
+  },
+  {
+    "pmid": "42469217",
+    "route": "Breakdown by cells",
+    "verdict": "Contradicts",
+    "agree": "yes",
+    "evidence": "Fig. 5f: 60 nM clusterin added to primary human monocytes from CD33 rs3865444 CC donors (n = 10) significantly reduced uptake of HiLyte-647 Aβ1-42 (250 nM, 1 h, flow cytometry) against medium alone or desialylated clusterin (p < 0.05 to < 0.01). Fig. 6b-c: U937 monocytic cells cleared plaques from ex vivo 5XFAD brain sections over 48 h, and co-incubation with 60 nM clusterin attenuated this (plaque number and Aβ area, n = 8 to 10, p < 0.04), while desialylated clusterin had minimal effect. In both tests the arm without added clusterin took up or cleared more Aβ.",
+    "result": "",
+    "system": "Human blood monocytes from CD33 risk-genotype (CC) donors and the U937 monocytic line on 5XFAD mouse brain sections; added clusterin only (no knockout or knockdown), peripheral monocytes rather than microglia, clusterin preincubated with Aβ before the uptake test, effect tied to the CD33M receptor",
+    "abstract_leaves_out": "The uptake test used only monocytes from CD33 CC risk-allele donors and monomeric Aβ1-42 at one clusterin dose (60 nM); the plaque test used U937 cells on mouse brain sections; desialylated clusterin had no effect. In the human expression data the CD33 link to amyloid appeared only in low-clusterin brains.",
+    "other_steps": "No experiment on other routes. Clusterin binding to CD33M (Kd about 28 nM, with or without Aβ oligomers; Fig. 3d) and ITIM phosphorylation/SHP-1 recruitment (Fig. 5a-e) are binding and signalling results, not an Aβ step. ROSMAP brain expression data (n = 1092): CD33 expression associated with amyloid only in low-CLU brains (b = 0.18, p = 0.005; Table 2), people only, Not compared.",
+    "confidence": "high",
+    "note": "",
+    "changed": false,
+    "change_note": "The first reader's call holds: the figures, doses, n and p values quoted are in the text, added clusterin against none is a comparison the brief allows read the same way round, and the lower-clusterin arm took up and cleared more Aβ in both tests, so Breakdown by cells, Contradicts, with nothing in the paper going the other way to make it Mixed."
+  }
+]
