@@ -992,7 +992,7 @@
    "sub": "ribosome skips the stop codon",
    "modality": "small_molecule_activator",
    "acts_on": "n_p1",
-   "sign": "-",
+   "sign": "+",
    "status": "contested",
    "approval_ref": "ataluren not approved for CF",
    "evidence": [
@@ -1073,7 +1073,7 @@
    "sub": "potentiator, holds gate open",
    "modality": "corrector_potentiator",
    "acts_on": "n_p5",
-   "sign": "-",
+   "sign": "+",
    "status": "approved",
    "approval_ref": "FDA 2012 (Kalydeco)",
    "evidence": [
@@ -1087,7 +1087,7 @@
    "sub": "adds a normal copy",
    "modality": "gene_addition",
    "acts_on": "n_m",
-   "sign": "-",
+   "sign": "+",
    "status": "trial",
    "approval_ref": "phase 2b only",
    "evidence": [
