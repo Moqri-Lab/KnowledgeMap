@@ -1,0 +1,28 @@
+[
+  {
+    "pmid": "37143090",
+    "route": "Breakdown by cells",
+    "verdict": "Supports",
+    "agree": "yes",
+    "evidence": "Fig. 5A-C: pretreating primary astrocytes with 80 pmol Clu siRNA (about 48.6% less CLU protein, Suppl. Fig. 3) slowed uptake of 2 uM aggregated Abeta42 and lowered cell-associated Abeta42 from 0.5 to 36 h against control siRNA, in both wild-type and Bace1-null astrocytes (Western blot N = 3, p < 0.05 to < 0.001; confocal imaging of HiLyte-555 Abeta42). Knockdown only partly removed the extra uptake of Bace1-null cells, which still took up slightly more than knocked-down wild-type cells.",
+    "result": "Clusterin knockdown by about half slowed Aβ42 uptake in both wild-type and BACE1-deficient cultured astrocytes.",
+    "system": "Primary mouse astrocyte cultures (wild-type and Bace1-null) given 2 uM aggregated Abeta42; siRNA knockdown of about half, small N (3), intracellular Abeta as the only readout",
+    "abstract_leaves_out": "The knockdown result is on uptake only (cell-associated Abeta42 up to 36 h); degradation was not measured after knockdown, though the abstract says both uptake and degradation were attenuated. The knockdown also lowered uptake in wild-type astrocytes, not only in BACE1-deficient ones.",
+    "other_steps": "Production: full-length APP, C99 and C83 unchanged in cortex of 5xFAD mice with astrocyte Bace1 deletion (Fig. 9C), but clusterin was not manipulated there. Deposit formation: fewer cortical Thioflavin-S plaques in those mice at P75 (Fig. 9A-B), hippocampus not significant, again without a clusterin manipulation, so Not compared for clusterin.",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "pmid": "42469217",
+    "route": "Breakdown by cells",
+    "verdict": "Contradicts",
+    "agree": "yes",
+    "evidence": "Fig. 5f: adding 60 nM clusterin to primary human monocytes (CD33 rs3865444 CC donors, n = 10) significantly reduced uptake of HiLyte-647 Abeta1-42 (250 nM, 1 h, flow cytometry) against medium alone or desialylated clusterin (p < 0.05 to < 0.01). Fig. 6b-c: U937 monocytic cells cleared plaques from ex vivo 5XFAD brain slices over 48 h, and co-incubation with 60 nM clusterin attenuated this (plaque number and Abeta area, n = 8 to 10, p < 0.04), while desialylated clusterin did not. So the arm with less clusterin took up and cleared more Abeta.",
+    "result": "",
+    "system": "Human blood monocytes from CD33 risk-genotype (CC) donors and the U937 monocytic line on 5XFAD mouse brain slices; added clusterin only, peripheral monocytes rather than microglia, no clusterin knockout or knockdown, effect tied to the CD33M receptor",
+    "abstract_leaves_out": "The uptake test used only monocytes from CD33 CC risk-allele donors and monomeric Abeta1-42; the plaque test used U937 cells on mouse brain slices; desialylated clusterin had no effect. In the human expression data the CD33 link to amyloid appeared only in low-clusterin brains.",
+    "other_steps": "No experiment on other routes. Clusterin binding to CD33M (Kd about 28 nM, with or without Abeta oligomers) and ITIM signalling are binding/signalling results, not an Abeta step. ROSMAP expression data (n = 1092): CD33 expression associated with amyloid only in low-CLU brains (b = 0.18, p = 0.005; Table 2) - people only, Not compared.",
+    "confidence": "high",
+    "note": ""
+  }
+]

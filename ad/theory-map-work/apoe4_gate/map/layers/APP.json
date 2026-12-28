@@ -1223,28 +1223,6 @@
 "Familial APP transmembrane mutations raised the Aβ42/40 ratio and inhibited AICD50-99 production."
 ],
 [
-"23249146",
-"Agyare",
-2013,
-"Mol Pharm",
-"Traffic jam at the blood-brain barrier promotes greater accumulation of Alzheimer's disease amyloid-β proteins in the cerebral vasculature.",
-1,
-5,
-0,
-0,
-1,
-1,
-"Dutch Aβ40 builds up in barrier endothelial cells through poor transcytosis, impeding its clearance and promoting microvessel amyloid.",
-0,
-"",
-5,
-0,
-"Export to blood",
-0,
-"",
-"Dutch Aβ40 accumulated in blood-brain-barrier endothelium and blocked its own brain clearance; normal Aβ40 did not."
-],
-[
 "23773065",
 "Deng",
 2013,
@@ -1786,7 +1764,6 @@
 "22514144",
 "22750418",
 "23907250",
-"23249146",
 "23773065",
 "24117942",
 "24524897",
@@ -1867,7 +1844,6 @@
 "22514144": "Supports",
 "22750418": "Supports",
 "23907250": "Supports",
-"23249146": "Supports",
 "23773065": "Supports",
 "24117942": "Supports",
 "24524897": "Supports",
@@ -2063,7 +2039,8 @@
 ],
 "19286555": [
 "abstract",
-"PMC2728497"
+"PMC2728497",
+"full"
 ],
 "19281847": [
 "abstract",
@@ -2092,7 +2069,8 @@
 ],
 "21500352": [
 "abstract",
-"PMC3377078"
+"PMC3377078",
+"full"
 ],
 "21514441": [
 "abstract",
@@ -2104,7 +2082,8 @@
 ],
 "22514144": [
 "abstract",
-"PMC3407951"
+"PMC3407951",
+"full"
 ],
 "22750418": [
 "abstract",
@@ -2113,10 +2092,6 @@
 "23907250": [
 "abstract",
 ""
-],
-"23249146": [
-"abstract",
-"PMC3756545"
 ],
 "23773065": [
 "abstract",
@@ -2294,10 +2269,10 @@
 "counts": {
 "ontopic": 162,
 "vd": {
-"Supports": 74,
+"Supports": 73,
 "Contradicts": 4,
 "No difference": 5,
-"Mixed": 29,
+"Mixed": 30,
 "Not compared": 50
 },
 "base": 1300,
@@ -2443,5 +2418,5 @@
 "countryrule": {
 "removed": 140
 },
-"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP: 2208 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (1966 left); English and not a preprint (1934); not a comment, editorial, news item, erratum or letter (1913); not retracted (1911); neither first nor last author lists an affiliation in a country on the list (1771; the country rule is explained under APOE4); journal not low-rated (1750; the same journal rule as for every gene); not a study of people only (1514). Whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 234 of 1750 calls; its call stands. Result for the 1514 papers listed: 209 direct, 964 partly relevant, 127 reviews, 214 not relevant; 236 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 162 direct papers on a route, the map shows the 75 on a route other than deposits whose verdict is supports or contradicts. Not shown: 5 that found no difference, 28 mixed and 50 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed. Most are studies of people, which the entry rules leave out; a prologue paper that is also on the timeline was read like any other.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the first search, to 2000, returned 1,619 papers, most on normal APP. Papers left out by the country rule are missing.</p>"
+"method": "<p style=\"margin-top:10px\"><b>Where the papers come from.</b> A PubMed search on 2026-12-23 for papers that name APP or amyloid precursor protein in the title and amyloid-β in the title or abstract, and name a mutation in the title or abstract (mutation, mutant, Swedish, London or familial). A second search adds papers on Aβ peptide carrying a mutation that lies inside Aβ (Dutch, Flemish and others by name or codon), which name Aβ in the title, not APP: 2208 papers. The entry rules of the APOE4 list were then applied: amyloid-β in the title or at least three times in the abstract (1966 left); English and not a preprint (1934); not a comment, editorial, news item, erratum or letter (1913); not retracted (1911); neither first nor last author lists an affiliation in a country on the list (1771; the country rule is explained under APOE4); journal not low-rated (1750; the same journal rule as for every gene); not a study of people only (1514). Whether a paper is a study of people only was judged by the readers from the abstract.</p><p><b>Reading.</b> Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, people only, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 234 of 1750 calls; its call stands. Result for the 1514 papers listed: 209 direct, 964 partly relevant, 127 reviews, 214 not relevant; 236 more were studies of people only and are not listed.</p><p><b>The claim judged.</b> For APP the comparison is a disease-linked mutation against normal APP. A paper supports a route if that comparison goes the way the route's claim says. For production the claim covers either more Aβ or a larger share of Aβ42. For mutations that lie inside the Aβ sequence, such as the Dutch mutation, a study of the mutant Aβ peptide against the normal peptide counts as the comparison. Normal APP only, more or less normal APP, an APP knockout, or a mutant-APP mouse with no normal-APP control, makes no such comparison.</p><p><b>Deposits are the outcome.</b> More deposit is what each route sets out to explain, and a paper that finds it is consistent with every route. So <i>More Aβ deposits</i> is not drawn on the map and has no score. Its papers are in the data table with their verdicts, and are not on the map, the chart or the timeline.</p><p><b>What is shown.</b> Of 162 direct papers on a route, the map shows the 73 on a route other than deposits whose verdict is supports or contradicts. Not shown: 5 that found no difference, 30 mixed and 50 that made no such comparison. They are in the data table.</p><p><b>Prologue.</b> The box above the timeline is background I wrote on how the gene entered Alzheimer's research; its papers are linked to PubMed. Most are studies of people, which the entry rules leave out; a prologue paper that is also on the timeline was read like any other.</p><p><b>Limits.</b> Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only. Papers with APP in the title had to name a mutation in the title or abstract: without that rule the first search, to 2000, returned 1,619 papers, most on normal APP. Papers left out by the country rule are missing.</p>"
 }
