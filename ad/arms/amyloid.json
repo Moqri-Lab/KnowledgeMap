@@ -208,7 +208,8 @@
    "status": "established",
    "evidence": [
     "am_ev_sher",
-    "am_ev_wolfe"
+    "am_ev_wolfe",
+    "am_ev_scheu"
    ],
    "note": "PSEN1 mutations alter gamma-secretase",
    "review_section": "Risk factors"
@@ -530,7 +531,7 @@
    "agrees": true,
    "summary": "APP A673T lowers amyloidogenic peptides and protects against AD",
    "source_text": "abstract",
-   "quote": "We found a coding mutation (A673T) in the APP gene that protects against Alzheimer's disease and cognitive decline in the elderly",
+   "quote": "This substitution is adjacent to the aspartyl protease β-site in APP, and results in an approximately 40% reduction in the formation of amyloidogenic peptides in vitro",
    "quote_verified": true,
    "review_section": "Risk factors",
    "cited_by_review": false

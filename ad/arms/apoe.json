@@ -234,8 +234,7 @@
    "relation": "causes",
    "status": "established",
    "evidence": [
-    "ap_ev17",
-    "ap_ev1"
+    "ap_ev17"
    ],
    "note": "e4/e4 is a near-penetrant genetic form with earliest amyloid biomarkers",
    "review_section": "Risk factors"
@@ -384,12 +383,11 @@
    "target": "ap_seed",
    "sign": "-",
    "relation": "causes",
-   "status": "supported",
+   "status": "contested",
    "evidence": [
-    "ap_ev18",
-    "ap_ev20"
+    "ap_ev18"
    ],
-   "note": "R136S weakens apoE-HSPG binding; limits tau despite high amyloid",
+   "note": "The Christchurch case report shows unusually high amyloid despite limited tau; the cited evidence supports a tau effect (see ap_edg18), not a reduction in amyloid seeding itself",
    "review_section": "beyond_review"
   },
   {
@@ -453,7 +451,7 @@
   {
    "id": "ap_ev1",
    "pmid": "29555425",
-   "cite": "Rasmussen 2018, Lancet Neurol",
+   "cite": "van der Lee 2018, Lancet Neurol",
    "year": "2018",
    "design": "human_genetics",
    "perturbation": "APOE genotype stratification",
@@ -577,7 +575,7 @@
    "agrees": true,
    "summary": "Age of amyloid positivity is ~25 yr earlier in e4e4 than e3e3",
    "source_text": "abstract",
-   "quote": "approximately 40 years for APOE \u03b54\u03b54 carriers, 50 years for \u03b52\u03b54 carriers, 55 years for \u03b53\u03b54 carriers, 65 years for \u03b53\u03b53 carriers",
+   "quote": "approximately 40 years for APOE \u03b54\u03b54 carriers, 50 years for \u03b52\u03b54 carriers, 55 years for \u03b53\u03b54 carriers, 65 years for \u03b53\u03b53 carriers, and 95 years for \u03b52\u03b53 carriers",
    "quote_verified": true,
    "cited_by_review": true,
    "review_section": "Mechanisms / pathophysiology"
@@ -819,7 +817,7 @@
    "agrees": true,
    "summary": "APOE4 homozygotes are a near-fully-penetrant genetic form of AD",
    "source_text": "abstract",
-   "quote": "APOE4 homozygotes represent a genetic form of AD",
+   "quote": "By age 65, nearly all had abnormal amyloid levels in cerebrospinal fluid, and 75% had positive amyloid scans",
    "quote_verified": true,
    "cited_by_review": false,
    "review_section": "Risk factors"
