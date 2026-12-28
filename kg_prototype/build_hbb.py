@@ -21,11 +21,9 @@ for e in d['entities']:
 # levels and lanes
 lvl = {'v':0,'p':1,'m':2,'c1':3,'c2':3,'ox':3,'ph1':4,'ph2':4,'d':5,'gw':0,'bcl':1,'hbf':2}
 lane = {'v':1,'p':1,'m':1,'c1':1,'ph1':0.55,'ph2':1.45,'d':1,'c2':2,'ox':0,'gw':2.9,'bcl':2.9,'hbf':2.9}
-drugpos = {'lovo':(1,4),'exa':(1,3.9),'hu':(2,3.9),'vox':(2,4),'glut':(3,0),'criz':(3,2.9)}
 for e in d['entities']:
     if e['id'] in lvl: e['lvl'], e['lane'] = lvl[e['id']], lane[e['id']]
 # drug placement: below or beside target
-dl = {'lovo':(1.55,4.05),'exa':(0.75,4.05),'hu':(2.35,4.05),'vox':(1.8,4.05),'glut':(2.35,-0.55),'criz':(3.0,4.05)}
 dl = {'lovo':(1.25,-0.75),'vox':(2.2,-0.75),'glut':(3.15,-0.75),'exa':(1,4),'hu':(2,4),'criz':(3,3.6)}
 for k,(x,y) in dl.items(): E[k]['lvl'], E[k]['lane'] = x, y
 # solved score per link
