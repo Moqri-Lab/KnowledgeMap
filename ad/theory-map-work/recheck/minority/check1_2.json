@@ -1,0 +1,28 @@
+[
+  {
+    "pmid": "22514144",
+    "route": "Production",
+    "verdict": "Supports",
+    "agree": "yes",
+    "evidence": "In HEK293 cells transfected with APP695 K16N versus wild-type APP (Fig 2B, n=4, p<0.05; repeated in SH-SY5Y, Fig S2A), secreted Aβ40 and Aβ42 by ELISA were each about 50% higher with the mutant, while sAPPα fell 40-50%. In cell lysates α-CTF fell by 75% and β-CTF rose twofold (Fig 2E-F, n=3), and ADAM10 cut a synthetic K16N Aβ11-28 peptide much more slowly than the wild-type peptide (Fig 3), so the rise is traced to reduced α-secretase cleavage.",
+    "result": "",
+    "system": "Transiently transfected HEK293 and SH-SY5Y cells overexpressing APP695 K16N or wild-type; one family, pathogenicity rated by the authors as possible to probable",
+    "abstract_leaves_out": "The size of the effect (about 50% more Aβ40 and Aβ42) and its mechanism (β-CTF doubled, α-CTF down 75%, poor ADAM10 cleavage); sAPPβ was also about 50% lower, so β-secretase cleavage itself was not raised. Aβ42/Aβ40 share was not reported as changed.",
+    "other_steps": "Breakdown: synthetic Aβ42 K16N resisted neprilysin over 6 h more than wild-type or Arctic Aβ42 (Fig 5B, Fig 6; Aβ1-17 fragment absent, Aβ1-16 strongly reduced), a test-tube enzyme result that supports less breakdown. Aggregation in solution: K16N Aβ42 alone formed low-n oligomers like wild-type (Fig 4B) and no mature fibrils, and in a 1:1 mix it inhibited wild-type fibril formation (Fig 5A) while shifting to 16-20-mers, so it does not aggregate faster into fibrils. Toxicity: K16N Aβ42 alone less toxic than wild-type, mix as toxic or more (Fig 4C-E).",
+    "confidence": "high",
+    "note": ""
+  },
+  {
+    "pmid": "23249146",
+    "route": "Export to blood",
+    "verdict": "Mixed",
+    "agree": "no",
+    "evidence": "Across polarized bovine brain microvascular endothelial monolayers at 37 °C, the abluminal-to-luminal (brain-to-blood) permeability of 125I-DutchAβ40 was similar to that of 125I-Aβ40 (Fig 3A, n=4); only the luminal-to-abluminal (blood-to-brain) permeability was lower for Dutch (p<0.05). When equal concentrations were placed on both sides (Fig 7, n=4), abluminal 125I-Aβ40 fell over 90 min while abluminal 125I-DutchAβ40 rose, which is the only result showing impaired brain-side clearance; no statistics are given for it in the text.",
+    "result": "Dutch Aβ40 crossed barrier cells brain-to-blood as fast as normal Aβ40, but built up on the brain side when both sides were loaded.",
+    "system": "Synthetic labelled Aβ40 peptides on bovine brain endothelial cell monolayers (Cells); the rat and mouse experiments are intravenous and test blood-to-brain uptake only, not export",
+    "abstract_leaves_out": "The direct brain-to-blood permeability measurement showed no difference between Dutch and normal Aβ40 (Fig 3A); the claim of blocked clearance rests on the single both-sides-loaded culture experiment (Fig 7) and a mathematical model, and no export from brain was measured in animals.",
+    "other_steps": "Breakdown by cells: degradation of the two peptides during transcytosis through endothelial cells was similar (Fig 3B), and uptake by endothelial cells on a non-permeable support was the same (Fig 4 III). Endothelial accumulation of fluorescein-Dutch Aβ40 was about twice that of Aβ40 in the blood-to-brain direction, with no difference in the brain-to-blood direction (Fig 4 IV). In rats, cerebrovascular accumulation 15 min after intravenous injection was lower for Dutch than for normal Aβ40 (Fig 1B); plasma clearance was about twofold higher (Table 1).",
+    "confidence": "medium",
+    "note": "The verdict rule gives Mixed when the mutant-versus-normal result on the step depends on the conditions: the paper's own export measurement shows no difference in one-way brain-to-blood permeability (Fig 3A) and slower net clearance only with both sides loaded (Fig 7), so Supports does not hold for the whole paper."
+  }
+]

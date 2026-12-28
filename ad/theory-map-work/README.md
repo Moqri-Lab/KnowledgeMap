@@ -1,6 +1,6 @@
 # Working files behind the gene-to-amyloid map
 
-Everything needed to rebuild the page in `../apoe4-amyloid-theory-map/`: one folder per gene with its search, entry rules, reader instructions and reader calls, and the page builder.
+Everything needed to rebuild the page in `../genetics/`: one folder per gene with its search, entry rules, reader instructions and reader calls, and the page builder.
 
 | Folder | What it is |
 |---|---|
@@ -14,7 +14,7 @@ Everything needed to rebuild the page in `../apoe4-amyloid-theory-map/`: one fol
 
 1. `git pull` before any change.
 2. Change a layer or `apoe4_gate/map/template.html`, then `python3 apoe4_gate/build_map.py`.
-3. Copy `apoe4_gate/map/index.html` and `apoe4_gate/map/data/` to `../apoe4-amyloid-theory-map/`, commit both folders together, and push.
+3. Copy `apoe4_gate/map/index.html` and `apoe4_gate/map/data/` to `../genetics/`, commit both folders together, and push.
 
 The page folder and `apoe4_gate/map/` must hold the same `index.html` and `data/`.
 

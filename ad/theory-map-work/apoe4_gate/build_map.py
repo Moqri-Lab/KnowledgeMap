@@ -91,7 +91,8 @@ for g in json.load(open(os.path.join(M, "layers", "order.json"))):
         found |= {str(r["pmid"]) for r in json.load(open(os.path.join(d, "raw.json"), encoding="utf-8"))}
         x = {str(r["pmid"]) for r in json.load(open(os.path.join(d, "excluded_journal.json"), encoding="utf-8"))["excluded"]} if os.path.exists(os.path.join(d, "excluded_journal.json")) else set()
         read |= {str(r["pmid"]) for r in json.load(open(os.path.join(d, "entry.json"), encoding="utf-8"))["kept"]} - x
-full = sum(d["fulltext"]["read"] for d in GENES.values() if d.get("fulltext"))
+full = len({p[0] for d in GENES.values() for p in d["P"]   # papers shown on the map whose entry rests on the full text
+           if d.get("basis", {}).get(p[0], [None, None])[2:3] == ["full"]})
 sel = len({r[2] for r in rows if r[14] == "yes"})   # papers counted on the page as support or contradiction, each once
 TOT = "<b>{:,}</b> papers screened · <b>{:,}</b> abstracts read by two readers · <b>{:,}</b> papers selected · <b>{:,}</b> papers read in full".format(len(found), len(read), sel, full)
 assert t.count("<!--TOTALS-->") == 1; t = t.replace("<!--TOTALS-->", TOT); print("totals:", len(found), len(read), full)

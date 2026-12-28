@@ -22,6 +22,13 @@ for rf in sorted(glob.glob(f'{d}/reader2_*.json')):
 JX0={x['pmid'] for x in json.load(open('excluded_journal.json'))['excluded']}
 for p in JX0: R.setdefault(p,{'call':'not read'})   # left out by the journal rule before the reading
 R={p:x for p,x in R.items() if p in K}   # calls for papers the entry rules now leave out (a rule rerun after the reading) are not used
+# Full-text readings (fulltext_calls.json, where a gene has one): a paper read in full takes the verdict and result of that reading in
+# place of the abstract's. The readings themselves are in ../apoe4_gate/map/data/fulltext_check.csv.
+FT={str(x['pmid']):x for x in json.load(open('fulltext_calls.json',encoding='utf-8'))} if os.path.exists('fulltext_calls.json') else {}
+for p,x in FT.items():
+    if p in R:
+        R[p]['verdict']=x['verdict']
+        if x.get('result'): R[p]['result']=x['result']
 assert set(R)==set(K), (len(R),len(K),set(K)^set(R))
 # citation links and dates
 mf=f'{d}/meta.json'
@@ -77,6 +84,8 @@ D={'gene':cfg['gene'],'P':P,'LM':[],'key':[p[0] for p in P],'stories':cfg.get('s
    'log':dict(list(E['log'].items())+[('10. journal not low-rated',len(K)-len(JX)),('13. not a study of people only (judged by the readers)',len(T))]),'icite':cfg.get('search_date','2026-12-22'),
    'theories':S['theories'],'groups':S['groups'],'slots':S['slots'],'tkeys':S['tkeys'],'rextra':S['rextra'],'prologue':cfg['prologue'],
    'countryrule':{'removed':len(E['excluded_country'])}}
+for p in FT:
+    if p in D['basis'] and 'full' not in D['basis'][p]: D['basis'][p]=D['basis'][p]+['full']
 CARRY=json.load(open('carry.json',encoding='utf-8')) if os.path.exists('carry.json') else {}
 if CARRY:   # kept from earlier readings of this gene: display fields of papers already on the map, and layer fields the page uses
     off=CARRY.get('off_map',{}); D['P']=P=[p for p in P if p[0] not in off]; D['key']=[p[0] for p in P]; D['verdicts']={p[0]:VDS[p[17]] for p in P}
