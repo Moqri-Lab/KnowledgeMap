@@ -127,7 +127,7 @@ def score(kg, rule):
     for ed in kg['edges']:
         own = list(dict.fromkeys(i for i in ed.get('evidence', []) if i in ev))
         direct_tx = tx_items.get(ed['source'], set())
-        ids = own + [i for i in direct_tx if i not in own]
+        ids = own + sorted(i for i in direct_tx if i not in own)
         items = [ev[i] for i in ids]
         ag = [e for e in items if e.get('agrees') is not False]; ds = [e for e in items if e.get('agrees') is False]
         if rule != 'v02':
@@ -366,7 +366,7 @@ def score(kg, rule):
     vorder = [n['id'] for n in kg['nodes'] if n['kind'] == 'variant']
     vown = collections.defaultdict(set)
     for v in vorder:
-        for x in reach_from(v): vown[x].add(v)
+        for x in sorted(reach_from(v)): vown[x].add(v)
     node_var = {x: sorted(s2, key=vorder.index) for x, s2 in vown.items()}
     edge_var = {e['id']: node_var.get(e['source'], []) for e in kg['edges']}
 
