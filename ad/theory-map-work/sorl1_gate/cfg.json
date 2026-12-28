@@ -1,0 +1,102 @@
+{
+ "name": "SORL1",
+ "file": "sorl1_candidates_screened.csv",
+ "search_words": "SORL1, SORLA or LR11",
+ "search_date": "2026-12-25",
+ "gene": {
+  "name": "SORL1",
+  "title": "How does SORL1 loss lead to more amyloid?",
+  "routes": "Routes from SORL1 loss to amyloid",
+  "source": "SORL1 loss",
+  "claim": "reduced, absent or faulty SORL1 does this compared with normal SORL1",
+  "compare": "reduced, absent or faulty SORL1 with normal SORL1",
+  "result": "What the paper found for SORL1, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "With reduced, absent or faulty SORL1, more Aβ is produced: the precursor protein (APP) is made, trafficked or cut so that more Aβ results.",
+  "Aggregation in solution": "With reduced, absent or faulty SORL1, Aβ aggregates faster in solution.",
+  "Deposit formation": "With reduced, absent or faulty SORL1, Aβ deposits start earlier, are denser, or build up more in tissue or vessel walls.",
+  "Breakdown by cells": "With reduced, absent or faulty SORL1, cells take up or break down less Aβ.",
+  "Export to blood": "With reduced, absent or faulty SORL1, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+  "Clearance from brain": "With reduced, absent or faulty SORL1, Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly."
+ },
+ "claim_text": "For SORL1 the comparison is reduced, absent or faulty SORL1 against normal SORL1. A paper supports a route if that comparison goes the way the route's claim says; the reverse experiment counts, so added SORL1 giving the opposite change also supports.",
+ "limits": "Everything rests on abstracts; nothing was checked against the full paper. A paper is on one route only, so a paper with results on two steps is counted once. Papers that do not name SORL1 in the title are missing, as are papers left out by the country rule. The abstract rule counts mentions of amyloid-β and not of its precursor APP, which removes some papers on APP trafficking.",
+ "phases": [
+  [
+   2005,
+   1,
+   "A sorting receptor for APP",
+   "SORLA binds the precursor protein APP and holds it in the Golgi, away from the enzymes that cut it. More SORLA, less Aβ."
+  ],
+  [
+   2007,
+   1,
+   "Genetics and mice",
+   "SORL1 variants are tied to Alzheimer's risk, and mice without SORLA process more APP and deposit amyloid earlier."
+  ],
+  [
+   2011,
+   1,
+   "How the sorting works",
+   "Which parts of SORLA, and which adaptor proteins, move APP between the Golgi, the endosome and the cell surface."
+  ],
+  [
+   2020,
+   1,
+   "Patient variants",
+   "Variants found in patients are tested in human cells."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how SORL1 came into the picture",
+  "items": [
+   [
+    "2004",
+    "SORLA (also called LR11), a receptor that sorts proteins inside neurons, is found to be reduced in Alzheimer brains.",
+    [
+     [
+      "Scherzer 2004",
+      "15313836"
+     ]
+    ]
+   ],
+   [
+    "2005",
+    "SORLA binds the precursor protein APP and holds it away from the enzymes that cut it into Aβ.",
+    [
+     [
+      "Andersen 2005",
+      "16174740"
+     ]
+    ]
+   ],
+   [
+    "2007",
+    "Inherited variants in its gene, SORL1, are tied to late-onset Alzheimer's.",
+    [
+     [
+      "Rogaeva 2007",
+      "17220890"
+     ]
+    ]
+   ],
+   [
+    "2012",
+    "Rare variants that are likely to disable the gene are found in families with early-onset disease.",
+    [
+     [
+      "Pottier 2012",
+      "22472873"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below ask what losing SORLA does to Aβ."
+ },
+ "stories": {},
+ "method_extra": "",
+ "history": "<p><b>How the carried-over calls were made.</b> This describes the earlier SORL1 list and is not updated by this rebuild. Two readers read each title and abstract. The first gave every paper a call (direct, partly relevant, review, not relevant), the system, the one route its main result is about, and a verdict on that route's claim. A sceptical second reader formed its own answer before seeing the first and changed 3 of the 59 calls made before the country rule was widened; its call stands. Result for the 58 papers now listed: 26 direct, 15 partly relevant, 9 reviews, 8 not relevant.</p>"
+}

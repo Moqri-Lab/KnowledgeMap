@@ -1,0 +1,442 @@
+[
+ {
+  "pmid": "33933117",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Adding ApoE4 copy number and age to plasma Aβ42/40 improved prediction of brain amyloid status.",
+  "finding": "A mass spectrometry plasma test combining Aβ42/40, ApoE proteotype and age identified brain amyloid status with AUC 0.90 across six cohorts.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34210365",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Arterial stiffness related more strongly to poor memory in APOE ε4 carriers and CSF tau/Aβ42-positive people.",
+  "finding": "Pulse wave velocity interacted with APOE ε4 status and CSF tau/Aβ42 positivity to predict poorer memory in older adults without dementia.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34228042",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Down syndrome ε4 carriers had lower CSF Aβ42/40 until age 40 and earlier amyloid PET increases.",
+  "finding": "In adults with Down syndrome, APOE ε4 was associated with earlier symptoms, earlier amyloid PET and plasma pTau181 rises, and earlier neurodegeneration.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34242895",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE4 was associated with greater frontal amyloid PET burden regardless of Alzheimer or Lewy body diagnosis.",
+  "finding": "APOE4 raised risk of all subtypes except pure Lewy body disease and was associated with amyloid deposition regardless of clinical diagnosis.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34535274",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE4 carriers had lower preoperative CSF Aβ than non-carriers; perioperative Aβ trajectories did not differ.",
+  "finding": "Older surgical APOE4 carriers showed greater preoperative functional connectivity and larger postoperative connectivity decreases, independent of CSF Aβ levels.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34551374",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Global amyloid PET uptake did not differ by APOE ε4 status in typical or atypical Alzheimer disease.",
+  "finding": "APOE ε4 frequency varied by age at onset and by typical versus atypical clinical phenotype in Alzheimer disease, without amyloid PET differences.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34002449",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In ε4 carriers with minimal Aβ, network changes related to CSF tau, not CSF Aβ42.",
+  "finding": "Cognitively normal APOE ε4 carriers with subthreshold amyloid showed functional network reorganisation associated with CSF tau rather than Aβ42.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34920091",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE ε4 was associated with higher brain Aβ plaque levels, lower CSF Aβ42 and lower Aβ42/40.",
+  "finding": "APOE ε4 was consistently associated with low blood C-reactive protein across the lifespan, before any Alzheimer biomarker abnormality appeared.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "34965472",
+  "call": "not relevant",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "No apoE-Aβ result; APOE ε4 and plasma Aβ peptides were each unrelated to heart failure.",
+  "finding": "In the ARIC cohort, APOE ε4 genotype was not associated with heart failure, cardiac remodelling or NT-proBNP levels.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "35169009",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE ε4 and age predicted hippocampal loss and memory decline in both Aβ-negative and Aβ-positive adults.",
+  "finding": "Modifiable cardiovascular risk predicted memory decline only in Aβ-negative adults, while age and APOE ε4 predicted decline in both Aβ groups.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "35491776",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Sleep disturbance interacted with CSF Aβ42 and, separately, APOE4 to predict faster brain atrophy.",
+  "finding": "Informant-reported sleep disturbance predicted faster brain atrophy when combined with abnormal CSF Aβ, p-tau or APOE4 carriage.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "35606148",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "An optimised non-APOE polygenic score predicted amyloid positivity independently of APOE and within ε4 carriers.",
+  "finding": "A polygenic risk score of 17 non-APOE variants was associated with brain amyloid positivity in asymptomatic older adults in two cohorts.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "35650632",
+  "call": "not relevant",
+  "system": "Not stated",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Retraction note with no abstract; no result on apoE and Aβ given.",
+  "finding": "Retraction note for a paper on lymphocyte Aβ42-α7 nicotinic receptor complex and apoE4; no data given.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "35811524",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE variants were strongly associated with amyloid PET burden; non-APOE variants added only 2-4% of variance.",
+  "finding": "Alzheimer risk variants outside APOE added only modestly to APOE in explaining variation in amyloid PET burden in two cohorts.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "35964194",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In ε4 carriers with sub-threshold amyloid, higher regional Aβ deposition went with greater cortical volume.",
+  "finding": "APOE ε4 carrier status modulated the association between sub-threshold Aβ deposition and cortical volume in cognitively normal older adults.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "35995824",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE4 correlated with higher fronto-temporo-parietal amyloid burden; regional uptake did not differ among Aβ-positive carriers and non-carriers.",
+  "finding": "In cognitively normal older adults, APOE4 was more strongly correlated with amyloid PET burden than with tau burden or cortical thickness.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "36216518",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "CSF Aβ42/40 predicted distal MCI onset; interactions with ApoE4 status were examined without a stated apoE-Aβ result.",
+  "finding": "Baseline CSF tau predicted MCI onset within seven years, while lower Aβ42/Aβ40 predicted onset beyond seven years, with age and sex interactions.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37117777",
+  "call": "partial",
+  "system": "Animal",
+  "route": "Breakdown by cells",
+  "verdict": "Not compared",
+  "result": "Lower soluble ST2 reduced Alzheimer risk in female ε4 carriers; sST2 modulated microglial activation and Aβ clearance.",
+  "finding": "An IL1RL1 variant lowers soluble ST2, reducing Alzheimer risk in female APOE-ε4 carriers, with sST2 regulating microglial activation and Aβ clearance.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "36621019",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "APOE4 carriers accumulated amyloid on PET faster than non-carriers when cerebellar reference regions were used.",
+  "finding": "A composite cortical region with whole cerebellum or cerebellar grey matter reference best detected faster amyloid accumulation in cognitively intact APOE4 carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37016464",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Cortical PiB binding rose with APOE ε4 gene dose in cognitively unimpaired elderly.",
+  "finding": "Amyloid PET burden, but not TSPO PET or plasma GFAP markers of neuroinflammation, differed by APOE ε4 gene dose in unimpaired elderly.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37021572",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Vascular risk related to lower plasma Aβ42/40 through cerebral amyloid burden only in APOE ε4 carriers.",
+  "finding": "Vascular risk was indirectly associated with plasma Aβ42/40 via cerebral amyloid burden only in APOE ε4 carriers across two cohorts.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37038190",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma NfL was higher in ε4 carriers but not associated with amyloid PET burden.",
+  "finding": "Plasma NfL was higher with APOE ε4 and associated with hippocampal atrophy, regional tau burden and poorer recall, not with amyloid PET.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37061167",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Amyloid status and APOE ε4 each interacted with age on CA1 volume; no direct apoE-Aβ result.",
+  "finding": "APOE ε4 moderated age effects on several medial temporal subregions more broadly than amyloid status did in unimpaired older adults.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37072097",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma apoE hinge-region O-glycosylation correlated with APOE genotype and CSF Aβ42/40 amyloid status.",
+  "finding": "Plasma apoE O-glycosylation occupancy, with total apoE and APOE genotype, distinguished amyloid status with AUROC 0.89 in 47 older individuals.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37268240",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma p-tau differences across APOE4 gene doses were explained solely by brain Aβ load on PET.",
+  "finding": "Plasma p-tau181 and p-tau231, but not GFAP, differed by APOE4 gene dose, and all correlated with amyloid PET in unimpaired elderly.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37399739",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Amyloid-negative ε4 carriers had lower CSF Aβ42 than non-carriers in middle and older age.",
+  "finding": "Amyloid-negative unimpaired APOE ε4 carriers showed lower CSF Aβ42, higher CSF tau and, in middle age, poorer cognition than non-carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37438770",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Blood gene expression changed over time in APOE4 carriers and in amyloid accumulators; no direct apoE-Aβ result.",
+  "finding": "Longitudinal blood transcriptome changes implicating immune, proteasomal and metabolic pathways were found in cognitively intact APOE4 carriers and amyloid accumulators.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "37511008",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Among ε2 carriers, amyloid-positive people showed altered default mode and executive network connectivity.",
+  "finding": "Cognitively normal APOE ε2 carriers with positive amyloid PET showed distinctive default mode and central executive network connectivity versus amyloid-negative ε2 carriers.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "37735240",
+  "call": "direct",
+  "system": "Animal",
+  "route": "Breakdown by cells",
+  "verdict": "Not compared",
+  "result": "Microglial VCAM1 sensed plaque-associated ApoE to migrate to Aβ; blocking the interaction reduced microglial Aβ clearance.",
+  "finding": "IL-33 induces microglial VCAM1, which directs chemotaxis toward plaque-associated ApoE and promotes microglial clearance of Aβ.",
+  "mutation": "VCAM1-apoE interaction disrupted"
+ },
+ {
+  "pmid": "37930695",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Higher amyloid PET mediated faster tau accumulation in ApoE4 carriers, which began at lower amyloid levels.",
+  "finding": "Amyloid-related tau PET accumulation was accelerated in ApoE4 carriers at lower amyloid levels than in non-carriers in two cohorts.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38015425",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A novel APOE Arg160Leu mutation was found in one patient with severe Alzheimer disease; Aβ not measured.",
+  "finding": "A novel APOE Arg160Leu mutation was reported in a 67-year-old Moroccan woman with severe Alzheimer disease and hippocampal shrinkage.",
+  "mutation": "Arg160Leu"
+ },
+ {
+  "pmid": "37679610",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 carriers with raised Aβ deposition had more capillary dysfunction than age-matched controls.",
+  "finding": "Capillary dysfunction was elevated in preclinical and more so in prodromal Alzheimer disease among APOE ε4 carriers.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "38123104",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Five-year PiB PET increase was greatest in ε4 carriers who had midlife insulin resistance.",
+  "finding": "Midlife insulin resistance predicted higher late-life amyloid PET, and amyloid increase was greatest in insulin-resistant APOE ε4 carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38145469",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In ε4 homozygotes, CAD106 Aβ vaccination slowed amyloid PET accumulation compared with placebo.",
+  "finding": "Active Aβ immunotherapy CAD106 slowed amyloid plaque accumulation on PET in cognitively unimpaired APOE ε4 homozygotes in an early-terminated trial.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "38336168",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Neuritic plaques and Braak stage mediated paths from APOE ε4 to neuropsychiatric symptoms at autopsy.",
+  "finding": "In autopsy cases, APOE ε4 effects on neuropsychiatric symptoms were mediated by neuritic plaques, Braak stage and cognition.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38365046",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "White matter diffusivity, higher in APOE4/4 carriers, correlated with cortical Aβ PET load.",
+  "finding": "Cognitively healthy APOE4/4 homozygotes showed increased white matter diffusivity that correlated with amyloid PET load and serum NfL.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38548482",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma assays quantified Aβ40 and Aβ42 and identified ApoE proteotypes concordant with genotype; no apoE-Aβ result.",
+  "finding": "High-throughput LC-MS/MS assays for plasma Aβ40, Aβ42 and ApoE proteoforms were developed and validated with 100% genotype concordance.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "38582070",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE*4 was associated with higher amyloid PET in non-Hispanic white but not African American participants.",
+  "finding": "The association of APOE*4 with amyloid PET burden differed by racialized group, being absent in African American older adults.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38593527",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "ε4 carriers had higher amyloid PET load; during increase phases accumulation was higher in non-carriers.",
+  "finding": "APOE ε4 carriers had higher amyloid load, with phase-dependent accumulation differences suggesting a genotype-related shift in the amyloid timeline.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38594621",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Amyloid accumulation was associated with APOE4 carrier status in CSF-confirmed early Alzheimer disease.",
+  "finding": "Among APOE4 carriers with early Alzheimer disease, butyrylcholinesterase K variant carriers were diagnosed about six years earlier than non-carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38664148",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Low physical activity related to more amyloid PET deposition in ApoE4 carriers than in non-carriers.",
+  "finding": "ApoE4 moderated the association between low physical activity and amyloid burden, but activity did not alter amyloid change over time.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38669549",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE4 status interacted with regional amyloid PET uptake on locus coeruleus connectivity; uptake did not differ by APOE4.",
+  "finding": "In amyloid-positive unimpaired adults, APOE4 carriage altered locus coeruleus functional connectivity and interacted with regional amyloid deposition.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38710950",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Nearly all APOE4 homozygotes had abnormal CSF amyloid by 65, earlier than APOE3 homozygotes.",
+  "finding": "APOE4 homozygotes showed near-full penetrance of Alzheimer biology with earlier, predictable biomarker changes and symptom onset than APOE3 homozygotes.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38762725",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Plasma GFAP was associated with Aβ PET; Aβ differences by ε4 dose were not the tested result.",
+  "finding": "Unimpaired APOE ε4 homozygotes had higher serum NfL and smaller hippocampi than non-carriers; blood biomarkers reflected different cerebral pathologies.",
+  "mutation": "ε4 against ε3 or ε2"
+ }
+]

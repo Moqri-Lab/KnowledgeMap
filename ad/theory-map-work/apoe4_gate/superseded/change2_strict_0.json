@@ -1,0 +1,314 @@
+[
+ {
+  "pmid": "8367470",
+  "mutation": "ε4 against ε3 or ε2; fragment",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "7969426",
+  "mutation": "added apoE; apoE-4 against other apoE isoforms that the abstract does not name",
+  "changed": true,
+  "change_note": "The abstract only says apoE-4 showed the highest activity and never names apoE3 or apoE2 as the comparison."
+ },
+ {
+  "pmid": "7977635",
+  "mutation": "added apoE; apo E4 against other apo E that the abstract does not name",
+  "changed": true,
+  "change_note": "The abstract says 'apo E and apo E4 in particular' enhance fibril formation and never names apoE3 or apoE2 as the comparison."
+ },
+ {
+  "pmid": "8040342",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8089103",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "7534068",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "7721816",
+  "mutation": "ε4 against ε3 or ε2; lipid loading (purification with delipidation and denaturation)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "7846048",
+  "mutation": "ε4 against ε3 or ε2; added apoE; fragment; apoE3 disulfide dimer",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9174001",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8631862",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8679539",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8726460",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8733730",
+  "mutation": "added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8823200",
+  "mutation": "ε4 against ε3 or ε2; added apoE; fragment",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "8939715",
+  "mutation": "added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9003062",
+  "mutation": "ε4 against ε3 or ε2",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9057828",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9166797",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9211985",
+  "mutation": "ε2 against ε3; lipid loading (purification with delipidation and denaturation); rat and rabbit apoE",
+  "changed": true,
+  "change_note": "This study's own comparison is apoE2 against apoE3 (ε2 and ε3 homozygote lipoproteins); apoE4 appears only as earlier work and as a likeness for rat apoE."
+ },
+ {
+  "pmid": "9265639",
+  "mutation": "ε4 against ε3 or ε2; apoE dimer",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9831470",
+  "mutation": "ε4 against ε3 or ε2; added apoE; lipid loading",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "9922155",
+  "mutation": "added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10079115",
+  "mutation": "ε4 against ε3 or ε2; knockout; human apoE transgene on mouse apoE null background",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10194381",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10197820",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10320795",
+  "mutation": "added apoE; apoE isoforms compared but not named",
+  "changed": true,
+  "change_note": "The title says isoform-specific but the abstract names no isoform as tested and mentions ε4 only in a hypothesis about patients."
+ },
+ {
+  "pmid": "10338292",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10413465",
+  "mutation": "Thr194-Ala in apoE2; cysteine at position 158 of apoE4; fragment (truncated at residues 259, 249, 239, 229, 185 and 165; deletion of residues 2-19 and 2-81)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10502286",
+  "mutation": "ε4 against ε3 or ε2; apo(E-AII) complex; lipid loading",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10611368",
+  "mutation": "knockout; one copy lost",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10686395",
+  "mutation": "added apoE; heparin binding to apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10694577",
+  "mutation": "ε4 against ε3 or ε2; knockout; human apoE transgene on mouse apoE null background",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10816430",
+  "mutation": "ε4 against ε3 or ε2; lipid loading",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10842709",
+  "mutation": "ε4 against ε3 or ε2; lipid loading",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10852539",
+  "mutation": "knockout; one copy lost",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "10920030",
+  "mutation": "fragment",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11045665",
+  "mutation": "knockout",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11070505",
+  "mutation": "ε4 against ε3 or ε2; added apoE; apo(E-AII) complex",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11523796",
+  "mutation": "ε4 against ε3 or ε2; apoE fusion proteins with ER retention sequence KDEL or TGN signal sequence",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11553277",
+  "mutation": "ε4 against ε3 or ε2; knockout; overexpression; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11601499",
+  "mutation": "ε4 against ε3 or ε2; human ApoE transgene with mouse ApoE wild type",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11709540",
+  "mutation": "overexpression (hyper-expression of human Apo E4)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12214069",
+  "mutation": "ε4 against ε3 or ε2; knockout; human apoE transgene",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11848621",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "11950276",
+  "mutation": "ε4 against ε3 or ε2; knockout; human apoE transgene",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12000192",
+  "mutation": "ε4 against ε3 or ε2; added apoE",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12015813",
+  "mutation": "ε4 against ε3 or ε2; position 112 to Ala, Lys or Ser; Ala for Glu-109; Thr for Arg-61; fragment (truncation at position 201)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12393935",
+  "mutation": "ε4 against ε3 or ε2; source of apoE (cerebrospinal fluid against conditioned medium of transfected cells)",
+  "changed": true,
+  "change_note": "The abstract also varies where the apoE came from, comparing CSF apoE ε3 with ε3 from conditioned medium."
+ },
+ {
+  "pmid": "12419536",
+  "mutation": "knockout",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12451108",
+  "mutation": "ε4 against ε3 or ε2; knockout; human APOE transgene",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12590160",
+  "mutation": "knockout",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "12614344",
+  "mutation": "added apoE",
+  "changed": false,
+  "change_note": ""
+ }
+]

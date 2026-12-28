@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "42467771": "S2737427234",
+  "38657864": "S140251998",
+  "20689279": "S195598543",
+  "25659857": "S284573",
+  "22045485": "S25155249",
+  "23127467": "S108427512",
+  "22986780": "S25155249",
+  "35789031": "S162635963"
+ },
+ "sources": {
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S108427512": {
+   "name": "Alzheimer's & Dementia",
+   "type": "journal",
+   "rate": 1.48,
+   "h": 240,
+   "works": {
+    "2024": 6060,
+    "2025": 7181
+   }
+  },
+  "S2737427234": {
+   "name": "Science Advances",
+   "type": "journal",
+   "rate": 16.75,
+   "h": 413,
+   "works": {
+    "2024": 2319,
+    "2025": 3181
+   }
+  },
+  "S284573": {
+   "name": "Neurobiology of Aging",
+   "type": "journal",
+   "rate": 3.84,
+   "h": 286,
+   "works": {
+    "2024": 155,
+    "2025": 147
+   }
+  },
+  "S25155249": {
+   "name": "Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 3.87,
+   "h": 243,
+   "works": {
+    "2024": 793,
+    "2025": 917
+   }
+  },
+  "S162635963": {
+   "name": "European Journal of Neurology",
+   "type": "journal",
+   "rate": 4.98,
+   "h": 194,
+   "works": {
+    "2024": 411,
+    "2025": 473
+   }
+  },
+  "S195598543": {
+   "name": "Dementia and Geriatric Cognitive Disorders",
+   "type": "journal",
+   "rate": 3.0,
+   "h": 159,
+   "works": {
+    "2024": 53,
+    "2025": 56
+   }
+  }
+ }
+}

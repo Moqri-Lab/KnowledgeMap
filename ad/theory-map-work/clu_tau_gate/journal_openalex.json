@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "23164821": "S71149355",
+  "34381050": "S64187185",
+  "25051234": "S202381698",
+  "24378367": "S164389565",
+  "22254144": "S147542015",
+  "24928081": "S169054600",
+  "33261653": "S2764650462",
+  "35521968": "S27819959",
+  "40898372": "S2764650462",
+  "15897157": "S95346388",
+  "31813628": "S284573",
+  "32588552": "S2764382054",
+  "31029938": "S284573",
+  "39625110": "S108427512",
+  "35124278": "S100014387",
+  "42008214": "S14125373"
+ },
+ "sources": {
+  "S202381698": {
+   "name": "PLoS ONE",
+   "type": "journal",
+   "rate": 4.53,
+   "h": 657,
+   "works": {
+    "2024": 17735,
+    "2025": 19606
+   }
+  },
+  "S64187185": {
+   "name": "Nature Communications",
+   "type": "journal",
+   "rate": 20.92,
+   "h": 796,
+   "works": {
+    "2024": 10925,
+    "2025": 12636
+   }
+  },
+  "S108427512": {
+   "name": "Alzheimer's & Dementia",
+   "type": "journal",
+   "rate": 1.48,
+   "h": 240,
+   "works": {
+    "2024": 6060,
+    "2025": 7181
+   }
+  },
+  "S169054600": {
+   "name": "Journal of the Neurological Sciences",
+   "type": "journal",
+   "rate": 0.91,
+   "h": 235,
+   "works": {
+    "2024": 427,
+    "2025": 2246
+   }
+  },
+  "S284573": {
+   "name": "Neurobiology of Aging",
+   "type": "journal",
+   "rate": 3.84,
+   "h": 286,
+   "works": {
+    "2024": 155,
+    "2025": 147
+   }
+  },
+  "S27819959": {
+   "name": "BioEssays",
+   "type": "journal",
+   "rate": 3.27,
+   "h": 284,
+   "works": {
+    "2024": 178,
+    "2025": 127
+   }
+  },
+  "S71149355": {
+   "name": "Molecular Psychiatry",
+   "type": "journal",
+   "rate": 12.56,
+   "h": 343,
+   "works": {
+    "2024": 510,
+    "2025": 549
+   }
+  },
+  "S100014387": {
+   "name": "Journal of Proteomics",
+   "type": "journal",
+   "rate": 3.05,
+   "h": 152,
+   "works": {
+    "2024": 164,
+    "2025": 138
+   }
+  },
+  "S164389565": {
+   "name": "JAMA Neurology",
+   "type": "journal",
+   "rate": 13.12,
+   "h": 254,
+   "works": {
+    "2024": 244,
+    "2025": 269
+   }
+  },
+  "S14125373": {
+   "name": "Acta Neurologica Belgica",
+   "type": "journal",
+   "rate": 1.64,
+   "h": 55,
+   "works": {
+    "2024": 262,
+    "2025": 260
+   }
+  },
+  "S2764382054": {
+   "name": "Annals of Clinical and Translational Neurology",
+   "type": "journal",
+   "rate": 4.72,
+   "h": 105,
+   "works": {
+    "2024": 304,
+    "2025": 341
+   }
+  },
+  "S2764650462": {
+   "name": "Acta Neuropathologica Communications",
+   "type": "journal",
+   "rate": 7.33,
+   "h": 136,
+   "works": {
+    "2024": 205,
+    "2025": 290
+   }
+  },
+  "S95346388": {
+   "name": "Neurotoxicity Research",
+   "type": "journal",
+   "rate": 4.29,
+   "h": 112,
+   "works": {
+    "2024": 39,
+    "2025": 53
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}

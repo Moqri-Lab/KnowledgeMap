@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-25",
+ "excluded": [
+  {
+   "pmid": "18322377",
+   "first": "Eckert",
+   "year": "2008",
+   "journal": "Neurodegener Dis",
+   "title": "Soluble beta-amyloid leads to mitochondrial defects in amyloid precursor protein and tau transgenic mice.",
+   "rate": 1.8,
+   "h": 85
+  }
+ ]
+}

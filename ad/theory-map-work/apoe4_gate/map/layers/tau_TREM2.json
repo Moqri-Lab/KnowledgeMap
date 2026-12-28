@@ -1,0 +1,110 @@
+{
+"gene": "TREM2",
+"claim": "With reduced, absent or faulty TREM2, there is more tau pathology: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"29037207",
+"Bemiller",
+"2017",
+"Mol Neurodegener",
+"TREM2 deficiency exacerbates tau pathology through dysregulated kinase signaling in a mouse model of tauopathy.",
+"Phosphorylation",
+0,
+"TREM2-deficient humanized tau mice had earlier and greater tau hyperphosphorylation and aggregation than mice with normal TREM2.",
+"No",
+"Knockout",
+"Animal"
+],
+[
+"31235932",
+"Leyns",
+"2019",
+"Nat Neurosci",
+"TREM2 function impedes tau seeding in neuritic plaques.",
+"Spread",
+0,
+"Trem2 knockout or R47H in amyloid mice increased seeding and spreading of neuritic plaque tau aggregates.",
+"Yes",
+"R47H; Knockout",
+"Animal"
+],
+[
+"34503586",
+"Delizannis",
+"2021",
+"Acta Neuropathol Commun",
+"Effects of microglial depletion and TREM2 deficiency on Aβ plaque burden and neuritic plaque tau pathology in 5XFAD mice.",
+"Aggregation",
+0,
+"Tau-injected 5XFAD mice lacking one Trem2 copy had much more AT8-positive neuritic plaque tau than normal-Trem2 mice.",
+"Yes",
+"Knockout; One copy lost",
+"Animal"
+],
+[
+"36056435",
+"Zhu",
+"2022",
+"Mol Neurodegener",
+"Trem2 deletion enhances tau dispersion and pathology through microglia exosomes.",
+"Spread",
+0,
+"Trem2 knockout mice showed greater tau spread from entorhinal cortex to hippocampus; knockout microglial exosomes seeded more tau.",
+"No",
+"Knockout",
+"Animal"
+],
+[
+"37371067",
+"Lee-Gosselin",
+"2023",
+"Cells",
+"TREM2-Deficient Microglia Attenuate Tau Spreading In Vivo.",
+"Spread",
+1,
+"Trem2 knockout mice seeded with tau had less tau pathology in multiple brain regions.",
+"No",
+"Knockout",
+"Animal"
+],
+[
+"40122810",
+"Chen",
+"2025",
+"J Neuroinflammation",
+"Enhancing TREM2 expression activates microglia and modestly mitigates tau pathology and neurodegeneration.",
+"Phosphorylation",
+0,
+"Overexpressing normal human TREM2 in PS19 mice modestly reduced soluble phosphorylated tau; R47H TREM2 had no effect.",
+"No",
+"R47H; More protein",
+"Animal"
+]
+],
+"read": 37,
+"calls": {
+"people only": 17,
+"direct": 12,
+"partial": 6,
+"review": 1,
+"not relevant": 1
+},
+"direct_verdicts": {
+"Supports": 6,
+"No difference": 1,
+"Mixed": 3,
+"Contradicts": 2
+},
+"changed": 1,
+"log": {
+"1-2a. TREM2 in title and a tau term": 151,
+"2b. tau in title or three times in abstract": 61,
+"4. English, not a preprint": 60,
+"5. not comment, editorial, news or erratum": 54,
+"6. not retracted": 54,
+"12. neither first nor last author lists an affiliation in a country on the list": 37
+},
+"journal_out": 0,
+"search_date": "2026-12-25",
+"csv": "trem2_tau_candidates_screened.csv"
+}

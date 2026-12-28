@@ -1,0 +1,56 @@
+{
+"gene": "PSEN1",
+"claim": "With a disease mutation in PSEN1, there is more tau pathology than with normal PSEN1: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"16377636",
+"Tanemura",
+"2006",
+"J Biol Chem",
+"Formation of tau inclusions in knock-in mice with familial Alzheimer disease (FAD) mutation of presenilin 1 (PS1).",
+"Aggregation",
+0,
+"I213T PS1 knock-in mice developed hyperphosphorylated, insoluble, fibrillar tau inclusions without amyloid-beta deposits.",
+"No",
+"I213T",
+"Animal"
+],
+[
+"16713590",
+"Samura",
+"2006",
+"Brain Res",
+"Enhanced accumulation of tau in doubly transgenic mice expressing mutant betaAPP and presenilin-1.",
+"Aggregation",
+0,
+"APP mice with L286V PS1 had more sarkosyl-insoluble phosphorylated tau than APP-only mice.",
+"Yes",
+"L286V",
+"Animal"
+]
+],
+"read": 75,
+"calls": {
+"direct": 8,
+"people only": 32,
+"partial": 22,
+"not relevant": 13
+},
+"direct_verdicts": {
+"No difference": 2,
+"Supports": 4,
+"Not compared": 2
+},
+"changed": 1,
+"log": {
+"1-2a. PSEN1 or presenilin 1 in title and a tau term, published from 1996": 485,
+"2b. tau in title or three times in abstract": 168,
+"4. English, not a preprint": 161,
+"5. not comment, editorial, news or erratum": 158,
+"6. not retracted": 158,
+"12. neither first nor last author lists an affiliation in a country on the list": 76
+},
+"journal_out": 1,
+"search_date": "2026-12-25",
+"csv": "psen1_tau_candidates_screened.csv"
+}

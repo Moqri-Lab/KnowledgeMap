@@ -1,0 +1,70 @@
+{
+"gene": "APPAB",
+"claim": "With a disease mutation in APP, there is more tau pathology than with normal APP: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"24531886",
+"Umeda",
+"2014",
+"Acta Neuropathol",
+"Neurofibrillary tangle formation by introducing wild-type human tau into APP transgenic mice.",
+"Aggregation",
+0,
+"Osaka APP mice crossed with wild-type human tau mice formed tangles; tau mice alone had no pathology.",
+"Yes",
+"Osaka",
+"Animal"
+],
+[
+"33752701",
+"Clayton",
+"2021",
+"Mol Neurodegener",
+"Plaque associated microglia hyper-secrete extracellular vesicles and accelerate tau propagation in a humanized APP mouse model.",
+"Spread",
+0,
+"Tau propagation from entorhinal cortex to dentate gyrus was greater in App NL-G-F knock-in than wild-type mice.",
+"Yes",
+"Swedish; Arctic",
+"Animal"
+],
+[
+"36635241",
+"Huang",
+"2022",
+"eNeuro",
+"Increase in Tau Pathology in P290S Mapt Knock-In Mice Crossed with App NL-G-F Mice.",
+"Aggregation",
+0,
+"Tau P290S knock-in mice crossed with App NL-G-F had more tau pathology and seeding than P290S mice alone.",
+"Yes",
+"Swedish; Arctic",
+"Animal"
+]
+],
+"read": 91,
+"calls": {
+"people only": 13,
+"review": 8,
+"direct": 23,
+"partial": 42,
+"not relevant": 5
+},
+"direct_verdicts": {
+"Not compared": 11,
+"Supports": 11,
+"Mixed": 1
+},
+"changed": 4,
+"log": {
+"1-2a. Either APP in title with a tau term and a mutation word, or amyloid-β in title with a named mutation inside Aβ": 694,
+"2b. tau in title or three times in abstract": 99,
+"4. English, not a preprint": 98,
+"5. not comment, editorial, news or erratum": 98,
+"6. not retracted": 98,
+"12. neither first nor last author lists an affiliation in a country on the list": 92
+},
+"journal_out": 1,
+"search_date": "2026-12-25",
+"csv": "app_tau_candidates_screened.csv"
+}

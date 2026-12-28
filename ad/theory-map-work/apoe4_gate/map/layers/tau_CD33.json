@@ -1,0 +1,22 @@
+{
+"gene": "CD33",
+"claim": "With more or full-length CD33, there is more tau pathology: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [],
+"read": 1,
+"calls": {
+"not relevant": 1
+},
+"direct_verdicts": {},
+"changed": 0,
+"log": {
+"1-2a. CD33 or Siglec-3 in title and a tau term": 6,
+"2b. tau in title or three times in abstract": 1,
+"4. English, not a preprint": 1,
+"5. not comment, editorial, news or erratum": 1,
+"6. not retracted": 1,
+"12. neither first nor last author lists an affiliation in a country on the list": 1
+},
+"journal_out": 0,
+"search_date": "2026-12-25",
+"csv": "cd33_tau_candidates_screened.csv"
+}

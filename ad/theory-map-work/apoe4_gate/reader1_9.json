@@ -1,0 +1,442 @@
+[
+ {
+  "pmid": "38772917",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Autopsy cases with ε4/ε4 had more frequent and severe cerebral amyloid angiopathy than ε3/ε3 cases.",
+  "finding": "In advanced Alzheimer's brains, the proteins interacting with phosphorylated tau differed between APOE ε3/ε3 and ε4/ε4 cases, shifting toward synaptic proteins in ε4/ε4.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38853763",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In ALS patients, ε4 carriers had lower spinal fluid Aβ42 and Aβ42/40 ratio than non-carriers.",
+  "finding": "In amyotrophic lateral sclerosis, APOE ε4 and lower spinal fluid Aβ42/40 were associated with worse memory scores.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38856164",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In autopsy cortex, 18 proteins, chiefly Netrin-1 and SFRP1, statistically linked ε4 with Aβ load.",
+  "finding": "Proteomics of 596 autopsy brains identified Netrin-1, SFRP1 and testican-3 as proteins statistically linking APOE ε4 with Aβ load and tau tangles.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "38902571",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Trial enrolled only ε4 carriers; no comparison of APOE forms on Aβ reported.",
+  "finding": "In an open-label trial in APOE4 carriers with early Alzheimer's, ALZ-801 lowered plasma p-tau181 and slowed hippocampal atrophy against external controls.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "38902572",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In ε4 carriers, ALZ-801 arrested the modelled decline of spinal fluid Aβ42 and plasma Aβ42/40.",
+  "finding": "A systems pharmacology analysis of the ALZ-801 trial in APOE4 carriers found stabilised amyloid fluid biomarkers and memory scores against modelled natural decline.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "38924431",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Three spinal fluid protein modules were associated with ε4; no ε4 effect on Aβ reported.",
+  "finding": "Spinal fluid proteomics in 300 people found protein modules linked to APOE ε4 and a glycolysis module lowered by atomoxetine.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39025198",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Among Alzheimer's patients, ε4 carriers had a lower spinal fluid Aβ42/40 ratio than non-carriers.",
+  "finding": "In Alzheimer's patients, but not other patients, APOE ε4 was associated with lower spinal fluid Aβ42/40 and higher tau, neurogranin and alpha-synuclein.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39411970",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 carriers had higher blood-brain barrier permeability, strongest in amyloid-negative people; Aβ transport not measured.",
+  "finding": "MRI showed raised cortical blood-brain barrier permeability in APOE4 carriers, even without amyloid or cognitive decline, correlating with entorhinal microstructural injury.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39475191",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Hippocampal synaptic density was lower in ε4/ε4 than ε3/ε3 and did not correlate with amyloid PET.",
+  "finding": "PET imaging showed lower hippocampal synaptic density in cognitively unimpaired APOE ε4/ε4 homozygotes than in ε3/ε3 carriers, unrelated to amyloid load.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39651679",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 status or baseline Aβ, with connectivity and baseline tau, predicted neocortical tau accumulation; no ε4-Aβ result.",
+  "finding": "In unimpaired older adults, hippocampal connectivity interacting with baseline tau and Aβ or APOE4 status predicted the rate of neocortical tau accumulation.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39575672",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 carriers had higher amyloid PET signal throughout the brain in every diagnostic group.",
+  "finding": "In ADNI, APOE ε4 carriers showed more Aβ deposition in every diagnostic group plus regional differences in tau, glucose uptake and atrophy.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39670385",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 carriers showed white matter tract abnormalities relative to ε3/ε3; no ε4 effect on Aβ reported.",
+  "finding": "Diffusion MRI tractometry in 730 people showed white matter microstructure associated with amyloid, tau and APOE genotype.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39689057",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4/ε4 and brain amyloid were each associated with distinct plasma proteome changes; no ε4-Aβ result.",
+  "finding": "In non-demented homozygotes, APOE4 and brain amyloid positivity were independently associated with differing plasma protein signatures.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39783876",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4-carrying women using hormone therapy had worse spinal fluid Aβ42/40 and p-tau/Aβ42 than other groups.",
+  "finding": "In cognitively unimpaired women, menopausal hormone therapy combined with APOE ε4 was associated with worse spinal fluid amyloid and tau ratios.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39788739",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Higher precuneus activity predicted higher later amyloid PET burden in ε4 carriers but not non-carriers.",
+  "finding": "In cognitively normal older adults, higher and increasing precuneus activity during memory retrieval was associated with later Aβ burden only in APOE4 carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39817469",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Aβ load statistically mediated most of the association between ε4 and tau measures.",
+  "finding": "Across three cohorts, APOE4 had little independent effect on tau PET or plasma p-tau217 once Aβ load was accounted for.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39854369",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In humanized APOE mice, the weight-gain trajectory had higher plasma Aβ and more APOE4/4 animals.",
+  "finding": "Humanized APOE mice followed five distinct weight trajectories; weight gain was associated with higher plasma Aβ, lower survival and APOE4/4 genotype.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39907966",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ALZ-801 plasma exposure did not differ between ε4/ε4 and ε3/ε4 patients; Aβ not reported.",
+  "finding": "Steady-state pharmacokinetics of ALZ-801 in APOE4 carriers with early Alzheimer's were unaffected by sex, APOE genotype, age or body mass index.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "39913635",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In autopsy data, ε4 carriers showed greater accumulation of amyloid plaques and phosphorylated tau.",
+  "finding": "Analysis of brain atlas donor data found phosphorylated tau the marker most correlated with others, with APOE4 exacerbating tau and amyloid plaque accumulation.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39927718",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Coding variants in APOE were genome-wide significantly associated with amyloid PET burden.",
+  "finding": "Whole-genome sequencing of 1,888 people with amyloid PET linked APOE and lipid-binding pathway genes to brain Aβ deposition.",
+  "mutation": "coding variants in APOE (gene-based test)"
+ },
+ {
+  "pmid": "39987791",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 status and spinal fluid tau/Aβ42 each predicted reduced brain activation during odor identification; no ε4-Aβ result.",
+  "finding": "In older adults without dementia, APOE ε4, spinal fluid tau/Aβ42 and hippocampal volume predicted brain activation during odor identification.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "39989007",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Tau-related reduction of glucose metabolism was independent of ε4; no ε4 effect on Aβ reported.",
+  "finding": "In mild cognitive impairment, tau PET patterns were associated with reduced glucose metabolism independently of APOE ε4 and accounting for Aβ.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40067298",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Higher ε4 dose was associated with lower spinal fluid Aβ42, more strongly in European-ancestry men than women.",
+  "finding": "Across 4,592 people, APOE ε4 dose lowered spinal fluid Aβ42 in both sexes, while its association with tau was stronger in women.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40167963",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "Among people with memory decline, ε4 carriers accumulated more Aβ on PET over time in selective regions.",
+  "finding": "In high amyloid accumulators, ε4 carriers with memory decline showed faster regional Aβ accumulation and grey matter atrophy than non-carriers with decline.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40273528",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 status and spinal fluid p-tau/Aβ ratio each modified the age relation of hippocampal-cerebellar connectivity; no ε4-Aβ result.",
+  "finding": "In unimpaired older adults, hippocampal-cerebellar connectivity rose with age in ε4 non-carriers and those with normal biomarkers but not in carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40281595",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Connectivity related to memory decline differently by ε4 status; no ε4 effect on Aβ reported.",
+  "finding": "Over two years, posteromedial hypoconnectivity tracked normal aging while temporal-posteromedial hyperconnectivity tracked early Alzheimer's pathology and memory decline in APOE4 carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40292539",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Fluorescent probe THK-5320 labelled apoE-containing amyloid plaques in autopsy brain that PiB did not detect.",
+  "finding": "A fluorescent probe, THK-5320, distinguished apoE-binding amyloid plaques from other plaques in postmortem Alzheimer's brain sections by emission colour.",
+  "mutation": "not changed"
+ },
+ {
+  "pmid": "40300362",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Parkinson's patients with ε3/ε4 had more occipital amyloid on PET than ε3/ε3; ε2/ε3 did not differ.",
+  "finding": "In non-demented Parkinson's patients, APOE ε3/ε4 was associated with more posterior cortical amyloid and more frequent cognitive decline.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40348819",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "APOE genotype with plasma p-Tau217 and age predicted spinal fluid Aβ positivity with AUC 0.94.",
+  "finding": "A model combining plasma p-Tau217, APOE genotype and age identified spinal fluid-defined Alzheimer's disease accurately in a clinic.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40409050",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 carriers had higher cortical blood-brain barrier permeability, unchanged after controlling for amyloid positivity; Aβ transport not measured.",
+  "finding": "In cognitively normal older adults, APOE4 carriers had raised cortical blood-brain barrier permeability that correlated with microstructural abnormalities.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40577676",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "For a given duration of amyloid positivity, episodic memory declined fastest in ε4/ε4, then ε3/ε4, then ε3/ε3.",
+  "finding": "In ADNI, APOE4 carriers showed steeper episodic memory decline per year of amyloid positivity, suggesting lower resilience to Aβ.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40595476",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "ε4 homozygotes had more entorhinal tau for a given level of Aβ on PET.",
+  "finding": "Across three cohorts, females and APOE ε4 homozygotes showed more entorhinal tau per unit Aβ, and ε4 homozygotes or TREM2 variants more neocortical spread.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40633495",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In early Parkinson's, ε4 carriers had lower spinal fluid Aβ42/40 and higher phosphorylated tau.",
+  "finding": "In early Parkinson's disease, higher serum HDL was associated with higher spinal fluid α-synuclein and Aβ42 and milder motor signs, independent of APOE ε4.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40665478",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In 480 autopsy brains, ε4 was associated with parenchymal and capillary Aβ deposits, not tau burden.",
+  "finding": "In autopsy brains, Aβ, tau, TDP-43 and α-synuclein pathologies were interdependent; tau best predicted global degeneration and APOE ε4 mainly tracked Aβ deposits.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40670684",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Deposit formation",
+  "verdict": "Not compared",
+  "result": "In unimpaired people, ε4 carriage lowered the age at onset of Aβ positivity by decades.",
+  "finding": "Across 12,048 people, tau PET positivity rose with age, Aβ positivity, APOE ε4 carriage and female sex, with ε4 advancing Aβ and tau onset.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40671162",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A plasma apoE4 immunoassay separated ε4 carriers, homozygotes and non-carriers; Aβ was not measured.",
+  "finding": "A turbidimetric plasma ApoE4 assay identified APOE ε4 carriers with full accuracy and distinguished homozygotes from heterozygotes with about 90% accuracy.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40908201",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Higher pulse pressure was associated with more Aβ; its tau and cognitive effects appeared only in ε4 carriers.",
+  "finding": "In unimpaired older adults, higher pulse pressure was associated with more Aβ and tau and faster cognitive decline, the latter two only in APOE4 carriers.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40965291",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Lower periventricular diffusivity was tied to higher amyloid burden more strongly in ε4 carriers than non-carriers.",
+  "finding": "A diffusion MRI measure of periventricular diffusivity was inversely associated with Aβ burden, more strongly in APOE ε4 carriers, and predicted cognitive decline.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "40993829",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "SV2A was lower in ε4 carriers' brains and correlated negatively with Aβ and phosphorylated tau.",
+  "finding": "Synaptic vesicle protein 2A was reduced in Alzheimer's brains and brain-derived vesicles, more so in APOE ε4 carriers, and correlated inversely with Aβ and tau.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "41037094",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Gut bacterial genera statistically mediated about 0.3-0.4% of the effect of ε4 on amyloid PET burden.",
+  "finding": "In 227 middle-aged adults, gut microbiome differences were associated with brain Aβ burden, more in APOE ε4 carriers, and mediated a small share of ε4's effect.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "41060400",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "In autopsy brain vessels, ε4 was tied to altered lipids; vessel Aβ40 and Aβ42 tracked sphingolipid levels.",
+  "finding": "Lipidomics of cerebral vessels from 89 Alzheimer's brains showed APOE ε4 associated with more phosphatidylethanolamine and less sphingomyelin, and Aβ associated with sphingolipids.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "41152649",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "A lower perivascular diffusion index was associated with higher amyloid PET signal only in ε4 carriers.",
+  "finding": "In 423 older adults, APOE4 status moderated the association between a diffusion MRI glymphatic index and Aβ deposition, but not tau.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "41153344",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Polygenic risk related to grey matter volume in groups defined by amyloid and ε4 status; no ε4-Aβ result.",
+  "finding": "Polygenic risk for Alzheimer's was nominally associated with smaller regional grey matter volumes depending on amyloid, atrophy and APOE status, not surviving correction.",
+  "mutation": "ε4 against ε3 or ε2"
+ },
+ {
+  "pmid": "41248811",
+  "call": "people only",
+  "system": "Living people",
+  "route": "No step tested",
+  "verdict": "Not compared",
+  "result": "Spinal fluid pTDP-43 did not differ by APOE genotype; it correlated with Aβ markers in some groups.",
+  "finding": "Spinal fluid phosphorylated TDP-43 did not differ between diagnostic groups or APOE genotypes but correlated with Aβ markers in stable MCI and vascular dementia.",
+  "mutation": "ε4 against ε3 or ε2"
+ }
+]

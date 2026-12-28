@@ -1,0 +1,28 @@
+[
+ {
+  "pmid": "22254144",
+  "call": "review",
+  "system": "Not stated",
+  "route": "No tau step tested",
+  "verdict": "Not compared",
+  "amyloid": "Not stated",
+  "result": "No data on ABCA7 and tau; ABCA7 is only listed among risk genes linked to pathogens and immunity.",
+  "finding": "A hypothesis paper arguing Alzheimer's risk genes relate to herpes simplex and other pathogens, which promote amyloid deposition and tau phosphorylation.",
+  "mutation": "not changed",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "42582950",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Phosphorylation",
+  "verdict": "Not compared",
+  "amyloid": "Not stated",
+  "result": "ABCA7-80 risk allele carriers had higher plasma p-tau217, and vascular stiffness tracked p-tau217 only in carriers.",
+  "finding": "In 143 older African Americans, ABCA7 rs115550680 carriers had stiffer vessels and higher plasma p-tau217, and the variant strengthened the stiffness-p-tau217 link.",
+  "mutation": "not changed (rs115550680 risk allele carriers)",
+  "changed": false,
+  "change_note": ""
+ }
+]

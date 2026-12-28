@@ -1,0 +1,88 @@
+{
+ "theories": [
+  [
+   "Faster Aβ aggregation",
+   "ApoE4 speeds the conversion of Aβ into oligomers and fibrils. Papers here measure aggregation in the test tube or in cell medium"
+  ],
+  [
+   "Slower Aβ exit to blood",
+   "Less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly, with apoE4. Papers here measure transport across the barrier or across vessel cells"
+  ],
+  [
+   "More Aβ deposits",
+   "Deposits start earlier or build up more, as plaques in tissue or in the walls of brain vessels (CAA). The form of deposits, compact or diffuse, is not part of the claim"
+  ],
+  [
+   "More Aβ production",
+   "ApoE4 raises production of Aβ by changing how the precursor protein (APP) is made, trafficked or cut"
+  ],
+  [
+   "Weaker Aβ breakdown by cells",
+   "Cells take up or break down less Aβ with apoE4: neurons, astrocytes, microglia, macrophages, pericytes and smooth muscle cells, including uptake through a named receptor, lysosomes and autophagy"
+  ],
+  [
+   "Slower Aβ exit via brain fluid",
+   "Aβ leaves the brain's interstitial fluid, drains along vessels or reaches the cerebrospinal fluid more slowly with apoE4. Includes clearance from interstitial fluid measured without identifying the exit"
+  ],
+  [
+   "No step tested",
+   "Papers that measure plaque load or the level of Aβ as an outcome, the damage Aβ causes, or apoE itself, without testing a step in the life of Aβ"
+  ]
+ ],
+ "groups": [
+  [
+   "More Aβ made",
+   [
+    3
+   ]
+  ],
+  [
+   "More Aβ aggregates",
+   [
+    0
+   ]
+  ],
+  [
+   "Less Aβ removed",
+   [
+    4,
+    1,
+    5
+   ]
+  ],
+  [
+   "The outcome, not a route",
+   [
+    2
+   ],
+   1
+  ]
+ ],
+ "slots": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  9
+ ],
+ "tkeys": [
+  "Aggregation in solution",
+  "Export to blood",
+  "Deposit formation",
+  "Production",
+  "Breakdown by cells",
+  "Clearance from brain",
+  "No step tested"
+ ],
+ "rextra": [
+  "Binding or aggregation, not specified",
+  "Clearance, route not stated",
+  "Other",
+  "Fibrils and plaques, test tube or tissue",
+  "Vessels and clearance from the brain",
+  "Amount of apoE",
+  "Lipid loading of apoE"
+ ]
+}

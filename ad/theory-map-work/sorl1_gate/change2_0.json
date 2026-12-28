@@ -1,0 +1,158 @@
+[
+ {
+  "pmid": "16174740",
+  "mutation": "overexpression; knockout",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "16407538",
+  "mutation": "full-length sorLA construct; sorLA tail construct (C-terminal tail constructs)",
+  "changed": true,
+  "change_note": "The abstract names both full-length sorLA and sorLA C-terminal tail constructs as the things expressed, so the full-length construct is listed too."
+ },
+ {
+  "pmid": "16452683",
+  "mutation": "overexpression",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "16489755",
+  "mutation": "recombinant sorLA fragments",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "17220890",
+  "mutation": "inherited variants in intronic sequences (not named); underexpressed",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "17855360",
+  "mutation": "aberrant targeting of sorLA to the recycling compartment or the plasma membrane (how achieved not stated)",
+  "changed": true,
+  "change_note": "The abstract states sorLA was aberrantly targeted and that this caused faulty APP trafficking, so sorLA was altered rather than only measured, though the means is not named."
+ },
+ {
+  "pmid": "18362153",
+  "mutation": "receptor deficiency (Sorla gene defects)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "19036982",
+  "mutation": "LR11 deficiency (LR11-deficient mice; LR11 gene dose-dependent)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "20007471",
+  "mutation": "genetically deficient for Sorla; Sorla induced by BDNF",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "21147781",
+  "mutation": "over-expressed; site-directed mutagenesis of serine 2206 in the cytoplasmic tail",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "21989385",
+  "mutation": "not changed",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "22279231",
+  "mutation": "mutations in the VPS26 binding site (FANSHY)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "22621900",
+  "mutation": "mutagenesis of the GGA-binding motif",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "22727043",
+  "mutation": "not changed",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "22996644",
+  "mutation": "splicing shift from variant A to an alternatively spliced form (driven by ncRNA 51A); decreased synthesis of SORL1 variant A",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "24001769",
+  "mutation": "PACS1-binding-defective mutant form of SORLA (transgenic mice)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "24523320",
+  "mutation": "overexpressed; familial AD mutation in SORL1 (not named)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25482438",
+  "mutation": "overexpression",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25525276",
+  "mutation": "SorLA devoid of the 11 CR-domains (deletion of the CR-cluster); two mutants with substitutions of the fingerprint residues in the central CR-domains",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "25643321",
+  "mutation": "isolated sorLA Vps10p domain",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "26377460",
+  "mutation": "variant lacking binding site for GGA; variant lacking binding site for retromer",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "27466343",
+  "mutation": "depletion of SORLA",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "27822510",
+  "mutation": "T588I; T2134; A528T; T947M",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "28188785",
+  "mutation": "SORL1 siRNA; 6-shogaol-mediated activation of SORL1",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "38132122",
+  "mutation": "SorLA924; SorLA511; wild-type SorLA transfected",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "42630093",
+  "mutation": "p.Y1816C knock-in; knockout",
+  "changed": false,
+  "change_note": ""
+ }
+]

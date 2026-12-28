@@ -1,0 +1,41 @@
+{
+"gene": "SORL1",
+"claim": "With reduced, absent or faulty SORL1, there is more tau pathology: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"42467771",
+"Huang",
+"2026",
+"Sci Adv",
+"SORLA up-regulation suppresses pathological effects in aged tauopathy mouse brain.",
+"Spread",
+0,
+"In PS19 tau mice, SORLA deletion worsened tau seeding and aggregation; SORLA up-regulation reduced tau phosphorylation and seeding.",
+"No",
+"Knockout; More protein",
+"Animal"
+]
+],
+"read": 8,
+"calls": {
+"people only": 5,
+"partial": 1,
+"direct": 2
+},
+"direct_verdicts": {
+"Mixed": 1,
+"Supports": 1
+},
+"changed": 0,
+"log": {
+"1-2a. SORL1, SORLA or LR11 in title and a tau term": 23,
+"2b. tau in title or three times in abstract": 9,
+"4. English, not a preprint": 8,
+"5. not comment, editorial, news or erratum": 8,
+"6. not retracted": 8,
+"12. neither first nor last author lists an affiliation in a country on the list": 8
+},
+"journal_out": 0,
+"search_date": "2026-12-25",
+"csv": "sorl1_tau_candidates_screened.csv"
+}

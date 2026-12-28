@@ -1,0 +1,9 @@
+[
+  {"group": "SORL1|3", "pmid": "16174740", "runner_up": "19036982", "why": "Effect shown in both directions: sorLA knockout mice have more brain Aβ, while overexpressing sorLA in neurons cuts APP processing to Aβ.", "changed": false, "change_note": ""},
+  {"group": "PSEN1|3", "pmid": "11102478", "runner_up": "10383647", "why": "Knock-in at normal expression levels: cultured cortical neurons secrete more Aβ42 and brain Aβ42 rises selectively, even with one mutant allele.", "changed": false, "change_note": ""},
+  {"group": "PSEN2|3", "pmid": "9648880", "runner_up": "9050898", "why": "Mutant versus wild-type PS2 transgenic mice compared directly in brain: Aβ42 higher at 2, 5 and 8 months and appearing to rise steadily with age.", "changed": false, "change_note": ""},
+  {"group": "CLU|0", "pmid": "26884339", "runner_up": "30691533", "why": "Thioflavin T kinetics show dose-dependent inhibition of Aβ aggregation, traced to interference with primary and secondary nucleation, plus high-affinity binding of clusterin to Aβ1-42 oligomers.", "changed": false, "change_note": ""},
+  {"group": "CLU|1", "pmid": "27232214", "runner_up": "28941799", "why": "Directly measures brain-to-blood Aβ1-40 efflux across a primary endothelial barrier model: transport is enhanced when Aβ is complexed to clusterin.", "changed": false, "change_note": ""},
+  {"group": "CLU|4", "pmid": "37143090", "runner_up": "9228033", "why": "The only test that lowers clusterin: Clu siRNA knockdown significantly attenuates the enhanced Aβ uptake and degradation seen in BACE1-deficient astrocytes.", "changed": false, "change_note": ""},
+  {"group": "ABCA7|3", "pmid": "26260791", "runner_up": "27030769", "why": "Three systems agree: ABCA7 knockdown in several cell lines raises β-cleavage and Aβ, knockout mice make more endogenous Aβ42, and the APP-transgenic cross has more soluble Aβ.", "changed": false, "change_note": ""}
+]

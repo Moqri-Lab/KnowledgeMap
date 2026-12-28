@@ -1,0 +1,11 @@
+[
+{"group":"APOE4|0","pmid":"23100439","runner_up":"25918154","why":"Aβ oligomers 2.7 times higher in ε4/ε4 than ε3/ε3 patient brains matched for plaque burden, and two assays show oligomer formation rising E2 < E3 < E4.","changed":false,"change_note":""},
+{"group":"APOE4|1","pmid":"19033669","runner_up":"21715678","why":"At the mouse blood-brain barrier, apoE4 disrupted Aβ clearance more than apoE3 or apoE2, and Aβ-apoE4 complexes cleared substantially more slowly, with the receptor route identified.","changed":false,"change_note":""},
+{"group":"APOE4|3","pmid":"28111074","runner_up":"16344478","why":"In human neurons, glia-secreted ApoE stimulated Aβ production in the plain rank order ApoE4 > ApoE3 > ApoE2, through a traced pathway that raises APP transcription.","changed":false,"change_note":""},
+{"group":"APOE4|4","pmid":"26923027","runner_up":"29946028","why":"ApoE4 astrocytes removed Aβ plaques from brain sections less effectively than ApoE3 astrocytes; rapamycin enhanced removal by ApoE4 cells and chloroquine blocked it in ApoE3 cells.","changed":false,"change_note":""},
+{"group":"TREM2|4","pmid":"28100745","runner_up":"30442540","why":"In APPPS1-21 mice, TREM2 deficiency reduced myeloid cell internalization of amyloid throughout pathology, a direct test in the living brain.","changed":false,"change_note":""},
+{"group":"APP|3","pmid":"9285791","runner_up":"8798542","why":"In mouse brain, against mice carrying the whole wild-type human APP gene, Swedish APP gave high Aβ levels and V717I APP raised the longer Aβ42/43 forms.","changed":false,"change_note":""},
+{"group":"APPAB|0","pmid":"30504224","runner_up":"19358576","why":"In cell lines expressing wild-type or E22G Aβ42, the Arctic peptide assembled into fibrils at a much faster rate, and its aggregates resisted degradation more.","changed":false,"change_note":""},
+{"group":"APPAB|1","pmid":"11959403","runner_up":"16105708","why":"In guinea pigs, Dutch Aβ cleared from cerebrospinal fluid 36% less and passed to blood 52% less than wild-type, with 53% more accumulating in brain.","changed":false,"change_note":""},
+{"group":"APPAB|3","pmid":"8021287","runner_up":"21500352","why":"The A692G mutation raised relative Aβ secretion and lowered p3, while structurally conservative substitutions at the same residues did not show these effects.","changed":false,"change_note":""}
+]

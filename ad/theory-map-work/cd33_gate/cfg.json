@@ -1,0 +1,78 @@
+{
+ "name": "CD33",
+ "file": "cd33_candidates_screened.csv",
+ "search_words": "CD33 or Siglec-3",
+ "search_date": "2026-12-25",
+ "gene": {
+  "name": "CD33",
+  "title": "How does more CD33 lead to more amyloid?",
+  "routes": "Routes from more CD33 to amyloid",
+  "source": "More CD33",
+  "subject": "more CD33",
+  "claim": "more or full-length CD33 does this compared with reduced, absent or short-form CD33",
+  "compare": "more or full-length CD33 with reduced, absent or short-form CD33",
+  "result": "What the paper found for CD33, in one line",
+  "nodiff": "found no difference",
+  "notcmp": "made no such comparison"
+ },
+ "claims": {
+  "Production": "With more or full-length CD33, more Aβ is produced.",
+  "Aggregation in solution": "With more or full-length CD33, Aβ aggregates more or faster.",
+  "Deposit formation": "With more or full-length CD33, deposits start earlier or build up more, in tissue or in the walls of brain vessels.",
+  "Breakdown by cells": "With more or full-length CD33, cells take up or break down less Aβ.",
+  "Export to blood": "With more or full-length CD33, less Aβ crosses the blood-brain barrier from brain to blood, or it crosses more slowly.",
+  "Clearance from brain": "With more or full-length CD33, Aβ leaves the brain's fluid more slowly."
+ },
+ "claim_text": "CD33 is a receptor that restrains microglia. The common risk allele gives more full-length CD33; the protective allele favours a short form that lacks exon 2 and its sialic-acid-binding domain. So, unlike the other risk genes here, the harmful direction is more CD33. The comparison is more or full-length CD33 against reduced, absent or short-form CD33: normal against a knockout or knockdown, extra CD33 against normal, or the full-length form against the short form. A paper supports a route if more CD33 goes the way the route's claim says. An antibody or drug that acts on CD33 is not a change to the gene, so such papers are in the data table and not counted. CD33 only measured or located makes no such comparison.",
+ "limits": "Papers that do not name CD33 or Siglec-3 in the title are missing, as are papers left out by the country rule. Mouse CD33 differs from human CD33 in its signalling tail, so results in mice may not carry over.",
+ "phases": [
+  [
+   2013,
+   1,
+   "A brake on uptake",
+   "CD33 is found to be raised in microglia in Alzheimer's brains; cells with more CD33 take up less Aβ, and removing it helps."
+  ],
+  [
+   2017,
+   1,
+   "The short form and TREM2",
+   "Work turns to the protective short form without exon 2, and to how CD33 acts through TREM2."
+  ],
+  [
+   2021,
+   1,
+   "Human microglia and isoforms",
+   "The two forms of human CD33 are compared in human microglia and in mice carrying the human gene."
+  ]
+ ],
+ "prologue": {
+  "title": "Prologue: how CD33 came into the picture",
+  "items": [
+   [
+    "2011",
+    "Two genome-wide studies find that common variants at CD33, a receptor on immune cells, change the risk of late-onset Alzheimer's.",
+    [
+     [
+      "Hollingworth 2011",
+      "21460840"
+     ],
+     [
+      "Naj 2011",
+      "21460841"
+     ]
+    ]
+   ],
+   [
+    "2013",
+    "The protective allele is traced to a change in splicing: it favours a short form of CD33 that lacks exon 2, the part that binds sialic acid.",
+    [
+     [
+      "Malik 2013",
+      "23946390"
+     ]
+    ]
+   ]
+  ],
+  "end": "The papers below ask what more or full-length CD33 does to Aβ compared with reduced, absent or short-form CD33."
+ }
+}

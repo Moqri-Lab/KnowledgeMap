@@ -1,0 +1,41 @@
+[
+ {
+  "pmid": "10069575",
+  "call": "partial",
+  "system": "Animal",
+  "route": "No tau step tested",
+  "verdict": "Not compared",
+  "amyloid": "Yes",
+  "result": "Very few lemur brain neurons were labelled for both presenilin 2 and tau; no PSEN2 mutation tested.",
+  "finding": "Lemur presenilin 2 was cloned and found throughout the brain, rising with age, unaffected by amyloid plaques and rarely co-labelled with APP or tau.",
+  "mutation": "not changed",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "28350801",
+  "call": "people only",
+  "system": "Living people",
+  "route": "Phosphorylation",
+  "verdict": "Not compared",
+  "amyloid": "Yes",
+  "result": "Most APP, PSEN1 or PSEN2 mutation carriers had abnormal spinal-fluid tau, phospho-tau and Aβ42; PSEN2 not separated.",
+  "finding": "Genetic screening of French early-onset Alzheimer families and sporadic cases found 53 new mutation families and showed PSEN1 mutations often arise de novo.",
+  "mutation": "not changed (patient carriers of APP, PSEN1 or PSEN2 mutations)",
+  "changed": false,
+  "change_note": ""
+ },
+ {
+  "pmid": "40906048",
+  "call": "people only",
+  "system": "Human tissue",
+  "route": "Phosphorylation",
+  "verdict": "Not compared",
+  "amyloid": "Yes",
+  "result": "A Down syndrome plus N141I case had no more hyperphosphorylated tau than N141I-only or Down syndrome-only cases.",
+  "finding": "In one autopsy case, Down syndrome combined with PSEN2 N141I added to amyloid-β burden but not to tau or neuroinflammation.",
+  "mutation": "not changed (N141I carriers at autopsy)",
+  "changed": false,
+  "change_note": ""
+ }
+]

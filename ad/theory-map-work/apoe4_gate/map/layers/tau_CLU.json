@@ -1,0 +1,57 @@
+{
+"gene": "CLU",
+"claim": "With less or no clusterin, there is more tau pathology: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"33261653",
+"Wojtas",
+"2020",
+"Acta Neuropathol Commun",
+"Clusterin ameliorates tau pathology in vivo by inhibiting fibril formation.",
+"Aggregation",
+0,
+"Clusterin knockout mice expressing P301L tau had worse tau pathology; clusterin inhibited tau fibril formation in a test tube.",
+"No",
+"Knockout; More protein",
+"Animal"
+],
+[
+"34381050",
+"Yuste-Checa",
+"2021",
+"Nat Commun",
+"The extracellular chaperone Clusterin enhances Tau aggregate seeding in a cellular model.",
+"Spread",
+1,
+"Added clusterin strongly enhanced tau aggregate seeding in a cell model and in neurons.",
+"No",
+"More protein",
+"Cells"
+]
+],
+"read": 15,
+"calls": {
+"partial": 3,
+"not relevant": 2,
+"people only": 6,
+"direct": 3,
+"review": 1
+},
+"direct_verdicts": {
+"Not compared": 1,
+"Supports": 1,
+"Contradicts": 1
+},
+"changed": 0,
+"log": {
+"1-2a. CLU, clusterin or apolipoprotein J in title and a tau term": 40,
+"2b. tau in title or three times in abstract": 17,
+"4. English, not a preprint": 17,
+"5. not comment, editorial, news or erratum": 17,
+"6. not retracted": 17,
+"12. neither first nor last author lists an affiliation in a country on the list": 16
+},
+"journal_out": 1,
+"search_date": "2026-12-25",
+"csv": "clu_tau_candidates_screened.csv"
+}

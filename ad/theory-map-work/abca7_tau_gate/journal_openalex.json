@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "22254144": "S147542015",
+  "42582950": "S2898321583"
+ },
+ "sources": {
+  "S2898321583": {
+   "name": "Alzheimer's & Dementia: Translational Research & Clinical Interventions",
+   "type": "journal",
+   "rate": 8.5,
+   "h": 91,
+   "works": {
+    "2024": 83,
+    "2025": 168
+   }
+  },
+  "S147542015": {
+   "name": "International Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 7.5,
+   "h": 80,
+   "works": {
+    "2024": 4,
+    "2025": 0
+   }
+  }
+ }
+}

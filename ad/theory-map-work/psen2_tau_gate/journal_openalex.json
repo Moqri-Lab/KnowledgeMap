@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "28350801": "S197939330",
+  "40906048": "S198620474",
+  "10069575": "S35878148"
+ },
+ "sources": {
+  "S198620474": {
+   "name": "Acta Neuropathologica",
+   "type": "journal",
+   "rate": 10.72,
+   "h": 305,
+   "works": {
+    "2024": 185,
+    "2025": 131
+   }
+  },
+  "S35878148": {
+   "name": "Neurobiology of Disease",
+   "type": "journal",
+   "rate": 6.73,
+   "h": 244,
+   "works": {
+    "2024": 359,
+    "2025": 454
+   }
+  },
+  "S197939330": {
+   "name": "PLoS Medicine",
+   "type": "journal",
+   "rate": 12.0,
+   "h": 376,
+   "works": {
+    "2024": 158,
+    "2025": 196
+   }
+  }
+ }
+}

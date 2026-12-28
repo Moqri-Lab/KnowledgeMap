@@ -1,0 +1,163 @@
+{
+"gene": "APOE4",
+"claim": "With APOE4, there is more tau pathology than with APOE3 or APOE2: more phosphorylated tau, more aggregated tau or tangles, or wider seeding or spread.",
+"P": [
+[
+"11447277",
+"Huang",
+"2001",
+"Proc Natl Acad Sci U S A",
+"Apolipoprotein E fragments present in Alzheimer's disease brains induce neurofibrillary tangle-like intracellular inclusions in neurons.",
+"Aggregation",
+0,
+"ApoE4 was truncated more readily than apoE3 and produced far more phospho-tau-containing tangle-like inclusions in neuronal cells.",
+"No",
+"ε4 against ε3 or ε2",
+"Cells"
+],
+[
+"15322121",
+"Harris",
+"2004",
+"J Biol Chem",
+"Increased tau phosphorylation in apolipoprotein E4 transgenic mice is associated with activation of extracellular signal-regulated kinase: modulation by zinc.",
+"Phosphorylation",
+0,
+"Neuronal apoE4 transgenic mice had considerably more phosphorylated tau and active Erk than apoE3 mice.",
+"No",
+"ε4 against ε3 or ε2",
+"Animal"
+],
+[
+"19433897",
+"Chan",
+"2009",
+"J Alzheimers Dis",
+"Dietary deficiency in folate and vitamin E under conditions of oxidative stress increases phospho-tau levels: potentiation by ApoE4 and alleviation by S-adenosylmethionine.",
+"Phosphorylation",
+0,
+"E4 mice had more phospho-tau than E3 mice at baseline; deficient diet raised it further only in E4.",
+"No",
+"ε4 against ε3 or ε2",
+"Animal"
+],
+[
+"28959956",
+"Shi",
+"2017",
+"Nature",
+"ApoE4 markedly exacerbates tau-mediated neurodegeneration in a mouse model of tauopathy.",
+"Phosphorylation",
+0,
+"P301S/E4 mice had higher brain tau levels and more somatodendritic tau redistribution than P301S/E2, E3 and knockout mice.",
+"No",
+"ε4 against ε3 or ε2",
+"Animal"
+],
+[
+"30348994",
+"Zhao",
+"2018",
+"Nat Commun",
+"APOE ε2 is associated with increased tau pathology in primary tauopathy.",
+"Phosphorylation",
+1,
+"APOE ε2/ε2 replacement mice given AAV-tau had more hyperphosphorylated tau and tau aggregates than other genotypes.",
+"No",
+"ε4 against ε3 or ε2",
+"Animal"
+],
+[
+"30840313",
+"Wadhwani",
+"2019",
+"Ann Neurol",
+"Neuronal apolipoprotein E4 increases cell death and phosphorylated tau release in alzheimer disease.",
+"Phosphorylation",
+0,
+"Isogenic E4 stem-cell neurons had more tau phosphorylation and released more phosphorylated tau than E3-corrected neurons.",
+"Not stated",
+"ε4 against ε3 or ε2",
+"Cells"
+],
+[
+"35440098",
+"Williams",
+"2022",
+"Acta Neuropathol Commun",
+"Impact of APOE genotype on prion-type propagation of tauopathy.",
+"Phosphorylation",
+1,
+"After K18-tau seeding, APOE3 PS19 mice had more AT8 phosphorylated tau than APOE4 or APOE2 mice.",
+"No",
+"ε4 against ε3 or ε2",
+"Animal"
+],
+[
+"37668005",
+"Eisenbaum",
+"2024",
+"Glia",
+"ApoE4 expression disrupts tau uptake, trafficking, and clearance in astrocytes.",
+"Spread",
+0,
+"ApoE4 astrocytes took up, processed and cleared extracellular tau worse than apoE3 astrocytes, accumulating intracellular tau.",
+"No",
+"ε4 against ε3 or ε2",
+"Cells"
+],
+[
+"41388809",
+"Moreno",
+"2025",
+"Alzheimers Dement",
+"APOE isoform-associated tau oligomer polymorphs differ in synaptotoxicity and seeding activity.",
+"Spread",
+0,
+"Tau oligomers from APOE ε4 patients showed particularly high seeding activity and the strongest synaptic impairment.",
+"Not stated",
+"ε4 against ε3 or ε2",
+"Human tissue"
+],
+[
+"41896522",
+"Yu",
+"2026",
+"Cell Death Dis",
+"APOE4 exacerbates glucocorticoid stress hormone-induced tau pathology via mitochondrial dysfunction.",
+"Phosphorylation",
+0,
+"Glucocorticoid-induced tau accumulation, hyperphosphorylation and spreading were greater in APOE4 than APOE3 knock-in mice.",
+"No",
+"ε4 against ε3 or ε2",
+"Animal"
+]
+],
+"read": 389,
+"calls": {
+"people only": 257,
+"not relevant": 11,
+"direct": 44,
+"review": 27,
+"partial": 50
+},
+"direct_verdicts": {
+"Not compared": 26,
+"No difference": 3,
+"Mixed": 5,
+"Supports": 8,
+"Contradicts": 2
+},
+"changed": 7,
+"log": {
+"1-2a. apoE in title and a tau term": 1027,
+"2b. tau in title or three times in abstract": 491,
+"4. English, not a preprint": 462,
+"5. not comment, editorial, news or erratum": 453,
+"6. not retracted": 452,
+"12. neither first nor last author lists an affiliation in a country on the list": 393
+},
+"journal_out": 4,
+"search_date": "2026-12-25",
+"csv": "apoe4_tau_candidates_screened.csv"
+}

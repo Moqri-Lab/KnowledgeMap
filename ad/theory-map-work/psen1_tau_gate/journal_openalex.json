@@ -1,0 +1,441 @@
+{
+ "date": "2026-12-25",
+ "work_source": {
+  "28350801": "S197939330",
+  "9689133": "S125754415",
+  "17442823": "S5555990",
+  "15192701": "S127916151",
+  "15122701": "S114530997",
+  "23515018": "S25155249",
+  "23026200": "S145577119",
+  "25580592": "S164389565",
+  "27861127": "S163075119",
+  "23648430": "S166515463",
+  "10468510": "S118357697",
+  "21159009": "S9094144",
+  "24076100": "S35878148",
+  "23990795": "S103870658",
+  "11157069": "S5555990",
+  "13678670": "S35878148",
+  "14751770": "S35878148",
+  "25663420": "S4210202800",
+  "17298384": "S135837084",
+  "24278223": "S202381698",
+  "26503550": "S196734849",
+  "11523060": "S4394736614",
+  "14570818": "S118357697",
+  "16377636": "S140251998",
+  "26836192": "S25155249",
+  "32437347": "S202381698",
+  "11786218": "S203050076",
+  "9670996": "S76417895",
+  "14751776": "S35878148",
+  "16713590": "S96638545",
+  "21212633": "S101887095",
+  "19015863": "S198620474",
+  "32216003": "S86484535",
+  "26502813": "S188438558",
+  "31658055": "S25155249",
+  "10754226": "S203050076",
+  "23638752": "S25535963",
+  "29404783": "S1737980",
+  "33269098": "S2738790859",
+  "12399144": "S205482884",
+  "23794287": "S194681035",
+  "15946688": "S169054600",
+  "22426017": "S25155249",
+  "31165862": "S38023437",
+  "12214110": "S25155249",
+  "10840274": "S148217029",
+  "32611637": "S79704628",
+  "10080929": "S151589183",
+  "14665422": "S203050076",
+  "30381075": "S188438558",
+  "9185547": "S5555990",
+  "9189043": "S114530997",
+  "9500965": "S165592611",
+  "9111731": "S203050076"
+ },
+ "sources": {
+  "S202381698": {
+   "name": "PLoS ONE",
+   "type": "journal",
+   "rate": 4.53,
+   "h": 657,
+   "works": {
+    "2024": 17735,
+    "2025": 19606
+   }
+  },
+  "S196734849": {
+   "name": "Scientific Reports",
+   "type": "journal",
+   "rate": 6.75,
+   "h": 494,
+   "works": {
+    "2024": 32180,
+    "2025": 48694
+   }
+  },
+  "S140251998": {
+   "name": "Journal of Biological Chemistry",
+   "type": "journal",
+   "rate": 2.24,
+   "h": 843,
+   "works": {
+    "2024": 2458,
+    "2025": 2850
+   }
+  },
+  "S125754415": {
+   "name": "Proceedings of the National Academy of Sciences",
+   "type": "journal",
+   "rate": 10.79,
+   "h": 1291,
+   "works": {
+    "2024": 3954,
+    "2025": 4362
+   }
+  },
+  "S151589183": {
+   "name": "Biochemical and Biophysical Research Communications",
+   "type": "journal",
+   "rate": 2.83,
+   "h": 426,
+   "works": {
+    "2024": 1467,
+    "2025": 1596
+   }
+  },
+  "S79704628": {
+   "name": "Neurology",
+   "type": "journal",
+   "rate": 1.55,
+   "h": 554,
+   "works": {
+    "2024": 3928,
+    "2025": 4140
+   }
+  },
+  "S96638545": {
+   "name": "Brain Research",
+   "type": "journal",
+   "rate": 3.77,
+   "h": 427,
+   "works": {
+    "2024": 495,
+    "2025": 513
+   }
+  },
+  "S5555990": {
+   "name": "Journal of Neuroscience",
+   "type": "journal",
+   "rate": 4.99,
+   "h": 710,
+   "works": {
+    "2024": 729,
+    "2025": 761
+   }
+  },
+  "S169054600": {
+   "name": "Journal of the Neurological Sciences",
+   "type": "journal",
+   "rate": 0.91,
+   "h": 235,
+   "works": {
+    "2024": 427,
+    "2025": 2246
+   }
+  },
+  "S203050076": {
+   "name": "Neuroscience Letters",
+   "type": "journal",
+   "rate": 2.5,
+   "h": 291,
+   "works": {
+    "2024": 314,
+    "2025": 250
+   }
+  },
+  "S205482884": {
+   "name": "Biological Psychiatry",
+   "type": "journal",
+   "rate": 1.77,
+   "h": 468,
+   "works": {
+    "2024": 1109,
+    "2025": 1285
+   }
+  },
+  "S135837084": {
+   "name": "Journal of Neurochemistry",
+   "type": "journal",
+   "rate": 4.76,
+   "h": 374,
+   "works": {
+    "2024": 265,
+    "2025": 356
+   }
+  },
+  "S127916151": {
+   "name": "The EMBO Journal",
+   "type": "journal",
+   "rate": 9.63,
+   "h": 619,
+   "works": {
+    "2024": 320,
+    "2025": 330
+   }
+  },
+  "S118357697": {
+   "name": "Brain",
+   "type": "journal",
+   "rate": 11.34,
+   "h": 546,
+   "works": {
+    "2024": 407,
+    "2025": 479
+   }
+  },
+  "S114530997": {
+   "name": "Annals of Neurology",
+   "type": "journal",
+   "rate": 6.71,
+   "h": 467,
+   "works": {
+    "2024": 303,
+    "2025": 320
+   }
+  },
+  "S165592611": {
+   "name": "Experimental Neurology",
+   "type": "journal",
+   "rate": 5.29,
+   "h": 294,
+   "works": {
+    "2024": 376,
+    "2025": 398
+   }
+  },
+  "S166515463": {
+   "name": "Human Molecular Genetics",
+   "type": "journal",
+   "rate": 3.58,
+   "h": 383,
+   "works": {
+    "2024": 185,
+    "2025": 208
+   }
+  },
+  "S25155249": {
+   "name": "Journal of Alzheimer's Disease",
+   "type": "journal",
+   "rate": 3.87,
+   "h": 243,
+   "works": {
+    "2024": 793,
+    "2025": 917
+   }
+  },
+  "S38023437": {
+   "name": "Journal of Neuropathology & Experimental Neurology",
+   "type": "journal",
+   "rate": 2.31,
+   "h": 247,
+   "works": {
+    "2024": 143,
+    "2025": 154
+   }
+  },
+  "S103870658": {
+   "name": "PLoS Genetics",
+   "type": "journal",
+   "rate": 4.89,
+   "h": 366,
+   "works": {
+    "2024": 320,
+    "2025": 406
+   }
+  },
+  "S76417895": {
+   "name": "Journal of Neuroscience Research",
+   "type": "journal",
+   "rate": 3.25,
+   "h": 238,
+   "works": {
+    "2024": 122,
+    "2025": 103
+   }
+  },
+  "S145577119": {
+   "name": "American Journal Of Pathology",
+   "type": "journal",
+   "rate": 4.28,
+   "h": 354,
+   "works": {
+    "2024": 224,
+    "2025": 227
+   }
+  },
+  "S4394736614": {
+   "name": "The Journal of Pathology",
+   "type": "journal",
+   "rate": 5.25,
+   "h": 272,
+   "works": {
+    "2024": 138,
+    "2025": 142
+   }
+  },
+  "S198620474": {
+   "name": "Acta Neuropathologica",
+   "type": "journal",
+   "rate": 10.72,
+   "h": 305,
+   "works": {
+    "2024": 185,
+    "2025": 131
+   }
+  },
+  "S194681035": {
+   "name": "Molecular Neurobiology",
+   "type": "journal",
+   "rate": 6.32,
+   "h": 189,
+   "works": {
+    "2024": 788,
+    "2025": 938
+   }
+  },
+  "S1737980": {
+   "name": "Journal of Neural Transmission",
+   "type": "journal",
+   "rate": 5.92,
+   "h": 180,
+   "works": {
+    "2024": 147,
+    "2025": 207
+   }
+  },
+  "S35878148": {
+   "name": "Neurobiology of Disease",
+   "type": "journal",
+   "rate": 6.73,
+   "h": 244,
+   "works": {
+    "2024": 359,
+    "2025": 454
+   }
+  },
+  "S197939330": {
+   "name": "PLoS Medicine",
+   "type": "journal",
+   "rate": 12.0,
+   "h": 376,
+   "works": {
+    "2024": 158,
+    "2025": 196
+   }
+  },
+  "S86484535": {
+   "name": "Cell Proliferation",
+   "type": "journal",
+   "rate": 6.87,
+   "h": 144,
+   "works": {
+    "2024": 208,
+    "2025": 196
+   }
+  },
+  "S164389565": {
+   "name": "JAMA Neurology",
+   "type": "journal",
+   "rate": 13.12,
+   "h": 254,
+   "works": {
+    "2024": 244,
+    "2025": 269
+   }
+  },
+  "S148217029": {
+   "name": "Neuropathology and Applied Neurobiology",
+   "type": "journal",
+   "rate": 2.85,
+   "h": 153,
+   "works": {
+    "2024": 73,
+    "2025": 56
+   }
+  },
+  "S9094144": {
+   "name": "Brain Pathology",
+   "type": "journal",
+   "rate": 3.85,
+   "h": 197,
+   "works": {
+    "2024": 93,
+    "2025": 73
+   }
+  },
+  "S163075119": {
+   "name": "EMBO Molecular Medicine",
+   "type": "journal",
+   "rate": 7.8,
+   "h": 197,
+   "works": {
+    "2024": 171,
+    "2025": 180
+   }
+  },
+  "S188438558": {
+   "name": "Current Alzheimer Research",
+   "type": "journal",
+   "rate": 3.02,
+   "h": 131,
+   "works": {
+    "2024": 60,
+    "2025": 77
+   }
+  },
+  "S25535963": {
+   "name": "Amyloid",
+   "type": "journal",
+   "rate": 4.11,
+   "h": 94,
+   "works": {
+    "2024": 57,
+    "2025": 66
+   }
+  },
+  "S2738790859": {
+   "name": "Aging and Disease",
+   "type": "journal",
+   "rate": 9.85,
+   "h": 119,
+   "works": {
+    "2024": 269,
+    "2025": 237
+   }
+  },
+  "S4210202800": {
+   "name": "AGE",
+   "type": "journal",
+   "rate": 0,
+   "h": 118,
+   "works": {
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  "S101887095": {
+   "name": "Neurodegenerative Diseases",
+   "type": "journal",
+   "rate": 1.8,
+   "h": 85,
+   "works": {
+    "2024": 20,
+    "2025": 41
+   }
+  }
+ }
+}

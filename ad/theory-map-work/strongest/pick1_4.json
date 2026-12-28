@@ -1,0 +1,26 @@
+[
+ {
+  "group": "PSEN1|3",
+  "pmid": "11102478",
+  "runner_up": "9562461",
+  "why": "P264L knocked into the mouse gene at normal expression: cortical neurons secrete more Aβ42 and less Aβ40, and brain Aβ42 rises even with a single mutant allele."
+ },
+ {
+  "group": "APP|3",
+  "pmid": "9285791",
+  "runner_up": "11487570",
+  "why": "Mice carrying the whole human APP gene: against wild-type APP mice, the Swedish mutant gives high brain Aβ and V717I raises the longer Aβ42/43 peptides."
+ },
+ {
+  "group": "APPAB|0",
+  "pmid": "30504224",
+  "runner_up": "19358576",
+  "why": "Inside living cells expressing tagged wild-type or E22G Aβ42, the Arctic peptide assembles and forms fibrils much faster, and its aggregates resist degradation more."
+ },
+ {
+  "group": "APPAB|3",
+  "pmid": "8021287",
+  "runner_up": "21500352",
+  "why": "The A692G mutation raised Aβ secretion relative to p3 in cells, while structurally conservative substitutions at the same sites did not, tying the rise to the mutation."
+ }
+]
