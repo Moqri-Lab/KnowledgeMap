@@ -2445,7 +2445,7 @@
    "deep_dive": {
     "title": "Genetic risks of Alzheimer's and their mechanisms",
     "href": "genetics/index.html",
-    "summary": "Experimental papers on PSEN1, PSEN2, APP, SORL1, ABCA7, APOE4, CLU and TREM2, scored by the route from gene to amyloid-β that each supports or contradicts."
+    "summary": "Experimental papers on PSEN1, PSEN2, APP, SORL1, ABCA7, BIN1, APOE, CLU, TREM2 and CD33, sorted by the step from gene to amyloid-β that each supports or contradicts, with a separate column for tau."
    }
   },
   {

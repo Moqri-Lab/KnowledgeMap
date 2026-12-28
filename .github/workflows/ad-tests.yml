@@ -1,0 +1,17 @@
+name: ad tests
+on:
+  push:
+    paths: ["ad/**", "tests/km/**", ".github/workflows/ad-tests.yml"]
+  pull_request:
+    paths: ["ad/**", "tests/km/**", ".github/workflows/ad-tests.yml"]
+permissions:
+  contents: read
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --test tests/km/*.test.mjs

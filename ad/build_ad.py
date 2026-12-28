@@ -37,7 +37,7 @@ RELABEL = {'ap_e4': 'APOE e4 allele (rs429358), risk rises with dose; e4/e4 near
 SIGN_FIX = {'ap_edg3': '+', 'el_e9': '+', 'el_e10': '+', 'el_e20': '+'}
 # Steps that have their own in-depth literature report, embedded in the viewer under the graph.
 DEEP_DIVES = {('ap_e4', 'h_ab'): {'title': "Genetic risks of Alzheimer's and their mechanisms", 'href': 'genetics/index.html',
-    'summary': 'Experimental papers on PSEN1, PSEN2, APP, SORL1, ABCA7, APOE4, CLU and TREM2, scored by the route from gene to amyloid-β that each supports or contradicts.'}}
+    'summary': 'Experimental papers on PSEN1, PSEN2, APP, SORL1, ABCA7, BIN1, APOE, CLU, TREM2 and CD33, sorted by the step from gene to amyloid-β that each supports or contradicts, with a separate column for tau.'}}
 
 # ---- import the curated APOE4 graph (lipid/H5, tau, BBB, myelin arms; the FAD arm is owned by the amyloid curator)
 APOE_MAP = {'n_v': 'ap_e4', 'n_lip': 'h_lip', 'n_lys': 'h_lys', 'n_ab': 'h_ab', 'n_nd': 'h_neur', 'n_ad': 'h_ad',
@@ -198,12 +198,6 @@ def main():
           'anchor_review': {'pmid': '33986301', 'pmcid': 'PMC8574196', 'cite': 'Knopman DS, Amieva H, Petersen RC, Chetelat G, Holtzman DM, et al. Alzheimer disease. Nat Rev Dis Primers 2021;7:33'},
           'arms': arms, 'nodes': list(nodes.values()), 'edges': edges, 'interventions': tx, 'evidence': evidence}
     (D / 'kg.json').write_text(json.dumps(kg, indent=1, ensure_ascii=False))
-    # embed the data in the viewer so it works as a single file (published page, file://, GitHub download)
-    page = (D / 'index.html').read_text()
-    blob = json.dumps(kg, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    page = re.sub(r'<script id="kgdata" type="application/json">.*?</script>',
-                  lambda m: '<script id="kgdata" type="application/json">' + blob + '</script>', page, count=1, flags=re.S)
-    (D / 'index.html').write_text(page)
     lines = ['# Quote check', '', f"Built {kg['built']}. Every evidence quote was matched (case and whitespace insensitive, HTML stripped) "
              'against the Europe PMC title and abstract of its PMID.', '',
              f"- evidence items checked: {len(evidence)}", f"- verified: {sum(v['quote_check'] == 'ok' for v in evidence)}",

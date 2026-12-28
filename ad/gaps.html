@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-fty/jDALhrHW8MCwfgtfCpv5DVtDtEfHX+cpOv3WqLs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>Gaps · Alzheimer disease · KnowledgeMap</title>
+<script>(function(){var t=null;try{t=localStorage.getItem('km-theme')}catch(e){}if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})();</script>
+<link rel="stylesheet" href="assets/km.css">
+<style>
+.sec{margin-top:48px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{font:500 clamp(24px,2.4vw,30px)/1.15 var(--serif);letter-spacing:-.01em}
+.sec-head p{margin:6px 0 0;color:var(--muted);font-size:14.5px;max-width:70ch}
+.matrix-wrap{overflow-x:auto;max-width:100%;position:relative}
+.wrap,.sec,.card{min-width:0}
+table.matrix{border-collapse:separate;border-spacing:3px;font-size:13px;min-width:880px;width:100%;table-layout:fixed}
+.matrix thead th:not(:first-child){writing-mode:vertical-rl;transform:rotate(180deg);height:150px;white-space:normal;hyphens:none;text-align:left}
+.matrix th.row,.matrix thead th:first-child,.matrix tfoot th{position:sticky;left:0;z-index:1;background:var(--surface)}
+.matrix thead th:first-child{width:170px}
+.matrix thead th{font-size:12px;line-height:1.3}
+.matrix th{font-weight:600;color:var(--ink-2);padding:8px;text-align:center;vertical-align:bottom}
+.matrix th.row{text-align:left;white-space:normal;font-weight:500;color:var(--ink)}
+.matrix th.row span{display:inline-flex;align-items:center;gap:8px}
+.matrix td svg{display:block;width:14px;height:14px;margin:auto}
+.matrix td{height:38px;border-radius:7px;text-align:center;font-weight:600;font-size:12px}
+.matrix td.y{background:color-mix(in oklch,var(--c) 22%,var(--surface));color:var(--ink);box-shadow:inset 0 0 0 2px var(--c)}
+.matrix td.n{background:var(--bg-2);color:var(--muted)}
+.matrix tfoot td{background:none;color:var(--ink);font-size:13px;height:auto;padding-top:6px}
+.matrix tfoot th{text-align:left;color:var(--muted);font-weight:600;font-size:12px}
+.gap-list{display:grid;gap:12px;counter-reset:g}
+.gap{display:grid;grid-template-columns:56px minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:20px;padding:20px 22px;align-items:start}
+.gap .rk{font:500 34px/1 var(--serif);color:var(--muted)}
+.gap h3{font-size:16px;line-height:1.35;font-weight:600}
+.gap h3 .to{display:block;color:var(--ink-2);font-weight:500}
+.gap h3 .to::before{content:"";display:inline-block;width:1em;height:1em;margin-right:.3em;vertical-align:-.242em;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15m-5-5 5 5-5 5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15m-5-5 5 5-5 5'/%3E%3C/svg%3E") center/contain no-repeat;color:var(--muted)}
+.gap .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.gap .lab{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.gap ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink-2);display:grid;gap:3px}
+.meter{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.meter i{flex:1;height:8px;border-radius:9px;background:var(--line-2);overflow:hidden;display:block;max-width:160px}
+.meter i b{display:block;height:100%;border-radius:9px}
+.meter strong{font-variant-numeric:tabular-nums}
+.test{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:14px;background:var(--surface-2)}
+.test strong{display:block;margin-bottom:2px}
+.test small{color:var(--muted)}
+.gap-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.note{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:var(--radius);background:var(--accent-soft);font-size:14px;color:var(--ink)}
+.note svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--accent-ink)}
+@media (max-width:1080px){.gap{grid-template-columns:44px minmax(0,1fr) minmax(0,1fr)}.gap>.c3{grid-column:2/-1}}
+@media (max-width:680px){.gap{grid-template-columns:1fr;gap:14px;padding:16px}.gap>.c3{grid-column:auto}.gap .rk{font-size:24px}}
+</style>
+</head>
+<body data-page="gaps">
+<a class="skip" href="#main">Skip to content</a>
+<header data-km-header></header>
+<main class="wrap" id="main">
+  <div class="page-hero">
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="eyebrow" id="ver"></span></div>
+    <h1>Where the evidence is thin</h1>
+    <p>Where mechanisms converge, and the causal steps with the most flags on their evidence.</p>
+  </div>
+
+  <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><span>A flag is a plain fact about a step: it rests on a single quote, it is proposed or contested, a quote contradicts it, it has no human genetic or trial evidence, or it has only one type of evidence. The count of flags is not a score and says nothing about whether the step is true.</span></div>
+
+  <section class="sec" aria-labelledby="conv-h">
+    <div class="sec-head"><div><h2 id="conv-h">Convergence</h2><p>Which hubs each arm reaches along causal steps. A filled cell means that one of the arm's steps ends at the hub or leads on to it along causal steps. The Alzheimer disease hub is the definition of the end of cognitive decline, so no causal step reaches it.</p></div></div>
+    <div class="card" style="padding:14px"><div class="matrix-wrap"><table class="matrix" id="matrix"></table></div></div>
+  </section>
+
+  <section class="sec" aria-labelledby="gap-h">
+    <div class="sec-head"><div><h2 id="gap-h">Steps with the most flags</h2><p>Ordered by the number of flags, then by how many cause states can reach the step.</p></div>
+      <div class="seg" role="group" aria-label="Show" id="gfilter"><button aria-pressed="true" data-g="all">All steps</button><button aria-pressed="false" data-g="single">Single source</button><button aria-pressed="false" data-g="contested">Contested</button></div></div>
+    <p class="muted" id="gap-note" style="margin:0 0 12px;font-size:13.5px"></p>
+    <ol class="gap-list" id="gaps" style="list-style:none;margin:0;padding:0"></ol>
+  </section>
+</main>
+<footer data-km-footer></footer>
+<script type="module" src="assets/js/gaps.js"></script>
+</body>
+</html>

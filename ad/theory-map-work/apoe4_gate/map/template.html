@@ -422,6 +422,7 @@ setGene(GENES.PSEN1?"PSEN1":Object.keys(GENES)[0]);  // opens on PSEN1, the firs
 { const el=document.documentElement, mq=matchMedia("(prefers-color-scheme:dark)"), dark=()=>el.dataset.theme?el.dataset.theme=="dark":mq.matches;
   const label=()=>{const to=dark()?"light":"dark"; $("theme").textContent=to=="dark"?"☾ Dark":"☀ Light"; $("theme").setAttribute("aria-label",`Switch to ${to} mode`)};
   $("theme").onclick=()=>{const to=dark()?"light":"dark"; el.dataset.theme=to; try{localStorage.setItem("theme",to)}catch(e){} label()};
+  new MutationObserver(label).observe(el,{attributes:true,attributeFilter:["data-theme"]});
   mq.addEventListener("change",label); label(); }
 let narrowWas=$("routes").clientWidth<440; addEventListener("resize",()=>{const n=$("routes").clientWidth<440;if(n!=narrowWas){narrowWas=n;render()}});
 addEventListener("claude:export",e=>e.detail.setRows("#timeline",filtered().map(p=>({Year:p[2],Paper:`${p[1]}, ${p[3]}`,Title:p[4],Link:pm(p[0]),System:D.sys[p[6]],Route:TH[p[10]],"Step measured":p[16],"ApoE studied":D.av[p[15]],Finding:p[11],"Verdict on the claim":D.vds[p[17]],"ApoE effect where variants are not compared":p[18],"Result on this step":p[19]}))));
